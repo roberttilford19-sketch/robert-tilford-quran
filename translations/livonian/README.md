@@ -1,0 +1,2 @@
+Livonian (liv) Quran draft — DRAFT — NOT PUBLISHED
+Landed 2026-11-29 under the Pipeline Landing Authorization and the Front-Door Loop Rule, the source gate having passed the same morning. Build complete 6,236 of 6,236 verses. Machine-assisted draft by non-speakers; NOT community-reviewed. The independent checker's fidelity sample FAILED for the gist/skeleton waves W03, W06, and W10 — see PACK-NOTE.md for the state, the GAP census (13,222 markers), the repairs applied after the check, and the open items carried openly.
