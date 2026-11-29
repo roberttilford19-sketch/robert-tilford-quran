@@ -1,0 +1,341 @@
+# Khakas lane — PURPLE SWEEP REPORT, 2026-11-29
+
+Purple's role is REPORT ONLY: this sweep measures and reports; it has not
+edited, rewritten, or applied anything to any build text. Every divergence,
+ratio, and near-duplicate item below is a measurement labelled as a
+CANDIDATE for the checker — not a verdict. Sweep run over
+work/build-draft.json against master-verses.json and the 202 batch notes
+files; the report file was rendered at the desk from Purple's own
+completed measurement output after the sweep run was interrupted before
+it could write the file itself. Status: DRAFT — NOT PUBLISHED.
+
+## 1. Coverage
+- Total verses: 6236; unique keys: 6236; raw key count: 6236; duplicates: 0.
+- Exact master order match: True; missing: 0; extra: 0.
+- Surahs: draft 114 / master 114; per-surah count mismatches: none.
+- Contiguity 1:1–114:6 holds; non-contiguous surahs in draft: none.
+
+## 2. GAP census
+- Total markers: 938 across 805 verses; 31 distinct terms; malformed markers: 0.
+- Standing GAP vocabulary extracted from the batch notes: 38 distinct terms across 202 notes files.
+- NOVEL marker terms (in the draft, absent from the notes vocabulary): NONE.
+- Per-term counts:
+  - [GAP: forgiveness]: 253
+  - [GAP: revelation]: 156
+  - [GAP: hell]: 98
+  - [GAP: Hereafter]: 96
+  - [GAP: resurrection]: 78
+  - [GAP: prophet]: 73
+  - [GAP: paradise]: 43
+  - [GAP: alms]: 37
+  - [GAP: Last Day]: 27
+  - [GAP: jinn]: 27
+  - [GAP: pilgrimage]: 9
+  - [GAP: chapter]: 8
+  - [GAP: Hajj]: 7
+  - [GAP: Umrah]: 3
+  - [GAP: intercession]: 3
+  - [GAP: prophethood]: 3
+  - [GAP: Christians]: 2
+  - [GAP: menstruation]: 2
+  - [GAP: prophets]: 1
+  - [GAP: Final Home]: 1
+  - [GAP: Ark]: 1
+  - [GAP: throne]: 1
+  - [GAP: martyrs]: 1
+  - [GAP: superstition]: 1
+  - [GAP: evil powers]: 1
+  - [GAP: leprous]: 1
+  - [GAP: yoke]: 1
+  - [GAP: mules]: 1
+  - [GAP: Holy Spirit]: 1
+  - [GAP: roof]: 1
+  - [GAP: ruby]: 1
+- Notes-only terms (mentioned in notes, never printed as draft markers; extraction artefacts included): Last
+  Day, dumb, flag, religion, rites, the Absolute, ….
+
+## 3. Codepoint census
+- Build alphabet upper-case length verified: 39 letters. Letters used outside GAP markers outside that set: NONE — CLEAN.
+- қ U+049B: full text 0, outside GAP markers 0.
+- Қ U+049A: full text 0, outside GAP markers 0.
+- ҷ U+04B7: full text 0, outside GAP markers 0.
+- Ҷ U+04B6: full text 0, outside GAP markers 0.
+- Ӓ U+04D2: full text 0, outside GAP markers 0.
+- ӓ U+04D3: full text 0, outside GAP markers 0.
+- Full letter census (letter, codepoint, count):
+  - ['а', 'U+0430', 'CYRILLIC SMALL LETTER A', 99754]
+  - ['н', 'U+043D', 'CYRILLIC SMALL LETTER EN', 52693]
+  - ['р', 'U+0440', 'CYRILLIC SMALL LETTER ER', 52168]
+  - ['е', 'U+0435', 'CYRILLIC SMALL LETTER IE', 40142]
+  - ['ы', 'U+044B', 'CYRILLIC SMALL LETTER YERU', 34793]
+  - ['л', 'U+043B', 'CYRILLIC SMALL LETTER EL', 32115]
+  - ['і', 'U+0456', 'CYRILLIC SMALL LETTER BYELORUSSIAN-UKRAINIAN I', 31019]
+  - ['с', 'U+0441', 'CYRILLIC SMALL LETTER ES', 24364]
+  - ['т', 'U+0442', 'CYRILLIC SMALL LETTER TE', 24017]
+  - ['п', 'U+043F', 'CYRILLIC SMALL LETTER PE', 22078]
+  - ['о', 'U+043E', 'CYRILLIC SMALL LETTER O', 19409]
+  - ['ң', 'U+04A3', 'CYRILLIC SMALL LETTER EN WITH DESCENDER', 18557]
+  - ['и', 'U+0438', 'CYRILLIC SMALL LETTER I', 18081]
+  - ['з', 'U+0437', 'CYRILLIC SMALL LETTER ZE', 17695]
+  - ['ч', 'U+0447', 'CYRILLIC SMALL LETTER CHE', 17457]
+  - ['д', 'U+0434', 'CYRILLIC SMALL LETTER DE', 16368]
+  - ['ғ', 'U+0493', 'CYRILLIC SMALL LETTER GHE WITH STROKE', 14621]
+  - ['х', 'U+0445', 'CYRILLIC SMALL LETTER HA', 14124]
+  - ['к', 'U+043A', 'CYRILLIC SMALL LETTER KA', 11309]
+  - ['й', 'U+0439', 'CYRILLIC SMALL LETTER SHORT I', 9346]
+  - ['у', 'U+0443', 'CYRILLIC SMALL LETTER U', 8269]
+  - ['м', 'U+043C', 'CYRILLIC SMALL LETTER EM', 7374]
+  - ['б', 'U+0431', 'CYRILLIC SMALL LETTER BE', 7359]
+  - ['г', 'U+0433', 'CYRILLIC SMALL LETTER GHE', 6410]
+  - ['ӱ', 'U+04F1', 'CYRILLIC SMALL LETTER U WITH DIAERESIS', 5782]
+  - ['П', 'U+041F', 'CYRILLIC CAPITAL LETTER PE', 4614]
+  - ['Х', 'U+0425', 'CYRILLIC CAPITAL LETTER HA', 3995]
+  - ['ӧ', 'U+04E7', 'CYRILLIC SMALL LETTER O WITH DIAERESIS', 3780]
+  - ['О', 'U+041E', 'CYRILLIC CAPITAL LETTER O', 2964]
+  - ['А', 'U+0410', 'CYRILLIC CAPITAL LETTER A', 2500]
+  - ['ӌ', 'U+04CC', 'CYRILLIC SMALL LETTER KHAKASSIAN CHE', 2161]
+  - ['С', 'U+0421', 'CYRILLIC CAPITAL LETTER ES', 1935]
+  - ['К', 'U+041A', 'CYRILLIC CAPITAL LETTER KA', 1372]
+  - ['Ч', 'U+0427', 'CYRILLIC CAPITAL LETTER CHE', 1200]
+  - ['М', 'U+041C', 'CYRILLIC CAPITAL LETTER EM', 967]
+  - ['И', 'U+0418', 'CYRILLIC CAPITAL LETTER I', 426]
+  - ['Т', 'U+0422', 'CYRILLIC CAPITAL LETTER TE', 369]
+  - ['Ӧ', 'U+04E6', 'CYRILLIC CAPITAL LETTER O WITH DIAERESIS', 155]
+  - ['в', 'U+0432', 'CYRILLIC SMALL LETTER VE', 148]
+  - ['ь', 'U+044C', 'CYRILLIC SMALL LETTER SOFT SIGN', 100]
+  - ['я', 'U+044F', 'CYRILLIC SMALL LETTER YA', 96]
+  - ['Н', 'U+041D', 'CYRILLIC CAPITAL LETTER EN', 82]
+  - ['Ф', 'U+0424', 'CYRILLIC CAPITAL LETTER EF', 74]
+  - ['І', 'U+0406', 'CYRILLIC CAPITAL LETTER BYELORUSSIAN-UKRAINIAN I', 74]
+  - ['У', 'U+0423', 'CYRILLIC CAPITAL LETTER U', 59]
+  - ['ф', 'U+0444', 'CYRILLIC SMALL LETTER EF', 57]
+  - ['э', 'U+044D', 'CYRILLIC SMALL LETTER E', 55]
+  - ['Л', 'U+041B', 'CYRILLIC CAPITAL LETTER EL', 49]
+  - ['Е', 'U+0415', 'CYRILLIC CAPITAL LETTER IE', 31]
+  - ['Ы', 'U+042B', 'CYRILLIC CAPITAL LETTER YERU', 29]
+  - ['Э', 'U+042D', 'CYRILLIC CAPITAL LETTER E', 29]
+  - ['ш', 'U+0448', 'CYRILLIC SMALL LETTER SHA', 27]
+  - ['Ӱ', 'U+04F0', 'CYRILLIC CAPITAL LETTER U WITH DIAERESIS', 23]
+  - ['ц', 'U+0446', 'CYRILLIC SMALL LETTER TSE', 17]
+  - ['Д', 'U+0414', 'CYRILLIC CAPITAL LETTER DE', 17]
+  - ['Г', 'U+0413', 'CYRILLIC CAPITAL LETTER GHE', 16]
+  - ['Я', 'U+042F', 'CYRILLIC CAPITAL LETTER YA', 16]
+  - ['З', 'U+0417', 'CYRILLIC CAPITAL LETTER ZE', 12]
+  - ['Р', 'U+0420', 'CYRILLIC CAPITAL LETTER ER', 11]
+  - ['Ш', 'U+0428', 'CYRILLIC CAPITAL LETTER SHA', 11]
+  - ['ж', 'U+0436', 'CYRILLIC SMALL LETTER ZHE', 10]
+  - ['Б', 'U+0411', 'CYRILLIC CAPITAL LETTER BE', 10]
+  - ['ю', 'U+044E', 'CYRILLIC SMALL LETTER YU', 5]
+  - ['В', 'U+0412', 'CYRILLIC CAPITAL LETTER VE', 4]
+  - ['Й', 'U+0419', 'CYRILLIC CAPITAL LETTER SHORT I', 4]
+  - ['ё', 'U+0451', 'CYRILLIC SMALL LETTER IO', 3]
+- Non-letter characters present:
+  - [',', 'U+002C', 10597]
+  - ['.', 'U+002E', 9500]
+  - ['—', 'U+2014', 3130]
+  - [':', 'U+003A', 2116]
+  - ['«', 'U+00AB', 1884]
+  - ['»', 'U+00BB', 1881]
+  - ['?', 'U+003F', 1079]
+  - [';', 'U+003B', 836]
+  - ['-', 'U+002D', 827]
+  - ['!', 'U+0021', 393]
+  - ['“', 'U+201C', 54]
+  - ['„', 'U+201E', 45]
+  - ['”', 'U+201D', 9]
+  - ["'", 'U+0027', 8]
+  - ['‹', 'U+2039', 4]
+  - ['›', 'U+203A', 4]
+  - ['‘', 'U+2018', 2]
+  - ['’', 'U+2019', 1]
+
+## 4. Retained-English / Latin screen
+- Verses with Latin letters outside GAP markers: 0 — CLEAN.
+
+## 5. Token-ratio distribution vs the English master
+- Min: 86:9 at ratio ['86:9', [3, 8, 0.375]]; median 0.778; mean 0.79; max at ['112:2', [7, 3, 2.3333333333333335]].
+- Verses under the 0.35 floor: 0. Verses under the 0.50 CANDIDATE line: 26 (candidates for the checker, not verdicts):
+  - 86:9: draft 3 / master 8 tokens, ratio 0.375
+  - 56:12: draft 2 / master 5 tokens, ratio 0.4
+  - 77:1: draft 2 / master 5 tokens, ratio 0.4
+  - 77:8: draft 2 / master 5 tokens, ratio 0.4
+  - 87:4: draft 2 / master 5 tokens, ratio 0.4
+  - 90:13: draft 2 / master 5 tokens, ratio 0.4
+  - 19:92: draft 5 / master 12 tokens, ratio 0.417
+  - 40:73: draft 6 / master 14 tokens, ratio 0.429
+  - 79:6: draft 3 / master 7 tokens, ratio 0.429
+  - 83:11: draft 3 / master 7 tokens, ratio 0.429
+  - 85:4: draft 3 / master 7 tokens, ratio 0.429
+  - 88:5: draft 3 / master 7 tokens, ratio 0.429
+  - 113:2: draft 3 / master 7 tokens, ratio 0.429
+  - 114:4: draft 3 / master 7 tokens, ratio 0.429
+  - 114:5: draft 3 / master 7 tokens, ratio 0.429
+  - 26:91: draft 4 / master 9 tokens, ratio 0.444
+  - 37:73: draft 4 / master 9 tokens, ratio 0.444
+  - 83:25: draft 4 / master 9 tokens, ratio 0.444
+  - 113:4: draft 4 / master 9 tokens, ratio 0.444
+  - 3:196: draft 5 / master 11 tokens, ratio 0.455
+  - 68:3: draft 5 / master 11 tokens, ratio 0.455
+  - 83:7: draft 5 / master 11 tokens, ratio 0.455
+  - 84:20: draft 5 / master 11 tokens, ratio 0.455
+  - 40:2: draft 6 / master 13 tokens, ratio 0.462
+  - 83:15: draft 6 / master 13 tokens, ratio 0.462
+  - 53:27: draft 7 / master 15 tokens, ratio 0.467
+
+## 6. Repetition / refrain integrity (candidates)
+- Master verbatim-repeat groups: 40 covering 139 verses. Draft identical across 16 groups; DIVERGENT in 24 groups (candidates):
+  - Master: "These are upon guidance from their Lord. These are the successful." — verses 2:5, 31:5
+    - variant at 31:5: "Пулар — постарының Хайраханынаң устағда. Пулар — ырыстығлар."
+    - variant at 2:5: "Олар постарының Хайраханынаң устағдалар. Олар — маңнаныстығлар."
+  - Master: "“God is my Lord and your Lord, so worship Him. That is a straight path.”" — verses 3:51, 19:36
+    - variant at 19:36: "«Худай — минің Хайраханым паза сірернің Хайраханыңар; Ағаа пазырыңар. Пу — кӧні чол»."
+    - variant at 3:51: "«Худай — минің Хайраханым паза сірернің Хайрахаңар; андағда Ағаа пазырыңар. Пу — тӱз чол»."
+  - Master: "And they say, “When will this promise be fulfilled, if you are truthful?”" — verses 10:48, 67:25
+    - variant at 67:25: "Паза олар тірерлер: «Пу молӌағ хаӌан толдырылар, сірер сын ползаңар?»"
+    - variant at 10:48: "Паза олар чоохтапчалар: «Пу молӌазығ хаӌан толдырылар, сірер сын ползаңар?»"
+  - Master: "Has the story of Moses reached you?" — verses 20:9, 79:15
+    - variant at 20:9: "Сиңе Моисейнің чоогы читкен ме?"
+    - variant at 79:15: "Мусаның чооғы синзер читкен бе?"
+  - Master: "He said, “My Lord, help me, for they have rejected me.”" — verses 23:26, 23:39
+    - variant at 23:39: "Ол чоохтады: «Хайраханым, мағаа полыс, олар минні киртінмееннер»."
+    - variant at 23:26: "Ол чоохтады: «Ай Хайраханым, полыс пир, олар минні тастааннар ӱчӱн»."
+  - Master: "Your Lord is the Almighty, the Merciful." — verses 26:104, 26:122, 26:140, 26:159, 26:175, 26:191
+    - variant at 26:104, 26:122, 26:159, 26:175, 26:191: "Сыннаң, синің Хайраханың — Кӱстіг, Ӧлӌейліг."
+    - variant at 26:140: "Синің Хайраханың — Кӱстіг, Ӧлӌейліг."
+  - Master: "I am to you a faithful messenger." — verses 26:107, 26:125, 26:143, 26:162
+    - variant at 26:143: "Мин сірерге сын сағбаӌыбын."
+    - variant at 26:107, 26:125, 26:162: "Мин сірерге ізеністіг сағбаӌыбын."
+  - Master: "So fear God, and obey me." — verses 26:108, 26:126, 26:131, 26:144, 26:150, 26:163, 26:179
+    - variant at 26:108, 26:126: "Алай полза, Худайдаң хорғыңар, паза мағаа тообыңар."
+    - variant at 26:163, 26:179: "Алай Худайдаң хорыхыңар, паза мағаа ис піріңер."
+    - variant at 26:131, 26:144, 26:150: "Алай полза, Худайдаң хорыхыңар, паза минні тообыңар."
+  - Master: "I ask of you no payment for this. My payment is only from the Lord of the Worlds." — verses 26:109, 26:127
+    - variant at 26:127: "Мин сірердең пу ӱчӱн пір дее тӧлег сурабинчам. Минің тӧлегім — Тилекейлернің Хайраханында ла."
+    - variant at 26:109: "Мин сірердең пу ӱчӱн пір дее тӧлег сурабинчам. Минің тӧлегім Тилекейлернің Хайраханында ла."
+  - Master: "I ask of you no payment for it. My payment is only from the Lord of the Worlds." — verses 26:145, 26:164, 26:180
+    - variant at 26:145: "Мин сірердең аның ӱчӱн пір дее тӧлег сурабинчам. Минің тӧлегім — Тилекейлернің Хайраханында ла."
+    - variant at 26:164, 26:180: "Мин сірердең аның ӱчӱн пір дее тӧлег сурабинчам. Минің тӧлегем — Тилекейлернің Хайраханынаң ла."
+  - Master: "It is a revelation from the Lord of the Worlds." — verses 26:192, 69:43
+    - variant at 69:43: "[GAP: revelation] — Тилекейлернің Хайраханындаң."
+    - variant at 26:192: "Пу — Тилекейлернің Хайраханынаң тӱзірген [GAP: revelation]."
+  - Master: "And your Lord knows what their hearts conceal, and what they reveal." — verses 27:74, 28:69
+    - variant at 27:74: "Паза синің Хайраханың оларның чӱректері чазырчатхан нимені паза олар чарлапчатхан нимені пілче."
+    - variant at 28:69: "Паза Синің Хайраханың оларның чӱректері ниме чазырчатханын паза ниме ачыпчатханын пілче."
+  - Master: "In the Gardens of Bliss." — verses 37:43, 56:12
+    - variant at 56:12: "Чырғал садтарында."
+    - variant at 37:43: "[GAP: paradise]ның Чырығал садтарында."
+  - Master: "He was one of Our believing servants." — verses 37:81, 37:111, 37:132
+    - variant at 37:132: "Ол Пістің киртінчеткен хулларынаң пірізі полған."
+    - variant at 37:81, 37:111: "Ол Пістің киртінчеткен хулларыбыстың пірізі полған."
+  - Master: "And We left with him for later generations." — verses 37:108, 37:129
+    - variant at 37:129: "Паза Піс ағаа соондағы тӧллерде сынның улуғ сабын халдырғабыс."
+    - variant at 37:108: "Паза Піс аның адын соондағы тӧллерде халдырдыбыс."
+  - Master: "What is the matter with you? How do you judge?" — verses 37:154, 68:36
+    - variant at 37:154: "Сірерге ниме полды? Сірер хайди чарғылапчазыңар?"
+    - variant at 68:36: "Сірерге ниме полған? Сірер хайди чарғылапчазыңар?"
+  - Master: "Woe on that Day to the deniers." — verses 52:11, 77:28, 77:45, 83:10
+    - variant at 52:11: "Ол Кӱнде урбалчатханнарға халах."
+    - variant at 77:28: "Ол Кӱнде киртінминчеткеннерге чобағ ползын."
+    - variant at 77:45, 83:10: "Ол Кӱнде урбалчатханнарға чобағ ползын."
+  - Master: "So which of your Lord’s marvels will you deny?" — verses 55:13, 55:16, 55:18, 55:21, 55:23, 55:25, 55:28, 55:30, 55:32, 55:34, 55:36, 55:38, 55:40, 55:42, 55:45, 55:47, 55:49, 55:51, 55:53, 55:55, 55:57, 55:59, 55:61, 55:63, 55:65, 55:67, 55:69, 55:71, 55:73, 55:75, 55:77
+    - variant at 55:13, 55:16, 55:18, 55:21, 55:23, 55:25, 55:28, 55:30, 55:32: "Андағда сірер Хайраханыңарның хайдағ хайхалларын урбал поларзыңар?"
+    - variant at 55:34, 55:36, 55:38, 55:40, 55:42, 55:45, 55:47, 55:49, 55:51, 55:53, 55:55, 55:57, 55:59, 55:61, 55:63, 55:65, 55:67, 55:69, 55:71, 55:73, 55:75, 55:77: "Андағда син Хайраханыңның хайдағ хайхалын урбал поларзың?"
+  - Master: "And the mountains will be like tufted wool." — verses 70:9, 101:5
+    - variant at 101:5: "Паза тағлар тахы осхас поларлар."
+    - variant at 70:9: "Тағлар тахы осхас поларлар."
+  - Master: "Faces on that Day will be radiant." — verses 75:22, 80:38
+    - variant at 80:38: "Ол Кӱнде сырайлар чарых поларлар."
+    - variant at 75:22: "Ол Кӱнде сырайлар сустапчатхан поларлар."
+  - Master: "Woe on that Day to the liars." — verses 77:15, 77:34, 77:47
+    - variant at 77:15, 77:34: "Ол Кӱнде чойчыларға чобағ ползын."
+    - variant at 77:47: "Ол Кӱнде чойларға чобағ ползын."
+  - Master: "Woe on that Day to the rejecters." — verses 77:19, 77:37, 77:49
+    - variant at 77:37, 77:49: "Ол Кӱнде урбалғаннарға чобағ ползын."
+    - variant at 77:19: "Ол Кӱнде урбалчатханнарға чобағ ползын."
+  - Master: "Woe on that Day to the falsifiers." — verses 77:24, 77:40
+    - variant at 77:24: "Ол Кӱнде чой итчеткеннерге чобағ ползын."
+    - variant at 77:40: "Ол Кӱнде чойӌыларға чобағ ползын."
+  - Master: "In fact, those who disbelieve are in denial." — verses 84:22, 85:19
+    - variant at 84:22: "Сыннаң, киртінминчеткеннер урбалчатхан полчалар."
+    - variant at 85:19: "Сыннаң, киртінминчеткеннер урбалышта полчалар."
+- The 94:5 / 94:6 pair: master identical ("With hardship comes ease."); draft 94:5 "Сидікнең хада ниик полар." / 94:6 "Сидікнең хада ниик полар." — identical in the draft: True.
+
+## 7. Near-duplicate verses (candidates)
+- Draft-identical groups whose master texts DIFFER: 31 groups covering 98 verses (candidates only). Total draft-identical groups including legitimate master repeats: 53.
+  - verses 7:107, 26:32: "Анаң ол тайағын тастаан, паза ол ачых чылан пол парған."
+  - verses 7:108, 26:33: "Паза ол холын сығарған, паза ол кӧрчеткеннерге ах полған."
+  - verses 15:30, 38:73: "Алай полза, ангеллер прайзы хада пазырдылар."
+  - verses 15:58, 51:32: "Олар чоохтадылар: «Піс чазыхтығ ил-чонға ыстылғанбыс»."
+  - verses 23:6, 70:30: "Постарының ирепчілерінең алай постарының холларында полғаннардаң пасха — анаң олар пыролабастар."
+  - verses 26:8, 26:67, 26:103, 26:121, 26:174, 26:190: "Сыннаң, мында танығ пар, че оларның кӧбізі киртінчеткеннер нимес."
+  - verses 26:9, 26:68, 26:104, 26:122, 26:159, 26:175, 26:191: "Сыннаң, синің Хайраханың — Кӱстіг, Ӧлӌейліг."
+  - verses 26:107, 26:125, 26:162, 26:178: "Мин сірерге ізеністіг сағбаӌыбын."
+  - verses 26:153, 26:185: "Олар чоохтадылар: «Син — сыннаң, тарбалғаннарның пірізің."
+  - verses 26:171, 37:135: "Халанғаннарның аразындағы пір инейдең пасха."
+  - verses 26:172, 37:136: "Анаң Піс пасхаларын чох иттібіс."
+  - verses 37:34, 77:18: "Алай Піс чазыхтығларнаң итчебіс."
+  - verses 37:40, 37:74, 37:128, 37:160: "Худайның сын чӱректіг хулларынаң пасха."
+  - verses 37:110, 37:121, 37:131: "Алай Піс чахсы итчеткеннерні ахтырчабыс."
+  - verses 37:174, 37:178: "Алай полза, олардаң пір тусха айлан пар."
+  - verses 43:2, 44:2: "Айас итчеткен Кинденең ант итчем."
+  - verses 43:83, 70:42: "Андағда оларны халдыр, олар азып паза ойнап чӧрзіннер, оларға молӌалған Кӱннең тоғасханӌа."
+  - verses 51:3, 79:3: "Паза нымзах чӧрчеткеннернең."
+  - verses 51:11, 52:12: "Олар пілбестің сайбағында полчалар."
+  - verses 53:55, 55:34, 55:36, 55:38, 55:40, 55:42, 55:45, 55:47, 55:49, 55:51, 55:53, 55:55, 55:57, 55:59, 55:61, 55:63, 55:65, 55:67, 55:69, 55:71, 55:73, 55:75, 55:77: "Андағда син Хайраханыңның хайдағ хайхалын урбал поларзың?"
+  - verses 54:22, 54:40: "Піс Коранны сағынарға ниик иткебіс. Аны сағынар кізі пар ба?"
+  - verses 56:8, 56:27: "Оң сариндағылар — оң сариндағылар хайдағлар?"
+  - verses 56:80, 69:43: "[GAP: revelation] — Тилекейлернің Хайраханындаң."
+  - verses 56:96, 69:52: "Алай полза, Улуғ Хайраханыңның адын махта."
+  - verses 57:1, 61:1: "Худайны тигірлердегі паза чирдегі прай ниме махтапча. Ол — Кӱстіг, Кӱлӱк."
+  - verses 73:1, 74:1: "Ай оранған кізі!"
+  - verses 73:19, 76:29: "Пу — сағындырығ. Алай кем тілезе, ол постының Хайраханызар чол алзын."
+  - verses 77:19, 77:45, 83:10: "Ол Кӱнде урбалчатханнарға чобағ ползын."
+  - verses 79:33, 80:32: "Сірер ӱчӱн паза сірернің малларыңар ӱчӱн чырғал."
+  - verses 82:1, 84:1: "Хаӌан тигір чарыл парар."
+  - verses 109:3, 109:5: "Паза сірер мин пазырчатханға пазырбинчазыңар."
+
+## 8. Length outliers (candidates for fidelity review)
+- 20 longest draft verses (key, draft tokens):
+  - 2:282: 182
+  - 4:12: 116
+  - 73:20: 115
+  - 4:11: 106
+  - 2:102: 101
+  - 5:110: 96
+  - 5:3: 96
+  - 24:61: 93
+  - 2:196: 92
+  - 3:154: 91
+  - 2:259: 90
+  - 4:92: 87
+  - 33:50: 85
+  - 4:25: 85
+  - 4:102: 84
+  - 22:5: 82
+  - 2:233: 82
+  - 2:187: 81
+  - 2:61: 81
+  - 2:249: 79
+- 20 shortest draft verses (key, draft tokens):
+  - 55:1: 1
+  - 80:9: 1
+  - 101:1: 1
+  - 20:1: 2
+  - 36:1: 2
+  - 36:4: 2
+  - 37:58: 2
+  - 40:1: 2
+  - 41:1: 2
+  - 42:1: 2
+  - 43:1: 2
+  - 44:1: 2
+  - 44:43: 2
+  - 45:1: 2
+  - 46:1: 2
+  - 51:1: 2
+  - 51:10: 2
+  - 52:3: 2
+  - 55:64: 2
+  - 56:12: 2
+
+Purple sweep ends. No text was edited by this sweep.
