@@ -1,0 +1,63 @@
+MANIFEST — Ayah Companion Central Siberian Yupik (ess)
+
+Built 2026-11-28 under Robert Tilford's ruling of 2026-11-28
+(~19:05 CST) opening fresh lanes (queue order: Aleut, Central
+Siberian Yupik, Khakas, Tuvan). Prepared for landing under the
+Pipeline Landing Authorization (2026-11-14). Status: a complete
+rendering of the Quran in Central Siberian Yupik — all 6,236
+verses, the whole book, nothing left out. DRAFT — NOT PUBLISHED.
+No first-translation claim is made. Translated by Robert Tilford.
+© 2026 Robert Tilford.
+
+The language, stated plainly: Central Siberian Yupik, ISO 639-3
+ess (St. Lawrence Island / Siberian Yupik, Yupigestun), in the
+ANLC Latin orthography of Badten et al. (2008) and Jacobson (2001),
+St. Lawrence Island centre. The Cyrillic/Chaplino edition question
+stands open and is not settled by this build. No form is borrowed
+from Central Alaskan Yup'ik (esu), Naukan Yupik (ynk) or Aleut
+(ale).
+
+Sources (full record in SOURCES-NOTE-ESS-2026-11-28.md): Badten et
+al. (2008) dictionary, ANLC, © all rights reserved — fact-and-
+citation fair use only; Schwartz et al. digital corpus, CC BY-NC
+4.0 (this edition is gifted, never sold); UD_Yupik-SLI, CC BY-SA
+4.0; the © 2018 Wycliffe ess New Testament as register control by
+comparison only, no wording carried. Locked English Master MD5
+ecc5b8e2848e5044186b7ad82bed9f4e.
+
+Gates, all run 2026-11-28 (records in this folder and the lane
+folder ~/workspace/ayah-central-siberian-yupik/):
+- Canonical verify against the Locked English Master: 6,236 of
+  6,236 verses, per-surah grid clean at all 114, Basmalah 1:1
+  exact, "redacted" nowhere. The Master carries seven literal
+  <redacted> placeholders (the seventh, 17:105, found by this
+  lane) and three truncated verse-ends; all are rendered for
+  their surrounding sense and disclosed in FLAGS-ESS.md.
+- Purple sweep reconciled at the desk: chunk paperwork sums to
+  the store exactly, the only store-vs-chunk differences in the
+  book being the two documented Repair-P5 seats (5:110, 6:59).
+- Independent checker pass (CHECKER-REPORT-ESS-2026-11-28.md,
+  fresh agent): Gates 1 (canonical), 2 (fidelity — fresh
+  27-verse clause-by-clause sample, no dropped clause), 4 (GAP
+  census and consistency) and 5 (fences) PASS; Gate 3 (token
+  adjudication) FAIL on English stems seated at 12 seats.
+- Remediation (2026-11-28, audit-application standard): the 12
+  seats re-seated on GAP markers exactly as the checker
+  prescribed, diff-confirmed at exactly 12 seats; canonical
+  re-verify clean; condemned forms at zero. GAP census after
+  remediation: 1,997 seats / 2,915 markers.
+- Fresh targeted re-check (CHECKER-REPORT-ESS-RECHECK-2026-11-28.md):
+  see the landing line below.
+
+GAP seats stand open in the text (1,997 seats / 2,915 markers):
+soul 125, Hell 95, Hereafter 90, resurrection 75, Day 66,
+religion 55, Paradise 52, jinn 31, and the long tail in
+FLAGS-ESS.md — each held open where no attested form was found;
+no word invented. Disclosed devices and standing flags:
+FLAGS-ESS.md.
+
+Manuscript: ayah-companion-manuscript-ESS.md — 819,697 bytes,
+SHA-256 c886fa55cbfbf453b2315da48ac7e567e8379c2993db5c89e9a9b0f6ab103a52
+(post-remediation assembly).
+
+LANDING STATUS: LANDED as DRAFT — NOT PUBLISHED under the Pipeline Landing Authorization, on the fresh final re-check verdict LAND (CHECKER-REPORT-ESS-RECHECK2-2026-11-28.md). Pack staged in the lane folder shelf-pack/ for explicit-path staging to translations/central-siberian-yupik/; the git staging, commit, push and origin-verify step is executed by the parent desk (see build log, final entry).
