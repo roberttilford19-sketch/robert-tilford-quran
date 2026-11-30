@@ -1,0 +1,30 @@
+{
+  "lane": "Basque (eu) Quran translation",
+  "status": "DRAFT — NOT PUBLISHED",
+  "verses": 6236,
+  "surahs": 114,
+  "range": "1:1–114:6",
+  "batch_files": 250,
+  "gap_total": 242,
+  "gap_census": {
+    "revelation formula": 24,
+    "the Last Day": 26,
+    "alms as zakat": 23,
+    "rasul": 151,
+    "pilgrimage as hajj": 16,
+    "ritual ablution": 2
+  },
+  "canonical_verify": "PASS",
+  "files": {
+    "basque-quran-manuscript.json": {
+      "sha256": "3fb14c02549632b3a24d302eba85d0be832d5ae949e3289a1758ca2c0046e8fd"
+    },
+    "basque-quran-manuscript.md": {
+      "sha256": "3fad38fb63e5f92916a145d80f1e38c72e354ba2a9aee127258f0ef3424286e2"
+    },
+    "CANONICAL-VERIFY-2026-11-29.md": {
+      "sha256": "4634c96c6cd05c64d6f484aa7fc75b9f9e58c4a6a46e0ccf5eae250fa27604c3"
+    }
+  },
+  "notes": "No landing, no git, nothing copied out of the lane folder. Independent checker not run by this lane; owed before landing."
+}
