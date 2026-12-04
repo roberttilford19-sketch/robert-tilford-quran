@@ -1,6 +1,6 @@
 # The Quran — Basque (Euskara Batua) draft translation
 
-DRAFT — NOT PUBLISHED. Translated clause-by-clause from Robert Tilford's Locked English Master; attested forms only, GAPs held open as [GAP: ...] markers. Six open seats disclosed in the pack note; not landed, not published.
+PUBLISHED — first published 2026-12-04. Translated clause-by-clause from Robert Tilford's Locked English Master; attested forms only, GAPs held open as [GAP: ...] markers. Six open seats disclosed in the pack note.
 
 
 ## Surah 1
@@ -3673,7 +3673,7 @@ DRAFT — NOT PUBLISHED. Translated clause-by-clause from Robert Tilford's Locke
 **33:37** Jainkoak bedeinkatu zuen eta zuk mesede egin zenion hari esan zenionean: «Gorde zure emaztea zurekin, eta izan Jainkoaren beldur». Baina zure barruan ezkutatu zenuen Jainkoak agerian jarri behar zuena. Eta jendearen beldur izan zinen, baina Jainkoari izan behar zenion beldur. Gero, Zaid-ek harekin zuen harremana amaitu zuenean, zuri eman genizun ezkontzan, sinestunentzat murrizketarik egon ez dadin beren seme adoptatuen emazteei dagokienez, haien harremana amaitu denean. Jainkoaren agindua bete zen.
 **33:38** Ez dago errurik Profetarentzat Jainkoak harentzat agindu dionari dagokionez. Halakoa da Jainkoaren eredua aurretik igaro zirenen artean. Jainkoaren agindua dekretu absolutu bat da.
 **33:39** Jainkoaren mezuak helarazten dituztenak, eta Haren beldur direnak, eta Jainkoa izan ezik inoren beldur inoiz ez direnak. Jainkoa nahikoa da kontu-hartzaile gisa.
-**33:40** Muhammad ez da zuen gizonetako baten aita; baina Jainkoaren Mezulariak [GAP: rasul] da, eta profeten zigilua. Jainkoak guztia ezagutzen du.
+**33:40** Muhammad ez da zuen gizonetako baten aita; baina Jainkoaren Mezularia [GAP: rasul] da, eta profeten zigilua. Jainkoak guztia ezagutzen du.
 **33:41** Oi sinesten duzuenok, gogoratu Jainkoa maizko oroitzapenarekin.
 **33:42** Eta goretsi Bera goizean eta arratsaldean.
 **33:43** Bera da zuei eskua luzatzen dizuena, eta Haren aingeruak, ilunpetatik argira atera zaitzaten. Eta sinestunekin Beti-Errukitsua da.
@@ -5068,7 +5068,7 @@ DRAFT — NOT PUBLISHED. Translated clause-by-clause from Robert Tilford's Locke
 
 ## Surah 55
 
-**55:1** Errukitsua da Hura.
+**55:1** Errukitsua.
 **55:2** Korana irakatsi du.
 **55:3** Gizakia sortu zuen.
 **55:4** Eta adierazpen argia irakatsi zion.
@@ -6045,7 +6045,7 @@ DRAFT — NOT PUBLISHED. Translated clause-by-clause from Robert Tilford's Locke
 
 ## Surah 81
 
-**81:1** Eguzkia bildu eta itzaltzen denean gertatuko da.
+**81:1** Eguzkia bildu eta itzaltzen denean.
 **81:2** Izarrak ilundu eta erortzen direnean ere bai.
 **81:3** Mendiak mugimenduan jartzen direnean ere bai han.
 **81:4** Harremanak eten eta bertan behera geratzen direnean.
@@ -6213,7 +6213,7 @@ DRAFT — NOT PUBLISHED. Translated clause-by-clause from Robert Tilford's Locke
 
 **87:1** Goretsi ezazu zure Jaunaren Izena, Gorena den Harena.
 **87:2** Sortzen duena eta arautzen duena da Hura.
-**87:3** Neurtzen duena eta gidatzen duena da Hura.
+**87:3** Neurtzen duena eta gidatzen duena.
 **87:4** Larrea sortzen eta ateratzen duena da Hura.
 **87:5** Eta gero hondakin arin bihurtzen du hura.
 **87:6** Irakurtzen jarriko zaitugu, beraz ez duzu ahaztuko.
@@ -6360,7 +6360,7 @@ DRAFT — NOT PUBLISHED. Translated clause-by-clause from Robert Tilford's Locke
 
 ## Surah 93
 
-**93:1** Goizeko argiagatik zin egiten dut egiazki benetan.
+**93:1** Goizeko argiagatik.
 **93:2** Eta gauagatik ere, hura finkatzen denean egiaz.
 **93:3** Zure Jaunak ez zaitu utzi, ez zaitu ahaztu ere.
 **93:4** Geroko bizitza hobea da zuretzat Lehena baino egiaz.
@@ -6437,7 +6437,7 @@ DRAFT — NOT PUBLISHED. Translated clause-by-clause from Robert Tilford's Locke
 
 ## Surah 99
 
-**99:1** Lurra bere dardararekin astintzen denean egiazki benetan.
+**99:1** Lurra bere dardararekin astintzen denean.
 **99:2** Eta lurrak bere zamak kanpora ateratzen dituenean ere.
 **99:3** Eta gizakiak hau esaten duenean: Zer gertatzen zaio hari?
 **99:4** Egun hartan bere ipuinak kontatuko ditu hark egiaz.
@@ -6559,7 +6559,7 @@ DRAFT — NOT PUBLISHED. Translated clause-by-clause from Robert Tilford's Locke
 
 ## Surah 112
 
-**112:1** Esan zuk: Hura Jainkoa da, Bakarra den Hura egiaz.
+**112:1** Esan: Hura Jainkoa da, Bakarra.
 **112:2** Jainkoa, Absolutua den Hura da egiaz eta benetan.
 **112:3** Hark ez du sortzen ondorengorik, ezta sortua izan ere.
 **112:4** Eta ez dago Harekin parekagarria den ezer inondik ere.
@@ -6579,4 +6579,4 @@ DRAFT — NOT PUBLISHED. Translated clause-by-clause from Robert Tilford's Locke
 **114:3** Gizateriaren Jainkoarengan bilatzen dut aterpea nik egiazki.
 **114:4** Xuxurlari maltzurraren gaizkiagatik bilatzen dut aterpea nik.
 **114:5** Jendearen bihotzetara xuxurlatzen duen harengatik ere bai.
-**114:6** Jinn artean eta jendearen artean dauden haiengatik ere.
+**114:6** Jinn artean eta jendearen artean.
