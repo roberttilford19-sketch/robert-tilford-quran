@@ -3,7 +3,7 @@ language: Upper Sorbian (hsb)
 title: The Quran — Upper Sorbian Translation
 translator: Robert Tilford
 copyright: © 2026 Robert Tilford
-status: DRAFT — NOT PUBLISHED
+status: PUBLISHED — first published 2026-12-04
 source_text: Locked English Master — Ayah Companion manuscript (~/workspace/ayah-audit/corrected/ayah-companion-manuscript.md), MD5 ecc5b8e2848e5044186b7ad82bed9f4e
 grid: Standard 6,236-verse grid
 verses_total: 6236
@@ -11,7 +11,7 @@ verses_fully_rendered: 6137
 gap_seats: 99 seats carry 117 visible ⟦GAP: …⟧ markers where no attested Upper Sorbian form was found in any source consulted (listed in FLAGS-AND-GAPS-DISCLOSURE-2026-11-27.md)
 base: Modern literary Upper Sorbian (hornjoserbšćina), Latin script, the orthographic standard of 1948, Bautzen-based literary norm regulated by the Upper Sorbian Language Commission. Every seated form is attested in the sources named in GLOSSARY-HSB.md; constructions are flagged there. The language base is named honestly: this is the modern codified literary standard, written by non-speakers under the translator's direction with machine assistance, on an attested lexical base — not a native-speaker rendering, and not speaker-reviewed.
 bible_control: The public-domain complete Upper Sorbian Bibles (1728–1905) were the Bible control, used as fact and citation only for the religious register; none of their wording is copied. The modern Catholic Bible (Domowina-Verlag, revised edition 2006) is in copyright: it was not consulted as a base and no approach was made to its publisher (the lane brief's settled boundary).
-checker_disclosure: The independent checker pass was made against the same public sources that supply the attested base (the two Wiktionaries, the Soblex-derived spellchecker inventory, the Upper Sorbian Wikipedia corpus). Checker and norm therefore share sources: the checker is independent of the builders, not of the norm's sources. No native-speaker check was made before shelving; the book is labelled DRAFT — NOT PUBLISHED.
+checker_disclosure: The independent checker pass was made against the same public sources that supply the attested base (the two Wiktionaries, the Soblex-derived spellchecker inventory, the Upper Sorbian Wikipedia corpus). Checker and norm therefore share sources: the checker is independent of the builders, not of the norm's sources. No native-speaker check was made before shelving; the book is labelled PUBLISHED — first published 2026-12-04.
 names_policy: Personal names and scripture titles are carried in the English Master's forms (Moses, Jesus, Mary, the Torah, the Gospel, the Psalms), unaltered and disclosed here.
 method: Attestation-led: every word form seated from the attested base recorded in the lane attestation audit; flagged constructions in the glossary (§D); gaps marked in the text, never invented and never silently borrowed from German, Czech, or Polish. Rule A applied. Zakat carries no percentage; the zakāh seats are rendered by the disclosed descriptive device recorded in the glossary.
 basmalah_note: Surah 1:1 is the Basmalah itself. For other surahs except Surah 9 the Basmalah stands as an unnumbered opening line, as in the Master. Its seated form, "W mjenje Boha, Miłosćiweho, Smilneho.", names God by the language's own God-word (Bóh), as the Master names Him God; the two mercy adjectives are the attested forms miłosćiwy and smilny.
@@ -21,7 +21,7 @@ no_first_claim: No claim is made that this is the first Quran translation into U
 The Quran in Upper Sorbian
 Translated by Robert Tilford
 © 2026 Robert Tilford
-DRAFT — NOT PUBLISHED
+PUBLISHED — first published 2026-12-04
 
 ## 1. The Opening — 7 verses
 
