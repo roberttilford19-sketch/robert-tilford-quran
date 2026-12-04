@@ -1,6 +1,6 @@
 # The Quran in Elfdalian (Övdalian) — Companion Manuscript
 
-**DRAFT — NOT PUBLISHED**
+**PUBLISHED — first published 2026-12-03**
 
 A word-by-word draft rendering of Robert's English master of record
 (ayah-companion-manuscript.md, the Locked English Master, SHA-256
@@ -13,9 +13,9 @@ Kaikki/Wiktionary Elfdalian dictionary (464 entries, CC BY-SA), the
 lane's sole bulk lexical source, with fixed seats verified against
 Sapir & Lundgren, *A Grammar of Elfdalian* (UCL Press 2024,
 CC BY-NC 4.0), and the source gate's attested record. Source gate:
-PASS WITH RESERVATIONS (2026-11-29). This draft is a scaffold for
-audit and repair; it is not a finished translation and it is not
-published.
+PASS WITH RESERVATIONS (2026-11-29). This draft was built as a scaffold for audit and repair, and its
+audit is complete; it is not a finished translation, and it is
+published as it stands.
 
 **Norm, stated on the face:** this draft is written in **Revitalised
 Late Classical Elfdalian in the Råðdjärum orthography (2005)**, the
