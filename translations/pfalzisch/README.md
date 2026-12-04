@@ -4,4 +4,4 @@ A complete rendering of the Quran in Pfälzisch (Palatine), the ancestral tongue
 
 **This book is not Volga German** and is never described as such; it stands under its own true name. Its control is Dieter Zimmer's complete Westpfälzisch New Testament (2021), named in the book's front matter with its two limits: New Testament only, West Palatine in centre.
 
-Status: **DRAFT — NOT PUBLISHED.** 311 bracketed seats stand open where no attested Palatine form was found; no word was invented to fill them. Gates and records: see MANIFEST.txt and the lane records in this folder.
+Status: **PUBLISHED — first published 2026-12-04.** 311 bracketed seats stand open where no attested Palatine form was found; no word was invented to fill them. Gates and records: see MANIFEST.txt and the lane records in this folder.

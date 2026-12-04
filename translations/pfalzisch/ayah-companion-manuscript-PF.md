@@ -31,7 +31,7 @@ Every word of this rendering is an attested Palatine form — attested in the co
 
 This is a machine-assisted draft prepared by non-speakers, checked by count, by canonical verification against the master, and by an independent checker who did not build it. It has not been reviewed by a native speaker.
 
-**Status: DRAFT — NOT PUBLISHED.**
+**Status: PUBLISHED — first published 2026-12-04.**
 
 ### How the book is arranged
 
