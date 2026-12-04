@@ -1,6 +1,6 @@
 # The Quran in Lower Sorbian (dolnoserbski) — Companion Manuscript
 
-**DRAFT — NOT PUBLISHED**
+**PUBLISHED — first published 2026-12-04**
 
 A word-by-word draft rendering of the Locked English Master into Lower
 Sorbian, built under the Front-Door Loop (Robert's ruling, 2026-11-29)
@@ -8,9 +8,9 @@ from the openly licensed Kaikki/Wiktionary Lower Sorbian dictionary,
 with religious vocabulary seated form-by-form by cited dictionary fair
 use (the Deutsch-Niedersorbisches Wörterbuch — DNW — of the Sorbian
 Institute, the language's dictionary of record) where the open base did
-not reach. Source gate: PASS WITH RESERVATIONS (2026-11-30). This draft
-is a scaffold for audit and repair; it is not a finished translation
-and it is not published.
+not reach. Source gate: PASS WITH RESERVATIONS (2026-11-30). This draft was built as a scaffold for audit and repair, and its
+audit is complete; it is not a finished translation, and it is
+published as it stands.
 
 **The base, stated plainly:** the openly licensed bulk base for Lower
 Sorbian is small — the Kaikki/Wiktionary extract holds 3697
@@ -25,8 +25,8 @@ attestation; its orthography is historic, so it controls attestation,
 not modern spelling, and its text was not used as build material.
 
 **GAP census, in the same breath as the title:** of 6,236 verses, 6124
-verses carry at least one ⟦GAP: …⟧ marker — 40888 markers in total,
-across 4756 distinct unseated English terms. A GAP marker means no
+verses carry at least one ⟦GAP: …⟧ marker — 40944 markers in total,
+across 4766 distinct unseated English terms. A GAP marker means no
 attested Lower Sorbian seat was found in the licensed sources; the seat
 is held open and was never filled by invention, and never by borrowing
 from Upper Sorbian, German or Polish. The full census by term is in
@@ -196,7 +196,7 @@ adjectives.
 
 **2:51** a dopomnjeś až my ⟦GAP: appointed⟧ za Moses ⟦GAP: forty⟧ noc pótom ty ⟦GAP: took⟧ do pśemódlenje śele pó ⟦GAP: him⟧ a ty wobrośiś ⟦GAP: wicked⟧.
 
-**2:52** pótom my wódaj ty pó až tak až ty ⟦GAP: grateful⟧.
+**2:52** pótom my ⟦GAP: pardoned⟧ ty pó až tak až ty ⟦GAP: grateful⟧.
 
 **2:53** a dopomnjeś až my ⟦GAP: gave⟧ Moses pismo a ⟦GAP: criterion⟧ tak až ty nawjedowaś.
 
@@ -208,7 +208,7 @@ adjectives.
 
 **2:57** a my ⟦GAP: shaded⟧ ty z mrok a my ⟦GAP: sent⟧ dołojce do ty ⟦GAP: manna⟧ a paśpula jěsć ⟦GAP: of⟧ dobre wěc my ⟦GAP: provided⟧ za ty wóni ⟦GAP: not⟧ ⟦GAP: wrong⟧ ⟦GAP: us⟧ ale wóni ⟦GAP: used⟧ do ⟦GAP: wrong⟧ swój ⟦GAP: own⟧ duša.
 
-**2:58** a dopomnjeś až my ⟦GAP: said⟧ ⟦GAP: enter⟧ ten město a jěsć ⟦GAP: plentifully⟧ z wóno což ty kśěś ale ⟦GAP: enter⟧ wrota nisko a groniś wódaj my wódaś twój ⟦GAP: sins⟧ a daś ⟦GAP: increase⟧ do ⟦GAP: virtuous⟧.
+**2:58** a dopomnjeś až my ⟦GAP: said⟧ ⟦GAP: enter⟧ ten město a jěsć ⟦GAP: plentifully⟧ z wóno což ty kśěś ale ⟦GAP: enter⟧ wrota nisko a groniś ⟦GAP: pardon⟧ my wódaś twój ⟦GAP: sins⟧ a daś ⟦GAP: increase⟧ do ⟦GAP: virtuous⟧.
 
 **2:59** ale ⟦GAP: wrongdoers⟧ ⟦GAP: among⟧ ⟦GAP: them⟧ ⟦GAP: substituted⟧ słowo drugi ⟦GAP: than⟧ ⟦GAP: those⟧ ⟦GAP: given⟧ do ⟦GAP: them⟧ tak my ⟦GAP: sent⟧ dołojce na ⟦GAP: wrongdoers⟧ mrětwa z njebjo dokulaž ⟦GAP: of⟧ swój ⟦GAP: wicked⟧ ⟦GAP: behavior⟧.
 
@@ -310,7 +310,7 @@ adjectives.
 
 **2:108** abo ty nuza do ⟦GAP: question⟧ twój pósoł ako Moses ⟦GAP: questioned⟧ prězy ⟦GAP: whoever⟧ ⟦GAP: exchanges⟧ wěra za ⟦GAP: disbelief⟧ ⟦GAP: strayed⟧ z pšawy sćažka.
 
-**2:109** wjele ⟦GAP: of⟧ lud ⟦GAP: of⟧ knigła kśěś do wobrośiś ty kśebjat do ⟦GAP: unbelievers⟧ pó ty ⟦GAP: believed⟧ z ⟦GAP: of⟧ zawisć na swój źěl pó ⟦GAP: truth⟧ kjarmiś jasny do ⟦GAP: them⟧ ale wódaj a ⟦GAP: overlook⟧ až Bog wjasć jogo ⟦GAP: command⟧ Bog ⟦GAP: power⟧ mimo wšyken wěc.
+**2:109** wjele ⟦GAP: of⟧ lud ⟦GAP: of⟧ knigła kśěś do wobrośiś ty kśebjat do ⟦GAP: unbelievers⟧ pó ty ⟦GAP: believed⟧ z ⟦GAP: of⟧ zawisć na swój źěl pó ⟦GAP: truth⟧ kjarmiś jasny do ⟦GAP: them⟧ ale ⟦GAP: pardon⟧ a ⟦GAP: overlook⟧ až Bog wjasć jogo ⟦GAP: command⟧ Bog ⟦GAP: power⟧ mimo wšyken wěc.
 
 **2:110** a pśedwjasć módlitwa a daś wołomužna což dobre ty ⟦GAP: forward⟧ za se ty dank wóno z Bog Bog wiźenje ⟦GAP: of⟧ wšykno ty.
 
@@ -466,7 +466,7 @@ adjectives.
 
 **2:186** a ga mój ⟦GAP: servants⟧ pšosyś ty wó ⟦GAP: me⟧ ja bliski ja ⟦GAP: answer⟧ groniś ⟦GAP: of⟧ groniś ga wón groniś na ⟦GAP: me⟧ tak daś ⟦GAP: them⟧ ⟦GAP: answer⟧ ⟦GAP: me⟧ a wěra w ⟦GAP: me⟧ až wóni ⟦GAP: rightly⟧ nawjedowaś.
 
-**2:187** ⟦GAP: permitted⟧ za ty ⟦GAP: intercourse⟧ z twój ⟦GAP: wives⟧ na noc ⟦GAP: of⟧ spót wóni kapa za ty a ty kapa za ⟦GAP: them⟧ Bog wěźeś až ty ⟦GAP: used⟧ do ⟦GAP: betray⟧ se ale wón wobrośiś do ty a wódaj ty tak ⟦GAP: approach⟧ ⟦GAP: them⟧ něnto a pytaś co Bog ⟦GAP: ordained⟧ za ty a jěsć a piś až běły ⟦GAP: streak⟧ ⟦GAP: of⟧ ⟦GAP: dawn⟧ ⟦GAP: distinguished⟧ z carne ⟦GAP: streak⟧ pótom ⟦GAP: complete⟧ spót až ⟦GAP: nightfall⟧ ale ⟦GAP: not⟧ ⟦GAP: approach⟧ ⟦GAP: them⟧ ⟦GAP: while⟧ ty w ⟦GAP: retreat⟧ wu mošeja ⟦GAP: these⟧ mjaza ⟦GAP: of⟧ Bog tak ⟦GAP: not⟧ pśiś bliski ⟦GAP: them⟧ Bog ⟦GAP: thus⟧ ⟦GAP: clarifies⟧ jogo wuzjawjenje do lud až wóni ⟦GAP: attain⟧ ⟦GAP: piety⟧.
+**2:187** ⟦GAP: permitted⟧ za ty ⟦GAP: intercourse⟧ z twój ⟦GAP: wives⟧ na noc ⟦GAP: of⟧ spót wóni kapa za ty a ty kapa za ⟦GAP: them⟧ Bog wěźeś až ty ⟦GAP: used⟧ do ⟦GAP: betray⟧ se ale wón wobrośiś do ty a ⟦GAP: pardoned⟧ ty tak ⟦GAP: approach⟧ ⟦GAP: them⟧ něnto a pytaś co Bog ⟦GAP: ordained⟧ za ty a jěsć a piś až běły ⟦GAP: streak⟧ ⟦GAP: of⟧ ⟦GAP: dawn⟧ ⟦GAP: distinguished⟧ z carne ⟦GAP: streak⟧ pótom ⟦GAP: complete⟧ spót až ⟦GAP: nightfall⟧ ale ⟦GAP: not⟧ ⟦GAP: approach⟧ ⟦GAP: them⟧ ⟦GAP: while⟧ ty w ⟦GAP: retreat⟧ wu mošeja ⟦GAP: these⟧ mjaza ⟦GAP: of⟧ Bog tak ⟦GAP: not⟧ pśiś bliski ⟦GAP: them⟧ Bog ⟦GAP: thus⟧ ⟦GAP: clarifies⟧ jogo wuzjawjenje do lud až wóni ⟦GAP: attain⟧ ⟦GAP: piety⟧.
 
 **2:188** a ⟦GAP: not⟧ ⟦GAP: consume⟧ jaden se ⟦GAP: wealth⟧ pla ⟦GAP: unjust⟧ ⟦GAP: means⟧ ⟦GAP: nor⟧ ⟦GAP: offer⟧ wóno ako ⟦GAP: bribes⟧ do ⟦GAP: officials⟧ w rěd do ⟦GAP: consume⟧ źěl ⟦GAP: of⟧ drugi lud ⟦GAP: wealth⟧ ⟦GAP: illicitly⟧ ⟦GAP: while⟧ ty wěźeś.
 
@@ -664,7 +664,7 @@ adjectives.
 
 **2:285** pósoł ⟦GAP: believed⟧ w co ⟦GAP: revealed⟧ do ⟦GAP: him⟧ z jogo kněz ako wěrjecy wóni wšyken ⟦GAP: believed⟧ w Bog a jogo janźel a jogo pismo a jogo pósoł my póraś ně ⟦GAP: distinction⟧ mjazy chochoł ⟦GAP: of⟧ jogo pósoł a wóni groniś my słyšaś a my ⟦GAP: obey⟧ twój wódaśe naš kněz do ty ⟦GAP: destiny⟧.
 
-**2:286** Bog ⟦GAP: not⟧ ⟦GAP: burden⟧ chochoł duša dalej jogo ⟦GAP: capacity⟧ do jogo ⟦GAP: credit⟧ co wóno ⟦GAP: earns⟧ a ⟦GAP: against⟧ wóno co wóno ⟦GAP: commits⟧ naš kněz ⟦GAP: not⟧ ⟦GAP: condemn⟧ ⟦GAP: us⟧ joli my ⟦GAP: forget⟧ abo póraś ⟦GAP: mistake⟧ naš kněz ⟦GAP: not⟧ ⟦GAP: burden⟧ ⟦GAP: us⟧ ako ty ⟦GAP: burdened⟧ ⟦GAP: those⟧ prězy ⟦GAP: us⟧ naš kněz ⟦GAP: not⟧ ⟦GAP: burden⟧ ⟦GAP: us⟧ z ⟦GAP: more⟧ ⟦GAP: than⟧ my ⟦GAP: strength⟧ do mjadwjeź a wódaj ⟦GAP: us⟧ a wódaś ⟦GAP: us⟧ a zmilnosć na ⟦GAP: us⟧ ty naš kněz a ⟦GAP: master⟧ tak pomoc ⟦GAP: us⟧ ⟦GAP: against⟧ ⟦GAP: disbelieving⟧ lud.
+**2:286** Bog ⟦GAP: not⟧ ⟦GAP: burden⟧ chochoł duša dalej jogo ⟦GAP: capacity⟧ do jogo ⟦GAP: credit⟧ co wóno ⟦GAP: earns⟧ a ⟦GAP: against⟧ wóno co wóno ⟦GAP: commits⟧ naš kněz ⟦GAP: not⟧ ⟦GAP: condemn⟧ ⟦GAP: us⟧ joli my ⟦GAP: forget⟧ abo póraś ⟦GAP: mistake⟧ naš kněz ⟦GAP: not⟧ ⟦GAP: burden⟧ ⟦GAP: us⟧ ako ty ⟦GAP: burdened⟧ ⟦GAP: those⟧ prězy ⟦GAP: us⟧ naš kněz ⟦GAP: not⟧ ⟦GAP: burden⟧ ⟦GAP: us⟧ z ⟦GAP: more⟧ ⟦GAP: than⟧ my ⟦GAP: strength⟧ do mjadwjeź a ⟦GAP: pardon⟧ ⟦GAP: us⟧ a wódaś ⟦GAP: us⟧ a zmilnosć na ⟦GAP: us⟧ ty naš kněz a ⟦GAP: master⟧ tak pomoc ⟦GAP: us⟧ ⟦GAP: against⟧ ⟦GAP: disbelieving⟧ lud.
 
 
 ## Surah 3
@@ -971,7 +971,7 @@ adjectives.
 
 **3:151** my chytaś groza do serce ⟦GAP: of⟧ ⟦GAP: those⟧ chto ⟦GAP: disbelieve⟧ dokulaž wóni ⟦GAP: attribute⟧ do Bog ⟦GAP: partners⟧ za kótary wón ⟦GAP: revealed⟧ ně ⟦GAP: sanction⟧ swój ⟦GAP: lodging⟧ wogeń ⟦GAP: miserable⟧ ⟦GAP: lodging⟧ ⟦GAP: of⟧ paduch.
 
-**3:152** Bog ⟦GAP: fulfilled⟧ jogo ⟦GAP: promise⟧ do ty a ty ⟦GAP: defeated⟧ ⟦GAP: them⟧ pla jogo ⟦GAP: leave⟧ až ga ty ⟦GAP: faltered⟧ a ⟦GAP: disputed⟧ ⟦GAP: command⟧ a ⟦GAP: disobeyed⟧ pó wón ⟦GAP: shown⟧ ty co ty ako něco ⟦GAP: of⟧ ty nuza ten swět a něco ⟦GAP: of⟧ ty nuza pódla pótom wón wobrośiś ty ⟦GAP: away⟧ z ⟦GAP: them⟧ do ⟦GAP: test⟧ ty ale wón wódaj ty Bog ⟦GAP: gracious⟧ ⟦GAP: towards⟧ wěrjecy.
+**3:152** Bog ⟦GAP: fulfilled⟧ jogo ⟦GAP: promise⟧ do ty a ty ⟦GAP: defeated⟧ ⟦GAP: them⟧ pla jogo ⟦GAP: leave⟧ až ga ty ⟦GAP: faltered⟧ a ⟦GAP: disputed⟧ ⟦GAP: command⟧ a ⟦GAP: disobeyed⟧ pó wón ⟦GAP: shown⟧ ty co ty ako něco ⟦GAP: of⟧ ty nuza ten swět a něco ⟦GAP: of⟧ ty nuza pódla pótom wón wobrośiś ty ⟦GAP: away⟧ z ⟦GAP: them⟧ do ⟦GAP: test⟧ ty ale wón ⟦GAP: pardoned⟧ ty Bog ⟦GAP: gracious⟧ ⟦GAP: towards⟧ wěrjecy.
 
 **3:153** dopomnjeś ga ty ⟦GAP: fled⟧ ⟦GAP: not⟧ awto za ⟦GAP: anyone⟧ teke ⟦GAP: though⟧ pósoł groniś ty z twój ⟦GAP: rear⟧ pótom wón ⟦GAP: repaid⟧ ty z ⟦GAP: sorrow⟧ ⟦GAP: upon⟧ ⟦GAP: sorrow⟧ tak až ty ⟦GAP: not⟧ ⟦GAP: grieve⟧ mimo co ty kněžna abo za co ⟦GAP: afflicted⟧ ty Bog ⟦GAP: informed⟧ ⟦GAP: of⟧ co ty.
 
@@ -985,7 +985,7 @@ adjectives.
 
 **3:158** joli ty wumrěś abo wusmjerśiś do Bog ty ⟦GAP: gathered⟧ górjejce.
 
-**3:159** wóno pla ⟦GAP: of⟧ gnada z Bog až ty miły z ⟦GAP: them⟧ ty ⟦GAP: harsh⟧ ⟦GAP: hardhearted⟧ wóni ⟦GAP: dispersed⟧ z wokoło ty tak wódaj ⟦GAP: them⟧ a pšosyś wódaśe za ⟦GAP: them⟧ a ⟦GAP: consult⟧ ⟦GAP: them⟧ w ⟦GAP: conduct⟧ ⟦GAP: of⟧ wěc a ga ty póraś rozsud stajiś twój ⟦GAP: trust⟧ w Bog Bog lubowaś ⟦GAP: trusting⟧.
+**3:159** wóno pla ⟦GAP: of⟧ gnada z Bog až ty miły z ⟦GAP: them⟧ ty ⟦GAP: harsh⟧ ⟦GAP: hardhearted⟧ wóni ⟦GAP: dispersed⟧ z wokoło ty tak ⟦GAP: pardon⟧ ⟦GAP: them⟧ a pšosyś wódaśe za ⟦GAP: them⟧ a ⟦GAP: consult⟧ ⟦GAP: them⟧ w ⟦GAP: conduct⟧ ⟦GAP: of⟧ wěc a ga ty póraś rozsud stajiś twój ⟦GAP: trust⟧ w Bog Bog lubowaś ⟦GAP: trusting⟧.
 
 **3:160** joli Bog socha ty tam ⟦GAP: none⟧ chto ⟦GAP: overcome⟧ ty ale joli wón ⟦GAP: fails⟧ ty chto tam do pomoc ty pó ⟦GAP: him⟧ tak w Bog daś wěrjecy stajiś swój ⟦GAP: trust⟧.
 
@@ -1156,7 +1156,7 @@ adjectives.
 
 **4:42** na až źeń ⟦GAP: those⟧ chto ⟦GAP: disbelieved⟧ a ⟦GAP: disobeyed⟧ pósoł kśěś až zemja planěrowaś mimo ⟦GAP: them⟧ wóni ⟦GAP: conceal⟧ ⟦GAP: nothing⟧ z Bog.
 
-**4:43** O ty chto ⟦GAP: believe⟧ ⟦GAP: not⟧ ⟦GAP: approach⟧ módlitwa ⟦GAP: while⟧ ty ⟦GAP: drunk⟧ tak až ty wěźeś co ty groniś ⟦GAP: nor⟧ w ⟦GAP: state⟧ ⟦GAP: of⟧ ⟦GAP: impurity⟧ ⟦GAP: unless⟧ ty ⟦GAP: travelling⟧ až ty ⟦GAP: bathed⟧ joli ty chóry abo ⟦GAP: traveling⟧ abo jaden ⟦GAP: of⟧ ty pśiś z toaleta abo ty ⟦GAP: contact⟧ z ⟦GAP: women⟧ a ⟦GAP: cannot⟧ dank wóda dank cysty zemja a trěś twój woblico a twój ruka z wóno Bog wódaj a wódaś.
+**4:43** O ty chto ⟦GAP: believe⟧ ⟦GAP: not⟧ ⟦GAP: approach⟧ módlitwa ⟦GAP: while⟧ ty ⟦GAP: drunk⟧ tak až ty wěźeś co ty groniś ⟦GAP: nor⟧ w ⟦GAP: state⟧ ⟦GAP: of⟧ ⟦GAP: impurity⟧ ⟦GAP: unless⟧ ty ⟦GAP: travelling⟧ až ty ⟦GAP: bathed⟧ joli ty chóry abo ⟦GAP: traveling⟧ abo jaden ⟦GAP: of⟧ ty pśiś z toaleta abo ty ⟦GAP: contact⟧ z ⟦GAP: women⟧ a ⟦GAP: cannot⟧ dank wóda dank cysty zemja a trěś twój woblico a twój ruka z wóno Bog ⟦GAP: pardoning⟧ a wódaś.
 
 **4:44** ty ⟦GAP: not⟧ ⟦GAP: considered⟧ ⟦GAP: those⟧ chto ⟦GAP: given⟧ ⟦GAP: share⟧ ⟦GAP: of⟧ knigła wóni ⟦GAP: buy⟧ ⟦GAP: error⟧ a kśěś ty ⟦GAP: lose⟧ hynak.
 
@@ -1250,7 +1250,7 @@ adjectives.
 
 **4:89** wóni lubowaś do wiźeś ty ⟦GAP: disbelieve⟧ jano ako wóni ⟦GAP: disbelieve⟧ tak ty kjarmiś ⟦GAP: equal⟧ tak ⟦GAP: not⟧ ⟦GAP: befriend⟧ chochoł ⟦GAP: of⟧ ⟦GAP: them⟧ ⟦GAP: unless⟧ wóni ⟦GAP: emigrate⟧ w hynak ⟦GAP: of⟧ Bog joli wóni wobrośiś ⟦GAP: away⟧ ⟦GAP: seize⟧ ⟦GAP: them⟧ a ⟦GAP: execute⟧ ⟦GAP: them⟧ ⟦GAP: wherever⟧ ty dank ⟦GAP: them⟧ a ⟦GAP: not⟧ braś z ⟦GAP: among⟧ ⟦GAP: them⟧ ⟦GAP: allies⟧ abo ⟦GAP: supporters⟧.
 
-**4:90** ⟦GAP: except⟧ ⟦GAP: those⟧ chto ⟦GAP: join⟧ lud z ⟦GAP: whom⟧ ty ⟦GAP: treaty⟧ abo ⟦GAP: those⟧ chto pśiś do ty ⟦GAP: reluctant⟧ do wójowaś ty abo wójowaś swój ⟦GAP: own⟧ lud Bog ⟦GAP: willed⟧ wón ⟦GAP: given⟧ ⟦GAP: them⟧ ⟦GAP: power⟧ mimo ty a wóni ⟦GAP: fought⟧ ty joli wóni ⟦GAP: withdraw⟧ z ty a ⟦GAP: not⟧ wójowaś ty a ⟦GAP: offer⟧ ty ⟦GAP: peace⟧ pótom Bog ⟦GAP: assigns⟧ ně wódaj za ty ⟦GAP: against⟧ ⟦GAP: them⟧.
+**4:90** ⟦GAP: except⟧ ⟦GAP: those⟧ chto ⟦GAP: join⟧ lud z ⟦GAP: whom⟧ ty ⟦GAP: treaty⟧ abo ⟦GAP: those⟧ chto pśiś do ty ⟦GAP: reluctant⟧ do wójowaś ty abo wójowaś swój ⟦GAP: own⟧ lud Bog ⟦GAP: willed⟧ wón ⟦GAP: given⟧ ⟦GAP: them⟧ ⟦GAP: power⟧ mimo ty a wóni ⟦GAP: fought⟧ ty joli wóni ⟦GAP: withdraw⟧ z ty a ⟦GAP: not⟧ wójowaś ty a ⟦GAP: offer⟧ ty ⟦GAP: peace⟧ pótom Bog ⟦GAP: assigns⟧ ně ⟦GAP: excuse⟧ za ty ⟦GAP: against⟧ ⟦GAP: them⟧.
 
 **4:91** ty dank drugi chto nuza wěstosć z ty a wěstosć z swój ⟦GAP: own⟧ lud ale ⟦GAP: whenever⟧ wóni ⟦GAP: tempted⟧ do ⟦GAP: civil⟧ ⟦GAP: discord⟧ wóni ⟦GAP: plunge⟧ do wóno tak joli wóni ⟦GAP: not⟧ ⟦GAP: withdraw⟧ z ty ⟦GAP: nor⟧ ⟦GAP: offer⟧ ty ⟦GAP: peace⟧ ⟦GAP: nor⟧ ⟦GAP: restrain⟧ swój ruka ⟦GAP: seize⟧ ⟦GAP: them⟧ a ⟦GAP: execute⟧ ⟦GAP: them⟧ ⟦GAP: wherever⟧ ty dank ⟦GAP: them⟧ ⟦GAP: against⟧ ⟦GAP: these⟧ my ⟦GAP: given⟧ ty jasny ⟦GAP: authorization⟧.
 
@@ -1268,7 +1268,7 @@ adjectives.
 
 **4:98** ⟦GAP: except⟧ za słaby ⟦GAP: among⟧ kapa a ⟦GAP: women⟧ a ⟦GAP: children⟧ chto ně ⟦GAP: means⟧ do jadnanje a ně ⟦GAP: means⟧ do dank hynak z.
 
-**4:99** ⟦GAP: these⟧ Bog ⟦GAP: well⟧ wódaj ⟦GAP: them⟧ Bog wódaj a wódaś.
+**4:99** ⟦GAP: these⟧ Bog ⟦GAP: well⟧ ⟦GAP: pardon⟧ ⟦GAP: them⟧ Bog ⟦GAP: pardoning⟧ a wódaś.
 
 **4:100** ⟦GAP: anyone⟧ chto ⟦GAP: emigrates⟧ za ⟦GAP: sake⟧ ⟦GAP: of⟧ Bog dank na zemja wjele městno ⟦GAP: of⟧ ⟦GAP: refuge⟧ a ⟦GAP: plentitude⟧ ⟦GAP: anyone⟧ chto ⟦GAP: leaves⟧ jogo doma ⟦GAP: emigrating⟧ do Bog a jogo pósoł a pótom ⟦GAP: overtaken⟧ pla smjerś jogo ⟦GAP: compensation⟧ padaś na Bog Bog wódaś ⟦GAP: most⟧ zmilny.
 
@@ -1368,7 +1368,7 @@ adjectives.
 
 **4:148** Bog ⟦GAP: not⟧ ako ⟦GAP: public⟧ ⟦GAP: uttering⟧ ⟦GAP: of⟧ zły rěc ⟦GAP: unless⟧ ⟦GAP: someone⟧ ⟦GAP: wronged⟧ Bog słyšaś a wěźeś.
 
-**4:149** joli ty daś dobre dobrota ⟦GAP: shown⟧ abo ⟦GAP: conceal⟧ wóno abo wódaj ⟦GAP: offense⟧ Bog wódaj a ⟦GAP: capable⟧.
+**4:149** joli ty daś dobre dobrota ⟦GAP: shown⟧ abo ⟦GAP: conceal⟧ wóno abo ⟦GAP: pardon⟧ ⟦GAP: offense⟧ Bog ⟦GAP: pardoning⟧ a ⟦GAP: capable⟧.
 
 **4:150** ⟦GAP: those⟧ chto ⟦GAP: disbelieve⟧ w Bog a jogo pósoł a nuza do ⟦GAP: separate⟧ mjazy Bog a jogo pósoł a groniś my ⟦GAP: believe⟧ w něco a ⟦GAP: reject⟧ něco a kśěś do braś sćažka w mjazy.
 
@@ -1376,7 +1376,7 @@ adjectives.
 
 **4:152** ako za ⟦GAP: those⟧ chto ⟦GAP: believe⟧ w Bog a jogo pósoł a póraś ně ⟦GAP: distinction⟧ mjazy chochoł ⟦GAP: of⟧ ⟦GAP: them⟧ wón daś ⟦GAP: them⟧ swój ⟦GAP: rewards⟧ Bog wódaś a zmilny.
 
-**4:153** lud ⟦GAP: of⟧ pismo ⟦GAP: challenge⟧ ty do wjasć dołojce do ⟦GAP: them⟧ knigła z njebjo wóni pšosyś Moses za něco teke ⟦GAP: greater⟧ wóni ⟦GAP: said⟧ pśedwjasć ⟦GAP: us⟧ Bog ⟦GAP: plainly⟧ ⟦GAP: thunderbolt⟧ ⟦GAP: struck⟧ ⟦GAP: them⟧ za swój ⟦GAP: wickedness⟧ pótom wóni ⟦GAP: took⟧ śele za pśemódlenje teke pó jasny ⟦GAP: proofs⟧ pśiś do ⟦GAP: them⟧ hyšći my wódaj až a my ⟦GAP: gave⟧ Moses jasny ⟦GAP: authority⟧.
+**4:153** lud ⟦GAP: of⟧ pismo ⟦GAP: challenge⟧ ty do wjasć dołojce do ⟦GAP: them⟧ knigła z njebjo wóni pšosyś Moses za něco teke ⟦GAP: greater⟧ wóni ⟦GAP: said⟧ pśedwjasć ⟦GAP: us⟧ Bog ⟦GAP: plainly⟧ ⟦GAP: thunderbolt⟧ ⟦GAP: struck⟧ ⟦GAP: them⟧ za swój ⟦GAP: wickedness⟧ pótom wóni ⟦GAP: took⟧ śele za pśemódlenje teke pó jasny ⟦GAP: proofs⟧ pśiś do ⟦GAP: them⟧ hyšći my ⟦GAP: pardoned⟧ až a my ⟦GAP: gave⟧ Moses jasny ⟦GAP: authority⟧.
 
 **4:154** a my ⟦GAP: raised⟧ ⟦GAP: mount⟧ górjejce ⟦GAP: them⟧ w ⟦GAP: accordance⟧ z swój ⟦GAP: covenant⟧ a my ⟦GAP: said⟧ do ⟦GAP: them⟧ ⟦GAP: enter⟧ wrota nisko a my ⟦GAP: said⟧ do ⟦GAP: them⟧ ⟦GAP: not⟧ ⟦GAP: violate⟧ Sabbath a my ⟦GAP: received⟧ z ⟦GAP: them⟧ ⟦GAP: solemn⟧ ⟦GAP: pledge⟧.
 
@@ -1400,7 +1400,7 @@ adjectives.
 
 **4:164** něco pósoł my južo ⟦GAP: told⟧ ty wó ⟦GAP: while⟧ něco pósoł my ⟦GAP: not⟧ ⟦GAP: told⟧ ty wó a Bog ⟦GAP: spoke⟧ do Moses ⟦GAP: directly⟧.
 
-**4:165** pósoł ⟦GAP: delivering⟧ dobre nowy a wjasć ⟦GAP: warnings⟧ tak až lud ně wódaj prězy Bog pó pśiś ⟦GAP: of⟧ pósoł Bog ⟦GAP: powerful⟧ a mudry.
+**4:165** pósoł ⟦GAP: delivering⟧ dobre nowy a wjasć ⟦GAP: warnings⟧ tak až lud ně ⟦GAP: excuse⟧ prězy Bog pó pśiś ⟦GAP: of⟧ pósoł Bog ⟦GAP: powerful⟧ a mudry.
 
 **4:166** ale Bog mjadwjeź ⟦GAP: witness⟧ do co wón ⟦GAP: revealed⟧ do ty wón ⟦GAP: revealed⟧ wóno z jogo ⟦GAP: knowledge⟧ a janźel mjadwjeź ⟦GAP: witness⟧ ⟦GAP: though⟧ Bog ⟦GAP: sufficient⟧ ⟦GAP: witness⟧.
 
@@ -1451,7 +1451,7 @@ adjectives.
 
 **5:12** Bog ⟦GAP: received⟧ ⟦GAP: pledge⟧ z ⟦GAP: children⟧ ⟦GAP: of⟧ Israel a my ⟦GAP: raised⟧ ⟦GAP: among⟧ ⟦GAP: them⟧ dwanasćo ⟦GAP: chiefs⟧ Bog ⟦GAP: said⟧ ja z ty joli ty pśedwjasć módlitwa a ⟦GAP: pay⟧ wołomužna a ⟦GAP: believe⟧ w mój pósoł a socha ⟦GAP: them⟧ a ⟦GAP: lend⟧ Bog ⟦GAP: loan⟧ ⟦GAP: of⟧ ⟦GAP: righteousness⟧ ja ⟦GAP: remit⟧ twój ⟦GAP: sins⟧ a ⟦GAP: admit⟧ ty do gumno ⟦GAP: beneath⟧ kótary rěka běžaś ale ⟦GAP: whoever⟧ ⟦GAP: among⟧ ty ⟦GAP: disbelieves⟧ pótom ⟦GAP: strayed⟧ z pšawy hynak.
 
-**5:13** dokulaž ⟦GAP: of⟧ swój ⟦GAP: breaking⟧ swój ⟦GAP: pledge⟧ my klěś ⟦GAP: them⟧ a ⟦GAP: made⟧ swój serce twardy wóni ⟦GAP: twist⟧ słowo z ⟦GAP: of⟧ swój ⟦GAP: context⟧ a wóni ⟦GAP: disregarded⟧ něco ⟦GAP: of⟧ co wóni dopomnjeś ⟦GAP: of⟧ ty ceło ⟦GAP: witness⟧ ⟦GAP: deceit⟧ z ⟦GAP: them⟧ ⟦GAP: except⟧ za mało ⟦GAP: of⟧ ⟦GAP: them⟧ ale wódaj ⟦GAP: them⟧ a ⟦GAP: overlook⟧ Bog lubowaś ⟦GAP: doers⟧ ⟦GAP: of⟧ dobre.
+**5:13** dokulaž ⟦GAP: of⟧ swój ⟦GAP: breaking⟧ swój ⟦GAP: pledge⟧ my klěś ⟦GAP: them⟧ a ⟦GAP: made⟧ swój serce twardy wóni ⟦GAP: twist⟧ słowo z ⟦GAP: of⟧ swój ⟦GAP: context⟧ a wóni ⟦GAP: disregarded⟧ něco ⟦GAP: of⟧ co wóni dopomnjeś ⟦GAP: of⟧ ty ceło ⟦GAP: witness⟧ ⟦GAP: deceit⟧ z ⟦GAP: them⟧ ⟦GAP: except⟧ za mało ⟦GAP: of⟧ ⟦GAP: them⟧ ale ⟦GAP: pardon⟧ ⟦GAP: them⟧ a ⟦GAP: overlook⟧ Bog lubowaś ⟦GAP: doers⟧ ⟦GAP: of⟧ dobre.
 
 **5:14** a z ⟦GAP: those⟧ chto groniś my Christians my ⟦GAP: received⟧ swój ⟦GAP: pledge⟧ ale wóni ⟦GAP: neglected⟧ něco ⟦GAP: of⟧ co wóni dopomnjeś ⟦GAP: of⟧ tak my ⟦GAP: provoked⟧ ⟦GAP: enmity⟧ a ⟦GAP: hatred⟧ ⟦GAP: among⟧ ⟦GAP: them⟧ až źeń ⟦GAP: of⟧ górjejstawanje Bog pótom ⟦GAP: inform⟧ ⟦GAP: them⟧ ⟦GAP: of⟧ co wóni ⟦GAP: used⟧ do ⟦GAP: craft⟧.
 
@@ -1928,7 +1928,7 @@ adjectives.
 
 **6:129** ⟦GAP: thus⟧ my póraś něco ⟦GAP: of⟧ ⟦GAP: wrongdoers⟧ ⟦GAP: befriend⟧ jaden se dokulaž ⟦GAP: of⟧ co wóni ⟦GAP: used⟧ do.
 
-**6:130** O ⟦GAP: assembly⟧ ⟦GAP: of⟧ ⟦GAP: jinn⟧ a luź tam ⟦GAP: not⟧ pśiś do ty pósoł z ⟦GAP: among⟧ ty inženjerski do ty mój wuzjawjenje a ⟦GAP: warning⟧ ty ⟦GAP: of⟧ zasejwiźenje ⟦GAP: of⟧ ten źeń ⟦GAP: of⟧ twój wóni groniś my ⟦GAP: testify⟧ ⟦GAP: against⟧ se žywjenje ⟦GAP: of⟧ swět ⟦GAP: seduced⟧ ⟦GAP: them⟧ wóni ⟦GAP: testify⟧ ⟦GAP: against⟧ se až wóni ⟦GAP: disbelievers⟧.
+**6:130** O ⟦GAP: assembly⟧ ⟦GAP: of⟧ ⟦GAP: jinn⟧ a luź tam ⟦GAP: not⟧ pśiś do ty pósoł z ⟦GAP: among⟧ ty ⟦GAP: relating⟧ do ty mój wuzjawjenje a ⟦GAP: warning⟧ ty ⟦GAP: of⟧ zasejwiźenje ⟦GAP: of⟧ ten źeń ⟦GAP: of⟧ twój wóni groniś my ⟦GAP: testify⟧ ⟦GAP: against⟧ se žywjenje ⟦GAP: of⟧ swět ⟦GAP: seduced⟧ ⟦GAP: them⟧ wóni ⟦GAP: testify⟧ ⟦GAP: against⟧ se až wóni ⟦GAP: disbelievers⟧.
 
 **6:131** až dokulaž twój kněz ⟦GAP: not⟧ ⟦GAP: destroy⟧ město za ⟦GAP: injustice⟧ ⟦GAP: while⟧ swój ⟦GAP: inhabitants⟧ ⟦GAP: unaware⟧.
 
@@ -2071,7 +2071,7 @@ adjectives.
 
 **7:34** za kuždy ⟦GAP: nation⟧ ⟦GAP: appointed⟧ cas ga swój cas pśiś wóni ⟦GAP: cannot⟧ ⟦GAP: delay⟧ wóno pla jaden góźina ⟦GAP: nor⟧ wóni ⟦GAP: advance⟧ wóno.
 
-**7:35** O ⟦GAP: children⟧ ⟦GAP: of⟧ Adam ga pósoł z ⟦GAP: among⟧ ty pśiś do ty inženjerski do ty mój wuzjawjenje ⟦GAP: whoever⟧ ⟦GAP: practices⟧ ⟦GAP: piety⟧ a ⟦GAP: reforms⟧ ⟦GAP: upon⟧ ⟦GAP: them⟧ ně tšach ⟦GAP: nor⟧ wóni ⟦GAP: grieve⟧.
+**7:35** O ⟦GAP: children⟧ ⟦GAP: of⟧ Adam ga pósoł z ⟦GAP: among⟧ ty pśiś do ty ⟦GAP: relating⟧ do ty mój wuzjawjenje ⟦GAP: whoever⟧ ⟦GAP: practices⟧ ⟦GAP: piety⟧ a ⟦GAP: reforms⟧ ⟦GAP: upon⟧ ⟦GAP: them⟧ ně tšach ⟦GAP: nor⟧ wóni ⟦GAP: grieve⟧.
 
 **7:36** ale ako za ⟦GAP: those⟧ chto ⟦GAP: reject⟧ naš wuzjawjenje a ⟦GAP: too⟧ gjardy do ⟦GAP: accept⟧ ⟦GAP: them⟧ ⟦GAP: these⟧ ⟦GAP: inmates⟧ ⟦GAP: of⟧ wogeń źo wóni ⟦GAP: remain⟧ ⟦GAP: forever⟧.
 
@@ -2329,7 +2329,7 @@ adjectives.
 
 **7:163** pšosyś ⟦GAP: them⟧ wó město pla mórjo ga wóni ⟦GAP: violated⟧ Sabbath ga wóni woglědaś Sabbath swój ryba pśiś do ⟦GAP: them⟧ ⟦GAP: abundantly⟧ ale ga wóni ⟦GAP: violated⟧ Sabbath swój ryba ⟦GAP: not⟧ pśiś do ⟦GAP: them⟧ ⟦GAP: thus⟧ my ⟦GAP: tried⟧ ⟦GAP: them⟧ dokulaž wóni ⟦GAP: disobeyed⟧.
 
-**7:164** a ga gromaźe ⟦GAP: of⟧ ⟦GAP: them⟧ ⟦GAP: said⟧ ⟦GAP: why⟧ ty ⟦GAP: counsel⟧ lud ⟦GAP: whom⟧ Bog ⟦GAP: annihilate⟧ abo ⟦GAP: punish⟧ z ⟦GAP: severe⟧ ⟦GAP: punishment⟧ wóni ⟦GAP: said⟧ ako wódaj do twój kněz a tak až wóni kjarmiś chytšy.
+**7:164** a ga gromaźe ⟦GAP: of⟧ ⟦GAP: them⟧ ⟦GAP: said⟧ ⟦GAP: why⟧ ty ⟦GAP: counsel⟧ lud ⟦GAP: whom⟧ Bog ⟦GAP: annihilate⟧ abo ⟦GAP: punish⟧ z ⟦GAP: severe⟧ ⟦GAP: punishment⟧ wóni ⟦GAP: said⟧ ako ⟦GAP: excuse⟧ do twój kněz a tak až wóni kjarmiś chytšy.
 
 **7:165** pótom ga wóni ⟦GAP: neglected⟧ co wóni dopomnjeś ⟦GAP: of⟧ my ⟦GAP: saved⟧ ⟦GAP: those⟧ chto ⟦GAP: prohibited⟧ zły a my ⟦GAP: seized⟧ ⟦GAP: those⟧ chto ⟦GAP: wrong⟧ z ⟦GAP: terrible⟧ ⟦GAP: punishment⟧ dokulaž ⟦GAP: of⟧ swój ⟦GAP: sinfulness⟧.
 
@@ -2645,7 +2645,7 @@ adjectives.
 
 **9:37** ⟦GAP: postponement⟧ ⟦GAP: increase⟧ w ⟦GAP: disbelief⟧ pla kótary ⟦GAP: those⟧ chto ⟦GAP: disbelieve⟧ ⟦GAP: led⟧ ⟦GAP: astray⟧ wóni ⟦GAP: allow⟧ wóno jaden lěto a ⟦GAP: forbid⟧ wóno se lěto w rěd do ⟦GAP: conform⟧ do numer ⟦GAP: made⟧ ⟦GAP: sacred⟧ pla Bog ⟦GAP: thus⟧ ⟦GAP: permitting⟧ co Bog ⟦GAP: forbidden⟧ zły ⟦GAP: of⟧ swój dobrota ⟦GAP: seems⟧ dobre do ⟦GAP: them⟧ Bog ⟦GAP: not⟧ nawjedowaś ⟦GAP: disbelieving⟧ lud.
 
-**9:38** O ty chto ⟦GAP: believe⟧ co wěc z ty ga wóno ⟦GAP: said⟧ do ty ⟦GAP: mobilize⟧ w póraś ⟦GAP: of⟧ Bog ty ⟦GAP: cling⟧ ⟦GAP: heavily⟧ do zemja ty ⟦GAP: prefer⟧ ⟦GAP: present⟧ žywjenje do ⟦GAP: hereafter⟧ ⟦GAP: enjoyment⟧ ⟦GAP: of⟧ ⟦GAP: present⟧ žywjenje bog do ⟦GAP: hereafter⟧ jano mało.
+**9:38** O ty chto ⟦GAP: believe⟧ co wěc z ty ga wóno ⟦GAP: said⟧ do ty ⟦GAP: mobilize⟧ w póraś ⟦GAP: of⟧ Bog ty ⟦GAP: cling⟧ ⟦GAP: heavily⟧ do zemja ty ⟦GAP: prefer⟧ ⟦GAP: present⟧ žywjenje do ⟦GAP: hereafter⟧ ⟦GAP: enjoyment⟧ ⟦GAP: of⟧ ⟦GAP: present⟧ žywjenje ⟦GAP: compared⟧ do ⟦GAP: hereafter⟧ jano mało.
 
 **9:39** ⟦GAP: unless⟧ ty ⟦GAP: mobilize⟧ wón ⟦GAP: punish⟧ ty ⟦GAP: most⟧ ⟦GAP: painfully⟧ a ⟦GAP: replace⟧ ty z se lud a ty ⟦GAP: not⟧ ⟦GAP: harm⟧ ⟦GAP: him⟧ wu wšyken Bog ⟦GAP: power⟧ mimo wšyken wěc.
 
@@ -2655,7 +2655,7 @@ adjectives.
 
 **9:42** ⟦GAP: gain⟧ ⟦GAP: immediate⟧ a jězd krotki wóni ⟦GAP: followed⟧ ty ale dalina ⟦GAP: seemed⟧ ⟦GAP: too⟧ dłujki za ⟦GAP: them⟧ hyšći wóni klěś pla Bog my móc my ⟦GAP: marched⟧ z z ty wóni ⟦GAP: damn⟧ swój ⟦GAP: own⟧ duša a Bog wěźeś až wóni ⟦GAP: lying⟧.
 
-**9:43** Bog wódaj ty ⟦GAP: why⟧ ty daś ⟦GAP: them⟧ ⟦GAP: permission⟧ prězy wóno ⟦GAP: became⟧ jasny do ty chto ⟦GAP: truthful⟧ jaden a chto ⟦GAP: liars⟧.
+**9:43** Bog ⟦GAP: pardon⟧ ty ⟦GAP: why⟧ ty daś ⟦GAP: them⟧ ⟦GAP: permission⟧ prězy wóno ⟦GAP: became⟧ jasny do ty chto ⟦GAP: truthful⟧ jaden a chto ⟦GAP: liars⟧.
 
 **9:44** ⟦GAP: those⟧ chto ⟦GAP: believe⟧ w Bog a ⟦GAP: last⟧ źeń ⟦GAP: not⟧ pšosyś ty za ⟦GAP: exemption⟧ z ⟦GAP: striving⟧ z swój ⟦GAP: possessions⟧ a swój bydliś Bog ⟦GAP: fully⟧ ⟦GAP: aware⟧ ⟦GAP: of⟧ chytšy.
 
@@ -2701,7 +2701,7 @@ adjectives.
 
 **9:65** joli ty pšosyś ⟦GAP: them⟧ wóni groniś my jano ⟦GAP: joking⟧ a graś groniś ty póraś ⟦GAP: jokes⟧ wó Bog jogo wuzjawjenje a jogo pósoł.
 
-**9:66** ⟦GAP: not⟧ ⟦GAP: apologize⟧ ty ⟦GAP: disbelieved⟧ pó twój wěra joli my wódaj něco ⟦GAP: of⟧ ty my ⟦GAP: punish⟧ drugi dokulaž wóni ⟦GAP: guilty⟧.
+**9:66** ⟦GAP: not⟧ ⟦GAP: apologize⟧ ty ⟦GAP: disbelieved⟧ pó twój wěra joli my ⟦GAP: pardon⟧ něco ⟦GAP: of⟧ ty my ⟦GAP: punish⟧ drugi dokulaž wóni ⟦GAP: guilty⟧.
 
 **9:67** ⟦GAP: hypocrite⟧ kapa a ⟦GAP: hypocrite⟧ ⟦GAP: women⟧ ⟦GAP: of⟧ jaden se wóni ⟦GAP: advocate⟧ zły a ⟦GAP: prohibit⟧ ⟦GAP: righteousness⟧ a ⟦GAP: withhold⟧ swój ruka wóni ⟦GAP: forgot⟧ Bog tak wón ⟦GAP: forgot⟧ ⟦GAP: them⟧ ⟦GAP: hypocrites⟧ ⟦GAP: sinners⟧.
 
@@ -2749,7 +2749,7 @@ adjectives.
 
 **9:89** Bog bronity za ⟦GAP: them⟧ gumno ⟦GAP: beneath⟧ kótary rěka běžaś ⟦GAP: wherein⟧ wóni ⟦GAP: abide⟧ ⟦GAP: forever⟧ až ⟦GAP: great⟧ ⟦GAP: victory⟧.
 
-**9:90** něco ⟦GAP: of⟧ Desert-Arabs ⟦GAP: came⟧ do póraś wódaj pšosyś do ⟦GAP: granted⟧ ⟦GAP: exemption⟧ ⟦GAP: while⟧ ⟦GAP: those⟧ chto ⟦GAP: untrue⟧ do Bog a jogo pósoł ⟦GAP: stayed⟧ za ⟦GAP: painful⟧ ⟦GAP: punishment⟧ ⟦GAP: afflict⟧ ⟦GAP: those⟧ ⟦GAP: among⟧ ⟦GAP: them⟧ chto ⟦GAP: disbelieved⟧.
+**9:90** něco ⟦GAP: of⟧ Desert-Arabs ⟦GAP: came⟧ do póraś ⟦GAP: excuses⟧ pšosyś do ⟦GAP: granted⟧ ⟦GAP: exemption⟧ ⟦GAP: while⟧ ⟦GAP: those⟧ chto ⟦GAP: untrue⟧ do Bog a jogo pósoł ⟦GAP: stayed⟧ za ⟦GAP: painful⟧ ⟦GAP: punishment⟧ ⟦GAP: afflict⟧ ⟦GAP: those⟧ ⟦GAP: among⟧ ⟦GAP: them⟧ chto ⟦GAP: disbelieved⟧.
 
 **9:91** tam ně ⟦GAP: blame⟧ na słaby ⟦GAP: nor⟧ na chóry ⟦GAP: nor⟧ na ⟦GAP: those⟧ chto ⟦GAP: nothing⟧ do daś ⟦GAP: provided⟧ wóni ⟦GAP: true⟧ do Bog a jogo pósoł w ně hynak chytšy ⟦GAP: blamed⟧ Bog wódaś a zmilny.
 
@@ -2757,7 +2757,7 @@ adjectives.
 
 **9:93** ale ⟦GAP: blame⟧ na ⟦GAP: those⟧ chto pšosyś ty za ⟦GAP: exemption⟧ ⟦GAP: although⟧ wóni bogaty wóni ⟦GAP: content⟧ do z ⟦GAP: those⟧ chto ⟦GAP: stay⟧ za Bog ⟦GAP: sealed⟧ swój serce tak wóni ⟦GAP: not⟧ wěźeś.
 
-**9:94** wóni ⟦GAP: present⟧ wódaj do ty ga ty ⟦GAP: return⟧ do ⟦GAP: them⟧ groniś ⟦GAP: not⟧ ⟦GAP: offer⟧ wódaj my ⟦GAP: not⟧ ⟦GAP: trust⟧ ty Bog ⟦GAP: informed⟧ ⟦GAP: us⟧ ⟦GAP: of⟧ ty a Bog ⟦GAP: watch⟧ twój ⟦GAP: actions⟧ a tak pósoł pótom ty ⟦GAP: returned⟧ do wěźeś ⟦GAP: of⟧ ⟦GAP: invisible⟧ a ⟦GAP: visible⟧ a wón ⟦GAP: inform⟧ ty ⟦GAP: of⟧ co ty ⟦GAP: used⟧ do.
+**9:94** wóni ⟦GAP: present⟧ ⟦GAP: excuses⟧ do ty ga ty ⟦GAP: return⟧ do ⟦GAP: them⟧ groniś ⟦GAP: not⟧ ⟦GAP: offer⟧ ⟦GAP: excuses⟧ my ⟦GAP: not⟧ ⟦GAP: trust⟧ ty Bog ⟦GAP: informed⟧ ⟦GAP: us⟧ ⟦GAP: of⟧ ty a Bog ⟦GAP: watch⟧ twój ⟦GAP: actions⟧ a tak pósoł pótom ty ⟦GAP: returned⟧ do wěźeś ⟦GAP: of⟧ ⟦GAP: invisible⟧ a ⟦GAP: visible⟧ a wón ⟦GAP: inform⟧ ty ⟦GAP: of⟧ co ty ⟦GAP: used⟧ do.
 
 **9:95** wóni klěś do ty pla Bog ga ty ⟦GAP: return⟧ do ⟦GAP: them⟧ až ty ⟦GAP: leave⟧ ⟦GAP: them⟧ ⟦GAP: alone⟧ tak ⟦GAP: leave⟧ ⟦GAP: them⟧ ⟦GAP: alone⟧ wóni ⟦GAP: disgrace⟧ a swój ⟦GAP: destiny⟧ hela ⟦GAP: reward⟧ za co wóni ⟦GAP: used⟧ do ⟦GAP: earn⟧.
 
@@ -2803,7 +2803,7 @@ adjectives.
 
 **9:116** do Bog ⟦GAP: belongs⟧ ⟦GAP: dominion⟧ ⟦GAP: of⟧ njebjo a zemja wón daś žywjenje a wón póraś smjerś a ⟦GAP: besides⟧ Bog ty ⟦GAP: neither⟧ ⟦GAP: protector⟧ ⟦GAP: nor⟧ socha.
 
-**9:117** Bog ⟦GAP: redeemed⟧ profet a ⟦GAP: emigrants⟧ a ⟦GAP: supporters⟧ ⟦GAP: those⟧ chto ⟦GAP: followed⟧ ⟦GAP: him⟧ w góźina ⟦GAP: of⟧ ⟦GAP: difficulty⟧ pó serce ⟦GAP: of⟧ něco ⟦GAP: of⟧ ⟦GAP: them⟧ skóro ⟦GAP: swerved⟧ pótom wón wódaj ⟦GAP: them⟧ wón kaki ⟦GAP: towards⟧ ⟦GAP: them⟧ ⟦GAP: compassionate⟧.
+**9:117** Bog ⟦GAP: redeemed⟧ profet a ⟦GAP: emigrants⟧ a ⟦GAP: supporters⟧ ⟦GAP: those⟧ chto ⟦GAP: followed⟧ ⟦GAP: him⟧ w góźina ⟦GAP: of⟧ ⟦GAP: difficulty⟧ pó serce ⟦GAP: of⟧ něco ⟦GAP: of⟧ ⟦GAP: them⟧ skóro ⟦GAP: swerved⟧ pótom wón ⟦GAP: pardoned⟧ ⟦GAP: them⟧ wón kaki ⟦GAP: towards⟧ ⟦GAP: them⟧ ⟦GAP: compassionate⟧.
 
 **9:118** teke ⟦GAP: towards⟧ tśi chto nalěwo za pótom ga zemja ako ⟦GAP: vast⟧ ako wóno ⟦GAP: closed⟧ w na ⟦GAP: them⟧ a swój wjelgin duša ⟦GAP: closed⟧ w na ⟦GAP: them⟧ a wóni ⟦GAP: realized⟧ až tam ně ⟦GAP: refuge⟧ z Bog ⟦GAP: except⟧ w ⟦GAP: him⟧ wón ⟦GAP: redeemed⟧ ⟦GAP: them⟧ tak až wóni ⟦GAP: repent⟧ Bog Redeemer zmilny.
 
@@ -3577,7 +3577,7 @@ adjectives.
 
 **13:25** ako za ⟦GAP: those⟧ chto ⟦GAP: violate⟧ ⟦GAP: promise⟧ do Bog pó ⟦GAP: pledging⟧ do ⟦GAP: keep⟧ wóno a ⟦GAP: sever⟧ co Bog ⟦GAP: commanded⟧ do ⟦GAP: joined⟧ a kidaś ⟦GAP: corruption⟧ na zemja ⟦GAP: these⟧ klěś ⟦GAP: upon⟧ ⟦GAP: them⟧ a wóni ⟦GAP: worst⟧ doma.
 
-**13:26** Bog ⟦GAP: dispenses⟧ ⟦GAP: provisions⟧ do ⟦GAP: whomever⟧ wón ⟦GAP: wills⟧ a ⟦GAP: restricts⟧ a wóni ⟦GAP: delight⟧ w ⟦GAP: worldly⟧ žywjenje hyšći ⟦GAP: worldly⟧ žywjenje bog do ⟦GAP: hereafter⟧ jano ⟦GAP: enjoyment⟧.
+**13:26** Bog ⟦GAP: dispenses⟧ ⟦GAP: provisions⟧ do ⟦GAP: whomever⟧ wón ⟦GAP: wills⟧ a ⟦GAP: restricts⟧ a wóni ⟦GAP: delight⟧ w ⟦GAP: worldly⟧ žywjenje hyšći ⟦GAP: worldly⟧ žywjenje ⟦GAP: compared⟧ do ⟦GAP: hereafter⟧ jano ⟦GAP: enjoyment⟧.
 
 **13:27** ⟦GAP: those⟧ chto ⟦GAP: disbelieve⟧ groniś joli jano źiw ⟦GAP: sent⟧ dołojce do ⟦GAP: him⟧ z jogo kněz groniś Bog wjasć ⟦GAP: astray⟧ ⟦GAP: whomever⟧ wón ⟦GAP: wills⟧ a wón nawjedowaś do se ⟦GAP: whoever⟧ ⟦GAP: repents⟧.
 
@@ -4090,7 +4090,7 @@ adjectives.
 
 **16:83** wóni ⟦GAP: recognize⟧ Bog ⟦GAP: blessing⟧ ale pótom ⟦GAP: deny⟧ wóno ako ⟦GAP: most⟧ ⟦GAP: of⟧ ⟦GAP: them⟧ ⟦GAP: ungrateful⟧.
 
-**16:84** na źeń ga my ⟦GAP: raise⟧ górjejce ⟦GAP: witness⟧ z kuždy ⟦GAP: community⟧ ⟦GAP: those⟧ chto ⟦GAP: disbelieved⟧ ⟦GAP: not⟧ ⟦GAP: permitted⟧ ⟦GAP: nor⟧ wóni wódaj.
+**16:84** na źeń ga my ⟦GAP: raise⟧ górjejce ⟦GAP: witness⟧ z kuždy ⟦GAP: community⟧ ⟦GAP: those⟧ chto ⟦GAP: disbelieved⟧ ⟦GAP: not⟧ ⟦GAP: permitted⟧ ⟦GAP: nor⟧ wóni ⟦GAP: excused⟧.
 
 **16:85** ga ⟦GAP: those⟧ chto ⟦GAP: wrong⟧ wiźeś ⟦GAP: punishment⟧ wóno ⟦GAP: not⟧ ⟦GAP: lightened⟧ za ⟦GAP: them⟧ ⟦GAP: nor⟧ wóni ⟦GAP: reprieved⟧.
 
@@ -4277,7 +4277,7 @@ adjectives.
 
 **17:47** my wěźeś ⟦GAP: well⟧ co wóni ⟦GAP: listen⟧ do ga wóni ⟦GAP: listen⟧ do ty ako wóni ⟦GAP: conspire⟧ ga ⟦GAP: wrongdoers⟧ groniś ty jano ⟦GAP: follow⟧ muž ⟦GAP: bewitched⟧.
 
-**17:48** ⟦GAP: note⟧ co wóni bog ty do wóni ⟦GAP: lost⟧ a ⟦GAP: unable⟧ do dank hynak.
+**17:48** ⟦GAP: note⟧ co wóni ⟦GAP: compared⟧ ty do wóni ⟦GAP: lost⟧ a ⟦GAP: unable⟧ do dank hynak.
 
 **17:49** a wóni groniś ga my kjarmiś kósć a ⟦GAP: fragments⟧ my ⟦GAP: really⟧ ⟦GAP: resurrected⟧ ako nowy ⟦GAP: creation⟧.
 
@@ -4558,7 +4558,7 @@ adjectives.
 
 **18:75** wón ⟦GAP: said⟧ ja ⟦GAP: not⟧ groniś ty až ty ⟦GAP: not⟧ móc do ⟦GAP: endure⟧ z ⟦GAP: me⟧.
 
-**18:76** wón ⟦GAP: said⟧ joli ja pšosyś ty wó ⟦GAP: anything⟧ pó ten pótom ⟦GAP: not⟧ ⟦GAP: keep⟧ ⟦GAP: company⟧ z ⟦GAP: me⟧ ty ⟦GAP: received⟧ wódaj z ⟦GAP: me⟧.
+**18:76** wón ⟦GAP: said⟧ joli ja pšosyś ty wó ⟦GAP: anything⟧ pó ten pótom ⟦GAP: not⟧ ⟦GAP: keep⟧ ⟦GAP: company⟧ z ⟦GAP: me⟧ ty ⟦GAP: received⟧ ⟦GAP: excuses⟧ z ⟦GAP: me⟧.
 
 **18:77** tak wóni stajiś z až ga wóni dojś lud ⟦GAP: of⟧ město wóni pšosyś ⟦GAP: them⟧ za jěza ale wóni ⟦GAP: refused⟧ do ⟦GAP: offer⟧ ⟦GAP: them⟧ ⟦GAP: hospitality⟧ tam wóni ⟦GAP: found⟧ sćěna wó do ⟦GAP: collapse⟧ a wón ⟦GAP: repaired⟧ wóno wón ⟦GAP: said⟧ joli ty nuza ty ⟦GAP: obtained⟧ ⟦GAP: payment⟧ za wóno.
 
@@ -5072,7 +5072,7 @@ adjectives.
 
 **20:121** a tak wóni ⟦GAP: ate⟧ z wóno ⟦GAP: whereupon⟧ swój ⟦GAP: bodies⟧ ⟦GAP: became⟧ ⟦GAP: visible⟧ do ⟦GAP: them⟧ a wóni ⟦GAP: started⟧ kšyś se z ⟦GAP: leaves⟧ ⟦GAP: of⟧ gumno ⟦GAP: thus⟧ Adam ⟦GAP: disobeyed⟧ jogo kněz a ⟦GAP: fell⟧.
 
-**20:122** ale pótom jogo kněz dopomnjeś ⟦GAP: him⟧ a wódaj ⟦GAP: him⟧ a nawjedowaś ⟦GAP: him⟧.
+**20:122** ale pótom jogo kněz dopomnjeś ⟦GAP: him⟧ a ⟦GAP: pardoned⟧ ⟦GAP: him⟧ a nawjedowaś ⟦GAP: him⟧.
 
 **20:123** wón ⟦GAP: said⟧ chójźiś dołojce z wóno ⟦GAP: altogether⟧ něco ⟦GAP: of⟧ ty ⟦GAP: enemies⟧ ⟦GAP: of⟧ něco drugi ale ⟦GAP: whenever⟧ ⟦GAP: guidance⟧ pśiś do ty z ⟦GAP: me⟧ ⟦GAP: whoever⟧ ⟦GAP: follows⟧ mój ⟦GAP: guidance⟧ ⟦GAP: not⟧ chójźiś ⟦GAP: astray⟧ ⟦GAP: nor⟧ ⟦GAP: suffer⟧.
 
@@ -5448,7 +5448,7 @@ adjectives.
 
 **22:59** wón ⟦GAP: admit⟧ ⟦GAP: them⟧ ⟦GAP: admittance⟧ až pšosym ⟦GAP: them⟧ Bog wěźeś a ⟦GAP: clement⟧.
 
-**22:60** až tak ⟦GAP: whoever⟧ ⟦GAP: retaliates⟧ ⟦GAP: similarly⟧ do ⟦GAP: affliction⟧ wón ⟦GAP: made⟧ do ⟦GAP: suffer⟧ a pótom wón ⟦GAP: wronged⟧ zasej Bog ⟦GAP: definitely⟧ ⟦GAP: assist⟧ ⟦GAP: him⟧ Bog wódaj a wódaś.
+**22:60** až tak ⟦GAP: whoever⟧ ⟦GAP: retaliates⟧ ⟦GAP: similarly⟧ do ⟦GAP: affliction⟧ wón ⟦GAP: made⟧ do ⟦GAP: suffer⟧ a pótom wón ⟦GAP: wronged⟧ zasej Bog ⟦GAP: definitely⟧ ⟦GAP: assist⟧ ⟦GAP: him⟧ Bog ⟦GAP: pardoning⟧ a wódaś.
 
 **22:61** až dokulaž Bog ⟦GAP: merges⟧ noc do źeń a wón ⟦GAP: merges⟧ źeń do noc a dokulaž Bog słyšaś a wiźenje.
 
@@ -5770,7 +5770,7 @@ adjectives.
 
 **24:21** O ty chto ⟦GAP: believe⟧ ⟦GAP: not⟧ ⟦GAP: follow⟧ satan ⟦GAP: footsteps⟧ ⟦GAP: whoever⟧ ⟦GAP: follows⟧ satan ⟦GAP: footsteps⟧ wón ⟦GAP: advocates⟧ ⟦GAP: obscenity⟧ a ⟦GAP: immorality⟧ wóno ⟦GAP: not⟧ za Bog gnada ⟦GAP: towards⟧ ty a jogo zmilnosć ⟦GAP: not⟧ jaden ⟦GAP: of⟧ ty luty ceło ale Bog ⟦GAP: purifies⟧ ⟦GAP: whomever⟧ wón ⟦GAP: wills⟧ Bog ⟦GAP: all-hearing⟧ ⟦GAP: all-knowing⟧.
 
-**24:22** ⟦GAP: those⟧ ⟦GAP: of⟧ ty chto ⟦GAP: affluence⟧ a ⟦GAP: means⟧ ⟦GAP: not⟧ ⟦GAP: refuse⟧ do daś do swójźba a ⟦GAP: needy⟧ a ⟦GAP: emigrants⟧ za ⟦GAP: sake⟧ ⟦GAP: of⟧ Bog a daś ⟦GAP: them⟧ wódaj a daś ⟦GAP: them⟧ ⟦GAP: overlook⟧ ty ⟦GAP: not⟧ lubowaś za Bog do wódaj ty Bog All-Forgiving ⟦GAP: most⟧ zmilny.
+**24:22** ⟦GAP: those⟧ ⟦GAP: of⟧ ty chto ⟦GAP: affluence⟧ a ⟦GAP: means⟧ ⟦GAP: not⟧ ⟦GAP: refuse⟧ do daś do swójźba a ⟦GAP: needy⟧ a ⟦GAP: emigrants⟧ za ⟦GAP: sake⟧ ⟦GAP: of⟧ Bog a daś ⟦GAP: them⟧ ⟦GAP: pardon⟧ a daś ⟦GAP: them⟧ ⟦GAP: overlook⟧ ty ⟦GAP: not⟧ lubowaś za Bog do ⟦GAP: pardon⟧ ty Bog All-Forgiving ⟦GAP: most⟧ zmilny.
 
 **24:23** ⟦GAP: those⟧ chto ⟦GAP: slander⟧ ⟦GAP: honorable⟧ ⟦GAP: innocent⟧ ⟦GAP: believing⟧ ⟦GAP: women⟧ klěś w ten žywjenje a w ⟦GAP: hereafter⟧ wóni ⟦GAP: terrible⟧ ⟦GAP: punishment⟧.
 
@@ -5852,7 +5852,7 @@ adjectives.
 
 **24:62** wěrjecy ⟦GAP: those⟧ chto ⟦GAP: believe⟧ w Bog a jogo pósoł a ga wóni z ⟦GAP: him⟧ za wěc ⟦GAP: of⟧ zmija zajmowaś wóni ⟦GAP: not⟧ ⟦GAP: leave⟧ až wóni pšosyś ⟦GAP: him⟧ za ⟦GAP: permission⟧ ⟦GAP: those⟧ chto pšosyś twój ⟦GAP: permission⟧ ⟦GAP: those⟧ chto ⟦GAP: believe⟧ w Bog a jogo pósoł tak ga wóni pšosyś twój ⟦GAP: permission⟧ do studěrowaś do něco wěc ⟦GAP: of⟧ swój daś ⟦GAP: permission⟧ do chochoł ⟦GAP: of⟧ ⟦GAP: them⟧ ty kśěś a pšosyś Bog wódaśe za ⟦GAP: them⟧ Bog wódaś a zmilny.
 
-**24:63** ⟦GAP: not⟧ adresa pósoł w ⟦GAP: same⟧ ⟦GAP: manner⟧ ty adresa jaden se Bog wěźeś ⟦GAP: those⟧ ⟦GAP: of⟧ ty chto ⟦GAP: slip⟧ ⟦GAP: away⟧ ⟦GAP: using⟧ ⟦GAP: flimsy⟧ wódaj tak daś ⟦GAP: those⟧ chto ⟦GAP: oppose⟧ jogo rěd ⟦GAP: beware⟧ ⟦GAP: lest⟧ ⟦GAP: ordeal⟧ biś ⟦GAP: them⟧ abo ⟦GAP: painful⟧ ⟦GAP: punishment⟧ ⟦GAP: befalls⟧ ⟦GAP: them⟧.
+**24:63** ⟦GAP: not⟧ adresa pósoł w ⟦GAP: same⟧ ⟦GAP: manner⟧ ty adresa jaden se Bog wěźeś ⟦GAP: those⟧ ⟦GAP: of⟧ ty chto ⟦GAP: slip⟧ ⟦GAP: away⟧ ⟦GAP: using⟧ ⟦GAP: flimsy⟧ ⟦GAP: excuses⟧ tak daś ⟦GAP: those⟧ chto ⟦GAP: oppose⟧ jogo rěd ⟦GAP: beware⟧ ⟦GAP: lest⟧ ⟦GAP: ordeal⟧ biś ⟦GAP: them⟧ abo ⟦GAP: painful⟧ ⟦GAP: punishment⟧ ⟦GAP: befalls⟧ ⟦GAP: them⟧.
 
 **24:64** ⟦GAP: surely⟧ do Bog ⟦GAP: belongs⟧ wšykno w njebjo a zemja wón wěźeś co ty wó a na źeń wóni ⟦GAP: returned⟧ do ⟦GAP: him⟧ wón ⟦GAP: inform⟧ ⟦GAP: them⟧ ⟦GAP: of⟧ co wóni Bog połny ⟦GAP: knowledge⟧ ⟦GAP: of⟧ wšyken wěc.
 
@@ -6513,7 +6513,7 @@ adjectives.
 
 **27:20** pótom wón ⟦GAP: inspected⟧ ptašk a ⟦GAP: said⟧ ⟦GAP: why⟧ ja ⟦GAP: not⟧ wiźeś ⟦GAP: hoopoe⟧ abo wón ⟦GAP: among⟧ ⟦GAP: absentees⟧.
 
-**27:21** ja ⟦GAP: punish⟧ ⟦GAP: him⟧ ⟦GAP: most⟧ ⟦GAP: severely⟧ abo ⟦GAP: slay⟧ ⟦GAP: him⟧ ⟦GAP: unless⟧ wón daś ⟦GAP: me⟧ ⟦GAP: valid⟧ wódaj.
+**27:21** ja ⟦GAP: punish⟧ ⟦GAP: him⟧ ⟦GAP: most⟧ ⟦GAP: severely⟧ abo ⟦GAP: slay⟧ ⟦GAP: him⟧ ⟦GAP: unless⟧ wón daś ⟦GAP: me⟧ ⟦GAP: valid⟧ ⟦GAP: excuse⟧.
 
 **27:22** ale wón ⟦GAP: not⟧ ⟦GAP: stay⟧ za dłujki wón ⟦GAP: said⟧ ja ⟦GAP: learnt⟧ něco ty ⟦GAP: not⟧ wěźeś ja pśiś do ty z Sheba z ⟦GAP: reliable⟧ informacija.
 
@@ -7094,7 +7094,7 @@ adjectives.
 
 **30:56** ale ⟦GAP: those⟧ ⟦GAP: endowed⟧ z ⟦GAP: knowledge⟧ a wěra groniś ty ⟦GAP: remained⟧ w Bog knigła až źeń ⟦GAP: of⟧ górjejstawanje ten źeń ⟦GAP: of⟧ górjejstawanje ale ty ⟦GAP: not⟧ wěźeś.
 
-**30:57** na až źeń ⟦GAP: sinners’⟧ wódaj ⟦GAP: not⟧ ⟦GAP: benefit⟧ ⟦GAP: them⟧ ⟦GAP: nor⟧ wóni wódaj.
+**30:57** na až źeń ⟦GAP: sinners’⟧ ⟦GAP: excuses⟧ ⟦GAP: not⟧ ⟦GAP: benefit⟧ ⟦GAP: them⟧ ⟦GAP: nor⟧ wóni ⟦GAP: excused⟧.
 
 **30:58** my ⟦GAP: cited⟧ w ten Quran za lud kuždy kaki ⟦GAP: of⟧ ⟦GAP: parable⟧ ale teke joli ty wjasć ⟦GAP: them⟧ źiw ⟦GAP: those⟧ chto ⟦GAP: disbelieve⟧ groniś ty ⟦GAP: nothing⟧ ale ⟦GAP: fakers⟧.
 
@@ -7263,7 +7263,7 @@ adjectives.
 
 **33:12** ga ⟦GAP: hypocrites⟧ a ⟦GAP: those⟧ w ceji serce ⟦GAP: sickness⟧ ⟦GAP: said⟧ Bog a jogo pósoł ⟦GAP: promised⟧ ⟦GAP: us⟧ ⟦GAP: nothing⟧ ale ⟦GAP: illusion⟧.
 
-**33:13** a ga gromaźe ⟦GAP: of⟧ ⟦GAP: them⟧ ⟦GAP: said⟧ O lud ⟦GAP: of⟧ Yathrib ty ⟦GAP: cannot⟧ póraś stajiś tak ⟦GAP: retreat⟧ a ⟦GAP: faction⟧ ⟦GAP: of⟧ ⟦GAP: them⟧ pšosyś profet do wódaj ⟦GAP: them⟧ groniś naš doma ⟦GAP: exposed⟧ ⟦GAP: although⟧ wóni ⟦GAP: not⟧ ⟦GAP: exposed⟧ wóni jano nuza do ⟦GAP: flee⟧.
+**33:13** a ga gromaźe ⟦GAP: of⟧ ⟦GAP: them⟧ ⟦GAP: said⟧ O lud ⟦GAP: of⟧ Yathrib ty ⟦GAP: cannot⟧ póraś stajiś tak ⟦GAP: retreat⟧ a ⟦GAP: faction⟧ ⟦GAP: of⟧ ⟦GAP: them⟧ pšosyś profet do ⟦GAP: excuse⟧ ⟦GAP: them⟧ groniś naš doma ⟦GAP: exposed⟧ ⟦GAP: although⟧ wóni ⟦GAP: not⟧ ⟦GAP: exposed⟧ wóni jano nuza do ⟦GAP: flee⟧.
 
 **33:14** wóno ⟦GAP: invaded⟧ z jogo bok a wóni pšosyś do ⟦GAP: dissent⟧ wóni ⟦GAP: done⟧ tak z mało ⟦GAP: hesitation⟧.
 
@@ -7285,7 +7285,7 @@ adjectives.
 
 **33:23** ⟦GAP: of⟧ wěrjecy kapa chto ⟦GAP: true⟧ do co wóni ⟦GAP: pledged⟧ do Bog něco ⟦GAP: of⟧ ⟦GAP: them⟧ ⟦GAP: fulfilled⟧ swój ⟦GAP: vows⟧ a něco hyšći ⟦GAP: waiting⟧ a ⟦GAP: never⟧ ⟦GAP: wavering⟧.
 
-**33:24** až Bog ⟦GAP: reward⟧ ⟦GAP: truthful⟧ za swój ⟦GAP: truthfulness⟧ a ⟦GAP: punish⟧ ⟦GAP: hypocrites⟧ joli wón ⟦GAP: wills⟧ abo wódaj ⟦GAP: them⟧ Bog wódaś a zmilny.
+**33:24** až Bog ⟦GAP: reward⟧ ⟦GAP: truthful⟧ za swój ⟦GAP: truthfulness⟧ a ⟦GAP: punish⟧ ⟦GAP: hypocrites⟧ joli wón ⟦GAP: wills⟧ abo ⟦GAP: pardon⟧ ⟦GAP: them⟧ Bog wódaś a zmilny.
 
 **33:25** Bog ⟦GAP: repelled⟧ ⟦GAP: disbelievers⟧ w swój ⟦GAP: rage⟧ wóni ⟦GAP: gained⟧ ně ⟦GAP: advantage⟧ Bog ⟦GAP: thus⟧ ⟦GAP: spared⟧ wěrjecy ⟦GAP: combat⟧ Bog sylny a ⟦GAP: mighty⟧.
 
@@ -7307,7 +7307,7 @@ adjectives.
 
 **33:34** a dopomnjeś co ⟦GAP: recited⟧ w twój doma ⟦GAP: of⟧ Bog wuzjawjenje a ⟦GAP: wisdom⟧ Bog kaki a ⟦GAP: informed⟧.
 
-**33:35** Muslim kapa a Muslim ⟦GAP: women⟧ ⟦GAP: believing⟧ kapa a ⟦GAP: believing⟧ ⟦GAP: women⟧ ⟦GAP: obedient⟧ kapa a ⟦GAP: obedient⟧ ⟦GAP: women⟧ ⟦GAP: truthful⟧ kapa a ⟦GAP: truthful⟧ ⟦GAP: women⟧ ⟦GAP: patient⟧ kapa a ⟦GAP: patient⟧ ⟦GAP: women⟧ ⟦GAP: humble⟧ kapa a ⟦GAP: humble⟧ ⟦GAP: women⟧ ⟦GAP: charitable⟧ kapa a ⟦GAP: charitable⟧ ⟦GAP: women⟧ spót kapa a spót ⟦GAP: women⟧ kapa chto ⟦GAP: guard⟧ swój ⟦GAP: chastity⟧ a ⟦GAP: women⟧ chto ⟦GAP: guard⟧ kapa chto dopomnjeś Bog cesto a ⟦GAP: women⟧ chto dopomnjeś Bog bronity za ⟦GAP: them⟧ wódaj a ⟦GAP: immense⟧ ⟦GAP: reward⟧.
+**33:35** Muslim kapa a Muslim ⟦GAP: women⟧ ⟦GAP: believing⟧ kapa a ⟦GAP: believing⟧ ⟦GAP: women⟧ ⟦GAP: obedient⟧ kapa a ⟦GAP: obedient⟧ ⟦GAP: women⟧ ⟦GAP: truthful⟧ kapa a ⟦GAP: truthful⟧ ⟦GAP: women⟧ ⟦GAP: patient⟧ kapa a ⟦GAP: patient⟧ ⟦GAP: women⟧ ⟦GAP: humble⟧ kapa a ⟦GAP: humble⟧ ⟦GAP: women⟧ ⟦GAP: charitable⟧ kapa a ⟦GAP: charitable⟧ ⟦GAP: women⟧ spót kapa a spót ⟦GAP: women⟧ kapa chto ⟦GAP: guard⟧ swój ⟦GAP: chastity⟧ a ⟦GAP: women⟧ chto ⟦GAP: guard⟧ kapa chto dopomnjeś Bog cesto a ⟦GAP: women⟧ chto dopomnjeś Bog bronity za ⟦GAP: them⟧ ⟦GAP: pardon⟧ a ⟦GAP: immense⟧ ⟦GAP: reward⟧.
 
 **33:36** wóno ⟦GAP: not⟧ za chochoł wěrjecy muž abo baba ga Bog a jogo pósoł ⟦GAP: decided⟧ wěc do lichota ⟦GAP: of⟧ ⟦GAP: choice⟧ w swój rozsud ⟦GAP: whoever⟧ ⟦GAP: disobeys⟧ Bog a jogo pósoł ⟦GAP: gone⟧ daloki ⟦GAP: astray⟧.
 
@@ -8562,7 +8562,7 @@ adjectives.
 
 **40:51** ⟦GAP: most⟧ ⟦GAP: surely⟧ my socha naš pósoł a ⟦GAP: those⟧ chto ⟦GAP: believe⟧ w ten žywjenje a na źeń ⟦GAP: witnesses⟧ ⟦GAP: arise⟧.
 
-**40:52** źeń ga swój wódaj ⟦GAP: not⟧ ⟦GAP: profit⟧ ⟦GAP: wrongdoers⟧ a klěś ⟦GAP: upon⟧ ⟦GAP: them⟧ a wóni doma ⟦GAP: of⟧ ⟦GAP: misery⟧.
+**40:52** źeń ga swój ⟦GAP: excuses⟧ ⟦GAP: not⟧ ⟦GAP: profit⟧ ⟦GAP: wrongdoers⟧ a klěś ⟦GAP: upon⟧ ⟦GAP: them⟧ a wóni doma ⟦GAP: of⟧ ⟦GAP: misery⟧.
 
 **40:53** my ⟦GAP: gave⟧ Moses ⟦GAP: guidance⟧ a ⟦GAP: made⟧ ⟦GAP: children⟧ ⟦GAP: of⟧ Israel ⟦GAP: inherit⟧ pismo.
 
@@ -8679,7 +8679,7 @@ adjectives.
 
 **41:23** wóno až mysl ⟦GAP: of⟧ twój wó twój kněz až ⟦GAP: led⟧ ty do ⟦GAP: ruin⟧ tak ty ⟦GAP: became⟧ ⟦GAP: of⟧ ⟦GAP: losers⟧.
 
-**41:24** joli wóni ⟦GAP: endure⟧ ⟦GAP: patiently⟧ wogeń swój ⟦GAP: residence⟧ a joli wóni póraś górjejce wódaj wóni ⟦GAP: not⟧ wódaj.
+**41:24** joli wóni ⟦GAP: endure⟧ ⟦GAP: patiently⟧ wogeń swój ⟦GAP: residence⟧ a joli wóni póraś górjejce ⟦GAP: excuses⟧ wóni ⟦GAP: not⟧ ⟦GAP: pardoned⟧.
 
 **41:25** my ⟦GAP: assigned⟧ ⟦GAP: companions⟧ za ⟦GAP: them⟧ chto ⟦GAP: glamorized⟧ do ⟦GAP: them⟧ co w prědk ⟦GAP: of⟧ ⟦GAP: them⟧ a co za ⟦GAP: them⟧ a słowo ⟦GAP: proved⟧ ⟦GAP: true⟧ ⟦GAP: against⟧ ⟦GAP: them⟧ w ⟦GAP: communities⟧ ⟦GAP: of⟧ ⟦GAP: jinn⟧ a luź až ⟦GAP: passed⟧ ⟦GAP: away⟧ prězy ⟦GAP: them⟧ wóni ⟦GAP: losers⟧.
 
@@ -8802,7 +8802,7 @@ adjectives.
 
 **42:29** a ⟦GAP: of⟧ jogo znamje ⟦GAP: creation⟧ ⟦GAP: of⟧ njebjo a zemja a ⟦GAP: creatures⟧ wón kidaś pó ⟦GAP: them⟧ a wón móc do ⟦GAP: gather⟧ ⟦GAP: them⟧ wu.
 
-**42:30** což ⟦GAP: misfortune⟧ ⟦GAP: befalls⟧ ty wóno dokulaž ⟦GAP: of⟧ co twój ruka ⟦GAP: earned⟧ a hyšći wón wódaj wjele.
+**42:30** což ⟦GAP: misfortune⟧ ⟦GAP: befalls⟧ ty wóno dokulaž ⟦GAP: of⟧ co twój ruka ⟦GAP: earned⟧ a hyšći wón ⟦GAP: pardons⟧ wjele.
 
 **42:31** ty ⟦GAP: not⟧ jaden do ⟦GAP: interfere⟧ na zemja a ⟦GAP: besides⟧ Bog ty ně ⟦GAP: ally⟧ a ně pomoc.
 
@@ -8810,7 +8810,7 @@ adjectives.
 
 **42:33** joli wón ⟦GAP: willed⟧ wón hyšći wětš ⟦GAP: leaving⟧ ⟦GAP: them⟧ ⟦GAP: motionless⟧ na jogo chochoł ⟦GAP: surely⟧ w až znamje za kuždy ⟦GAP: disciplined⟧ ⟦GAP: grateful⟧ luź.
 
-**42:34** abo wón ⟦GAP: wreck⟧ ⟦GAP: them⟧ dokulaž ⟦GAP: of⟧ co wóni ⟦GAP: earned⟧ a hyšći wón wódaj wjele.
+**42:34** abo wón ⟦GAP: wreck⟧ ⟦GAP: them⟧ dokulaž ⟦GAP: of⟧ co wóni ⟦GAP: earned⟧ a hyšći wón ⟦GAP: pardons⟧ wjele.
 
 **42:35** ⟦GAP: those⟧ chto ⟦GAP: dispute⟧ naš znamje wěźeś až tam ně ⟦GAP: asylum⟧ za ⟦GAP: them⟧.
 
@@ -8822,7 +8822,7 @@ adjectives.
 
 **42:39** a ⟦GAP: those⟧ chto ga ⟦GAP: wronged⟧ ⟦GAP: defend⟧ se.
 
-**42:40** ⟦GAP: repayment⟧ ⟦GAP: of⟧ zły ⟦GAP: action⟧ jaden ⟦GAP: equivalent⟧ do wóno ale ⟦GAP: whoever⟧ wódaj a póraś ⟦GAP: reconciliation⟧ jogo ⟦GAP: reward⟧ lažaś z Bog wón ⟦GAP: not⟧ lubowaś ⟦GAP: unjust⟧.
+**42:40** ⟦GAP: repayment⟧ ⟦GAP: of⟧ zły ⟦GAP: action⟧ jaden ⟦GAP: equivalent⟧ do wóno ale ⟦GAP: whoever⟧ ⟦GAP: pardons⟧ a póraś ⟦GAP: reconciliation⟧ jogo ⟦GAP: reward⟧ lažaś z Bog wón ⟦GAP: not⟧ lubowaś ⟦GAP: unjust⟧.
 
 **42:41** ako za ⟦GAP: those⟧ chto ⟦GAP: retaliate⟧ pó ⟦GAP: wronged⟧ tam ně ⟦GAP: blame⟧ na ⟦GAP: them⟧.
 
@@ -9029,7 +9029,7 @@ adjectives.
 
 **43:88** ako za jogo ⟦GAP: statement⟧ mój kněz ⟦GAP: these⟧ lud chto ⟦GAP: not⟧ ⟦GAP: believe⟧.
 
-**43:89** wódaj ⟦GAP: them⟧ a groniś ⟦GAP: peace⟧ wóni pśiś do wěźeś.
+**43:89** ⟦GAP: pardon⟧ ⟦GAP: them⟧ a groniś ⟦GAP: peace⟧ wóni pśiś do wěźeś.
 
 
 ## Surah 44
@@ -9611,7 +9611,7 @@ adjectives.
 
 **51:17** wóni ⟦GAP: used⟧ do spaś mało wu noc.
 
-**51:18** a wu ⟦GAP: dawn⟧ wóni módliś za wódaj.
+**51:18** a wu ⟦GAP: dawn⟧ wóni módliś za ⟦GAP: pardon⟧.
 
 **51:19** a w swój ⟦GAP: wealth⟧ tam ⟦GAP: share⟧ za ⟦GAP: beggar⟧ a ⟦GAP: deprived⟧.
 
@@ -10458,7 +10458,7 @@ adjectives.
 
 **58:1** Bog słyšaś ⟦GAP: statement⟧ ⟦GAP: of⟧ wóna chto ⟦GAP: argued⟧ z ty ⟦GAP: concerning⟧ swój cłowjek ako wóna ⟦GAP: complained⟧ do Bog Bog słyšaś twój ⟦GAP: conversation⟧ Bog słyšaś a wiźenje.
 
-**58:2** ⟦GAP: those⟧ ⟦GAP: of⟧ ty chto ⟦GAP: estrange⟧ swój ⟦GAP: wives⟧ pla ⟦GAP: equating⟧ ⟦GAP: them⟧ z swój mama wóni ⟦GAP: not⟧ swój mama swój mama ⟦GAP: none⟧ ⟦GAP: else⟧ ale ⟦GAP: those⟧ chto ⟦GAP: gave⟧ ⟦GAP: birth⟧ do ⟦GAP: them⟧ co wóni groniś zły a ⟦GAP: blatant⟧ lažaś ale Bog wódaj a wódaś.
+**58:2** ⟦GAP: those⟧ ⟦GAP: of⟧ ty chto ⟦GAP: estrange⟧ swój ⟦GAP: wives⟧ pla ⟦GAP: equating⟧ ⟦GAP: them⟧ z swój mama wóni ⟦GAP: not⟧ swój mama swój mama ⟦GAP: none⟧ ⟦GAP: else⟧ ale ⟦GAP: those⟧ chto ⟦GAP: gave⟧ ⟦GAP: birth⟧ do ⟦GAP: them⟧ co wóni groniś zły a ⟦GAP: blatant⟧ lažaś ale Bog ⟦GAP: pardoning⟧ a wódaś.
 
 **58:3** ⟦GAP: those⟧ chto ⟦GAP: estrange⟧ swój ⟦GAP: wives⟧ pla ⟦GAP: equating⟧ ⟦GAP: them⟧ z swój mama pótom chójźiś kśebjat na co wóni ⟦GAP: said⟧ stajiś lichy ⟦GAP: slave⟧ prězy wóni ⟦GAP: touch⟧ jaden se do ten ty ⟦GAP: exhorted⟧ a Bog ⟦GAP: well⟧ ⟦GAP: aware⟧ ⟦GAP: of⟧ co ty.
 
@@ -10480,7 +10480,7 @@ adjectives.
 
 **58:12** O ty chto ⟦GAP: believe⟧ ga ty rozgranjaś ⟦GAP: privately⟧ z pósoł ⟦GAP: offer⟧ něco w ⟦GAP: charity⟧ prězy twój ⟦GAP: conversation⟧ až ⟦GAP: better⟧ za ty a luty ale joli ty ⟦GAP: not⟧ dank ⟦GAP: means⟧ Bog wódaś a zmilny.
 
-**58:13** ty ⟦GAP: reluctant⟧ do ⟦GAP: offer⟧ ⟦GAP: charity⟧ prězy twój ⟦GAP: conversation⟧ joli ty ⟦GAP: not⟧ tak a Bog wódaj ty pótom pśedwjasć módlitwa a daś wołomužna a ⟦GAP: obey⟧ Bog a jogo pósoł Bog ⟦GAP: aware⟧ ⟦GAP: of⟧ co ty.
+**58:13** ty ⟦GAP: reluctant⟧ do ⟦GAP: offer⟧ ⟦GAP: charity⟧ prězy twój ⟦GAP: conversation⟧ joli ty ⟦GAP: not⟧ tak a Bog ⟦GAP: pardons⟧ ty pótom pśedwjasć módlitwa a daś wołomužna a ⟦GAP: obey⟧ Bog a jogo pósoł Bog ⟦GAP: aware⟧ ⟦GAP: of⟧ co ty.
 
 **58:14** ty ⟦GAP: considered⟧ ⟦GAP: those⟧ chto ⟦GAP: befriended⟧ lud z ⟦GAP: whom⟧ Bog kjarmiś kisały wóni ⟦GAP: not⟧ ⟦GAP: of⟧ ty ⟦GAP: nor⟧ ⟦GAP: of⟧ ⟦GAP: them⟧ a wóni klěś do lažaś ⟦GAP: while⟧ wóni wěźeś.
 
@@ -10690,7 +10690,7 @@ adjectives.
 
 **64:13** Bog tam ně Bog ale wón a w Bog daś wěrjecy stajiś swój ⟦GAP: trust⟧.
 
-**64:14** O ty chto ⟦GAP: believe⟧ ⟦GAP: among⟧ twój ⟦GAP: wives⟧ a twój ⟦GAP: children⟧ ⟦GAP: enemies⟧ do ty tak ⟦GAP: beware⟧ ⟦GAP: of⟧ ⟦GAP: them⟧ ale joli ty wódaj a ⟦GAP: overlook⟧ a wódaś Bog wódaś a zmilny.
+**64:14** O ty chto ⟦GAP: believe⟧ ⟦GAP: among⟧ twój ⟦GAP: wives⟧ a twój ⟦GAP: children⟧ ⟦GAP: enemies⟧ do ty tak ⟦GAP: beware⟧ ⟦GAP: of⟧ ⟦GAP: them⟧ ale joli ty ⟦GAP: pardon⟧ a ⟦GAP: overlook⟧ a wódaś Bog wódaś a zmilny.
 
 **64:15** twój ⟦GAP: possessions⟧ a twój ⟦GAP: children⟧ ⟦GAP: test⟧ ale z Bog kšasny ⟦GAP: reward⟧.
 
@@ -10742,7 +10742,7 @@ adjectives.
 
 **66:6** O ty chto ⟦GAP: believe⟧ ⟦GAP: protect⟧ se a twój ⟦GAP: families⟧ z wogeń ceji ⟦GAP: fuel⟧ lud a kamjeń mimo wóno janźel ⟦GAP: fierce⟧ a ⟦GAP: powerful⟧ wóni ⟦GAP: never⟧ ⟦GAP: disobey⟧ Bog w ⟦GAP: anything⟧ wón ⟦GAP: commands⟧ ⟦GAP: them⟧ a wóni njasć z což wóni ⟦GAP: commanded⟧.
 
-**66:7** O ty chto ⟦GAP: disbelieved⟧ póraś ně wódaj źinsa ty ⟦GAP: repaid⟧ za co ty ⟦GAP: used⟧ do.
+**66:7** O ty chto ⟦GAP: disbelieved⟧ póraś ně ⟦GAP: excuses⟧ źinsa ty ⟦GAP: repaid⟧ za co ty ⟦GAP: used⟧ do.
 
 **66:8** O ty chto ⟦GAP: believe⟧ ⟦GAP: repent⟧ do Bog z ⟦GAP: sincere⟧ lutosć ⟦GAP: perhaps⟧ twój kněz ⟦GAP: remit⟧ twój ⟦GAP: sins⟧ a ⟦GAP: admit⟧ ty do gumno ⟦GAP: beneath⟧ kótary rěka běžaś na źeń ga Bog ⟦GAP: not⟧ ⟦GAP: disappoint⟧ profet a ⟦GAP: those⟧ chto ⟦GAP: believed⟧ z ⟦GAP: him⟧ swój swětły ⟦GAP: streaming⟧ prězy ⟦GAP: them⟧ a do swój pšawy wóni groniś naš kněz ⟦GAP: complete⟧ naš swětły za ⟦GAP: us⟧ a wódaś ⟦GAP: us⟧ ty ⟦GAP: capable⟧ ⟦GAP: of⟧ wšyken wěc.
 
@@ -11281,7 +11281,7 @@ adjectives.
 
 **73:19** ten dopomnjeś tak ⟦GAP: whoever⟧ ⟦GAP: wills⟧ daś ⟦GAP: him⟧ braś sćažka do jogo kněz.
 
-**73:20** twój kněz wěźeś až ty ⟦GAP: stay⟧ górjejce ⟦GAP: nearly⟧ ⟦GAP: two-thirds⟧ ⟦GAP: of⟧ noc abo ⟦GAP: half⟧ ⟦GAP: of⟧ wóno abo ⟦GAP: one-third⟧ ⟦GAP: of⟧ wóno pó z gromaźe ⟦GAP: of⟧ ⟦GAP: those⟧ z ty Bog ⟦GAP: designed⟧ noc a źeń wón wěźeś až ty ⟦GAP: unable⟧ do ⟦GAP: sustain⟧ wóno tak wón wódaj ty tak cytaś ⟦GAP: of⟧ Quran co ⟦GAP: possible⟧ za ty wón wěźeś až něco ⟦GAP: of⟧ ty chóry a drugi ⟦GAP: travelling⟧ pśez kraj pytaś Bog ⟦GAP: bounty⟧ a drugi wójowaś w Bog póraś tak cytaś ⟦GAP: of⟧ wóno co ⟦GAP: possible⟧ za ty a woglědaś módlitwa a daś ⟦GAP: regular⟧ ⟦GAP: charity⟧ a ⟦GAP: lend⟧ Bog ⟦GAP: generous⟧ ⟦GAP: loan⟧ což dobre ty ⟦GAP: advance⟧ za se ty dank wóno z Bog ⟦GAP: better⟧ a ⟦GAP: generously⟧ ⟦GAP: rewarded⟧ a pytaś Bog wódaśe za Bog wódaś a zmilny.
+**73:20** twój kněz wěźeś až ty ⟦GAP: stay⟧ górjejce ⟦GAP: nearly⟧ ⟦GAP: two-thirds⟧ ⟦GAP: of⟧ noc abo ⟦GAP: half⟧ ⟦GAP: of⟧ wóno abo ⟦GAP: one-third⟧ ⟦GAP: of⟧ wóno pó z gromaźe ⟦GAP: of⟧ ⟦GAP: those⟧ z ty Bog ⟦GAP: designed⟧ noc a źeń wón wěźeś až ty ⟦GAP: unable⟧ do ⟦GAP: sustain⟧ wóno tak wón ⟦GAP: pardoned⟧ ty tak cytaś ⟦GAP: of⟧ Quran co ⟦GAP: possible⟧ za ty wón wěźeś až něco ⟦GAP: of⟧ ty chóry a drugi ⟦GAP: travelling⟧ pśez kraj pytaś Bog ⟦GAP: bounty⟧ a drugi wójowaś w Bog póraś tak cytaś ⟦GAP: of⟧ wóno co ⟦GAP: possible⟧ za ty a woglědaś módlitwa a daś ⟦GAP: regular⟧ ⟦GAP: charity⟧ a ⟦GAP: lend⟧ Bog ⟦GAP: generous⟧ ⟦GAP: loan⟧ což dobre ty ⟦GAP: advance⟧ za se ty dank wóno z Bog ⟦GAP: better⟧ a ⟦GAP: generously⟧ ⟦GAP: rewarded⟧ a pytaś Bog wódaśe za Bog wódaś a zmilny.
 
 
 ## Surah 74
@@ -11429,7 +11429,7 @@ adjectives.
 
 **75:14** a muž ⟦GAP: evidence⟧ ⟦GAP: against⟧ se.
 
-**75:15** teke ako wón ⟦GAP: presents⟧ jogo wódaj.
+**75:15** teke ako wón ⟦GAP: presents⟧ jogo ⟦GAP: excuses⟧.
 
 **75:16** ⟦GAP: not⟧ ⟦GAP: wag⟧ twój jězyk z wóno do ⟦GAP: hurry⟧ na z wóno.
 
@@ -11559,7 +11559,7 @@ adjectives.
 
 **77:5** ⟦GAP: delivering⟧ ⟦GAP: message⟧.
 
-**77:6** wódaj abo ⟦GAP: warning⟧.
+**77:6** ⟦GAP: excusing⟧ abo ⟦GAP: warning⟧.
 
 **77:7** ⟦GAP: surely⟧ co ty ⟦GAP: promised⟧ ⟦GAP: happen⟧.
 
