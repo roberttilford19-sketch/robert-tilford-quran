@@ -1,7 +1,7 @@
 # Ayah Companion
 
 **Diné bizaad — A Navajo Translation of the Meaning of the Quran**
-**First-ever Navajo Quran**
+**The first complete Navajo Quran located, documented, and shown (2026)**
 
 *Translated from Robert Tilford's corrected English manuscript. Translated by Robert Tilford. © 2026 Robert Tilford.*
 
