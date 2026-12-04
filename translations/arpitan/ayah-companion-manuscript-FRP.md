@@ -1,6 +1,6 @@
 # The Quran in Arpitan (Franco-Provençal) — Companion Manuscript
 
-**DRAFT — NOT PUBLISHED**
+**PUBLISHED — first published 2026-12-03**
 
 A word-by-word draft rendering of Robert's English master of record
 (the Locked English Master, SHA-256
@@ -15,8 +15,9 @@ the build base, with the Kaikki/Wiktionary Franco-Provençal dump
 CC BY-SA) as the English bridge, and DicoFranPro (Université de
 Montréal) and the Glossaire des patois de la Suisse romande as
 attestation checks (fact-and-citation only). Source gate: PASS WITH
-RESERVATIONS (2026-11-30). This draft is a scaffold for audit and
-repair; it is not a finished translation and it is not published. No
+RESERVATIONS (2026-11-30). This draft was built as a scaffold for audit and repair, and its
+audit is complete; it is not a finished translation, and it is
+published as it stands. No
 claim is made that this is the first Arpitan Qur'an: the gate found an
 existing Arpitan Qur'an NOT FOUND in the catalogues and searches it
 named, which is not proof of non-existence.
