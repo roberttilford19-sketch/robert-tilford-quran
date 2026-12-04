@@ -1,2 +1,2 @@
-Khakas (kjh) Quran draft — DRAFT — NOT PUBLISHED
+Khakas (kjh) Quran draft — PUBLISHED — first published 2026-12-04
 Landed 2026-11-29 under the Pipeline Landing Authorization, on Robert's ruling of 2026-11-29 (12:07 CST) to land as a draft with the independent checker's 22 open seats disclosed on the pack note. Build complete 6,236 of 6,236 verses; canonical verify ALL PASS; independent checker PASS WITH ITEMS; Purple sweep reconciled. See PACK-NOTE.md for the state, the GAP census (938 markers in 805 verses, 31 distinct terms), and the 22 open seats carried openly.
