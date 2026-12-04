@@ -1,15 +1,15 @@
 # The Quran in Galician (galego) — Companion Manuscript
 
-**DRAFT — NOT PUBLISHED**
+**PUBLISHED — first published 2026-12-03**
 
 A word-by-word draft rendering of the Locked English Master into Galician,
 built under the Front-Door Loop (Robert's ruling, 2026-11-29) from the
 openly licensed Kaikki/Wiktionary Galician dictionary, with religious
 vocabulary seated form-by-form by cited dictionary fair use (DRAG, the
 dictionary of the Real Academia Galega) where the open base did not reach.
-Source gate: PASS WITH RESERVATIONS (2026-11-30). This draft is a scaffold
-for audit and repair; it is not a finished translation and it is not
-published.
+Source gate: PASS WITH RESERVATIONS (2026-11-30). This draft was built as a scaffold for audit and repair, and its
+audit is complete; it is not a finished translation, and it is
+published as it stands.
 
 **Norm, stated on the face as the gate requires:** this draft is written
 in the **official RAG/ILG norm (NOMIGa)** — the norm of Galicia's schools,
