@@ -1,6 +1,6 @@
 # The Quran in Walloon (walon) — Companion Manuscript
 
-**DRAFT — NOT PUBLISHED**
+**PUBLISHED — first published 2026-12-03**
 
 A word-by-word draft rendering of Robert's English master of record
 (ayah-companion-manuscript.md, the Locked English Master) into Walloon,
@@ -11,9 +11,9 @@ Kaikki/Wiktionary Walloon dictionary (2,658 entries, CC BY-SA), the
 lane's sole bulk lexical source, with the faith seats verified against
 the source gate's attested record (DTW — Diccionaire di Tot l' Walon —
 evidence as graded in the desk's third-carry record of 2026-12-01).
-Source gate: PASS WITH RESERVATIONS (2026-11-30). This draft is a
-scaffold for audit and repair; it is not a finished translation and it
-is not published. No claim is made that this is the first Walloon
+Source gate: PASS WITH RESERVATIONS (2026-11-30). This draft was built as a scaffold for audit and repair, and its
+audit is complete; it is not a finished translation, and it is
+published as it stands. No claim is made that this is the first Walloon
 Qur'an: the gate found an existing Walloon Qur'an NOT FOUND, which is
 not proof of non-existence.
 
