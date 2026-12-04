@@ -2,7 +2,7 @@
 language: Dobu
 iso639_3: dob
 script: Latin (orthography of the Dobu New Testament, Loina Tabu Auwauna, Wycliffe 1985; glottal stop written ꞌ)
-status: DRAFT — NOT PUBLISHED
+status: PUBLISHED — first published 2026-12-03
 built: 2026-12-01
 rebuild: This manuscript is the 2026-12-01 REBUILD of the Dobu lane, built word-by-word from the corrected English master of record and the attested rebuild lexicon only. It supersedes the 2026-11-18 manuscript, which is preserved unmodified as an artefact.
 master_source: ~/workspace/ayah-audit/corrected/ayah-companion-manuscript.md (6,236 verses, verified)
@@ -10,13 +10,13 @@ master_source: ~/workspace/ayah-audit/corrected/ayah-companion-manuscript.md (6,
 
 # Ayah Companion — Dobu (Rebuild)
 
-**DRAFT — NOT PUBLISHED**
+**PUBLISHED — first published 2026-12-03**
 
 Al-Quran Dobu Onanega — The Quran in Dobu, rebuilt.
 
 Translated by Robert Tilford · © 2026 Robert Tilford. Prepared with AI assistance from the corrected English master, and labelled as such here, plainly.
 
-**Status, in the same breath as the title:** DRAFT — NOT PUBLISHED. This rebuild replaces the 2026-11-18 manuscript, which is preserved as an artefact; the old book's pseudo-translation stratum — respelled English — is refused wholesale and appears nowhere in this text.
+**Status, in the same breath as the title:** PUBLISHED — first published 2026-12-03. This rebuild replaces the 2026-11-18 manuscript, which is preserved as an artefact; the old book's pseudo-translation stratum — respelled English — is refused wholesale and appears nowhere in this text.
 
 **Method:** word-by-word substitution from the corrected English master of record (6,236 verses), in English word order, from attested sources only. Every English word either takes its attested Dobu seat, is carried verbatim under the name rule (proper names), is suppressed under the articles-zero rule, or stands as an open ⟦GAP: …⟧ marker. No form was invented, transliterated as a fallback, or respelled.
 
