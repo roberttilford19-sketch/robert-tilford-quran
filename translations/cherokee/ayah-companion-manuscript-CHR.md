@@ -1,7 +1,7 @@
 # Ayah Companion
 
 **Tsalagi — A Cherokee (Latin Script) Translation of the Meaning of the Quran**
-**First-ever Cherokee Quran**
+**The first complete Cherokee Quran located, documented, and shown (2026).**
 
 *Translated from Robert Tilford's corrected English manuscript. Translated by Robert Tilford. © 2026 Robert Tilford.*
 
