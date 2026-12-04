@@ -1,12 +1,13 @@
 # The Quran in Faroese (føroyskt) — Companion Manuscript
 
-**DRAFT — NOT PUBLISHED**
+**PUBLISHED — first published 2026-12-03**
 
 A word-by-word draft rendering of the Locked English Master into Faroese,
 built under the Front-Door Loop (Robert's ruling, 2026-11-29) from the
 openly licensed Kaikki/Wiktionary Faroese dictionary only. Source gate:
-PASS WITH RESERVATIONS (2026-11-29). This draft is a scaffold for audit and
-repair; it is not a finished translation and it is not published.
+PASS WITH RESERVATIONS (2026-11-29). This draft was built as a scaffold for audit and repair, and its
+audit is complete; it is not a finished translation, and it is
+published as it stands.
 
 **GAP census, in the same breath as the title:** of 6,236 verses, 5218
 verses carry at least one ⟦GAP: …⟧ marker — 15558 markers in total,
