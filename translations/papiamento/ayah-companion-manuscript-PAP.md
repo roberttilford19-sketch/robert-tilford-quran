@@ -6,7 +6,7 @@ Translated by Robert Tilford. © 2026 Robert Tilford.
 
 ---
 
-**Status: DRAFT — landed on the shelf 2026-11-23 under the Pipeline Landing Authorization; NOT speaker-reviewed.** This text was machine-assisted by non-speakers of Papiamentu under Robert Tilford's direction and is labelled as such. It is not speaker-reviewed; no native or critic review is awaited, invited, or chased (Robert's ruling, 2026-11-18). No first-translation claim is made beyond the bounded form: no complete Papiamentu Quran translation was found — after research (2026-11-23).
+**Status: PUBLISHED — first published 2026-12-04; landed on the shelf 2026-11-23 under the Pipeline Landing Authorization; NOT speaker-reviewed.** This text was machine-assisted by non-speakers of Papiamentu under Robert Tilford's direction and is labelled as such. It is not speaker-reviewed; no native or critic review is awaited, invited, or chased (Robert's ruling, 2026-11-18). No first-translation claim is made beyond the bounded form: no complete Papiamentu Quran translation was found — after research (2026-11-23).
 
 **Declared norm.** Papiamentu in the Curaçao/Bonaire phonological orthography — the spelling of the control text — written plainly for an ordinary reader. Aruba's etymological spellings of the same words (for example *cas*, *educacion*, *gracia*) are noted in the lane's build record wherever the Aruba official wordlist differs; the text itself follows the Curaçao/Bonaire forms (*kas*, *edukashon*, *grasia*) throughout.
 
