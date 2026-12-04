@@ -8,7 +8,7 @@ built: 2026-11-24
 master_source: Locked English Master
 master_md5: 064ee170806bb31f5bac3e75d2aa4d94
 gate_status: SOURCE GATE PASSED 2026-11-24 on the designated dictionary decrypted from its banked Lexique Pro distribution (751 of 1,887 template keys grounded by gloss-word, 634 by strict whole-gloss, from readable Hawu forms; floor 600); lane checker and canonical verify run at build time (see lane reports)
-status: DRAFT — NOT PUBLISHED
+status: PUBLISHED — first published 2026-12-04
 ---
 # Ayah Companion
 
@@ -16,7 +16,7 @@ Translated by Robert Tilford · © 2026 Robert Tilford
 
 Lii Hawu — The Quran in Hawu
 
-The Quran in Hawu (hvn), a language of Sabu island, East Nusa Tenggara, Indonesia, rendered from Robert Tilford's corrected English master (the Locked English Master). Translated by Robert Tilford. © 2026 Robert Tilford. Status: DRAFT — NOT PUBLISHED. No first-translation claim is made: none found after research.
+The Quran in Hawu (hvn), a language of Sabu island, East Nusa Tenggara, Indonesia, rendered from Robert Tilford's corrected English master (the Locked English Master). Translated by Robert Tilford. © 2026 Robert Tilford. Status: PUBLISHED — first published 2026-12-04. No first-translation claim is made: none found after research.
 
 **About this edition:**
 - **Origin**: Built from Robert Tilford's corrected English master (the Locked English Master; 114 surahs / 6,236 verses); the Arabic source text stands alongside it, verse by verse.
@@ -26,7 +26,7 @@ The Quran in Hawu (hvn), a language of Sabu island, East Nusa Tenggara, Indonesi
 - **Given freely**: This work is freely given; copies and better versions are welcomed.
 - **Language**: This work is in Hawu (hvn), also called Lii Hawu or Sabu, an Austronesian language of Sabu island, East Nusa Tenggara, Indonesia.
 - **Base, named on the face of the work**: This rendering is built on one disclosed source only: Grimes, Charles E., Bernadus Lado, Thomas Ly & Simon Tari, *Lii Hawu (Sabu) online dictionary* (Kupang: UBB-GMIT, 2008), distributed in Lexique Pro form. Every Hawu word in this rendering is a form attested in that dictionary, taken as fact (form and gloss pairing) with its citation under dictionary fair-use; the dictionary's own wording, examples and arrangement are not reproduced. Every English word for which the dictionary attests no Hawu form is held open in the text as a marked gap — ⟦GAP — 'word'⟧ — and counted in the lane's records. No word has been invented, and no other base has been substituted.
-- **Status**: DRAFT — NOT PUBLISHED. This draft has not had native-speaker review.
+- **Status**: PUBLISHED — first published 2026-12-04. This draft has not had native-speaker review.
 - **Claim boundary**: No first-translation claim is made: none found after research.
 
 # Contents
