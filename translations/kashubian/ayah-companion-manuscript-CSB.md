@@ -1,6 +1,6 @@
 # The Quran in Kashubian (kaszëbsczi) — Companion Manuscript
 
-**DRAFT — NOT PUBLISHED**
+**PUBLISHED — first published 2026-12-03**
 
 A word-by-word draft rendering of Robert's English master of record
 (ayah-companion-manuscript.md, the Locked English Master, SHA-256
@@ -14,8 +14,9 @@ dictionary (3,072 entries, CC BY-SA), the lane's sole bulk lexical
 source, with the faith seats verified seat-by-seat in
 PRE-BUILD-VERIFICATION-CSB-2026-12-03.md against the source gate's
 attested record. Source gate: PASS WITH RESERVATIONS (2026-11-30).
-This draft is a scaffold for audit and repair; it is not a finished
-translation and it is not published. No claim is made that this is
+This draft was built as a scaffold for audit and repair, and its
+audit is complete; it is not a finished translation, and it is
+published as it stands. No claim is made that this is
 the first Kashubian Qur'an: the gate found no Kashubian Qur'an in
 its searches (tier: not found, not proven non-existent), and no
 "first" wording of any kind is supported on this record.
