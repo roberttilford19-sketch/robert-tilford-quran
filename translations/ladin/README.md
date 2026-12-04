@@ -1,6 +1,6 @@
 # Ladin (lld) — Quran Companion Draft
 
-**Status: DRAFT — NOT PUBLISHED.**
+**Status: full audit PASSED 2026-12-03 (audit wave, Shelf Agreement) — DRAFT label off — PUBLISHED 2026-12-03 — released on the desk's recommendation under Robert's publishing-release ruling of 2026-12-03.**
 
 A word-seated draft of the Quran in Ladin, built 2026-12-03 under
 the Front-Door Loop from the Locked English Master, on the source

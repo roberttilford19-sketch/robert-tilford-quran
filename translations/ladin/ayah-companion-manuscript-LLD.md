@@ -1,6 +1,6 @@
 # THE QURAN — A COMPANION READING IN LADIN (lld)
 
-**Status: DRAFT — NOT PUBLISHED.** A word-seated draft in Ladin, built
+**Status: PUBLISHED — first published 2026-12-03.** A word-seated draft in Ladin, built
 2026-12-03 under the Front-Door Loop from the Locked English Master
 (manuscript SHA-256
 54c2ae29f690d0750875b3fa2481c0d7350d065638fd51d462750f7f39d171aa).
@@ -136,9 +136,9 @@ held open with it.
 
 **2:15** ⟦GAP: it⟧ Die chi ⟦GAP: ridicules⟧ ⟦GAP: them⟧ y partir ⟦GAP: them⟧ ⟦GAP: bewildered⟧ te si ⟦GAP: transgression⟧.
 
-**2:16** ⟦GAP: those⟧ se chi ⟦GAP: bartered⟧ fal per ⟦GAP: guidance⟧ enveze si sindacat ne ⟦GAP: profit⟧ ⟦GAP: them⟧ y se ne ⟦GAP: guided⟧.
+**2:16** ⟦GAP: those⟧ se chi ⟦GAP: bartered⟧ fal per ⟦GAP: guidance⟧ enveze si ⟦GAP: trade⟧ ne ⟦GAP: profit⟧ ⟦GAP: them⟧ y se ne ⟦GAP: guided⟧.
 
-**2:17** si ⟦GAP: likeness⟧ che de persona chi ⟦GAP: kindled⟧ ⟦GAP: fire⟧ canche ⟦GAP: it⟧ ⟦GAP: illuminated⟧ duc ⟦GAP: around⟧ ël Die ⟦GAP: took⟧ ⟦GAP: away⟧ si lum y ciancané ⟦GAP: them⟧ te ⟦GAP: darkness⟧ ⟦GAP: unable⟧ da udëi.
+**2:17** si ⟦GAP: likeness⟧ che de persona chi ⟦GAP: kindled⟧ ⟦GAP: fire⟧ canche ⟦GAP: it⟧ ⟦GAP: illuminated⟧ duc ⟦GAP: around⟧ ël Die ⟦GAP: took⟧ ⟦GAP: away⟧ si lum y ⟦GAP: left⟧ ⟦GAP: them⟧ te ⟦GAP: darkness⟧ ⟦GAP: unable⟧ da udëi.
 
 **2:18** ⟦GAP: deaf⟧ ⟦GAP: dumb⟧ vierc se ne ⟦GAP: return⟧.
 
@@ -164,7 +164,7 @@ held open with it.
 
 **2:29** ⟦GAP: it⟧ ël chi ⟦GAP: created⟧ per se ⟦GAP: everything⟧ sun tera donca ⟦GAP: turned⟧ da ⟦GAP: heaven⟧ y ⟦GAP: made⟧ ⟦GAP: them⟧ set ⟦GAP: heavens⟧ y ël ⟦GAP: aware⟧ de duc cossa.
 
-**2:30** canche ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: said⟧ da ⟦GAP: angels⟧ ie luega ⟦GAP: successor⟧ sun tera se ⟦GAP: said⟧ se luega te ⟦GAP: it⟧ zachei chi gaujer ⟦GAP: corruption⟧ te ⟦GAP: it⟧ y ëila ⟦GAP: blood⟧ entant se detlarer ⟦GAP: your⟧ ⟦GAP: praises⟧ y ⟦GAP: sanctify⟧ se ël ⟦GAP: said⟧ ie savei chel se ne savei.
+**2:30** canche ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: said⟧ da ⟦GAP: angels⟧ ie luega ⟦GAP: successor⟧ sun tera se ⟦GAP: said⟧ se luega te ⟦GAP: it⟧ zachei chi gaujer ⟦GAP: corruption⟧ te ⟦GAP: it⟧ y ⟦GAP: shed⟧ ⟦GAP: blood⟧ entant se detlarer ⟦GAP: your⟧ ⟦GAP: praises⟧ y ⟦GAP: sanctify⟧ se ël ⟦GAP: said⟧ ie savei chel se ne savei.
 
 **2:31** y ël ⟦GAP: taught⟧ Adam inom duc de ⟦GAP: them⟧ donca ël present ⟦GAP: them⟧ da ⟦GAP: angels⟧ y ⟦GAP: said⟧ dì ca inom de chest sce se ⟦GAP: sincere⟧.
 
@@ -202,7 +202,7 @@ held open with it.
 
 **2:48** y ⟦GAP: beware⟧ de dì canche nia ⟦GAP: soul⟧ ⟦GAP: avail⟧ autr te minim ⟦GAP: nor⟧ nia ⟦GAP: intercession⟧ ⟦GAP: accepted⟧ sun si ⟦GAP: behalf⟧ ⟦GAP: nor⟧ nia ⟦GAP: ransom⟧ ⟦GAP: taken⟧ de ⟦GAP: it⟧ ⟦GAP: nor⟧ se alesirer.
 
-**2:49** y ⟦GAP: recall⟧ che se ⟦GAP: delivered⟧ se de popul de Pharaoh se ⟦GAP: inflicted⟧ sun se ⟦GAP: terrible⟧ ⟦GAP: persecution⟧ ⟦GAP: killing⟧ ⟦GAP: your⟧ muton y aurela ⟦GAP: your⟧ ⟦GAP: women⟧ ⟦GAP: therein⟧ ⟦GAP: tremendous⟧ ⟦GAP: trial⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧.
+**2:49** y ⟦GAP: recall⟧ che se ⟦GAP: delivered⟧ se de popul de Pharaoh se ⟦GAP: inflicted⟧ sun se ⟦GAP: terrible⟧ ⟦GAP: persecution⟧ ⟦GAP: killing⟧ ⟦GAP: your⟧ muton y ⟦GAP: sparing⟧ ⟦GAP: your⟧ ⟦GAP: women⟧ ⟦GAP: therein⟧ ⟦GAP: tremendous⟧ ⟦GAP: trial⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧.
 
 **2:50** y ⟦GAP: recall⟧ che se pert ⟦GAP: sea⟧ per se acioche se ⟦GAP: saved⟧ se y se ⟦GAP: drowned⟧ popul de Pharaoh ajache se cialé sun.
 
@@ -224,7 +224,7 @@ held open with it.
 
 **2:59** enveze ⟦GAP: wrongdoers⟧ danter ⟦GAP: them⟧ muder parola auter co ⟦GAP: those⟧ ⟦GAP: given⟧ da ⟦GAP: them⟧ acioche se ⟦GAP: sent⟧ ju sun ⟦GAP: wrongdoers⟧ ⟦GAP: plague⟧ de ⟦GAP: heaven⟧ ajache de si ⟦GAP: wicked⟧ ⟦GAP: behavior⟧.
 
-**2:60** y ⟦GAP: recall⟧ canche Moses ⟦GAP: prayed⟧ per aga per si popul se ⟦GAP: said⟧ scioper crep con ⟦GAP: your⟧ ⟦GAP: staff⟧ ⟦GAP: thereupon⟧ dodesc ansciuda ⟦GAP: gushed⟧ fòra de ⟦GAP: it⟧ y uniuno ⟦GAP: tribe⟧ recunesciud si ⟦GAP: drinking-place⟧ ⟦GAP: eat⟧ y ⟦GAP: drink⟧ de Die despusizion y ne corompe tera con ⟦GAP: disobedience⟧.
+**2:60** y ⟦GAP: recall⟧ canche Moses ⟦GAP: prayed⟧ per aga per si popul se ⟦GAP: said⟧ ⟦GAP: strike⟧ crep con ⟦GAP: your⟧ ⟦GAP: staff⟧ ⟦GAP: thereupon⟧ dodesc ⟦GAP: springs⟧ ⟦GAP: gushed⟧ fòra de ⟦GAP: it⟧ y uniuno ⟦GAP: tribe⟧ recunesciud si ⟦GAP: drinking-place⟧ ⟦GAP: eat⟧ y ⟦GAP: drink⟧ de Die despusizion y ne corompe tera con ⟦GAP: disobedience⟧.
 
 **2:61** y ⟦GAP: recall⟧ canche se ⟦GAP: said⟧ O Moses se ⟦GAP: cannot⟧ ⟦GAP: endure⟧ un ⟦GAP: kind⟧ de spëisa acioche cherder da ⟦GAP: your⟧ ⟦GAP: lord⟧ da produjer per ca de chel tera ⟦GAP: grows⟧ de si ⟦GAP: herbs⟧ y si ⟦GAP: cucumbers⟧ y si ⟦GAP: garlic⟧ y si ⟦GAP: lentils⟧ y si ⟦GAP: onions⟧ ël ⟦GAP: said⟧ se muder ⟦GAP: worse⟧ per ⟦GAP: better⟧ jì ju da Egypt ulache se chel se damander per se ⟦GAP: struck⟧ con ⟦GAP: humiliation⟧ y ⟦GAP: poverty⟧ y ⟦GAP: incurred⟧ ⟦GAP: wrath⟧ de Die che ajache se ⟦GAP: rejected⟧ Die ⟦GAP: revelations⟧ y ⟦GAP: wrongfully⟧ ⟦GAP: killed⟧ ⟦GAP: prophets⟧ che ajache se ⟦GAP: disobeyed⟧ y ⟦GAP: transgressed⟧.
 
@@ -250,7 +250,7 @@ held open with it.
 
 **2:72** y ⟦GAP: recall⟧ canche se ⟦GAP: killed⟧ persona y cunflic te materia enveze Die da purter chel se ⟦GAP: hiding⟧.
 
-**2:73** se ⟦GAP: said⟧ scioper ël con pert de ⟦GAP: it⟧ ⟦GAP: thus⟧ Die ⟦GAP: brings⟧ ⟦GAP: dead⟧ da vita y ël manifester se si ⟦GAP: signs⟧ che se capir.
+**2:73** se ⟦GAP: said⟧ ⟦GAP: strike⟧ ël con pert de ⟦GAP: it⟧ ⟦GAP: thus⟧ Die ⟦GAP: brings⟧ ⟦GAP: dead⟧ da vita y ël manifester se si ⟦GAP: signs⟧ che se capir.
 
 **2:74** donca ⟦GAP: after⟧ che ⟦GAP: your⟧ ⟦GAP: hearts⟧ ⟦GAP: hardened⟧ se ajache crep o ⟦GAP: even⟧ ⟦GAP: harder⟧ per aló cert crep de chel ruf ⟦GAP: gush⟧ fòra y auter che ⟦GAP: splinter⟧ y aga ⟦GAP: comes⟧ fòra de ⟦GAP: them⟧ y auter che ⟦GAP: sink⟧ te ⟦GAP: awe⟧ de Die Die ne ⟦GAP: unaware⟧ de chel se.
 
@@ -272,7 +272,7 @@ held open with it.
 
 **2:83** se ⟦GAP: made⟧ ⟦GAP: covenant⟧ con ⟦GAP: children⟧ de Israel ⟦GAP: worship⟧ ⟦GAP: none⟧ enveze Die y bon da genitor y relatif y ⟦GAP: orphans⟧ y ⟦GAP: needy⟧ y rujené ⟦GAP: nicely⟧ da popul y ⟦GAP: pray⟧ regolarmenter y dé ⟦GAP: alms⟧ donca se ⟦GAP: turned⟧ ⟦GAP: away⟧ ora per degun de se ⟦GAP: recanting⟧.
 
-**2:84** y se ⟦GAP: made⟧ ⟦GAP: covenant⟧ con se se ne ëila ⟦GAP: blood⟧ de ⟦GAP: your⟧ ⟦GAP: own⟧ ⟦GAP: nor⟧ se ⟦GAP: evict⟧ ⟦GAP: your⟧ ⟦GAP: own⟧ de ⟦GAP: your⟧ cesa se ⟦GAP: agreed⟧ y duc ⟦GAP: witnesses⟧.
+**2:84** y se ⟦GAP: made⟧ ⟦GAP: covenant⟧ con se se ne ⟦GAP: shed⟧ ⟦GAP: blood⟧ de ⟦GAP: your⟧ ⟦GAP: own⟧ ⟦GAP: nor⟧ se ⟦GAP: evict⟧ ⟦GAP: your⟧ ⟦GAP: own⟧ de ⟦GAP: your⟧ cesa se ⟦GAP: agreed⟧ y duc ⟦GAP: witnesses⟧.
 
 **2:85** enveze ca se ⟦GAP: killing⟧ ⟦GAP: your⟧ ⟦GAP: own⟧ y ⟦GAP: expelling⟧ grupa de ⟦GAP: your⟧ ⟦GAP: own⟧ de si cesa ⟦GAP: conspiring⟧ contra ⟦GAP: them⟧ te ⟦GAP: wrongdoing⟧ y ⟦GAP: hostility⟧ y sce se ⟦GAP: come⟧ da se ajache ⟦GAP: captives⟧ se ⟦GAP: ransom⟧ ⟦GAP: them⟧ ⟦GAP: although⟧ ⟦GAP: it⟧ ⟦GAP: forbidden⟧ da se ⟦GAP: it⟧ che se ⟦GAP: believe⟧ te pert de ⟦GAP: scripture⟧ y ⟦GAP: disbelieve⟧ te pert chel ⟦GAP: reward⟧ per ⟦GAP: those⟧ danter se chi che enveze ⟦GAP: humiliation⟧ te chest vita y sun dì de ⟦GAP: resurrection⟧ se assenier da ⟦GAP: most⟧ ⟦GAP: severe⟧ ⟦GAP: torment⟧ Die ne ⟦GAP: unaware⟧ de chel se.
 
@@ -298,7 +298,7 @@ held open with it.
 
 **2:96** se abiné ⟦GAP: them⟧ de duc ⟦GAP: mankind⟧ ⟦GAP: most⟧ ⟦GAP: eager⟧ per vita ⟦GAP: even⟧ plu co ⟦GAP: polytheists⟧ uni un de ⟦GAP: them⟧ ⟦GAP: wishes⟧ ël viver ⟦GAP: thousand⟧ an enveze da acurder dio vita ne ⟦GAP: nudge⟧ ël de pena Die udëi de chel se.
 
-**2:97** dì chi ⟦GAP: hostile⟧ da Gabriel ⟦GAP: it⟧ ël chi ⟦GAP: revealed⟧ ⟦GAP: it⟧ da ⟦GAP: your⟧ ⟦GAP: heart⟧ te Die partir cunvalider chel ⟦GAP: preceded⟧ ⟦GAP: it⟧ y ⟦GAP: guidance⟧ y bon nuef per ⟦GAP: believers⟧.
+**2:97** dì chi ⟦GAP: hostile⟧ da Gabriel ⟦GAP: it⟧ ël chi ⟦GAP: revealed⟧ ⟦GAP: it⟧ da ⟦GAP: your⟧ ⟦GAP: heart⟧ te Die ⟦GAP: leave⟧ cunvalider chel ⟦GAP: preceded⟧ ⟦GAP: it⟧ y ⟦GAP: guidance⟧ y bon nuef per ⟦GAP: believers⟧.
 
 **2:98** chi ⟦GAP: hostile⟧ da Die y si ⟦GAP: angels⟧ y si ⟦GAP: messengers⟧ y Gabriel y Michael Die ⟦GAP: hostile⟧ da ⟦GAP: faithless⟧.
 
@@ -354,13 +354,13 @@ held open with it.
 
 **2:124** y canche si ⟦GAP: lord⟧ proa Abraham con cert parola y ël ⟦GAP: fulfilled⟧ ⟦GAP: them⟧ ël ⟦GAP: said⟧ ie fé se condujer de umanità ël ⟦GAP: said⟧ y ⟦GAP: my⟧ ⟦GAP: descendants⟧ ël ⟦GAP: said⟧ ⟦GAP: my⟧ jurament ne ⟦GAP: include⟧ ⟦GAP: wrongdoers⟧.
 
-**2:125** y se ⟦GAP: made⟧ cesa ⟦GAP: focal⟧ ngali per popul y ⟦GAP: sanctuary⟧ aussei ⟦GAP: shrine⟧ de Abraham ajache luega de ⟦GAP: prayer⟧ y se cumetù Abraham y Ishmael ⟦GAP: sanctify⟧ ⟦GAP: my⟧ cesa per ⟦GAP: those⟧ chi ⟦GAP: circle⟧ ⟦GAP: around⟧ ⟦GAP: it⟧ y ⟦GAP: those⟧ chi ⟦GAP: seclude⟧ se te ⟦GAP: it⟧ y ⟦GAP: those⟧ chi ⟦GAP: kneel⟧ y ⟦GAP: prostrate⟧.
+**2:125** y se ⟦GAP: made⟧ cesa ⟦GAP: focal⟧ ⟦GAP: point⟧ per popul y ⟦GAP: sanctuary⟧ aussei ⟦GAP: shrine⟧ de Abraham ajache luega de ⟦GAP: prayer⟧ y se cumetù Abraham y Ishmael ⟦GAP: sanctify⟧ ⟦GAP: my⟧ cesa per ⟦GAP: those⟧ chi ⟦GAP: circle⟧ ⟦GAP: around⟧ ⟦GAP: it⟧ y ⟦GAP: those⟧ chi ⟦GAP: seclude⟧ se te ⟦GAP: it⟧ y ⟦GAP: those⟧ chi ⟦GAP: kneel⟧ y ⟦GAP: prostrate⟧.
 
 **2:126** canche Abraham ⟦GAP: said⟧ O ⟦GAP: my⟧ ⟦GAP: lord⟧ fé chest ⟦GAP: peaceful⟧ ⟦GAP: land⟧ y ⟦GAP: provide⟧ si popul con ⟦GAP: fruits⟧ chi de ⟦GAP: them⟧ ⟦GAP: believes⟧ te Die y ultim dì ël ⟦GAP: said⟧ y chi ⟦GAP: disbelieves⟧ ie dé ël pitl gudiment donca ie ⟦GAP: consign⟧ ël da pena de ⟦GAP: fire⟧ co ⟦GAP: miserable⟧ ⟦GAP: destiny⟧.
 
 **2:127** ajache Abraham ⟦GAP: raises⟧ ⟦GAP: foundations⟧ de cesa adum con Ishmael ⟦GAP: our⟧ ⟦GAP: lord⟧ ⟦GAP: accept⟧ ⟦GAP: it⟧ de ca se udir savei.
 
-**2:128** ⟦GAP: our⟧ ⟦GAP: lord⟧ y fé ca ⟦GAP: submissive⟧ da se y de ⟦GAP: our⟧ ⟦GAP: descendants⟧ comuniter ⟦GAP: submissive⟧ da se y manifester ca ⟦GAP: our⟧ funzion y ⟦GAP: accept⟧ ⟦GAP: our⟧ ⟦GAP: repentance⟧ se ⟦GAP: acceptor⟧ de ⟦GAP: repentance⟧ ⟦GAP: merciful⟧.
+**2:128** ⟦GAP: our⟧ ⟦GAP: lord⟧ y fé ca ⟦GAP: submissive⟧ da se y de ⟦GAP: our⟧ ⟦GAP: descendants⟧ ⟦GAP: community⟧ ⟦GAP: submissive⟧ da se y manifester ca ⟦GAP: our⟧ funzion y ⟦GAP: accept⟧ ⟦GAP: our⟧ ⟦GAP: repentance⟧ se ⟦GAP: acceptor⟧ de ⟦GAP: repentance⟧ ⟦GAP: merciful⟧.
 
 **2:129** ⟦GAP: our⟧ ⟦GAP: lord⟧ y ⟦GAP: raise⟧ ⟦GAP: up⟧ danter ⟦GAP: them⟧ ⟦GAP: messenger⟧ de se chi ⟦GAP: recite⟧ da ⟦GAP: them⟧ ⟦GAP: your⟧ ⟦GAP: revelations⟧ y ⟦GAP: teach⟧ ⟦GAP: them⟧ ⟦GAP: book⟧ y ⟦GAP: wisdom⟧ y ⟦GAP: purify⟧ ⟦GAP: them⟧ se ⟦GAP: almighty⟧ ⟦GAP: wise⟧.
 
@@ -372,7 +372,7 @@ held open with it.
 
 **2:133** o se ⟦GAP: witnesses⟧ canche mort ⟦GAP: approached⟧ Jacob y ël ⟦GAP: said⟧ da si muton chel se ⟦GAP: worship⟧ ⟦GAP: after⟧ ca se ⟦GAP: said⟧ se ⟦GAP: worship⟧ ⟦GAP: your⟧ Die y Die de ⟦GAP: your⟧ pere Abraham Ishmael y Isaac un Die y da ël se someter.
 
-**2:134** che comuniter che dé per ⟦GAP: them⟧ chel se ⟦GAP: earned⟧ y per se chel se ⟦GAP: earned⟧ y se ne cuestion ⟦GAP: about⟧ chel se aussei da.
+**2:134** che ⟦GAP: community⟧ che dé per ⟦GAP: them⟧ chel se ⟦GAP: earned⟧ y per se chel se ⟦GAP: earned⟧ y se ne cuestion ⟦GAP: about⟧ chel se aussei da.
 
 **2:135** y se dì Jews o Christians y se ⟦GAP: guided⟧ dì plutost religion de Abraham ⟦GAP: monotheist⟧ ël ne ⟦GAP: idolater⟧.
 
@@ -386,21 +386,21 @@ held open with it.
 
 **2:140** o se dì che Abraham Ishmael Isaac Jacob y Patriarchs Jews o Christians dì se savei ⟦GAP: better⟧ o Die y chi majer ⟦GAP: wrong⟧ co ël chi ⟦GAP: conceals⟧ ⟦GAP: testimony⟧ ël de Die Die ne ⟦GAP: unaware⟧ de chel se.
 
-**2:141** che comuniter che dé da ⟦GAP: them⟧ chel se ⟦GAP: earned⟧ y da se chel se ⟦GAP: earned⟧ y se ne cuestion ⟦GAP: about⟧ chel se aussei da.
+**2:141** che ⟦GAP: community⟧ che dé da ⟦GAP: them⟧ chel se ⟦GAP: earned⟧ y da se chel se ⟦GAP: earned⟧ y se ne cuestion ⟦GAP: about⟧ chel se aussei da.
 
 **2:142** ⟦GAP: ignorant⟧ danter popul dì chel ⟦GAP: turned⟧ ⟦GAP: them⟧ ⟦GAP: away⟧ de direzion de ⟦GAP: prayer⟧ se ⟦GAP: once⟧ ⟦GAP: followed⟧ dì da Die ⟦GAP: belong⟧ East y West ël ⟦GAP: guides⟧ ⟦GAP: whom⟧ ël ⟦GAP: wills⟧ da ⟦GAP: straight⟧ tru.
 
-**2:143** ⟦GAP: thus⟧ se ⟦GAP: made⟧ se ⟦GAP: moderate⟧ comuniter che se ⟦GAP: witnesses⟧ da umanità y che ⟦GAP: messenger⟧ ⟦GAP: witness⟧ da se se ⟦GAP: only⟧ funded direzion de ⟦GAP: prayer⟧ chel se ⟦GAP: once⟧ ⟦GAP: followed⟧ che se defrenzier ⟦GAP: those⟧ chi ⟦GAP: follow⟧ ⟦GAP: messenger⟧ de ⟦GAP: those⟧ chi ⟦GAP: turn⟧ sun si ⟦GAP: heels⟧ ⟦GAP: it⟧ ⟦GAP: indeed⟧ grief ora per ⟦GAP: those⟧ ⟦GAP: whom⟧ Die ⟦GAP: guided⟧ enveze Die ⟦GAP: never⟧ lascer ⟦GAP: your⟧ crëidum jì da ⟦GAP: waste⟧ Die ⟦GAP: kind⟧ encontra popul ⟦GAP: merciful⟧.
+**2:143** ⟦GAP: thus⟧ se ⟦GAP: made⟧ se ⟦GAP: moderate⟧ ⟦GAP: community⟧ che se ⟦GAP: witnesses⟧ da umanità y che ⟦GAP: messenger⟧ ⟦GAP: witness⟧ da se se ⟦GAP: only⟧ funded direzion de ⟦GAP: prayer⟧ chel se ⟦GAP: once⟧ ⟦GAP: followed⟧ che se defrenzier ⟦GAP: those⟧ chi ⟦GAP: follow⟧ ⟦GAP: messenger⟧ de ⟦GAP: those⟧ chi ⟦GAP: turn⟧ sun si ⟦GAP: heels⟧ ⟦GAP: it⟧ ⟦GAP: indeed⟧ grief ora per ⟦GAP: those⟧ ⟦GAP: whom⟧ Die ⟦GAP: guided⟧ enveze Die ⟦GAP: never⟧ lascer ⟦GAP: your⟧ crëidum jì da ⟦GAP: waste⟧ Die ⟦GAP: kind⟧ encontra popul ⟦GAP: merciful⟧.
 
 **2:144** se ⟦GAP: seen⟧ ⟦GAP: your⟧ ⟦GAP: face⟧ ⟦GAP: turned⟧ encontra ⟦GAP: heaven⟧ acioche se ⟦GAP: turn⟧ se encontra direzion che ⟦GAP: satisfy⟧ se acioche ⟦GAP: turn⟧ ⟦GAP: your⟧ ⟦GAP: face⟧ encontra sant ⟦GAP: mosque⟧ y ⟦GAP: wherever⟧ se ⟦GAP: turn⟧ ⟦GAP: your⟧ ⟦GAP: faces⟧ encontra ⟦GAP: it⟧ ⟦GAP: those⟧ chi ⟦GAP: given⟧ ⟦GAP: book⟧ savei che ⟦GAP: it⟧ ⟦GAP: truth⟧ de si ⟦GAP: lord⟧ y Die ne ⟦GAP: unaware⟧ de chel se.
 
-**2:145** ⟦GAP: even⟧ sce se da ⟦GAP: bring⟧ da ⟦GAP: those⟧ chi ⟦GAP: given⟧ ⟦GAP: book⟧ uni proa se ne ⟦GAP: follow⟧ ⟦GAP: your⟧ direzion ⟦GAP: nor⟧ se da ⟦GAP: follow⟧ si direzion ⟦GAP: nor⟧ se ⟦GAP: follow⟧ direzion de un autr y sce se da ⟦GAP: follow⟧ si ⟦GAP: desires⟧ ⟦GAP: after⟧ ⟦GAP: knowledge⟧ che ⟦GAP: come⟧ da se se te che cassa un de ⟦GAP: wrongdoers⟧.
+**2:145** ⟦GAP: even⟧ sce se da ⟦GAP: bring⟧ da ⟦GAP: those⟧ chi ⟦GAP: given⟧ ⟦GAP: book⟧ uni proa se ne ⟦GAP: follow⟧ ⟦GAP: your⟧ direzion ⟦GAP: nor⟧ se da ⟦GAP: follow⟧ si direzion ⟦GAP: nor⟧ se ⟦GAP: follow⟧ direzion de un autr y sce se da ⟦GAP: follow⟧ si ⟦GAP: desires⟧ ⟦GAP: after⟧ ⟦GAP: knowledge⟧ che ⟦GAP: come⟧ da se se te che ⟦GAP: case⟧ un de ⟦GAP: wrongdoers⟧.
 
 **2:146** ⟦GAP: those⟧ da ⟦GAP: whom⟧ se ⟦GAP: given⟧ ⟦GAP: book⟧ ⟦GAP: recognize⟧ ⟦GAP: it⟧ ajache se ⟦GAP: recognize⟧ si ⟦GAP: own⟧ ⟦GAP: children⟧ enveze cert de ⟦GAP: them⟧ ⟦GAP: conceal⟧ ⟦GAP: truth⟧ entant se savei.
 
 **2:147** ⟦GAP: truth⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ acioche ne ⟦GAP: skeptic⟧.
 
-**2:148** da uni comuniter direzion encontra chel ⟦GAP: it⟧ ⟦GAP: turns⟧ donca raza encontra ⟦GAP: goodness⟧ ⟦GAP: wherever⟧ se Die ⟦GAP: bring⟧ se duc adum Die ⟦GAP: capable⟧ de ⟦GAP: everything⟧.
+**2:148** da uni ⟦GAP: community⟧ direzion encontra chel ⟦GAP: it⟧ ⟦GAP: turns⟧ donca ⟦GAP: race⟧ encontra ⟦GAP: goodness⟧ ⟦GAP: wherever⟧ se Die ⟦GAP: bring⟧ se duc adum Die ⟦GAP: capable⟧ de ⟦GAP: everything⟧.
 
 **2:149** y ⟦GAP: wherever⟧ se ⟦GAP: come⟧ de ⟦GAP: turn⟧ ⟦GAP: your⟧ ⟦GAP: face⟧ encontra sant ⟦GAP: mosque⟧ chest ⟦GAP: truth⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ y Die ne ⟦GAP: heedless⟧ de chel se.
 
@@ -442,7 +442,7 @@ held open with it.
 
 **2:168** O popul ⟦GAP: eat⟧ de chel ⟦GAP: lawful⟧ y bon sun tera y ne ⟦GAP: follow⟧ ⟦GAP: footsteps⟧ de ⟦GAP: satan⟧ ël da se daviert ⟦GAP: enemy⟧.
 
-**2:169** ël cumander se da ⟦GAP: evil⟧ y vizepresident y da dì ⟦GAP: about⟧ Die chel se ne savei.
+**2:169** ël cumander se da ⟦GAP: evil⟧ y ⟦GAP: vice⟧ y da dì ⟦GAP: about⟧ Die chel se ne savei.
 
 **2:170** y canche ⟦GAP: it⟧ ⟦GAP: said⟧ da ⟦GAP: them⟧ ⟦GAP: follow⟧ chel Die ⟦GAP: revealed⟧ se dì se ⟦GAP: follow⟧ chel se ⟦GAP: found⟧ ⟦GAP: our⟧ ⟦GAP: ancestors⟧ ⟦GAP: following⟧ ⟦GAP: even⟧ sce si ⟦GAP: ancestors⟧ ⟦GAP: understood⟧ nia y ne ⟦GAP: guided⟧.
 
@@ -480,7 +480,7 @@ held open with it.
 
 **2:187** ⟦GAP: permitted⟧ per se ⟦GAP: intercourse⟧ con ⟦GAP: your⟧ ⟦GAP: wives⟧ sun ⟦GAP: night⟧ de ⟦GAP: fast⟧ se ⟦GAP: garment⟧ per se y se ⟦GAP: garment⟧ per ⟦GAP: them⟧ Die savei che se aussei da ⟦GAP: betray⟧ ⟦GAP: yourselves⟧ enveze ël ⟦GAP: turned⟧ da se y grazia se acioche ⟦GAP: approach⟧ ⟦GAP: them⟧ śën y ⟦GAP: seek⟧ chel Die ⟦GAP: ordained⟧ per se y ⟦GAP: eat⟧ y ⟦GAP: drink⟧ nchin blanch ⟦GAP: streak⟧ de ⟦GAP: dawn⟧ defrenzier de fosch ⟦GAP: streak⟧ donca ⟦GAP: complete⟧ ⟦GAP: fast⟧ nchin ⟦GAP: nightfall⟧ enveze ne ⟦GAP: approach⟧ ⟦GAP: them⟧ entant se te ⟦GAP: retreat⟧ te ⟦GAP: mosques⟧ chest limiter de Die acioche ne ⟦GAP: come⟧ vejin ⟦GAP: them⟧ Die ⟦GAP: thus⟧ ⟦GAP: clarifies⟧ si ⟦GAP: revelations⟧ da popul che se arjonjer ⟦GAP: piety⟧.
 
-**2:188** y ne ⟦GAP: consume⟧ un autr ⟦GAP: wealth⟧ te ⟦GAP: unjust⟧ mesun ⟦GAP: nor⟧ emaner ⟦GAP: it⟧ ajache ⟦GAP: bribes⟧ da ufiziel te orden da ⟦GAP: consume⟧ pert de auter popul ⟦GAP: wealth⟧ ⟦GAP: illicitly⟧ entant se savei.
+**2:188** y ne ⟦GAP: consume⟧ un autr ⟦GAP: wealth⟧ te ⟦GAP: unjust⟧ mesun ⟦GAP: nor⟧ ⟦GAP: offer⟧ ⟦GAP: it⟧ ajache ⟦GAP: bribes⟧ da ufiziel te orden da ⟦GAP: consume⟧ pert de auter popul ⟦GAP: wealth⟧ ⟦GAP: illicitly⟧ entant se savei.
 
 **2:189** se damander se ⟦GAP: about⟧ ⟦GAP: crescents⟧ dì se ⟦GAP: timetables⟧ per popul y per ⟦GAP: hajj⟧ ⟦GAP: it⟧ ne ⟦GAP: virtuous⟧ che se ⟦GAP: approach⟧ cesa de si insom enveze ⟦GAP: virtue⟧ da ⟦GAP: pious⟧ acioche ⟦GAP: approach⟧ cesa de si usc y usserver Die che se ⟦GAP: succeed⟧.
 
@@ -514,7 +514,7 @@ held open with it.
 
 **2:204** danter popul ël ⟦GAP: whose⟧ ⟦GAP: speech⟧ ⟦GAP: about⟧ ⟦GAP: worldly⟧ vita ⟦GAP: impresses⟧ se y ël cherder Die da ⟦GAP: witness⟧ chel te si ⟦GAP: heart⟧ entant ël ⟦GAP: most⟧ ⟦GAP: hostile⟧ de ⟦GAP: adversaries⟧.
 
-**2:205** canche ël ⟦GAP: gains⟧ facultà ël ⟦GAP: strives⟧ da defujion ⟦GAP: corruption⟧ sun tera ⟦GAP: destroying⟧ ⟦GAP: properties⟧ y viver Die ne coche ⟦GAP: corruption⟧.
+**2:205** canche ël ⟦GAP: gains⟧ facultà ël ⟦GAP: strives⟧ da defujion ⟦GAP: corruption⟧ sun tera ⟦GAP: destroying⟧ ⟦GAP: properties⟧ y viver Die ne ⟦GAP: like⟧ ⟦GAP: corruption⟧.
 
 **2:206** y canche ël ⟦GAP: told⟧ ⟦GAP: beware⟧ de Die si ⟦GAP: pride⟧ condujer ël da plu ⟦GAP: sin⟧ ⟦GAP: hell⟧ ⟦GAP: enough⟧ per ël ⟦GAP: dreadful⟧ ⟦GAP: abode⟧.
 
@@ -530,13 +530,13 @@ held open with it.
 
 **2:212** ⟦GAP: beautified⟧ vita de chest tiera per ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ y se ⟦GAP: ridicule⟧ ⟦GAP: those⟧ chi ⟦GAP: believe⟧ enveze ⟦GAP: righteous⟧ ⟦GAP: above⟧ ⟦GAP: them⟧ sun dì de ⟦GAP: resurrection⟧ Die ⟦GAP: provides⟧ da ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ zenza mesura.
 
-**2:213** umanità aussei da un comuniter donca Die ⟦GAP: sent⟧ ⟦GAP: prophets⟧ ⟦GAP: bringing⟧ bon nuef y dé ⟦GAP: warnings⟧ y ël ⟦GAP: sent⟧ ju con ⟦GAP: them⟧ ⟦GAP: scripture⟧ con ⟦GAP: truth⟧ da ⟦GAP: judge⟧ danter popul respet si ⟦GAP: differences⟧ enveze ⟦GAP: none⟧ ⟦GAP: differed⟧ sön ⟦GAP: it⟧ ora ⟦GAP: those⟧ chi ⟦GAP: given⟧ ⟦GAP: it⟧ ⟦GAP: after⟧ proa ⟦GAP: come⟧ da ⟦GAP: them⟧ fòra de ⟦GAP: mutual⟧ ⟦GAP: envy⟧ danter ⟦GAP: them⟧ donca Die ⟦GAP: guided⟧ ⟦GAP: those⟧ chi ⟦GAP: believed⟧ da ⟦GAP: truth⟧ se cunflic te acordanza con si Die ⟦GAP: guides⟧ ⟦GAP: whom⟧ ël ⟦GAP: wills⟧ da ⟦GAP: straight⟧ tru.
+**2:213** umanità aussei da un ⟦GAP: community⟧ donca Die ⟦GAP: sent⟧ ⟦GAP: prophets⟧ ⟦GAP: bringing⟧ bon nuef y dé ⟦GAP: warnings⟧ y ël ⟦GAP: sent⟧ ju con ⟦GAP: them⟧ ⟦GAP: scripture⟧ con ⟦GAP: truth⟧ da ⟦GAP: judge⟧ danter popul respet si ⟦GAP: differences⟧ enveze ⟦GAP: none⟧ ⟦GAP: differed⟧ sön ⟦GAP: it⟧ ora ⟦GAP: those⟧ chi ⟦GAP: given⟧ ⟦GAP: it⟧ ⟦GAP: after⟧ proa ⟦GAP: come⟧ da ⟦GAP: them⟧ fòra de ⟦GAP: mutual⟧ ⟦GAP: envy⟧ danter ⟦GAP: them⟧ donca Die ⟦GAP: guided⟧ ⟦GAP: those⟧ chi ⟦GAP: believed⟧ da ⟦GAP: truth⟧ se cunflic te acordanza con si Die ⟦GAP: guides⟧ ⟦GAP: whom⟧ ël ⟦GAP: wills⟧ da ⟦GAP: straight⟧ tru.
 
 **2:214** o se ⟦GAP: expect⟧ da ⟦GAP: enter⟧ ⟦GAP: paradise⟧ do ⟦GAP: example⟧ de ⟦GAP: those⟧ chi ⟦GAP: came⟧ do se arjonjer se ⟦GAP: adversity⟧ y ⟦GAP: hardship⟧ ⟦GAP: afflicted⟧ ⟦GAP: them⟧ y se acioche ⟦GAP: shaken⟧ ⟦GAP: up⟧ che ⟦GAP: messenger⟧ y ⟦GAP: those⟧ chi ⟦GAP: believed⟧ con ël ⟦GAP: said⟧ canche Die ⟦GAP: victory⟧ ⟦GAP: indeed⟧ Die ⟦GAP: victory⟧ vejin.
 
 **2:215** se damander se chel se dé dì cochemei ⟦GAP: charity⟧ se dé per genitor y relatif y ⟦GAP: orphans⟧ y ⟦GAP: poor⟧ y ⟦GAP: wayfarer⟧ cochemei bon se Die ⟦GAP: aware⟧ de ⟦GAP: it⟧.
 
-**2:216** ⟦GAP: fighting⟧ ⟦GAP: ordained⟧ per se ⟦GAP: even⟧ ⟦GAP: though⟧ se ⟦GAP: dislike⟧ ⟦GAP: it⟧ enveze ⟦GAP: it⟧ che se ⟦GAP: dislike⟧ zeche entant ⟦GAP: it⟧ bon per se y ⟦GAP: it⟧ che se coche zeche entant ⟦GAP: it⟧ ⟦GAP: bad⟧ per se Die savei y se ne savei.
+**2:216** ⟦GAP: fighting⟧ ⟦GAP: ordained⟧ per se ⟦GAP: even⟧ ⟦GAP: though⟧ se ⟦GAP: dislike⟧ ⟦GAP: it⟧ enveze ⟦GAP: it⟧ che se ⟦GAP: dislike⟧ zeche entant ⟦GAP: it⟧ bon per se y ⟦GAP: it⟧ che se ⟦GAP: like⟧ zeche entant ⟦GAP: it⟧ ⟦GAP: bad⟧ per se Die savei y se ne savei.
 
 **2:217** se damander se ⟦GAP: about⟧ ⟦GAP: fighting⟧ ⟦GAP: during⟧ Holy mens dì ⟦GAP: fighting⟧ ⟦GAP: during⟧ ⟦GAP: it⟧ ⟦GAP: deplorable⟧ enveze da ⟦GAP: bar⟧ auter de Die tru y da ⟦GAP: disbelieve⟧ te ël y da ⟦GAP: prevent⟧ azess da Holy ⟦GAP: mosque⟧ y da ⟦GAP: expel⟧ si popul de ⟦GAP: it⟧ plu ⟦GAP: deplorable⟧ con Die y ⟦GAP: persecution⟧ plu ⟦GAP: serious⟧ co ⟦GAP: killing⟧ se ne ⟦GAP: cease⟧ da ⟦GAP: fight⟧ se nchin se ⟦GAP: turn⟧ se insom de ⟦GAP: your⟧ religion sce se chi danter se ⟦GAP: turns⟧ insom de si religion y morir ⟦GAP: disbeliever⟧ ⟦GAP: those⟧ se ⟦GAP: whose⟧ at ⟦GAP: come⟧ da nia te chest vita y te ⟦GAP: hereafter⟧ ⟦GAP: those⟧ ⟦GAP: inmates⟧ de ⟦GAP: fire⟧ ⟦GAP: abiding⟧ te ⟦GAP: it⟧ ⟦GAP: forever⟧.
 
@@ -546,11 +546,11 @@ held open with it.
 
 **2:220** ⟦GAP: about⟧ chest tiera y ⟦GAP: next⟧ y se damander se ⟦GAP: about⟧ ⟦GAP: orphans⟧ dì Improvement per ⟦GAP: them⟧ ⟦GAP: best⟧ y sce se ⟦GAP: intermix⟧ con ⟦GAP: them⟧ donca se ⟦GAP: your⟧ ⟦GAP: brethren⟧ Die savei ⟦GAP: dishonest⟧ de leal Die ⟦GAP: willed⟧ ël ⟦GAP: overburdened⟧ se Die ⟦GAP: mighty⟧ y ⟦GAP: wise⟧.
 
-**2:221** ne marider ⟦GAP: idolatresses⟧ ⟦GAP: unless⟧ se ⟦GAP: believed⟧ ⟦GAP: believing⟧ ⟦GAP: maid⟧ ⟦GAP: better⟧ co ⟦GAP: idolatress⟧ ⟦GAP: even⟧ sce se coche si y ne marider ⟦GAP: idolaters⟧ ⟦GAP: unless⟧ se ⟦GAP: believed⟧ ⟦GAP: believing⟧ ⟦GAP: servant⟧ ⟦GAP: better⟧ co ⟦GAP: idolater⟧ ⟦GAP: even⟧ sce se coche ël chest cherder da ⟦GAP: fire⟧ enveze Die cherder da ⟦GAP: garden⟧ y da ⟦GAP: forgiveness⟧ te si partir ël fé ⟦GAP: clear⟧ si comunicazion da popul che se ⟦GAP: mindful⟧.
+**2:221** ne marider ⟦GAP: idolatresses⟧ ⟦GAP: unless⟧ se ⟦GAP: believed⟧ ⟦GAP: believing⟧ ⟦GAP: maid⟧ ⟦GAP: better⟧ co ⟦GAP: idolatress⟧ ⟦GAP: even⟧ sce se ⟦GAP: like⟧ si y ne marider ⟦GAP: idolaters⟧ ⟦GAP: unless⟧ se ⟦GAP: believed⟧ ⟦GAP: believing⟧ ⟦GAP: servant⟧ ⟦GAP: better⟧ co ⟦GAP: idolater⟧ ⟦GAP: even⟧ sce se ⟦GAP: like⟧ ël chest cherder da ⟦GAP: fire⟧ enveze Die cherder da ⟦GAP: garden⟧ y da ⟦GAP: forgiveness⟧ te si ⟦GAP: leave⟧ ël fé ⟦GAP: clear⟧ si comunicazion da popul che se ⟦GAP: mindful⟧.
 
 **2:222** y se damander se ⟦GAP: about⟧ ⟦GAP: menstruation⟧ dì ⟦GAP: it⟧ ⟦GAP: harmful⟧ acioche ⟦GAP: keep⟧ ⟦GAP: away⟧ de ⟦GAP: women⟧ ⟦GAP: during⟧ ⟦GAP: menstruation⟧ y ne ⟦GAP: approach⟧ ⟦GAP: them⟧ nchin se ⟦GAP: become⟧ ⟦GAP: pure⟧ ⟦GAP: once⟧ se ⟦GAP: become⟧ ⟦GAP: pure⟧ ⟦GAP: approach⟧ ⟦GAP: them⟧ te moda Die diret se Die ⟦GAP: loves⟧ ⟦GAP: repentant⟧ y ël ⟦GAP: loves⟧ ⟦GAP: those⟧ chi ⟦GAP: keep⟧ puzné.
 
-**2:223** ⟦GAP: your⟧ ⟦GAP: women⟧ cultivazion per se acioche ⟦GAP: approach⟧ ⟦GAP: your⟧ cultivazion ⟦GAP: whenever⟧ se coche y mander ⟦GAP: ahead⟧ per ⟦GAP: yourselves⟧ y ⟦GAP: fear⟧ Die y savei che se ⟦GAP: meet⟧ ël y dé bon nuef da ⟦GAP: believers⟧.
+**2:223** ⟦GAP: your⟧ ⟦GAP: women⟧ cultivazion per se acioche ⟦GAP: approach⟧ ⟦GAP: your⟧ cultivazion ⟦GAP: whenever⟧ se ⟦GAP: like⟧ y mander ⟦GAP: ahead⟧ per ⟦GAP: yourselves⟧ y ⟦GAP: fear⟧ Die y savei che se ⟦GAP: meet⟧ ël y dé bon nuef da ⟦GAP: believers⟧.
 
 **2:224** y ne cunzeder ⟦GAP: your⟧ jurament te Die inom da ⟦GAP: hinder⟧ se de ⟦GAP: virtue⟧ y ⟦GAP: righteousness⟧ y fé pesc danter popul Die scuter y savei.
 
@@ -594,25 +594,25 @@ held open with it.
 
 **2:244** ⟦GAP: fight⟧ te gaujer de Die y savei che Die udir y savei.
 
-**2:245** chi ël chi emaner Die ⟦GAP: generous⟧ ⟦GAP: loan⟧ acioche ël ⟦GAP: multiply⟧ ⟦GAP: it⟧ per ël ⟦GAP: manifold⟧ Die rezever y ⟦GAP: amplifies⟧ y da ël se ⟦GAP: returned⟧.
+**2:245** chi ël chi ⟦GAP: offer⟧ Die ⟦GAP: generous⟧ ⟦GAP: loan⟧ acioche ël ⟦GAP: multiply⟧ ⟦GAP: it⟧ per ël ⟦GAP: manifold⟧ Die rezever y ⟦GAP: amplifies⟧ y da ël se ⟦GAP: returned⟧.
 
 **2:246** se ne ⟦GAP: considered⟧ ⟦GAP: notables⟧ de ⟦GAP: children⟧ de Israel ⟦GAP: after⟧ Moses canche se ⟦GAP: said⟧ da ⟦GAP: prophet⟧ de si ⟦GAP: appoint⟧ ⟦GAP: king⟧ per ca y se ⟦GAP: fight⟧ te gaujer de Die ël ⟦GAP: said⟧ ⟦GAP: it⟧ puscibl che sce ⟦GAP: fighting⟧ ⟦GAP: ordained⟧ per se se ne ⟦GAP: fight⟧ se ⟦GAP: said⟧ ciuldì se ne ⟦GAP: fight⟧ te gaujer de Die canche se ⟦GAP: driven⟧ fòra de ⟦GAP: our⟧ cesa ⟦GAP: along⟧ con ⟦GAP: our⟧ ⟦GAP: children⟧ enveze canche ⟦GAP: fighting⟧ ⟦GAP: ordained⟧ per ⟦GAP: them⟧ se ⟦GAP: turned⟧ ⟦GAP: away⟧ ora per degun de ⟦GAP: them⟧ enveze Die ⟦GAP: aware⟧ de ⟦GAP: wrongdoers⟧.
 
 **2:247** si ⟦GAP: prophet⟧ ⟦GAP: said⟧ da ⟦GAP: them⟧ Die ⟦GAP: appointed⟧ Saul da ⟦GAP: your⟧ ⟦GAP: king⟧ se ⟦GAP: said⟧ co ël autorità sön ca canche se plu ⟦GAP: worthy⟧ de autorità co ël y ël ne ⟦GAP: given⟧ ⟦GAP: plenty⟧ de ⟦GAP: wealth⟧ ël ⟦GAP: said⟧ Die ⟦GAP: chosen⟧ ël sön se y ⟦GAP: increased⟧ ël te ⟦GAP: knowledge⟧ y ⟦GAP: stature⟧ Die ⟦GAP: bestows⟧ si suvranità ⟦GAP: upon⟧ ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ Die ⟦GAP: embracing⟧ y savei.
 
-**2:248** y si ⟦GAP: prophet⟧ ⟦GAP: said⟧ da ⟦GAP: them⟧ proa de si ⟦GAP: kingship⟧ che ⟦GAP: ark⟧ ⟦GAP: restored⟧ da se ⟦GAP: bringing⟧ pesc de ⟦GAP: your⟧ ⟦GAP: lord⟧ y ⟦GAP: relics⟧ ciancané te familia de Moses y familia de Aaron ⟦GAP: it⟧ ⟦GAP: carried⟧ te ⟦GAP: angels⟧ te che ⟦GAP: sign⟧ per se sce se ⟦GAP: believers⟧.
+**2:248** y si ⟦GAP: prophet⟧ ⟦GAP: said⟧ da ⟦GAP: them⟧ proa de si ⟦GAP: kingship⟧ che ⟦GAP: ark⟧ ⟦GAP: restored⟧ da se ⟦GAP: bringing⟧ pesc de ⟦GAP: your⟧ ⟦GAP: lord⟧ y ⟦GAP: relics⟧ ⟦GAP: left⟧ te familia de Moses y familia de Aaron ⟦GAP: it⟧ ⟦GAP: carried⟧ te ⟦GAP: angels⟧ te che ⟦GAP: sign⟧ per se sce se ⟦GAP: believers⟧.
 
-**2:249** canche Saul ⟦GAP: set⟧ fòra con ⟦GAP: troops⟧ ël ⟦GAP: said⟧ Die proa se con ruf chi ⟦GAP: drinks⟧ de ⟦GAP: it⟧ ne ⟦GAP: belong⟧ con ca enveze chi ne ⟦GAP: drink⟧ de ⟦GAP: it⟧ ⟦GAP: belong⟧ con ca ora per chi ⟦GAP: scoops⟧ ⟦GAP: up⟧ pitl con si man enveze se ⟦GAP: drank⟧ de ⟦GAP: it⟧ ora per degun de ⟦GAP: them⟧ donca canche ël ⟦GAP: crossed⟧ ⟦GAP: it⟧ ël y ⟦GAP: those⟧ chi ⟦GAP: believed⟧ con ël se ⟦GAP: said⟧ se nia tier da ⟦GAP: face⟧ Goliath y si ⟦GAP: troops⟧ anché enveze ⟦GAP: those⟧ chi ⟦GAP: knew⟧ che se ⟦GAP: meet⟧ Die ⟦GAP: said⟧ co truep pitl grupa ⟦GAP: defeated⟧ gran grupa te Die Die con ⟦GAP: steadfast⟧.
+**2:249** canche Saul ⟦GAP: set⟧ fòra con ⟦GAP: troops⟧ ël ⟦GAP: said⟧ Die proa se con ruf chi ⟦GAP: drinks⟧ de ⟦GAP: it⟧ ne ⟦GAP: belong⟧ con ca enveze chi ne ⟦GAP: drink⟧ de ⟦GAP: it⟧ ⟦GAP: belong⟧ con ca ora per chi ⟦GAP: scoops⟧ ⟦GAP: up⟧ pitl con si man enveze se ⟦GAP: drank⟧ de ⟦GAP: it⟧ ora per degun de ⟦GAP: them⟧ donca canche ël ⟦GAP: crossed⟧ ⟦GAP: it⟧ ël y ⟦GAP: those⟧ chi ⟦GAP: believed⟧ con ël se ⟦GAP: said⟧ se nia ⟦GAP: strength⟧ da ⟦GAP: face⟧ Goliath y si ⟦GAP: troops⟧ anché enveze ⟦GAP: those⟧ chi ⟦GAP: knew⟧ che se ⟦GAP: meet⟧ Die ⟦GAP: said⟧ co truep pitl grupa ⟦GAP: defeated⟧ gran grupa te Die Die con ⟦GAP: steadfast⟧.
 
 **2:250** y canche se ⟦GAP: confronted⟧ Goliath y si ⟦GAP: troops⟧ se ⟦GAP: said⟧ ⟦GAP: our⟧ ⟦GAP: lord⟧ ⟦GAP: pour⟧ ju ⟦GAP: patience⟧ sun ca y ⟦GAP: strengthen⟧ ⟦GAP: our⟧ ⟦GAP: foothold⟧ y sustenir ca contra ⟦GAP: faithless⟧ popul.
 
-**2:251** y se ⟦GAP: defeated⟧ ⟦GAP: them⟧ te Die partir y David ⟦GAP: killed⟧ Goliath y Die ⟦GAP: gave⟧ ël suvranità y ⟦GAP: wisdom⟧ y ⟦GAP: taught⟧ ël ajache ël ⟦GAP: willed⟧ ⟦GAP: it⟧ ne per Die ⟦GAP: restraining⟧ popul cert te mesun de auter tera ⟦GAP: gone⟧ da danejer enveze Die ⟦GAP: gracious⟧ encontra ⟦GAP: mankind⟧.
+**2:251** y se ⟦GAP: defeated⟧ ⟦GAP: them⟧ te Die ⟦GAP: leave⟧ y David ⟦GAP: killed⟧ Goliath y Die ⟦GAP: gave⟧ ël suvranità y ⟦GAP: wisdom⟧ y ⟦GAP: taught⟧ ël ajache ël ⟦GAP: willed⟧ ⟦GAP: it⟧ ne per Die ⟦GAP: restraining⟧ popul cert te mesun de auter tera ⟦GAP: gone⟧ da danejer enveze Die ⟦GAP: gracious⟧ encontra ⟦GAP: mankind⟧.
 
 **2:252** chest Die ⟦GAP: revelations⟧ chel se ⟦GAP: recite⟧ da se te ⟦GAP: truth⟧ se un de ⟦GAP: messengers⟧.
 
 **2:253** chest ⟦GAP: messengers⟧ se ⟦GAP: gave⟧ cert pro sön auter da cert de ⟦GAP: them⟧ Die ⟦GAP: spoke⟧ diretamënter y cert ël ⟦GAP: raised⟧ te degré se ⟦GAP: gave⟧ Jesus muton de Mary ⟦GAP: clear⟧ ⟦GAP: miracles⟧ y se ⟦GAP: strengthened⟧ ël con Holy spirt Die ⟦GAP: willed⟧ ⟦GAP: those⟧ chi ⟦GAP: succeeded⟧ ⟦GAP: them⟧ ne ⟦GAP: fought⟧ un autr ⟦GAP: after⟧ ⟦GAP: clear⟧ ⟦GAP: signs⟧ ⟦GAP: come⟧ da ⟦GAP: them⟧ enveze se cunflic cert de ⟦GAP: them⟧ ⟦GAP: believed⟧ y cert de ⟦GAP: them⟧ ⟦GAP: disbelieved⟧ Die ⟦GAP: willed⟧ se ne ⟦GAP: fought⟧ un autr enveze Die cochemei ël ⟦GAP: desires⟧.
 
-**2:254** O se chi ⟦GAP: believe⟧ ⟦GAP: spend⟧ de chel se ⟦GAP: given⟧ se do dì ⟦GAP: comes⟧ te chel aló nience sindacat ⟦GAP: nor⟧ ⟦GAP: friendship⟧ ⟦GAP: nor⟧ ⟦GAP: intercession⟧ ⟦GAP: disbelievers⟧ ⟦GAP: wrongdoers⟧.
+**2:254** O se chi ⟦GAP: believe⟧ ⟦GAP: spend⟧ de chel se ⟦GAP: given⟧ se do dì ⟦GAP: comes⟧ te chel aló nience ⟦GAP: trading⟧ ⟦GAP: nor⟧ ⟦GAP: friendship⟧ ⟦GAP: nor⟧ ⟦GAP: intercession⟧ ⟦GAP: disbelievers⟧ ⟦GAP: wrongdoers⟧.
 
 **2:255** Die aló nia Die ora ël viver sustenir nience ⟦GAP: slumber⟧ ⟦GAP: overtakes⟧ ël ⟦GAP: nor⟧ dormir da ël ⟦GAP: belongs⟧ ⟦GAP: everything⟧ te ⟦GAP: heavens⟧ y ⟦GAP: everything⟧ sun tera chi ël che ⟦GAP: intercede⟧ con ël ora con si cunsens ël savei chel do ⟦GAP: them⟧ y chel do ⟦GAP: them⟧ y se ⟦GAP: cannot⟧ ⟦GAP: grasp⟧ nia de si ⟦GAP: knowledge⟧ ora ajache ël ⟦GAP: wills⟧ si ⟦GAP: throne⟧ ⟦GAP: extends⟧ sön ⟦GAP: heavens⟧ y tera y si ⟦GAP: preservation⟧ ne ⟦GAP: burden⟧ ël ël ⟦GAP: most⟧ aut gran.
 
@@ -632,13 +632,13 @@ held open with it.
 
 **2:263** ⟦GAP: kind⟧ parola y ⟦GAP: forgiveness⟧ ⟦GAP: better⟧ co ⟦GAP: charity⟧ ⟦GAP: followed⟧ te ⟦GAP: insults⟧ Die ⟦GAP: rich⟧ y ⟦GAP: clement⟧.
 
-**2:264** O se chi ⟦GAP: believe⟧ ne ⟦GAP: nullify⟧ ⟦GAP: your⟧ ⟦GAP: charitable⟧ ⟦GAP: deeds⟧ con ⟦GAP: reminders⟧ y ⟦GAP: hurtful⟧ parola coche ël chi ⟦GAP: spends⟧ si ⟦GAP: wealth⟧ da ⟦GAP: seen⟧ te popul y ne ⟦GAP: believe⟧ te Die y ultim dì si ⟦GAP: likeness⟧ che de ⟦GAP: smooth⟧ crep ⟦GAP: covered⟧ con tera ⟦GAP: downpour⟧ scioper ⟦GAP: it⟧ y partir ⟦GAP: it⟧ ⟦GAP: bare⟧ se ⟦GAP: gain⟧ nia de si ⟦GAP: efforts⟧ Die ne ⟦GAP: guide⟧ ⟦GAP: disbelieving⟧ popul.
+**2:264** O se chi ⟦GAP: believe⟧ ne ⟦GAP: nullify⟧ ⟦GAP: your⟧ ⟦GAP: charitable⟧ ⟦GAP: deeds⟧ con ⟦GAP: reminders⟧ y ⟦GAP: hurtful⟧ parola coche ël chi ⟦GAP: spends⟧ si ⟦GAP: wealth⟧ da ⟦GAP: seen⟧ te popul y ne ⟦GAP: believe⟧ te Die y ultim dì si ⟦GAP: likeness⟧ che de ⟦GAP: smooth⟧ crep ⟦GAP: covered⟧ con tera ⟦GAP: downpour⟧ ⟦GAP: strikes⟧ ⟦GAP: it⟧ y partir ⟦GAP: it⟧ ⟦GAP: bare⟧ se ⟦GAP: gain⟧ nia de si ⟦GAP: efforts⟧ Die ne ⟦GAP: guide⟧ ⟦GAP: disbelieving⟧ popul.
 
-**2:265** y ⟦GAP: parable⟧ de ⟦GAP: those⟧ chi ⟦GAP: spend⟧ si ⟦GAP: wealth⟧ ⟦GAP: seeking⟧ Die apurvazion y da ⟦GAP: strengthen⟧ si ⟦GAP: souls⟧ che de ⟦GAP: garden⟧ sun ⟦GAP: hillside⟧ sce pesoch plovei uton sun ⟦GAP: it⟧ si produjer ⟦GAP: doubled⟧ y sce nia pesoch plovei uton donca ⟦GAP: dew⟧ ⟦GAP: enough⟧ Die udëi de ⟦GAP: everything⟧ se.
+**2:265** y ⟦GAP: parable⟧ de ⟦GAP: those⟧ chi ⟦GAP: spend⟧ si ⟦GAP: wealth⟧ ⟦GAP: seeking⟧ Die apurvazion y da ⟦GAP: strengthen⟧ si ⟦GAP: souls⟧ che de ⟦GAP: garden⟧ sun ⟦GAP: hillside⟧ sce pesoch plovei ⟦GAP: falls⟧ sun ⟦GAP: it⟧ si produjer ⟦GAP: doubled⟧ y sce nia pesoch plovei ⟦GAP: falls⟧ donca ⟦GAP: dew⟧ ⟦GAP: enough⟧ Die udëi de ⟦GAP: everything⟧ se.
 
-**2:266** zachei de se coche da ⟦GAP: garden⟧ de ⟦GAP: palms⟧ y ⟦GAP: vines⟧ sot chel ruf ⟦GAP: flow⟧ con duc ⟦GAP: kinds⟧ de ⟦GAP: fruit⟧ te ⟦GAP: it⟧ per ël y vedleza vedleza ⟦GAP: stricken⟧ ël y ël ⟦GAP: weak⟧ ⟦GAP: children⟧ donca ⟦GAP: tornado⟧ con ⟦GAP: fire⟧ ⟦GAP: batters⟧ ⟦GAP: it⟧ y ⟦GAP: it⟧ ⟦GAP: burns⟧ ju ⟦GAP: thus⟧ Die fé ⟦GAP: clear⟧ ⟦GAP: signs⟧ per se acioche che se spidler.
+**2:266** zachei de se ⟦GAP: like⟧ da ⟦GAP: garden⟧ de ⟦GAP: palms⟧ y ⟦GAP: vines⟧ sot chel ruf ⟦GAP: flow⟧ con duc ⟦GAP: kinds⟧ de ⟦GAP: fruit⟧ te ⟦GAP: it⟧ per ël y vedleza vedleza ⟦GAP: stricken⟧ ël y ël ⟦GAP: weak⟧ ⟦GAP: children⟧ donca ⟦GAP: tornado⟧ con ⟦GAP: fire⟧ ⟦GAP: batters⟧ ⟦GAP: it⟧ y ⟦GAP: it⟧ ⟦GAP: burns⟧ ju ⟦GAP: thus⟧ Die fé ⟦GAP: clear⟧ ⟦GAP: signs⟧ per se acioche che se spidler.
 
-**2:267** O se chi ⟦GAP: believe⟧ dé de bon cossa se ⟦GAP: earned⟧ y de chel se produjer per se de tera y ne tlupé ⟦GAP: inferior⟧ cossa da dé ⟦GAP: away⟧ canche se ⟦GAP: yourselves⟧ ne ⟦GAP: accept⟧ ⟦GAP: it⟧ ora con ogle śaré y savei che Die ⟦GAP: sufficient⟧ y ⟦GAP: praiseworthy⟧.
+**2:267** O se chi ⟦GAP: believe⟧ dé de bon cossa se ⟦GAP: earned⟧ y de chel se produjer per se de tera y ne ⟦GAP: pick⟧ ⟦GAP: inferior⟧ cossa da dé ⟦GAP: away⟧ canche se ⟦GAP: yourselves⟧ ne ⟦GAP: accept⟧ ⟦GAP: it⟧ ora con ogle śaré y savei che Die ⟦GAP: sufficient⟧ y ⟦GAP: praiseworthy⟧.
 
 **2:268** ⟦GAP: satan⟧ ⟦GAP: promises⟧ se ⟦GAP: poverty⟧ y ⟦GAP: urges⟧ se da ⟦GAP: immorality⟧ enveze Die ⟦GAP: promises⟧ se ⟦GAP: forgiveness⟧ de se y grazia Die ⟦GAP: embracing⟧ y savei.
 
@@ -654,7 +654,7 @@ held open with it.
 
 **2:274** ⟦GAP: those⟧ chi ⟦GAP: spend⟧ si ⟦GAP: wealth⟧ te ⟦GAP: night⟧ y dì ⟦GAP: privately⟧ y ⟦GAP: publicly⟧ rezever si ⟦GAP: reward⟧ de si ⟦GAP: lord⟧ se nia da ⟦GAP: fear⟧ ⟦GAP: nor⟧ se ⟦GAP: grieve⟧.
 
-**2:275** ⟦GAP: those⟧ chi ⟦GAP: swallow⟧ ⟦GAP: usury⟧ ne ⟦GAP: rise⟧ ora ajache zachei ⟦GAP: driven⟧ ⟦GAP: mad⟧ te ⟦GAP: satan⟧ ⟦GAP: touch⟧ che ajache se dì cumerz coche ⟦GAP: usury⟧ enveze Die ⟦GAP: permitted⟧ cumerz y ⟦GAP: forbidden⟧ ⟦GAP: usury⟧ chi sun rezever consulenza de si ⟦GAP: lord⟧ ⟦GAP: refrains⟧ ⟦GAP: keep⟧ si ⟦GAP: past⟧ ⟦GAP: earnings⟧ y si cassa rest con Die enveze chi ⟦GAP: resumes⟧ chest ⟦GAP: dwellers⟧ de ⟦GAP: fire⟧ ⟦GAP: wherein⟧ se ⟦GAP: abide⟧ ⟦GAP: forever⟧.
+**2:275** ⟦GAP: those⟧ chi ⟦GAP: swallow⟧ ⟦GAP: usury⟧ ne ⟦GAP: rise⟧ ora ajache zachei ⟦GAP: driven⟧ ⟦GAP: mad⟧ te ⟦GAP: satan⟧ ⟦GAP: touch⟧ che ajache se dì cumerz coche ⟦GAP: usury⟧ enveze Die ⟦GAP: permitted⟧ cumerz y ⟦GAP: forbidden⟧ ⟦GAP: usury⟧ chi sun rezever consulenza de si ⟦GAP: lord⟧ ⟦GAP: refrains⟧ ⟦GAP: keep⟧ si ⟦GAP: past⟧ ⟦GAP: earnings⟧ y si ⟦GAP: case⟧ rest con Die enveze chi ⟦GAP: resumes⟧ chest ⟦GAP: dwellers⟧ de ⟦GAP: fire⟧ ⟦GAP: wherein⟧ se ⟦GAP: abide⟧ ⟦GAP: forever⟧.
 
 **2:276** Die cundaner ⟦GAP: usury⟧ y ël ⟦GAP: blesses⟧ ⟦GAP: charities⟧ Die ne ⟦GAP: love⟧ nia ⟦GAP: sinful⟧ ⟦GAP: ingrate⟧.
 
@@ -668,15 +668,15 @@ held open with it.
 
 **2:281** y ⟦GAP: guard⟧ ⟦GAP: yourselves⟧ contra dì canche se ⟦GAP: returned⟧ da Die donca uniuno ⟦GAP: soul⟧ ⟦GAP: rewarded⟧ ⟦GAP: fully⟧ per chel ⟦GAP: it⟧ ⟦GAP: earned⟧ y se ne ⟦GAP: wronged⟧.
 
-**2:282** O se chi ⟦GAP: believe⟧ canche se ⟦GAP: incur⟧ ⟦GAP: debt⟧ danter ⟦GAP: yourselves⟧ per cert trat de tëmp scriver ⟦GAP: it⟧ ju y ⟦GAP: scribe⟧ scriver te ⟦GAP: your⟧ ⟦GAP: presence⟧ te duc ⟦GAP: fairness⟧ y lascer nia ⟦GAP: scribe⟧ ⟦GAP: refuse⟧ da scriver ajache Die ⟦GAP: taught⟧ ël acioche lascer ël scriver y lascer ⟦GAP: debtor⟧ ⟦GAP: dictate⟧ y lascer ël ⟦GAP: fear⟧ Die si ⟦GAP: lord⟧ y ⟦GAP: diminish⟧ nia de ⟦GAP: it⟧ enveze sce ⟦GAP: debtor⟧ ⟦GAP: mentally⟧ ⟦GAP: deficient⟧ o ⟦GAP: weak⟧ o ⟦GAP: unable⟧ da ⟦GAP: dictate⟧ donca lascer si ⟦GAP: guardian⟧ ⟦GAP: dictate⟧ con ⟦GAP: honesty⟧ y cherder da ⟦GAP: witness⟧ doi ⟦GAP: men⟧ de danter se sce doi ⟦GAP: men⟧ ne ⟦GAP: available⟧ donca un berba y doi ⟦GAP: women⟧ ⟦GAP: whose⟧ ⟦GAP: testimony⟧ ⟦GAP: acceptable⟧ da duc sce un de ⟦GAP: them⟧ ⟦GAP: fails⟧ da ⟦GAP: remember⟧ auter ⟦GAP: remind⟧ si ⟦GAP: witnesses⟧ ne ⟦GAP: refuse⟧ canche cherder ⟦GAP: upon⟧ y ne ⟦GAP: think⟧ ⟦GAP: it⟧ nce ⟦GAP: trivial⟧ da scriver ju sce pitl o gran ⟦GAP: including⟧ tëmp de ⟦GAP: repayment⟧ che plu ⟦GAP: equitable⟧ con Die y ⟦GAP: stronger⟧ ajache ⟦GAP: evidence⟧ y plu bonamenter da ⟦GAP: prevent⟧ ⟦GAP: doubt⟧ ora te cassa de ⟦GAP: spot⟧ ⟦GAP: transaction⟧ danter se donca aló nia ⟦GAP: blame⟧ sun se sce se ne scriver ⟦GAP: it⟧ ju y lascer aló ⟦GAP: witnesses⟧ ⟦GAP: whenever⟧ se ⟦GAP: conclude⟧ cuntrat y lascer nia ⟦GAP: harm⟧ fat da sibe ⟦GAP: scribe⟧ o ⟦GAP: witness⟧ sce se che ⟦GAP: it⟧ ⟦GAP: corruption⟧ sun ⟦GAP: your⟧ pert y ⟦GAP: fear⟧ Die Die ⟦GAP: teaches⟧ se Die ⟦GAP: aware⟧ de ⟦GAP: everything⟧.
+**2:282** O se chi ⟦GAP: believe⟧ canche se ⟦GAP: incur⟧ ⟦GAP: debt⟧ danter ⟦GAP: yourselves⟧ per cert trat de tëmp scriver ⟦GAP: it⟧ ju y ⟦GAP: scribe⟧ scriver te ⟦GAP: your⟧ ⟦GAP: presence⟧ te duc ⟦GAP: fairness⟧ y lascer nia ⟦GAP: scribe⟧ ⟦GAP: refuse⟧ da scriver ajache Die ⟦GAP: taught⟧ ël acioche lascer ël scriver y lascer ⟦GAP: debtor⟧ ⟦GAP: dictate⟧ y lascer ël ⟦GAP: fear⟧ Die si ⟦GAP: lord⟧ y ⟦GAP: diminish⟧ nia de ⟦GAP: it⟧ enveze sce ⟦GAP: debtor⟧ ⟦GAP: mentally⟧ ⟦GAP: deficient⟧ o ⟦GAP: weak⟧ o ⟦GAP: unable⟧ da ⟦GAP: dictate⟧ donca lascer si ⟦GAP: guardian⟧ ⟦GAP: dictate⟧ con ⟦GAP: honesty⟧ y cherder da ⟦GAP: witness⟧ doi ⟦GAP: men⟧ de danter se sce doi ⟦GAP: men⟧ ne ⟦GAP: available⟧ donca un berba y doi ⟦GAP: women⟧ ⟦GAP: whose⟧ ⟦GAP: testimony⟧ ⟦GAP: acceptable⟧ da duc sce un de ⟦GAP: them⟧ ⟦GAP: fails⟧ da ⟦GAP: remember⟧ auter ⟦GAP: remind⟧ si ⟦GAP: witnesses⟧ ne ⟦GAP: refuse⟧ canche cherder ⟦GAP: upon⟧ y ne ⟦GAP: think⟧ ⟦GAP: it⟧ nce ⟦GAP: trivial⟧ da scriver ju sce pitl o gran ⟦GAP: including⟧ tëmp de ⟦GAP: repayment⟧ che plu ⟦GAP: equitable⟧ con Die y ⟦GAP: stronger⟧ ajache ⟦GAP: evidence⟧ y plu bonamenter da ⟦GAP: prevent⟧ ⟦GAP: doubt⟧ ora te ⟦GAP: case⟧ de ⟦GAP: spot⟧ ⟦GAP: transaction⟧ danter se donca aló nia ⟦GAP: blame⟧ sun se sce se ne scriver ⟦GAP: it⟧ ju y lascer aló ⟦GAP: witnesses⟧ ⟦GAP: whenever⟧ se ⟦GAP: conclude⟧ cuntrat y lascer nia ⟦GAP: harm⟧ fat da sibe ⟦GAP: scribe⟧ o ⟦GAP: witness⟧ sce se che ⟦GAP: it⟧ ⟦GAP: corruption⟧ sun ⟦GAP: your⟧ pert y ⟦GAP: fear⟧ Die Die ⟦GAP: teaches⟧ se Die ⟦GAP: aware⟧ de ⟦GAP: everything⟧.
 
-**2:283** sce se sun jita y ⟦GAP: cannot⟧ abiné ⟦GAP: scribe⟧ donca garanzia ⟦GAP: deposit⟧ ciancané sön enveze sce se ⟦GAP: trust⟧ un autr lascer ⟦GAP: trustee⟧ ⟦GAP: fulfill⟧ si ⟦GAP: trust⟧ y lascer ël ⟦GAP: fear⟧ Die si ⟦GAP: lord⟧ y ne ⟦GAP: conceal⟧ ⟦GAP: testimony⟧ chi ⟦GAP: conceals⟧ ⟦GAP: it⟧ ⟦GAP: sinner⟧ te ⟦GAP: heart⟧ Die ⟦GAP: aware⟧ de chel se.
+**2:283** sce se sun jita y ⟦GAP: cannot⟧ abiné ⟦GAP: scribe⟧ donca garanzia ⟦GAP: deposit⟧ ⟦GAP: handed⟧ sön enveze sce se ⟦GAP: trust⟧ un autr lascer ⟦GAP: trustee⟧ ⟦GAP: fulfill⟧ si ⟦GAP: trust⟧ y lascer ël ⟦GAP: fear⟧ Die si ⟦GAP: lord⟧ y ne ⟦GAP: conceal⟧ ⟦GAP: testimony⟧ chi ⟦GAP: conceals⟧ ⟦GAP: it⟧ ⟦GAP: sinner⟧ te ⟦GAP: heart⟧ Die ⟦GAP: aware⟧ de chel se.
 
-**2:284** da Die ⟦GAP: belongs⟧ ⟦GAP: everything⟧ te ⟦GAP: heavens⟧ y tera sce se ⟦GAP: reveal⟧ chel dé ⟦GAP: your⟧ ⟦GAP: selves⟧ o ⟦GAP: conceal⟧ ⟦GAP: it⟧ Die cherder se da raport per ⟦GAP: it⟧ ël ⟦GAP: forgives⟧ ⟦GAP: whom⟧ ël ⟦GAP: wills⟧ y ël ⟦GAP: punishes⟧ ⟦GAP: whom⟧ ël ⟦GAP: wills⟧ Die bon da duc cossa.
+**2:284** da Die ⟦GAP: belongs⟧ ⟦GAP: everything⟧ te ⟦GAP: heavens⟧ y tera sce se ⟦GAP: reveal⟧ chel ⟦GAP: within⟧ ⟦GAP: your⟧ ⟦GAP: selves⟧ o ⟦GAP: conceal⟧ ⟦GAP: it⟧ Die cherder se da raport per ⟦GAP: it⟧ ël ⟦GAP: forgives⟧ ⟦GAP: whom⟧ ël ⟦GAP: wills⟧ y ël ⟦GAP: punishes⟧ ⟦GAP: whom⟧ ël ⟦GAP: wills⟧ Die bon da duc cossa.
 
 **2:285** ⟦GAP: messenger⟧ ⟦GAP: believed⟧ te chel ⟦GAP: revealed⟧ da ël de si ⟦GAP: lord⟧ ajache ⟦GAP: believers⟧ se duc ⟦GAP: believed⟧ te Die y si ⟦GAP: angels⟧ y si ⟦GAP: scriptures⟧ y si ⟦GAP: messengers⟧ se fé nia desvalivanza danter nia de si ⟦GAP: messengers⟧ y se dì se udir y se ⟦GAP: obey⟧ ⟦GAP: your⟧ ⟦GAP: forgiveness⟧ ⟦GAP: our⟧ ⟦GAP: lord⟧ da se ⟦GAP: destiny⟧.
 
-**2:286** Die ne ⟦GAP: burden⟧ nia ⟦GAP: soul⟧ ⟦GAP: beyond⟧ si capazità da si creta chel ⟦GAP: it⟧ ⟦GAP: earns⟧ y contra ⟦GAP: it⟧ chel ⟦GAP: it⟧ ⟦GAP: commits⟧ ⟦GAP: our⟧ ⟦GAP: lord⟧ ne cundaner ca sce se ⟦GAP: forget⟧ o fé ⟦GAP: mistake⟧ ⟦GAP: our⟧ ⟦GAP: lord⟧ ne ⟦GAP: burden⟧ ca ajache se ⟦GAP: burdened⟧ ⟦GAP: those⟧ do ca ⟦GAP: our⟧ ⟦GAP: lord⟧ ne ⟦GAP: burden⟧ ca con plu co se tier da lors y grazia ca y ⟦GAP: forgive⟧ ca y ⟦GAP: mercy⟧ sun ca se ⟦GAP: our⟧ ⟦GAP: lord⟧ y ⟦GAP: master⟧ acioche alesirer ca contra ⟦GAP: disbelieving⟧ popul.
+**2:286** Die ne ⟦GAP: burden⟧ nia ⟦GAP: soul⟧ ⟦GAP: beyond⟧ si capazità da si creta chel ⟦GAP: it⟧ ⟦GAP: earns⟧ y contra ⟦GAP: it⟧ chel ⟦GAP: it⟧ ⟦GAP: commits⟧ ⟦GAP: our⟧ ⟦GAP: lord⟧ ne cundaner ca sce se ⟦GAP: forget⟧ o fé ⟦GAP: mistake⟧ ⟦GAP: our⟧ ⟦GAP: lord⟧ ne ⟦GAP: burden⟧ ca ajache se ⟦GAP: burdened⟧ ⟦GAP: those⟧ do ca ⟦GAP: our⟧ ⟦GAP: lord⟧ ne ⟦GAP: burden⟧ ca con plu co se ⟦GAP: strength⟧ da ⟦GAP: bear⟧ y grazia ca y ⟦GAP: forgive⟧ ca y ⟦GAP: mercy⟧ sun ca se ⟦GAP: our⟧ ⟦GAP: lord⟧ y ⟦GAP: master⟧ acioche alesirer ca contra ⟦GAP: disbelieving⟧ popul.
 
 
 ## Surah 3
@@ -715,7 +715,7 @@ held open with it.
 
 **3:17** ⟦GAP: patient⟧ y ⟦GAP: truthful⟧ y ⟦GAP: reverent⟧ y ⟦GAP: charitable⟧ y ⟦GAP: seekers⟧ de ⟦GAP: forgiveness⟧ te ⟦GAP: dawn⟧.
 
-**3:18** Die lors ⟦GAP: witness⟧ che aló nia Die enveze ël ajache ⟦GAP: angels⟧ y ⟦GAP: those⟧ ⟦GAP: endowed⟧ con ⟦GAP: knowledge⟧ ⟦GAP: upholding⟧ giustizia aló nia Die enveze ël ⟦GAP: mighty⟧ ⟦GAP: wise⟧.
+**3:18** Die ⟦GAP: bears⟧ ⟦GAP: witness⟧ che aló nia Die enveze ël ajache ⟦GAP: angels⟧ y ⟦GAP: those⟧ ⟦GAP: endowed⟧ con ⟦GAP: knowledge⟧ ⟦GAP: upholding⟧ giustizia aló nia Die enveze ël ⟦GAP: mighty⟧ ⟦GAP: wise⟧.
 
 **3:19** religion con Die Islam ⟦GAP: those⟧ da ⟦GAP: whom⟧ ⟦GAP: scripture⟧ ⟦GAP: given⟧ ⟦GAP: differed⟧ ⟦GAP: only⟧ ⟦GAP: after⟧ ⟦GAP: knowledge⟧ ⟦GAP: came⟧ da ⟦GAP: them⟧ fòra de ⟦GAP: envy⟧ danter se chi ⟦GAP: rejects⟧ ⟦GAP: signs⟧ de Die Die snel da tò raport.
 
@@ -777,13 +777,13 @@ held open with it.
 
 **3:48** y ël ⟦GAP: teach⟧ ël ⟦GAP: scripture⟧ y ⟦GAP: wisdom⟧ y Torah y Gospel.
 
-**3:49** ⟦GAP: messenger⟧ da ⟦GAP: children⟧ de Israel ie ⟦GAP: come⟧ da se con ⟦GAP: sign⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ ie fé per se fòra de ⟦GAP: clay⟧ ⟦GAP: figure⟧ de ⟦GAP: bird⟧ donca ie ⟦GAP: breathe⟧ te ⟦GAP: it⟧ y ⟦GAP: it⟧ ⟦GAP: becomes⟧ ⟦GAP: bird⟧ te Die partir y ie ⟦GAP: heal⟧ vierc y ⟦GAP: leprous⟧ y ie ⟦GAP: revive⟧ ⟦GAP: dead⟧ te Die partir y ie nfurmer se nterest chel se ⟦GAP: eat⟧ y chel se ⟦GAP: store⟧ te ⟦GAP: your⟧ cesa te che ⟦GAP: sign⟧ per se sce se ⟦GAP: believers⟧.
+**3:49** ⟦GAP: messenger⟧ da ⟦GAP: children⟧ de Israel ie ⟦GAP: come⟧ da se con ⟦GAP: sign⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ ie fé per se fòra de ⟦GAP: clay⟧ ⟦GAP: figure⟧ de ⟦GAP: bird⟧ donca ie ⟦GAP: breathe⟧ te ⟦GAP: it⟧ y ⟦GAP: it⟧ ⟦GAP: becomes⟧ ⟦GAP: bird⟧ te Die ⟦GAP: leave⟧ y ie ⟦GAP: heal⟧ vierc y ⟦GAP: leprous⟧ y ie ⟦GAP: revive⟧ ⟦GAP: dead⟧ te Die ⟦GAP: leave⟧ y ie nfurmer se nterest chel se ⟦GAP: eat⟧ y chel se ⟦GAP: store⟧ te ⟦GAP: your⟧ cesa te che ⟦GAP: sign⟧ per se sce se ⟦GAP: believers⟧.
 
 **3:50** y azerter chel ⟦GAP: lies⟧ do ca de Torah y da fé ⟦GAP: lawful⟧ per se cert de chel ⟦GAP: forbidden⟧ da se ie ⟦GAP: come⟧ da se con ⟦GAP: sign⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ acioche ⟦GAP: fear⟧ Die y ⟦GAP: obey⟧ ca.
 
 **3:51** Die ⟦GAP: my⟧ ⟦GAP: lord⟧ y ⟦GAP: your⟧ ⟦GAP: lord⟧ acioche ⟦GAP: worship⟧ ël che ⟦GAP: straight⟧ tru.
 
-**3:52** canche Jesus ⟦GAP: sensed⟧ ⟦GAP: disbelief⟧ sun si pert ël ⟦GAP: said⟧ chi ⟦GAP: my⟧ ⟦GAP: allies⟧ encontra Die ⟦GAP: disciples⟧ ⟦GAP: said⟧ se Die ⟦GAP: allies⟧ se ⟦GAP: believed⟧ te Die y lors ⟦GAP: witness⟧ che se someter.
+**3:52** canche Jesus ⟦GAP: sensed⟧ ⟦GAP: disbelief⟧ sun si pert ël ⟦GAP: said⟧ chi ⟦GAP: my⟧ ⟦GAP: allies⟧ encontra Die ⟦GAP: disciples⟧ ⟦GAP: said⟧ se Die ⟦GAP: allies⟧ se ⟦GAP: believed⟧ te Die y ⟦GAP: bear⟧ ⟦GAP: witness⟧ che se someter.
 
 **3:53** ⟦GAP: our⟧ ⟦GAP: lord⟧ se ⟦GAP: believed⟧ te chel se ⟦GAP: revealed⟧ y se ⟦GAP: followed⟧ ⟦GAP: messenger⟧ acioche cont ca danter ⟦GAP: witnesses⟧.
 
@@ -807,7 +807,7 @@ held open with it.
 
 **3:63** enveze sce se ⟦GAP: turn⟧ ⟦GAP: away⟧ Die savei corompe.
 
-**3:64** dì O popul de ⟦GAP: book⟧ ⟦GAP: come⟧ da termin populer danter ca y se che se ⟦GAP: worship⟧ ⟦GAP: none⟧ enveze Die y che se ⟦GAP: associate⟧ nia con ël y che ⟦GAP: none⟧ de ca tò auter ajache ⟦GAP: lords⟧ nce Die y sce se ⟦GAP: turn⟧ ⟦GAP: away⟧ dì lors ⟦GAP: witness⟧ che se ⟦GAP: submitted⟧.
+**3:64** dì O popul de ⟦GAP: book⟧ ⟦GAP: come⟧ da termin populer danter ca y se che se ⟦GAP: worship⟧ ⟦GAP: none⟧ enveze Die y che se ⟦GAP: associate⟧ nia con ël y che ⟦GAP: none⟧ de ca tò auter ajache ⟦GAP: lords⟧ nce Die y sce se ⟦GAP: turn⟧ ⟦GAP: away⟧ dì ⟦GAP: bear⟧ ⟦GAP: witness⟧ che se ⟦GAP: submitted⟧.
 
 **3:65** O popul de ⟦GAP: book⟧ ciuldì se ⟦GAP: argue⟧ ⟦GAP: about⟧ Abraham canche Torah y Gospel ne ⟦GAP: revealed⟧ nchin ⟦GAP: after⟧ ël se ne rejon.
 
@@ -841,7 +841,7 @@ held open with it.
 
 **3:80** ⟦GAP: nor⟧ ël cumander se da tò ⟦GAP: angels⟧ y ⟦GAP: prophets⟧ ajache ⟦GAP: lords⟧ ël cumander se da tradiment ⟦GAP: after⟧ se ⟦GAP: submitted⟧.
 
-**3:81** Die rezever ⟦GAP: covenant⟧ de ⟦GAP: prophets⟧ ⟦GAP: inasmuch⟧ ajache ie ⟦GAP: given⟧ se de ⟦GAP: scripture⟧ y ⟦GAP: wisdom⟧ ⟦GAP: messenger⟧ ⟦GAP: come⟧ da se azerter chel se se ⟦GAP: believe⟧ te ël y sustenir ël ël ⟦GAP: said⟧ se afermer ⟦GAP: my⟧ ⟦GAP: covenant⟧ y tò ⟦GAP: it⟧ ⟦GAP: upon⟧ ⟦GAP: yourselves⟧ se ⟦GAP: said⟧ se afermer ⟦GAP: it⟧ ël ⟦GAP: said⟧ donca lors ⟦GAP: witness⟧ y ie con se danter ⟦GAP: witnesses⟧.
+**3:81** Die rezever ⟦GAP: covenant⟧ de ⟦GAP: prophets⟧ ⟦GAP: inasmuch⟧ ajache ie ⟦GAP: given⟧ se de ⟦GAP: scripture⟧ y ⟦GAP: wisdom⟧ ⟦GAP: messenger⟧ ⟦GAP: come⟧ da se azerter chel se se ⟦GAP: believe⟧ te ël y sustenir ël ël ⟦GAP: said⟧ se afermer ⟦GAP: my⟧ ⟦GAP: covenant⟧ y tò ⟦GAP: it⟧ ⟦GAP: upon⟧ ⟦GAP: yourselves⟧ se ⟦GAP: said⟧ se afermer ⟦GAP: it⟧ ël ⟦GAP: said⟧ donca ⟦GAP: bear⟧ ⟦GAP: witness⟧ y ie con se danter ⟦GAP: witnesses⟧.
 
 **3:82** chi ⟦GAP: turns⟧ ⟦GAP: away⟧ ⟦GAP: after⟧ che chest ⟦GAP: deceitful⟧.
 
@@ -853,7 +853,7 @@ held open with it.
 
 **3:86** co Die ⟦GAP: guide⟧ popul chi ⟦GAP: disbelieved⟧ ⟦GAP: after⟧ ⟦GAP: believed⟧ y ⟦GAP: witnessed⟧ che ⟦GAP: messenger⟧ ⟦GAP: true⟧ y ⟦GAP: clear⟧ proa ⟦GAP: come⟧ da ⟦GAP: them⟧ Die ne ⟦GAP: guide⟧ ⟦GAP: unjust⟧ popul.
 
-**3:87** ⟦GAP: those⟧ si pena che ⟦GAP: upon⟧ ⟦GAP: them⟧ uton ⟦GAP: curse⟧ de Die y de ⟦GAP: angels⟧ y de duc ⟦GAP: mankind⟧.
+**3:87** ⟦GAP: those⟧ si pena che ⟦GAP: upon⟧ ⟦GAP: them⟧ ⟦GAP: falls⟧ ⟦GAP: curse⟧ de Die y de ⟦GAP: angels⟧ y de duc ⟦GAP: mankind⟧.
 
 **3:88** rester te ⟦GAP: it⟧ ⟦GAP: eternally⟧ zenza si pena ⟦GAP: eased⟧ de ⟦GAP: them⟧ y zenza ⟦GAP: reprieved⟧.
 
@@ -861,7 +861,7 @@ held open with it.
 
 **3:90** ajache per ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ ⟦GAP: after⟧ ⟦GAP: believed⟧ donca ⟦GAP: plunge⟧ ⟦GAP: deeper⟧ te ⟦GAP: disbelief⟧ si ⟦GAP: repentance⟧ ne ⟦GAP: accepted⟧ chest ⟦GAP: lost⟧.
 
-**3:91** ajache per ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ y morir ⟦GAP: disbelievers⟧ ⟦GAP: even⟧ tera pien de ⟦GAP: gold⟧ ne ⟦GAP: accepted⟧ de nia de ⟦GAP: them⟧ ël da emaner ⟦GAP: it⟧ per ⟦GAP: ransom⟧ chest ⟦GAP: painful⟧ ⟦GAP: torment⟧ y nia ⟦GAP: saviors⟧.
+**3:91** ajache per ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ y morir ⟦GAP: disbelievers⟧ ⟦GAP: even⟧ tera pien de ⟦GAP: gold⟧ ne ⟦GAP: accepted⟧ de nia de ⟦GAP: them⟧ ël da ⟦GAP: offer⟧ ⟦GAP: it⟧ per ⟦GAP: ransom⟧ chest ⟦GAP: painful⟧ ⟦GAP: torment⟧ y nia ⟦GAP: saviors⟧.
 
 **3:92** se ne arjonjer ⟦GAP: virtuous⟧ condujer nchin se dé de chel se ⟦GAP: cherish⟧ cochemei se dé ⟦GAP: away⟧ Die ⟦GAP: aware⟧ de ⟦GAP: it⟧.
 
@@ -887,7 +887,7 @@ held open with it.
 
 **3:103** y ⟦GAP: hold⟧ ⟦GAP: fast⟧ da ⟦GAP: rope⟧ de Die ⟦GAP: altogether⟧ y ne ⟦GAP: become⟧ spartir y ⟦GAP: remember⟧ Die ⟦GAP: blessings⟧ ⟦GAP: upon⟧ se co se ⟦GAP: enemies⟧ y ël ancunter ⟦GAP: your⟧ ⟦GAP: hearts⟧ y te si grazia se ⟦GAP: became⟧ ⟦GAP: brethren⟧ y se sun ⟦GAP: brink⟧ de ⟦GAP: pit⟧ de ⟦GAP: fire⟧ y ël ⟦GAP: saved⟧ se de ⟦GAP: it⟧ Die ⟦GAP: thus⟧ ⟦GAP: clarifies⟧ si ⟦GAP: revelations⟧ per se acioche che se ⟦GAP: guided⟧.
 
-**3:104** y lascer aló danter se comuniter cherder da ⟦GAP: virtue⟧ y avocat ⟦GAP: righteousness⟧ y ⟦GAP: deterring⟧ de ⟦GAP: evil⟧ chest ⟦GAP: successful⟧.
+**3:104** y lascer aló danter se ⟦GAP: community⟧ cherder da ⟦GAP: virtue⟧ y avocat ⟦GAP: righteousness⟧ y ⟦GAP: deterring⟧ de ⟦GAP: evil⟧ chest ⟦GAP: successful⟧.
 
 **3:105** y ne coche ⟦GAP: those⟧ chi ⟦GAP: separated⟧ y cunflic ⟦GAP: after⟧ ⟦GAP: clear⟧ proa ⟦GAP: came⟧ da ⟦GAP: them⟧ per ⟦GAP: them⟧ gran pena.
 
@@ -899,13 +899,13 @@ held open with it.
 
 **3:109** da Die ⟦GAP: belongs⟧ ⟦GAP: everything⟧ te ⟦GAP: heavens⟧ y ⟦GAP: everything⟧ sun tera y da Die duc ⟦GAP: events⟧ ⟦GAP: referred⟧.
 
-**3:110** se ⟦GAP: best⟧ comuniter che ⟦GAP: ever⟧ ⟦GAP: emerged⟧ per umanità se avocat chel moral y proibir chel ⟦GAP: immoral⟧ y ⟦GAP: believe⟧ te Die popul de ⟦GAP: scripture⟧ ⟦GAP: believed⟧ ⟦GAP: it⟧ ⟦GAP: better⟧ per ⟦GAP: them⟧ danter ⟦GAP: them⟧ ⟦GAP: believers⟧ enveze ⟦GAP: most⟧ de ⟦GAP: them⟧ ⟦GAP: sinners⟧.
+**3:110** se ⟦GAP: best⟧ ⟦GAP: community⟧ che ⟦GAP: ever⟧ ⟦GAP: emerged⟧ per umanità se avocat chel moral y proibir chel ⟦GAP: immoral⟧ y ⟦GAP: believe⟧ te Die popul de ⟦GAP: scripture⟧ ⟦GAP: believed⟧ ⟦GAP: it⟧ ⟦GAP: better⟧ per ⟦GAP: them⟧ danter ⟦GAP: them⟧ ⟦GAP: believers⟧ enveze ⟦GAP: most⟧ de ⟦GAP: them⟧ ⟦GAP: sinners⟧.
 
 **3:111** se se nia ⟦GAP: harm⟧ ⟦GAP: beyond⟧ ⟦GAP: insulting⟧ se y sce se ⟦GAP: fight⟧ se se ⟦GAP: turn⟧ ⟦GAP: around⟧ y ⟦GAP: flee⟧ donca se ne alesirer.
 
 **3:112** se ⟦GAP: humiliated⟧ ⟦GAP: wherever⟧ se ⟦GAP: encountered⟧ ora per ⟦GAP: rope⟧ de Die y ⟦GAP: rope⟧ de popul y se ⟦GAP: incurred⟧ ⟦GAP: wrath⟧ de Die y ⟦GAP: stricken⟧ con ⟦GAP: misery⟧ che ajache se ⟦GAP: rejected⟧ Die ⟦GAP: revelations⟧ y ⟦GAP: killed⟧ ⟦GAP: prophets⟧ ⟦GAP: unjustly⟧ che ajache se ⟦GAP: rebelled⟧ y cumetù ⟦GAP: aggression⟧.
 
-**3:113** se ne ⟦GAP: alike⟧ danter popul de ⟦GAP: scripture⟧ comuniter che ⟦GAP: upright⟧ se ⟦GAP: recite⟧ Die ⟦GAP: revelations⟧ ⟦GAP: throughout⟧ ⟦GAP: night⟧ y se ⟦GAP: prostrate⟧ se.
+**3:113** se ne ⟦GAP: alike⟧ danter popul de ⟦GAP: scripture⟧ ⟦GAP: community⟧ che ⟦GAP: upright⟧ se ⟦GAP: recite⟧ Die ⟦GAP: revelations⟧ ⟦GAP: throughout⟧ ⟦GAP: night⟧ y se ⟦GAP: prostrate⟧ se.
 
 **3:114** se ⟦GAP: believe⟧ te Die y ultim dì y avocat ⟦GAP: righteousness⟧ y proibir ⟦GAP: evil⟧ y snel da bon ⟦GAP: deeds⟧ chest danter ⟦GAP: righteous⟧.
 
@@ -913,15 +913,15 @@ held open with it.
 
 **3:116** ajache per ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ nience si gudiment ⟦GAP: nor⟧ si ⟦GAP: children⟧ ⟦GAP: avail⟧ ⟦GAP: them⟧ zeche contra Die chest abitant de ⟦GAP: fire⟧ ⟦GAP: abiding⟧ ⟦GAP: therein⟧ ⟦GAP: forever⟧.
 
-**3:117** ⟦GAP: parable⟧ de chel se ⟦GAP: spend⟧ te chest ⟦GAP: worldly⟧ vita che de ⟦GAP: frosty⟧ ⟦GAP: wind⟧ che scioper ⟦GAP: harvest⟧ de popul chi ⟦GAP: wronged⟧ si ⟦GAP: souls⟧ y ⟦GAP: destroys⟧ ⟦GAP: it⟧ Die ne ⟦GAP: wrong⟧ ⟦GAP: them⟧ enveze se ⟦GAP: wronged⟧ si ⟦GAP: own⟧ ⟦GAP: selves⟧.
+**3:117** ⟦GAP: parable⟧ de chel se ⟦GAP: spend⟧ te chest ⟦GAP: worldly⟧ vita che de ⟦GAP: frosty⟧ ⟦GAP: wind⟧ che ⟦GAP: strikes⟧ ⟦GAP: harvest⟧ de popul chi ⟦GAP: wronged⟧ si ⟦GAP: souls⟧ y ⟦GAP: destroys⟧ ⟦GAP: it⟧ Die ne ⟦GAP: wrong⟧ ⟦GAP: them⟧ enveze se ⟦GAP: wronged⟧ si ⟦GAP: own⟧ ⟦GAP: selves⟧.
 
 **3:118** O se chi ⟦GAP: believe⟧ ne ⟦GAP: befriend⟧ ⟦GAP: outsiders⟧ chi ⟦GAP: never⟧ ⟦GAP: cease⟧ da ⟦GAP: wish⟧ se ⟦GAP: harm⟧ se ⟦GAP: love⟧ da udëi se ⟦GAP: suffer⟧ ⟦GAP: hatred⟧ ⟦GAP: already⟧ resulter de si ⟦GAP: mouths⟧ enveze chel si ⟦GAP: hearts⟧ ⟦GAP: conceal⟧ ⟦GAP: worse⟧ se ⟦GAP: made⟧ nutizia ⟦GAP: clear⟧ per se sce se capir.
 
-**3:119** aló se se ⟦GAP: love⟧ ⟦GAP: them⟧ enveze se ne ⟦GAP: love⟧ se y se ⟦GAP: believe⟧ te ntier ⟦GAP: scripture⟧ y canche se ⟦GAP: meet⟧ se se dì se ⟦GAP: believe⟧ enveze canche se ⟦GAP: alone⟧ se ⟦GAP: bite⟧ si ⟦GAP: fingers⟧ te ⟦GAP: rage⟧ te se dì morir te ⟦GAP: your⟧ ⟦GAP: rage⟧ Die savei chel dé ⟦GAP: hearts⟧.
+**3:119** aló se se ⟦GAP: love⟧ ⟦GAP: them⟧ enveze se ne ⟦GAP: love⟧ se y se ⟦GAP: believe⟧ te ntier ⟦GAP: scripture⟧ y canche se ⟦GAP: meet⟧ se se dì se ⟦GAP: believe⟧ enveze canche se ⟦GAP: alone⟧ se ⟦GAP: bite⟧ si ⟦GAP: fingers⟧ te ⟦GAP: rage⟧ te se dì morir te ⟦GAP: your⟧ ⟦GAP: rage⟧ Die savei chel ⟦GAP: within⟧ ⟦GAP: hearts⟧.
 
 **3:120** sce zeche bon ⟦GAP: happens⟧ da se ⟦GAP: it⟧ cruzier ⟦GAP: them⟧ enveze sce zeche ⟦GAP: bad⟧ ⟦GAP: befalls⟧ se se ⟦GAP: rejoice⟧ te ⟦GAP: it⟧ enveze sce se ⟦GAP: persevere⟧ y mantenir ⟦GAP: righteousness⟧ si ⟦GAP: schemes⟧ ne ⟦GAP: harm⟧ se te duc Die ⟦GAP: comprehends⟧ chel se.
 
-**3:121** ⟦GAP: remember⟧ canche se ciancané ⟦GAP: your⟧ cesa te ⟦GAP: morning⟧ da assenier ⟦GAP: battle-positions⟧ per ⟦GAP: believers⟧ Die udir y savei.
+**3:121** ⟦GAP: remember⟧ canche se ⟦GAP: left⟧ ⟦GAP: your⟧ cesa te ⟦GAP: morning⟧ da assenier ⟦GAP: battle-positions⟧ per ⟦GAP: believers⟧ Die udir y savei.
 
 **3:122** canche doi grupa danter se belau ⟦GAP: faltered⟧ enveze Die si ⟦GAP: protector⟧ acioche te Die lascer ⟦GAP: believers⟧ meter si ⟦GAP: trust⟧.
 
@@ -933,7 +933,7 @@ held open with it.
 
 **3:126** Die ⟦GAP: made⟧ ⟦GAP: it⟧ enveze nutizia de ⟦GAP: hope⟧ per se y da ⟦GAP: reassure⟧ ⟦GAP: your⟧ ⟦GAP: hearts⟧ ⟦GAP: thereby⟧ ⟦GAP: victory⟧ ⟦GAP: comes⟧ ⟦GAP: only⟧ de Die ⟦GAP: almighty⟧ ⟦GAP: wise⟧.
 
-**3:127** ël ⟦GAP: thus⟧ ⟦GAP: cuts⟧ emaner toch de ⟦GAP: those⟧ chi ⟦GAP: disbelieved⟧ o ⟦GAP: subdues⟧ ⟦GAP: them⟧ acioche se ⟦GAP: retreat⟧ ⟦GAP: disappointed⟧.
+**3:127** ël ⟦GAP: thus⟧ ⟦GAP: cuts⟧ ⟦GAP: off⟧ toch de ⟦GAP: those⟧ chi ⟦GAP: disbelieved⟧ o ⟦GAP: subdues⟧ ⟦GAP: them⟧ acioche se ⟦GAP: retreat⟧ ⟦GAP: disappointed⟧.
 
 **3:128** ⟦GAP: it⟧ nia nterest de ⟦GAP: yours⟧ sce ël ⟦GAP: redeems⟧ ⟦GAP: them⟧ o ⟦GAP: punishes⟧ ⟦GAP: them⟧ se ⟦GAP: wrongdoers⟧.
 
@@ -945,7 +945,7 @@ held open with it.
 
 **3:132** y ⟦GAP: obey⟧ Die y ⟦GAP: messenger⟧ che se giapé ⟦GAP: mercy⟧.
 
-**3:133** y raza encontra ⟦GAP: forgiveness⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ y ⟦GAP: garden⟧ ajache ampl ajache ⟦GAP: heavens⟧ y tera precostitur per ⟦GAP: righteous⟧.
+**3:133** y ⟦GAP: race⟧ encontra ⟦GAP: forgiveness⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ y ⟦GAP: garden⟧ ajache ampl ajache ⟦GAP: heavens⟧ y tera precostitur per ⟦GAP: righteous⟧.
 
 **3:134** ⟦GAP: those⟧ chi dé te ⟦GAP: prosperity⟧ y ⟦GAP: adversity⟧ y ⟦GAP: those⟧ chi ⟦GAP: restrain⟧ ⟦GAP: anger⟧ y ⟦GAP: those⟧ chi ⟦GAP: forgive⟧ popul Die ⟦GAP: loves⟧ ⟦GAP: doers⟧ de bon.
 
@@ -969,7 +969,7 @@ held open with it.
 
 **3:144** Muhammad nia plu co ⟦GAP: messenger⟧ ⟦GAP: messengers⟧ dé sun do ël sce ël morir o giapé ⟦GAP: killed⟧ se ⟦GAP: turn⟧ sun ⟦GAP: your⟧ ⟦GAP: heels⟧ ël chi ⟦GAP: turns⟧ sun si ⟦GAP: heels⟧ ne ⟦GAP: harm⟧ Die te nia moda y Die ⟦GAP: reward⟧ ⟦GAP: appreciative⟧.
 
-**3:145** nia ⟦GAP: soul⟧ morir ora te Die partir te ⟦GAP: predetermined⟧ tëmp chi ⟦GAP: desires⟧ ⟦GAP: reward⟧ de tiera se dé ël cert de ⟦GAP: it⟧ y chi ⟦GAP: desires⟧ ⟦GAP: reward⟧ de ⟦GAP: hereafter⟧ se dé ël cert de ⟦GAP: it⟧ y se ⟦GAP: reward⟧ ⟦GAP: appreciative⟧.
+**3:145** nia ⟦GAP: soul⟧ morir ora te Die ⟦GAP: leave⟧ te ⟦GAP: predetermined⟧ tëmp chi ⟦GAP: desires⟧ ⟦GAP: reward⟧ de tiera se dé ël cert de ⟦GAP: it⟧ y chi ⟦GAP: desires⟧ ⟦GAP: reward⟧ de ⟦GAP: hereafter⟧ se dé ël cert de ⟦GAP: it⟧ y se ⟦GAP: reward⟧ ⟦GAP: appreciative⟧.
 
 **3:146** co truep ⟦GAP: prophet⟧ ⟦GAP: fought⟧ ⟦GAP: alongside⟧ ël ⟦GAP: numerous⟧ ⟦GAP: godly⟧ popul se ne ⟦GAP: waver⟧ per chel ⟦GAP: afflicted⟧ ⟦GAP: them⟧ te gaujer de Die ⟦GAP: nor⟧ se ⟦GAP: weaken⟧ ⟦GAP: nor⟧ se dé te Die ⟦GAP: loves⟧ ⟦GAP: those⟧ chi ⟦GAP: endure⟧.
 
@@ -983,15 +983,15 @@ held open with it.
 
 **3:151** se ⟦GAP: throw⟧ ⟦GAP: terror⟧ te ⟦GAP: hearts⟧ de ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ ajache se atribuir da Die ⟦GAP: partners⟧ per chel ël ⟦GAP: revealed⟧ nia ⟦GAP: sanction⟧ si ⟦GAP: lodging⟧ ⟦GAP: fire⟧ ⟦GAP: miserable⟧ ⟦GAP: lodging⟧ de ⟦GAP: evildoers⟧.
 
-**3:152** Die ⟦GAP: fulfilled⟧ si ⟦GAP: promise⟧ da se y se ⟦GAP: defeated⟧ ⟦GAP: them⟧ te si partir nchin canche se ⟦GAP: faltered⟧ y cunflic cumander y ⟦GAP: disobeyed⟧ ⟦GAP: after⟧ ël ⟦GAP: shown⟧ se chel se coche cert de se volei chest tiera y cert de se volei ⟦GAP: next⟧ donca ël ⟦GAP: turned⟧ se ⟦GAP: away⟧ de ⟦GAP: them⟧ da proa se enveze ël grazia se Die ⟦GAP: gracious⟧ encontra ⟦GAP: believers⟧.
+**3:152** Die ⟦GAP: fulfilled⟧ si ⟦GAP: promise⟧ da se y se ⟦GAP: defeated⟧ ⟦GAP: them⟧ te si ⟦GAP: leave⟧ nchin canche se ⟦GAP: faltered⟧ y cunflic cumander y ⟦GAP: disobeyed⟧ ⟦GAP: after⟧ ël ⟦GAP: shown⟧ se chel se ⟦GAP: like⟧ cert de se volei chest tiera y cert de se volei ⟦GAP: next⟧ donca ël ⟦GAP: turned⟧ se ⟦GAP: away⟧ de ⟦GAP: them⟧ da proa se enveze ël grazia se Die ⟦GAP: gracious⟧ encontra ⟦GAP: believers⟧.
 
 **3:153** ⟦GAP: remember⟧ canche se ⟦GAP: fled⟧ ne cura per zachei ⟦GAP: even⟧ ⟦GAP: though⟧ ⟦GAP: messenger⟧ cherder se de ⟦GAP: your⟧ ⟦GAP: rear⟧ donca ël ⟦GAP: repaid⟧ se con peina ⟦GAP: upon⟧ peina acioche che se ne ⟦GAP: grieve⟧ sön chel se ⟦GAP: missed⟧ o per chel ⟦GAP: afflicted⟧ se Die nfurmer de chel se.
 
-**3:154** donca ⟦GAP: after⟧ ⟦GAP: setback⟧ ël ⟦GAP: sent⟧ ju garanzia ⟦GAP: upon⟧ se ⟦GAP: slumber⟧ ⟦GAP: overcame⟧ cert de se entant auter cura ⟦GAP: only⟧ per se ⟦GAP: thinking⟧ de Die pensier che ⟦GAP: untrue⟧ pensier de ⟦GAP: ignorance⟧ dì zeche ⟦GAP: up⟧ da ca dì ⟦GAP: everything⟧ ⟦GAP: up⟧ da Die se ⟦GAP: conceal⟧ dé se chel se ne ⟦GAP: reveal⟧ da se y se dì sce ⟦GAP: it⟧ ⟦GAP: up⟧ da ca ⟦GAP: none⟧ de ca ⟦GAP: killed⟧ ca dì ⟦GAP: even⟧ sce se rester te ⟦GAP: your⟧ cesa ⟦GAP: those⟧ ⟦GAP: destined⟧ da ⟦GAP: killed⟧ merz te si mort ⟦GAP: beds⟧ Die ⟦GAP: thus⟧ proa chel te ⟦GAP: your⟧ ⟦GAP: minds⟧ y ⟦GAP: purifies⟧ chel te ⟦GAP: your⟧ ⟦GAP: hearts⟧ Die savei chel ⟦GAP: hearts⟧ ⟦GAP: contain⟧.
+**3:154** donca ⟦GAP: after⟧ ⟦GAP: setback⟧ ël ⟦GAP: sent⟧ ju garanzia ⟦GAP: upon⟧ se ⟦GAP: slumber⟧ ⟦GAP: overcame⟧ cert de se entant auter cura ⟦GAP: only⟧ per se ⟦GAP: thinking⟧ de Die pensier che ⟦GAP: untrue⟧ pensier de ⟦GAP: ignorance⟧ dì zeche ⟦GAP: up⟧ da ca dì ⟦GAP: everything⟧ ⟦GAP: up⟧ da Die se ⟦GAP: conceal⟧ ⟦GAP: within⟧ se chel se ne ⟦GAP: reveal⟧ da se y se dì sce ⟦GAP: it⟧ ⟦GAP: up⟧ da ca ⟦GAP: none⟧ de ca ⟦GAP: killed⟧ ca dì ⟦GAP: even⟧ sce se rester te ⟦GAP: your⟧ cesa ⟦GAP: those⟧ ⟦GAP: destined⟧ da ⟦GAP: killed⟧ ⟦GAP: marched⟧ te si mort ⟦GAP: beds⟧ Die ⟦GAP: thus⟧ proa chel te ⟦GAP: your⟧ ⟦GAP: minds⟧ y ⟦GAP: purifies⟧ chel te ⟦GAP: your⟧ ⟦GAP: hearts⟧ Die savei chel ⟦GAP: hearts⟧ ⟦GAP: contain⟧.
 
 **3:155** ⟦GAP: those⟧ de se chi ⟦GAP: turned⟧ insom sun dì canche doi ⟦GAP: armies⟧ ⟦GAP: clashed⟧ ⟦GAP: it⟧ ⟦GAP: satan⟧ chi gaujer ⟦GAP: them⟧ da ⟦GAP: backslide⟧ sun raport de cert de chel se ⟦GAP: earned⟧ enveze Die ⟦GAP: forgiven⟧ ⟦GAP: them⟧ Die ⟦GAP: forgiving⟧ y Prudent.
 
-**3:156** O se chi ⟦GAP: believe⟧ ne coche ⟦GAP: those⟧ chi ⟦GAP: disbelieved⟧ y ⟦GAP: said⟧ de si ⟦GAP: brethren⟧ chi merz te ⟦GAP: land⟧ o ⟦GAP: went⟧ sun ⟦GAP: offensive⟧ se rester con ca se ne morir o ⟦GAP: killed⟧ acioche che Die fé ⟦GAP: it⟧ gaujer de ⟦GAP: regret⟧ te si ⟦GAP: hearts⟧ Die dé vita y gaujer mort Die udëi de chel se.
+**3:156** O se chi ⟦GAP: believe⟧ ne coche ⟦GAP: those⟧ chi ⟦GAP: disbelieved⟧ y ⟦GAP: said⟧ de si ⟦GAP: brethren⟧ chi ⟦GAP: marched⟧ te ⟦GAP: land⟧ o ⟦GAP: went⟧ sun ⟦GAP: offensive⟧ se rester con ca se ne morir o ⟦GAP: killed⟧ acioche che Die fé ⟦GAP: it⟧ gaujer de ⟦GAP: regret⟧ te si ⟦GAP: hearts⟧ Die dé vita y gaujer mort Die udëi de chel se.
 
 **3:157** sce se ⟦GAP: killed⟧ te gaujer de Die o morir ⟦GAP: forgiveness⟧ y ⟦GAP: mercy⟧ de Die ⟦GAP: better⟧ co chel se ⟦GAP: hoard⟧.
 
@@ -1013,7 +1013,7 @@ held open with it.
 
 **3:166** chel ⟦GAP: befell⟧ se sun dì doi ⟦GAP: armies⟧ ⟦GAP: clashed⟧ con Die cunsens che ël savei ⟦GAP: believers⟧.
 
-**3:167** y che ël savei ⟦GAP: hypocrites⟧ y ⟦GAP: it⟧ ⟦GAP: said⟧ da ⟦GAP: them⟧ ⟦GAP: come⟧ ⟦GAP: fight⟧ te gaujer de Die o ⟦GAP: contribute⟧ se ⟦GAP: said⟧ sce se ⟦GAP: knew⟧ co da ⟦GAP: fight⟧ se ⟦GAP: followed⟧ se sun che dì se śaré da tradiment co se da crëidum se dì con si ⟦GAP: mouths⟧ chel ne te si ⟦GAP: hearts⟧ enveze Die savei chel se ⟦GAP: hide⟧.
+**3:167** y che ël savei ⟦GAP: hypocrites⟧ y ⟦GAP: it⟧ ⟦GAP: said⟧ da ⟦GAP: them⟧ ⟦GAP: come⟧ ⟦GAP: fight⟧ te gaujer de Die o ⟦GAP: contribute⟧ se ⟦GAP: said⟧ sce se ⟦GAP: knew⟧ co da ⟦GAP: fight⟧ se ⟦GAP: followed⟧ se sun che dì se ⟦GAP: closer⟧ da tradiment co se da crëidum se dì con si ⟦GAP: mouths⟧ chel ne te si ⟦GAP: hearts⟧ enveze Die savei chel se ⟦GAP: hide⟧.
 
 **3:168** ⟦GAP: those⟧ chi ⟦GAP: said⟧ de si ⟦GAP: brethren⟧ ajache se rester do se ⟦GAP: obeyed⟧ ca se ne ⟦GAP: killed⟧ dì donca ⟦GAP: avert⟧ mort de ⟦GAP: yourselves⟧ sce se ⟦GAP: truthful⟧.
 
@@ -1088,7 +1088,7 @@ held open with it.
 
 **4:2** y dé ⟦GAP: orphans⟧ si ⟦GAP: properties⟧ y ne muder ⟦GAP: bad⟧ per bon y ne ⟦GAP: consume⟧ si ⟦GAP: properties⟧ te ⟦GAP: combining⟧ ⟦GAP: them⟧ con ⟦GAP: yours⟧ per che ⟦GAP: serious⟧ ⟦GAP: sin⟧.
 
-**4:3** sce se ⟦GAP: fear⟧ se ⟦GAP: cannot⟧ at ⟦GAP: fairly⟧ encontra ⟦GAP: orphans⟧ donca marider ⟦GAP: women⟧ se coche doi o trei o cater enveze sce se ⟦GAP: fear⟧ se ne ⟦GAP: fair⟧ donca un o chel se ⟦GAP: already⟧ che fé ⟦GAP: it⟧ plu bonamenter che se schiver ⟦GAP: bias⟧.
+**4:3** sce se ⟦GAP: fear⟧ se ⟦GAP: cannot⟧ at ⟦GAP: fairly⟧ encontra ⟦GAP: orphans⟧ donca marider ⟦GAP: women⟧ se ⟦GAP: like⟧ doi o trei o cater enveze sce se ⟦GAP: fear⟧ se ne ⟦GAP: fair⟧ donca un o chel se ⟦GAP: already⟧ che fé ⟦GAP: it⟧ plu bonamenter che se schiver ⟦GAP: bias⟧.
 
 **4:4** dé ⟦GAP: women⟧ si ⟦GAP: dowries⟧ ⟦GAP: graciously⟧ enveze sce se ⟦GAP: willingly⟧ ⟦GAP: forego⟧ cert de ⟦GAP: it⟧ donca ⟦GAP: consume⟧ ⟦GAP: it⟧ con gudiment y ⟦GAP: pleasure⟧.
 
@@ -1100,13 +1100,13 @@ held open with it.
 
 **4:8** sce partizion ⟦GAP: attended⟧ te relatif y ⟦GAP: orphans⟧ y ⟦GAP: needy⟧ dé ⟦GAP: them⟧ zeche fòra de ⟦GAP: it⟧ y rujené da ⟦GAP: them⟧ ⟦GAP: kindly⟧.
 
-**4:9** ⟦GAP: those⟧ chi nterest ⟦GAP: about⟧ cajo de si ⟦GAP: weak⟧ ⟦GAP: children⟧ te cassa se partir ⟦GAP: them⟧ do ⟦GAP: fear⟧ Die y rujené aldò parola.
+**4:9** ⟦GAP: those⟧ chi nterest ⟦GAP: about⟧ cajo de si ⟦GAP: weak⟧ ⟦GAP: children⟧ te ⟦GAP: case⟧ se partir ⟦GAP: them⟧ do ⟦GAP: fear⟧ Die y rujené aldò parola.
 
 **4:10** ⟦GAP: those⟧ chi ⟦GAP: consume⟧ ⟦GAP: wealth⟧ de ⟦GAP: orphans⟧ ⟦GAP: illicitly⟧ ⟦GAP: consume⟧ ⟦GAP: only⟧ ⟦GAP: fire⟧ te si ⟦GAP: bellies⟧ y se ⟦GAP: roast⟧ te ⟦GAP: blaze⟧.
 
-**4:11** Die istruir se respet ⟦GAP: your⟧ ⟦GAP: children⟧ ⟦GAP: male⟧ rezever sostitutif de ⟦GAP: share⟧ de doi ⟦GAP: females⟧ sce se ⟦GAP: daughters⟧ plu co doi se giapé ⟦GAP: two-thirds⟧ de chel ël partir sce aló ⟦GAP: only⟧ un ëila giapé ⟦GAP: one-half⟧ ajache per genitor uniuno giapé ⟦GAP: one-sixth⟧ de chel ël partir sce ël ⟦GAP: children⟧ sce ël nia ⟦GAP: children⟧ y si genitor ⟦GAP: inherit⟧ de ël si oma giapé ⟦GAP: one-third⟧ sce ël ⟦GAP: siblings⟧ si oma giapé ⟦GAP: one-sixth⟧ ⟦GAP: after⟧ ⟦GAP: fulfilling⟧ nia ⟦GAP: bequest⟧ y retribuzion emaner ⟦GAP: debts⟧ ⟦GAP: your⟧ genitor y ⟦GAP: your⟧ ⟦GAP: children⟧ se ne savei chel śaré da se te previdenzia chest Die lege Die savei y Judicious.
+**4:11** Die istruir se respet ⟦GAP: your⟧ ⟦GAP: children⟧ ⟦GAP: male⟧ rezever sostitutif de ⟦GAP: share⟧ de doi ⟦GAP: females⟧ sce se ⟦GAP: daughters⟧ plu co doi se giapé ⟦GAP: two-thirds⟧ de chel ël partir sce aló ⟦GAP: only⟧ un ëila giapé ⟦GAP: one-half⟧ ajache per genitor uniuno giapé ⟦GAP: one-sixth⟧ de chel ël partir sce ël ⟦GAP: children⟧ sce ël nia ⟦GAP: children⟧ y si genitor ⟦GAP: inherit⟧ de ël si oma giapé ⟦GAP: one-third⟧ sce ël ⟦GAP: siblings⟧ si oma giapé ⟦GAP: one-sixth⟧ ⟦GAP: after⟧ ⟦GAP: fulfilling⟧ nia ⟦GAP: bequest⟧ y retribuzion ⟦GAP: off⟧ ⟦GAP: debts⟧ ⟦GAP: your⟧ genitor y ⟦GAP: your⟧ ⟦GAP: children⟧ se ne savei chel ⟦GAP: closer⟧ da se te previdenzia chest Die lege Die savei y Judicious.
 
-**4:12** se giapé ⟦GAP: one-half⟧ de chel ⟦GAP: your⟧ ⟦GAP: wives⟧ partir do sce se nia ⟦GAP: children⟧ sce se ⟦GAP: children⟧ se giapé ⟦GAP: one-fourth⟧ de chel se partir ⟦GAP: after⟧ ⟦GAP: fulfilling⟧ nia ⟦GAP: bequest⟧ y retribuzion emaner ⟦GAP: debts⟧ se giapé ⟦GAP: one-fourth⟧ de chel se partir do sce se nia ⟦GAP: children⟧ sce se ⟦GAP: children⟧ se giapé ⟦GAP: one-eighth⟧ de chel se partir ⟦GAP: after⟧ ⟦GAP: fulfilling⟧ nia ⟦GAP: bequest⟧ y retribuzion emaner ⟦GAP: debts⟧ sce berba o eila partir nience genitor ⟦GAP: nor⟧ ⟦GAP: children⟧ enveze ⟦GAP: brother⟧ o ⟦GAP: sister⟧ uniuno de ⟦GAP: them⟧ giapé ⟦GAP: one-sixth⟧ sce aló plu ⟦GAP: siblings⟧ se ⟦GAP: share⟧ ⟦GAP: one-third⟧ ⟦GAP: after⟧ ⟦GAP: fulfilling⟧ nia ⟦GAP: bequest⟧ y retribuzion emaner ⟦GAP: debts⟧ zenza nia ⟦GAP: prejudice⟧ chest de Die Die savei y ⟦GAP: clement⟧.
+**4:12** se giapé ⟦GAP: one-half⟧ de chel ⟦GAP: your⟧ ⟦GAP: wives⟧ partir do sce se nia ⟦GAP: children⟧ sce se ⟦GAP: children⟧ se giapé ⟦GAP: one-fourth⟧ de chel se partir ⟦GAP: after⟧ ⟦GAP: fulfilling⟧ nia ⟦GAP: bequest⟧ y retribuzion ⟦GAP: off⟧ ⟦GAP: debts⟧ se giapé ⟦GAP: one-fourth⟧ de chel se partir do sce se nia ⟦GAP: children⟧ sce se ⟦GAP: children⟧ se giapé ⟦GAP: one-eighth⟧ de chel se partir ⟦GAP: after⟧ ⟦GAP: fulfilling⟧ nia ⟦GAP: bequest⟧ y retribuzion ⟦GAP: off⟧ ⟦GAP: debts⟧ sce berba o eila partir nience genitor ⟦GAP: nor⟧ ⟦GAP: children⟧ enveze ⟦GAP: brother⟧ o ⟦GAP: sister⟧ uniuno de ⟦GAP: them⟧ giapé ⟦GAP: one-sixth⟧ sce aló plu ⟦GAP: siblings⟧ se ⟦GAP: share⟧ ⟦GAP: one-third⟧ ⟦GAP: after⟧ ⟦GAP: fulfilling⟧ nia ⟦GAP: bequest⟧ y retribuzion ⟦GAP: off⟧ ⟦GAP: debts⟧ zenza nia ⟦GAP: prejudice⟧ chest de Die Die savei y ⟦GAP: clement⟧.
 
 **4:13** chest ⟦GAP: bounds⟧ ⟦GAP: set⟧ te Die chi ⟦GAP: obeys⟧ Die y si ⟦GAP: messenger⟧ ël ⟦GAP: admit⟧ ël te ⟦GAP: gardens⟧ sot chel ruf ⟦GAP: flow⟧ da ⟦GAP: abide⟧ ⟦GAP: therein⟧ ⟦GAP: forever⟧ che gran ⟦GAP: attainment⟧.
 
@@ -1132,7 +1132,7 @@ held open with it.
 
 **4:24** y duc ⟦GAP: married⟧ ⟦GAP: women⟧ ora ⟦GAP: those⟧ se ⟦GAP: rightfully⟧ ⟦GAP: possess⟧ chest Die decret ⟦GAP: binding⟧ ⟦GAP: upon⟧ se ⟦GAP: permitted⟧ per se ⟦GAP: those⟧ che ⟦GAP: lie⟧ fòra chest limiter ⟦GAP: provided⟧ se ⟦GAP: seek⟧ ⟦GAP: them⟧ te legitim matrimone con ⟦GAP: gifts⟧ de ⟦GAP: your⟧ ben ⟦GAP: seeking⟧ ⟦GAP: wedlock⟧ ne ⟦GAP: prostitution⟧ sce se ⟦GAP: wish⟧ da goder ⟦GAP: them⟧ donca dé ⟦GAP: them⟧ si ⟦GAP: dowry⟧ legitim ublianza se ⟦GAP: commit⟧ nia fal te ⟦GAP: agreeing⟧ da nia muder da ⟦GAP: dowry⟧ Die ⟦GAP: all-knowing⟧ ⟦GAP: most⟧ ⟦GAP: wise⟧.
 
-**4:25** sce nia de se mancianza mesun da marider liede ⟦GAP: believing⟧ ⟦GAP: women⟧ ël marider un de ⟦GAP: believing⟧ ⟦GAP: maids⟧ sot ⟦GAP: your⟧ regulamentazion Die ben ⟦GAP: aware⟧ de ⟦GAP: your⟧ crëidum se de un autr marider ⟦GAP: them⟧ con cunsens de si ⟦GAP: guardians⟧ y dé ⟦GAP: them⟧ si ⟦GAP: recompense⟧ ⟦GAP: fairly⟧ da ⟦GAP: protected⟧ nience ⟦GAP: committing⟧ tradiment ⟦GAP: nor⟧ tò sucrët ⟦GAP: lovers⟧ canche se ⟦GAP: married⟧ sce se ⟦GAP: commit⟧ tradiment si pena ⟦GAP: half⟧ che de liede ⟦GAP: women⟧ che per ⟦GAP: those⟧ danter se chi ⟦GAP: fear⟧ uton te ⟦GAP: decadence⟧ enveze da eserziter ⟦GAP: self-restraint⟧ ⟦GAP: better⟧ per se Die ⟦GAP: most⟧ ⟦GAP: forgiving⟧ ⟦GAP: most⟧ ⟦GAP: merciful⟧.
+**4:25** sce nia de se mancianza mesun da marider liede ⟦GAP: believing⟧ ⟦GAP: women⟧ ël marider un de ⟦GAP: believing⟧ ⟦GAP: maids⟧ sot ⟦GAP: your⟧ regulamentazion Die ben ⟦GAP: aware⟧ de ⟦GAP: your⟧ crëidum se de un autr marider ⟦GAP: them⟧ con cunsens de si ⟦GAP: guardians⟧ y dé ⟦GAP: them⟧ si ⟦GAP: recompense⟧ ⟦GAP: fairly⟧ da ⟦GAP: protected⟧ nience ⟦GAP: committing⟧ tradiment ⟦GAP: nor⟧ tò sucrët ⟦GAP: lovers⟧ canche se ⟦GAP: married⟧ sce se ⟦GAP: commit⟧ tradiment si pena ⟦GAP: half⟧ che de liede ⟦GAP: women⟧ che per ⟦GAP: those⟧ danter se chi ⟦GAP: fear⟧ ⟦GAP: falling⟧ te ⟦GAP: decadence⟧ enveze da eserziter ⟦GAP: self-restraint⟧ ⟦GAP: better⟧ per se Die ⟦GAP: most⟧ ⟦GAP: forgiving⟧ ⟦GAP: most⟧ ⟦GAP: merciful⟧.
 
 **4:26** Die destiner da fé cossa ⟦GAP: clear⟧ da se y da ⟦GAP: guide⟧ se te moda de ⟦GAP: those⟧ do se y da ⟦GAP: redeem⟧ se Die ⟦GAP: most⟧ savei ⟦GAP: most⟧ ⟦GAP: wise⟧.
 
@@ -1140,7 +1140,7 @@ held open with it.
 
 **4:28** Die destiner da ⟦GAP: lighten⟧ ⟦GAP: your⟧ ⟦GAP: burden⟧ per uman ⟦GAP: created⟧ ⟦GAP: weak⟧.
 
-**4:29** O se chi ⟦GAP: believe⟧ ne ⟦GAP: consume⟧ uniuno auter ⟦GAP: wealth⟧ ⟦GAP: illicitly⟧ enveze sindacat te ⟦GAP: mutual⟧ cunsens y ne ⟦GAP: kill⟧ ⟦GAP: yourselves⟧ per Die ⟦GAP: merciful⟧ encontra se.
+**4:29** O se chi ⟦GAP: believe⟧ ne ⟦GAP: consume⟧ uniuno auter ⟦GAP: wealth⟧ ⟦GAP: illicitly⟧ enveze ⟦GAP: trade⟧ te ⟦GAP: mutual⟧ cunsens y ne ⟦GAP: kill⟧ ⟦GAP: yourselves⟧ per Die ⟦GAP: merciful⟧ encontra se.
 
 **4:30** chi che fòra de ⟦GAP: hostility⟧ y ⟦GAP: wrongdoing⟧ se ⟦GAP: cast⟧ ël te ⟦GAP: fire⟧ y che ⟦GAP: easy⟧ per Die.
 
@@ -1148,13 +1148,13 @@ held open with it.
 
 **4:32** ne ⟦GAP: covet⟧ chel Die ⟦GAP: given⟧ da cert de se te ⟦GAP: preference⟧ da auter per ⟦GAP: men⟧ ⟦GAP: share⟧ de chel se ⟦GAP: earned⟧ y per ⟦GAP: women⟧ ⟦GAP: share⟧ de chel se ⟦GAP: earned⟧ y damander Die de si ⟦GAP: bounty⟧ Die ⟦GAP: knowledge⟧ de ⟦GAP: everything⟧.
 
-**4:33** da duc se assenier ⟦GAP: beneficiaries⟧ te chel ciancané te genitor y relatif ⟦GAP: those⟧ con ⟦GAP: whom⟧ se ⟦GAP: made⟧ ⟦GAP: agreement⟧ dé ⟦GAP: them⟧ si ⟦GAP: share⟧ Die ⟦GAP: witness⟧ sön duc cossa.
+**4:33** da duc se assenier ⟦GAP: beneficiaries⟧ te chel ⟦GAP: left⟧ te genitor y relatif ⟦GAP: those⟧ con ⟦GAP: whom⟧ se ⟦GAP: made⟧ ⟦GAP: agreement⟧ dé ⟦GAP: them⟧ si ⟦GAP: share⟧ Die ⟦GAP: witness⟧ sön duc cossa.
 
-**4:34** ⟦GAP: men⟧ ⟦GAP: protectors⟧ y ⟦GAP: maintainers⟧ de ⟦GAP: women⟧ ajache Die ⟦GAP: given⟧ cert de ⟦GAP: them⟧ pro sön auter y ajache se ⟦GAP: spend⟧ fòra de si ⟦GAP: wealth⟧ bon ⟦GAP: women⟧ ⟦GAP: obedient⟧ ⟦GAP: guarding⟧ chel Die ⟦GAP: them⟧ ⟦GAP: guard⟧ ajache per ⟦GAP: those⟧ de ⟦GAP: whom⟧ se ⟦GAP: fear⟧ ⟦GAP: disloyalty⟧ ⟦GAP: admonish⟧ ⟦GAP: them⟧ y ⟦GAP: abandon⟧ ⟦GAP: them⟧ te si ⟦GAP: beds⟧ donca scioper ⟦GAP: them⟧ enveze sce se ⟦GAP: obey⟧ se ⟦GAP: seek⟧ nia moda contra ⟦GAP: them⟧ Die ⟦GAP: sublime⟧ gran.
+**4:34** ⟦GAP: men⟧ ⟦GAP: protectors⟧ y ⟦GAP: maintainers⟧ de ⟦GAP: women⟧ ajache Die ⟦GAP: given⟧ cert de ⟦GAP: them⟧ pro sön auter y ajache se ⟦GAP: spend⟧ fòra de si ⟦GAP: wealth⟧ bon ⟦GAP: women⟧ ⟦GAP: obedient⟧ ⟦GAP: guarding⟧ chel Die ⟦GAP: them⟧ ⟦GAP: guard⟧ ajache per ⟦GAP: those⟧ de ⟦GAP: whom⟧ se ⟦GAP: fear⟧ ⟦GAP: disloyalty⟧ ⟦GAP: admonish⟧ ⟦GAP: them⟧ y ⟦GAP: abandon⟧ ⟦GAP: them⟧ te si ⟦GAP: beds⟧ donca ⟦GAP: strike⟧ ⟦GAP: them⟧ enveze sce se ⟦GAP: obey⟧ se ⟦GAP: seek⟧ nia moda contra ⟦GAP: them⟧ Die ⟦GAP: sublime⟧ gran.
 
 **4:35** sce se ⟦GAP: fear⟧ ⟦GAP: breach⟧ danter doi ⟦GAP: appoint⟧ ⟦GAP: arbiter⟧ de si familia y ⟦GAP: arbiter⟧ de si familia sce se ⟦GAP: wish⟧ da ancunter Die ⟦GAP: bring⟧ ⟦GAP: them⟧ adum Die ⟦GAP: knowledgeable⟧ espert.
 
-**4:36** ⟦GAP: worship⟧ Die y ⟦GAP: ascribe⟧ nia ⟦GAP: partners⟧ da ël y bon da genitor y relatif y ⟦GAP: orphans⟧ y ⟦GAP: poor⟧ y ujin ⟦GAP: next⟧ usc y ⟦GAP: distant⟧ ujin y śaré ⟦GAP: associate⟧ y ⟦GAP: traveler⟧ y ⟦GAP: your⟧ ⟦GAP: servants⟧ Die ne ⟦GAP: love⟧ ⟦GAP: arrogant⟧ ⟦GAP: showoff⟧.
+**4:36** ⟦GAP: worship⟧ Die y ⟦GAP: ascribe⟧ nia ⟦GAP: partners⟧ da ël y bon da genitor y relatif y ⟦GAP: orphans⟧ y ⟦GAP: poor⟧ y ujin ⟦GAP: next⟧ usc y ⟦GAP: distant⟧ ujin y ⟦GAP: close⟧ ⟦GAP: associate⟧ y ⟦GAP: traveler⟧ y ⟦GAP: your⟧ ⟦GAP: servants⟧ Die ne ⟦GAP: love⟧ ⟦GAP: arrogant⟧ ⟦GAP: showoff⟧.
 
 **4:37** ⟦GAP: those⟧ chi ⟦GAP: stingy⟧ y ⟦GAP: exhort⟧ popul da ⟦GAP: stinginess⟧ y ⟦GAP: conceal⟧ chel Die ⟦GAP: given⟧ ⟦GAP: them⟧ de si ⟦GAP: bounty⟧ se precostitur per ⟦GAP: disbelievers⟧ ⟦GAP: disgraceful⟧ pena.
 
@@ -1164,7 +1164,7 @@ held open with it.
 
 **4:40** Die ne ⟦GAP: commit⟧ ⟦GAP: atom's⟧ peis de ⟦GAP: injustice⟧ y sce aló bon ⟦GAP: deed⟧ ël ⟦GAP: doubles⟧ ⟦GAP: it⟧ y dé de si ⟦GAP: presence⟧ ⟦GAP: sublime⟧ ndenisazion.
 
-**4:41** donca co ⟦GAP: it⟧ canche se ⟦GAP: bring⟧ ⟦GAP: witness⟧ de uni comuniter y se ⟦GAP: bring⟧ se ajache ⟦GAP: witness⟧ contra chest.
+**4:41** donca co ⟦GAP: it⟧ canche se ⟦GAP: bring⟧ ⟦GAP: witness⟧ de uni ⟦GAP: community⟧ y se ⟦GAP: bring⟧ se ajache ⟦GAP: witness⟧ contra chest.
 
 **4:42** sun che dì ⟦GAP: those⟧ chi ⟦GAP: disbelieved⟧ y ⟦GAP: disobeyed⟧ ⟦GAP: messenger⟧ ⟦GAP: wish⟧ che tera livel sön ⟦GAP: them⟧ se ⟦GAP: conceal⟧ nia de Die.
 
@@ -1206,15 +1206,15 @@ held open with it.
 
 **4:61** y canche ⟦GAP: it⟧ ⟦GAP: said⟧ da ⟦GAP: them⟧ ⟦GAP: come⟧ da chel Die ⟦GAP: revealed⟧ y da ⟦GAP: messenger⟧ se udëi ⟦GAP: hypocrites⟧ ⟦GAP: shunning⟧ se ⟦GAP: completely⟧.
 
-**4:62** co ⟦GAP: about⟧ canche ⟦GAP: disaster⟧ scioper ⟦GAP: them⟧ ajache chel si man meter inant y donca se ⟦GAP: come⟧ da se ⟦GAP: swearing⟧ te Die se ⟦GAP: only⟧ destiner ⟦GAP: goodwill⟧ y ⟦GAP: reconciliation⟧.
+**4:62** co ⟦GAP: about⟧ canche ⟦GAP: disaster⟧ ⟦GAP: strikes⟧ ⟦GAP: them⟧ ajache chel si man meter inant y donca se ⟦GAP: come⟧ da se ⟦GAP: swearing⟧ te Die se ⟦GAP: only⟧ destiner ⟦GAP: goodwill⟧ y ⟦GAP: reconciliation⟧.
 
 **4:63** se ⟦GAP: those⟧ ⟦GAP: whom⟧ Die savei chel te si ⟦GAP: hearts⟧ acioche ⟦GAP: ignore⟧ ⟦GAP: them⟧ y ⟦GAP: admonish⟧ ⟦GAP: them⟧ y dì da ⟦GAP: them⟧ nterest se ⟦GAP: penetrating⟧ parola.
 
-**4:64** se ne mander nia ⟦GAP: messenger⟧ ora da ⟦GAP: obeyed⟧ te Die partir se canche se ⟦GAP: wronged⟧ se ⟦GAP: come⟧ da se y ⟦GAP: prayed⟧ per Die ⟦GAP: forgiveness⟧ y ⟦GAP: messenger⟧ ⟦GAP: prayed⟧ per si ⟦GAP: forgiveness⟧ se ⟦GAP: found⟧ Die ⟦GAP: relenting⟧ y ⟦GAP: merciful⟧.
+**4:64** se ne mander nia ⟦GAP: messenger⟧ ora da ⟦GAP: obeyed⟧ te Die ⟦GAP: leave⟧ se canche se ⟦GAP: wronged⟧ se ⟦GAP: come⟧ da se y ⟦GAP: prayed⟧ per Die ⟦GAP: forgiveness⟧ y ⟦GAP: messenger⟧ ⟦GAP: prayed⟧ per si ⟦GAP: forgiveness⟧ se ⟦GAP: found⟧ Die ⟦GAP: relenting⟧ y ⟦GAP: merciful⟧.
 
-**4:65** enveze nia te ⟦GAP: your⟧ ⟦GAP: lord⟧ se ne ⟦GAP: believe⟧ nchin se cherder se da arbitrer te si cunflic y donca abiné dé se nia ⟦GAP: resentment⟧ respet ⟦GAP: your⟧ delibrazion y someter se ⟦GAP: completely⟧.
+**4:65** enveze nia te ⟦GAP: your⟧ ⟦GAP: lord⟧ se ne ⟦GAP: believe⟧ nchin se cherder se da arbitrer te si cunflic y donca abiné ⟦GAP: within⟧ se nia ⟦GAP: resentment⟧ respet ⟦GAP: your⟧ delibrazion y someter se ⟦GAP: completely⟧.
 
-**4:66** se decret per ⟦GAP: them⟧ ⟦GAP: kill⟧ ⟦GAP: yourselves⟧ o partir ⟦GAP: your⟧ cesa se ne fat ⟦GAP: it⟧ ora per degun de ⟦GAP: them⟧ enveze se fat chel se istruir da ⟦GAP: it⟧ ⟦GAP: better⟧ per ⟦GAP: them⟧ y azienda ⟦GAP: confirmation⟧.
+**4:66** se decret per ⟦GAP: them⟧ ⟦GAP: kill⟧ ⟦GAP: yourselves⟧ o partir ⟦GAP: your⟧ cesa se ne fat ⟦GAP: it⟧ ora per degun de ⟦GAP: them⟧ enveze se fat chel se istruir da ⟦GAP: it⟧ ⟦GAP: better⟧ per ⟦GAP: them⟧ y ⟦GAP: firmer⟧ ⟦GAP: confirmation⟧.
 
 **4:67** y se ⟦GAP: given⟧ ⟦GAP: them⟧ de ⟦GAP: our⟧ ⟦GAP: presence⟧ ⟦GAP: rich⟧ ndenisazion.
 
@@ -1248,7 +1248,7 @@ held open with it.
 
 **4:82** se ne ⟦GAP: ponder⟧ Quran ⟦GAP: it⟧ de nia auter co Die se ⟦GAP: found⟧ te ⟦GAP: it⟧ truep ⟦GAP: discrepancy⟧.
 
-**4:83** canche cert nuef de garanzia o ⟦GAP: alarm⟧ ⟦GAP: comes⟧ si moda se ⟦GAP: broadcast⟧ ⟦GAP: it⟧ enveze se ⟦GAP: referred⟧ ⟦GAP: it⟧ da ⟦GAP: messenger⟧ y da ⟦GAP: those⟧ te autorità danter ⟦GAP: them⟧ ⟦GAP: those⟧ chi stipuler cuntlujion de ⟦GAP: it⟧ ⟦GAP: comprehended⟧ ⟦GAP: it⟧ ⟦GAP: it⟧ ne per Die ⟦GAP: blessing⟧ y ⟦GAP: mercy⟧ ⟦GAP: upon⟧ se se ⟦GAP: followed⟧ ⟦GAP: devil⟧ ora per degun.
+**4:83** canche cert nuef de garanzia o ⟦GAP: alarm⟧ ⟦GAP: comes⟧ si moda se ⟦GAP: broadcast⟧ ⟦GAP: it⟧ enveze se ⟦GAP: referred⟧ ⟦GAP: it⟧ da ⟦GAP: messenger⟧ y da ⟦GAP: those⟧ te autorità danter ⟦GAP: them⟧ ⟦GAP: those⟧ chi ⟦GAP: draw⟧ cuntlujion de ⟦GAP: it⟧ ⟦GAP: comprehended⟧ ⟦GAP: it⟧ ⟦GAP: it⟧ ne per Die ⟦GAP: blessing⟧ y ⟦GAP: mercy⟧ ⟦GAP: upon⟧ se se ⟦GAP: followed⟧ ⟦GAP: devil⟧ ora per degun.
 
 **4:84** acioche ⟦GAP: fight⟧ te gaujer de Die se respunsabl ⟦GAP: only⟧ per ⟦GAP: yourself⟧ y ⟦GAP: rouse⟧ ⟦GAP: believers⟧ ⟦GAP: perhaps⟧ Die ⟦GAP: restrain⟧ de ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ Die ⟦GAP: stronger⟧ te y plu Punishing.
 
@@ -1262,11 +1262,11 @@ held open with it.
 
 **4:89** se ⟦GAP: love⟧ da udëi se ⟦GAP: disbelieve⟧ canche ajache se ⟦GAP: disbelieve⟧ acioche se ⟦GAP: become⟧ stes acioche ne ⟦GAP: befriend⟧ nia de ⟦GAP: them⟧ ⟦GAP: unless⟧ se ⟦GAP: emigrate⟧ te moda de Die sce se ⟦GAP: turn⟧ ⟦GAP: away⟧ ⟦GAP: seize⟧ ⟦GAP: them⟧ y ⟦GAP: execute⟧ ⟦GAP: them⟧ ⟦GAP: wherever⟧ se abiné ⟦GAP: them⟧ y ne tò de danter ⟦GAP: them⟧ ⟦GAP: allies⟧ o ⟦GAP: supporters⟧.
 
-**4:90** ora ⟦GAP: those⟧ chi ⟦GAP: join⟧ popul con ⟦GAP: whom⟧ se tratat o ⟦GAP: those⟧ chi ⟦GAP: come⟧ da se ⟦GAP: reluctant⟧ da ⟦GAP: fight⟧ se o ⟦GAP: fight⟧ si ⟦GAP: own⟧ popul Die ⟦GAP: willed⟧ ël ⟦GAP: given⟧ ⟦GAP: them⟧ facultà sön se y se ⟦GAP: fought⟧ se sce se ⟦GAP: withdraw⟧ de se y ne ⟦GAP: fight⟧ se y emaner se pesc donca Die assenier nia ⟦GAP: excuse⟧ per se contra ⟦GAP: them⟧.
+**4:90** ora ⟦GAP: those⟧ chi ⟦GAP: join⟧ popul con ⟦GAP: whom⟧ se tratat o ⟦GAP: those⟧ chi ⟦GAP: come⟧ da se ⟦GAP: reluctant⟧ da ⟦GAP: fight⟧ se o ⟦GAP: fight⟧ si ⟦GAP: own⟧ popul Die ⟦GAP: willed⟧ ël ⟦GAP: given⟧ ⟦GAP: them⟧ facultà sön se y se ⟦GAP: fought⟧ se sce se ⟦GAP: withdraw⟧ de se y ne ⟦GAP: fight⟧ se y ⟦GAP: offer⟧ se pesc donca Die assenier nia ⟦GAP: excuse⟧ per se contra ⟦GAP: them⟧.
 
-**4:91** se abiné auter chi volei garanzia de se y garanzia de si ⟦GAP: own⟧ popul enveze ⟦GAP: whenever⟧ se ⟦GAP: tempted⟧ te zevil ⟦GAP: discord⟧ se ⟦GAP: plunge⟧ te ⟦GAP: it⟧ acioche sce se ne ⟦GAP: withdraw⟧ de se ⟦GAP: nor⟧ emaner se pesc ⟦GAP: nor⟧ ⟦GAP: restrain⟧ si man ⟦GAP: seize⟧ ⟦GAP: them⟧ y ⟦GAP: execute⟧ ⟦GAP: them⟧ ⟦GAP: wherever⟧ se abiné ⟦GAP: them⟧ contra chest se ⟦GAP: given⟧ se ⟦GAP: clear⟧ autorisazion.
+**4:91** se abiné auter chi volei garanzia de se y garanzia de si ⟦GAP: own⟧ popul enveze ⟦GAP: whenever⟧ se ⟦GAP: tempted⟧ te zevil ⟦GAP: discord⟧ se ⟦GAP: plunge⟧ te ⟦GAP: it⟧ acioche sce se ne ⟦GAP: withdraw⟧ de se ⟦GAP: nor⟧ ⟦GAP: offer⟧ se pesc ⟦GAP: nor⟧ ⟦GAP: restrain⟧ si man ⟦GAP: seize⟧ ⟦GAP: them⟧ y ⟦GAP: execute⟧ ⟦GAP: them⟧ ⟦GAP: wherever⟧ se abiné ⟦GAP: them⟧ contra chest se ⟦GAP: given⟧ se ⟦GAP: clear⟧ autorisazion.
 
-**4:92** ⟦GAP: never⟧ ⟦GAP: believer⟧ ⟦GAP: kill⟧ autr ⟦GAP: believer⟧ ⟦GAP: unless⟧ te fal zachei chi ⟦GAP: kills⟧ ⟦GAP: believer⟧ te fal ⟦GAP: set⟧ liede ⟦GAP: believing⟧ ⟦GAP: slave⟧ y retribuzion ndenisazion da ⟦GAP: victim’s⟧ familia ⟦GAP: unless⟧ se remander ⟦GAP: it⟧ ajache ⟦GAP: charity⟧ sce ⟦GAP: victim⟧ ⟦GAP: belonged⟧ da popul chi ⟦GAP: hostile⟧ da se enveze ⟦GAP: believer⟧ donca ndenisazion da liede ⟦GAP: believing⟧ ⟦GAP: slave⟧ sce ël ⟦GAP: belonged⟧ da popul con ⟦GAP: whom⟧ se tratat donca ndenisazion ciancané sön da si familia y ⟦GAP: believing⟧ ⟦GAP: slave⟧ ⟦GAP: set⟧ liede zachei chi mancianza mesun ⟦GAP: fast⟧ per doi ⟦GAP: consecutive⟧ mens te moda de ⟦GAP: repentance⟧ da Die Die ⟦GAP: all-knowing⟧ ⟦GAP: most⟧ ⟦GAP: wise⟧.
+**4:92** ⟦GAP: never⟧ ⟦GAP: believer⟧ ⟦GAP: kill⟧ autr ⟦GAP: believer⟧ ⟦GAP: unless⟧ te fal zachei chi ⟦GAP: kills⟧ ⟦GAP: believer⟧ te fal ⟦GAP: set⟧ liede ⟦GAP: believing⟧ ⟦GAP: slave⟧ y retribuzion ndenisazion da ⟦GAP: victim’s⟧ familia ⟦GAP: unless⟧ se remander ⟦GAP: it⟧ ajache ⟦GAP: charity⟧ sce ⟦GAP: victim⟧ ⟦GAP: belonged⟧ da popul chi ⟦GAP: hostile⟧ da se enveze ⟦GAP: believer⟧ donca ndenisazion da liede ⟦GAP: believing⟧ ⟦GAP: slave⟧ sce ël ⟦GAP: belonged⟧ da popul con ⟦GAP: whom⟧ se tratat donca ndenisazion ⟦GAP: handed⟧ sön da si familia y ⟦GAP: believing⟧ ⟦GAP: slave⟧ ⟦GAP: set⟧ liede zachei chi mancianza mesun ⟦GAP: fast⟧ per doi ⟦GAP: consecutive⟧ mens te moda de ⟦GAP: repentance⟧ da Die Die ⟦GAP: all-knowing⟧ ⟦GAP: most⟧ ⟦GAP: wise⟧.
 
 **4:93** chi ⟦GAP: kills⟧ ⟦GAP: believer⟧ ⟦GAP: deliberately⟧ pena per ël ⟦GAP: hell⟧ ulache ël rester ⟦GAP: forever⟧ y Die ⟦GAP: angry⟧ con ël y ⟦GAP: curse⟧ ël y precostitur per ël ⟦GAP: terrible⟧ pena.
 
@@ -1282,11 +1282,11 @@ held open with it.
 
 **4:99** chest Die ben grazia ⟦GAP: them⟧ Die grazia y ⟦GAP: forgiving⟧.
 
-**4:100** zachei chi ⟦GAP: emigrates⟧ per ⟦GAP: sake⟧ de Die abiné sun tera truep luega de asil y ⟦GAP: plentitude⟧ zachei chi partir si cesa ⟦GAP: emigrating⟧ da Die y si ⟦GAP: messenger⟧ y donca ⟦GAP: overtaken⟧ te mort si ndenisazion uton sun Die Die ⟦GAP: forgiver⟧ ⟦GAP: most⟧ ⟦GAP: merciful⟧.
+**4:100** zachei chi ⟦GAP: emigrates⟧ per ⟦GAP: sake⟧ de Die abiné sun tera truep luega de asil y ⟦GAP: plentitude⟧ zachei chi partir si cesa ⟦GAP: emigrating⟧ da Die y si ⟦GAP: messenger⟧ y donca ⟦GAP: overtaken⟧ te mort si ndenisazion ⟦GAP: falls⟧ sun Die Die ⟦GAP: forgiver⟧ ⟦GAP: most⟧ ⟦GAP: merciful⟧.
 
 **4:101** canche se ⟦GAP: travel⟧ te ⟦GAP: land⟧ aló nia ⟦GAP: blame⟧ sun se per scurter ⟦GAP: prayers⟧ sce se ⟦GAP: fear⟧ che ⟦GAP: disbelievers⟧ ⟦GAP: harm⟧ se ⟦GAP: disbelievers⟧ ⟦GAP: your⟧ manifester ⟦GAP: enemies⟧.
 
-**4:102** canche se danter ⟦GAP: them⟧ y se ⟦GAP: stand⟧ da condujer ⟦GAP: them⟧ te ⟦GAP: prayer⟧ lascer grupa de ⟦GAP: them⟧ ⟦GAP: stand⟧ con se y lascer ⟦GAP: them⟧ ⟦GAP: hold⟧ si erma donca canche se fat si ⟦GAP: prostrations⟧ lascer ⟦GAP: them⟧ ⟦GAP: withdraw⟧ da ⟦GAP: rear⟧ y lascer autr grupa che ne ⟦GAP: prayed⟧ ⟦GAP: yet⟧ ⟦GAP: come⟧ inant y ⟦GAP: pray⟧ con se y lascer ⟦GAP: them⟧ tò si pruvedimënt y si erma ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ coche se da ⟦GAP: neglect⟧ ⟦GAP: your⟧ erma y ⟦GAP: your⟧ ⟦GAP: equipment⟧ acioche se atentat se te unic ⟦GAP: assault⟧ se ⟦GAP: commit⟧ nia fal sce se mpedì te plovei o ⟦GAP: sick⟧ te meter ju ⟦GAP: your⟧ erma enveze tò pruvedimënt ⟦GAP: indeed⟧ Die precostitur per ⟦GAP: disbelievers⟧ ⟦GAP: demeaning⟧ pena.
+**4:102** canche se danter ⟦GAP: them⟧ y se ⟦GAP: stand⟧ da condujer ⟦GAP: them⟧ te ⟦GAP: prayer⟧ lascer grupa de ⟦GAP: them⟧ ⟦GAP: stand⟧ con se y lascer ⟦GAP: them⟧ ⟦GAP: hold⟧ si erma donca canche se fat si ⟦GAP: prostrations⟧ lascer ⟦GAP: them⟧ ⟦GAP: withdraw⟧ da ⟦GAP: rear⟧ y lascer autr grupa che ne ⟦GAP: prayed⟧ ⟦GAP: yet⟧ ⟦GAP: come⟧ inant y ⟦GAP: pray⟧ con se y lascer ⟦GAP: them⟧ tò si pruvedimënt y si erma ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ ⟦GAP: like⟧ se da ⟦GAP: neglect⟧ ⟦GAP: your⟧ erma y ⟦GAP: your⟧ ⟦GAP: equipment⟧ acioche se atentat se te unic ⟦GAP: assault⟧ se ⟦GAP: commit⟧ nia fal sce se mpedì te plovei o ⟦GAP: sick⟧ te meter ju ⟦GAP: your⟧ erma enveze tò pruvedimënt ⟦GAP: indeed⟧ Die precostitur per ⟦GAP: disbelievers⟧ ⟦GAP: demeaning⟧ pena.
 
 **4:103** canche se ⟦GAP: completed⟧ ⟦GAP: prayer⟧ ⟦GAP: remember⟧ Die ⟦GAP: standing⟧ o senteda o sun ⟦GAP: your⟧ ⟦GAP: sides⟧ y canche se ⟦GAP: feel⟧ segurer ⟦GAP: perform⟧ ⟦GAP: prayer⟧ ⟦GAP: prayer⟧ ublient per ⟦GAP: believers⟧ te ⟦GAP: specific⟧ tëmp.
 
@@ -1366,11 +1366,11 @@ held open with it.
 
 **4:141** ⟦GAP: those⟧ chi ⟦GAP: lie⟧ te ⟦GAP: wait⟧ per se sce se arjonjer ⟦GAP: victory⟧ de Die se dì se ne con se enveze sce ⟦GAP: disbelievers⟧ giapé ⟦GAP: turn⟧ se dì se ne ⟦GAP: side⟧ con se y ⟦GAP: defend⟧ se de ⟦GAP: believers⟧ Die ⟦GAP: judge⟧ danter se sun dì de ⟦GAP: resurrection⟧ y Die dé ⟦GAP: disbelievers⟧ nia mesun de ⟦GAP: overcoming⟧ ⟦GAP: believers⟧.
 
-**4:142** ⟦GAP: hypocrites⟧ ⟦GAP: try⟧ da ⟦GAP: deceive⟧ Die enveze ël ⟦GAP: deceiving⟧ ⟦GAP: them⟧ y canche se ⟦GAP: stand⟧ per ⟦GAP: prayer⟧ se ⟦GAP: stand⟧ ⟦GAP: lazily⟧ prestazion emaner te dan de popul y ⟦GAP: remembering⟧ Die ⟦GAP: only⟧ pitl.
+**4:142** ⟦GAP: hypocrites⟧ ⟦GAP: try⟧ da ⟦GAP: deceive⟧ Die enveze ël ⟦GAP: deceiving⟧ ⟦GAP: them⟧ y canche se ⟦GAP: stand⟧ per ⟦GAP: prayer⟧ se ⟦GAP: stand⟧ ⟦GAP: lazily⟧ prestazion ⟦GAP: off⟧ te dan de popul y ⟦GAP: remembering⟧ Die ⟦GAP: only⟧ pitl.
 
 **4:143** ⟦GAP: wavering⟧ te danter nience con chest ⟦GAP: nor⟧ con ⟦GAP: those⟧ ⟦GAP: whomever⟧ Die mander ⟦GAP: astray⟧ se ⟦GAP: never⟧ abiné per ël moda.
 
-**4:144** O se chi ⟦GAP: believe⟧ ne ⟦GAP: befriend⟧ ⟦GAP: disbelievers⟧ plutost co ⟦GAP: believers⟧ se volei da dé Die ⟦GAP: clear⟧ cassa contra se.
+**4:144** O se chi ⟦GAP: believe⟧ ne ⟦GAP: befriend⟧ ⟦GAP: disbelievers⟧ plutost co ⟦GAP: believers⟧ se volei da dé Die ⟦GAP: clear⟧ ⟦GAP: case⟧ contra se.
 
 **4:145** ⟦GAP: hypocrites⟧ te ⟦GAP: lowest⟧ livel de ⟦GAP: fire⟧ y se abiné nia alesirer per ⟦GAP: them⟧.
 
@@ -1378,7 +1378,7 @@ held open with it.
 
 **4:147** chel Die ⟦GAP: accomplish⟧ te ⟦GAP: your⟧ pena sce se ⟦GAP: given⟧ dilan y ⟦GAP: believed⟧ Die ⟦GAP: appreciative⟧ y ⟦GAP: cognizant⟧.
 
-**4:148** Die ne coche publich ⟦GAP: uttering⟧ de ⟦GAP: bad⟧ rujeneda ⟦GAP: unless⟧ zachei ⟦GAP: wronged⟧ Die udir y savei.
+**4:148** Die ne ⟦GAP: like⟧ publich ⟦GAP: uttering⟧ de ⟦GAP: bad⟧ rujeneda ⟦GAP: unless⟧ zachei ⟦GAP: wronged⟧ Die udir y savei.
 
 **4:149** sce se lascer bon ⟦GAP: deed⟧ ⟦GAP: shown⟧ o ⟦GAP: conceal⟧ ⟦GAP: it⟧ o grazia ⟦GAP: offense⟧ Die grazia y ⟦GAP: capable⟧.
 
@@ -1414,7 +1414,7 @@ held open with it.
 
 **4:165** ⟦GAP: messengers⟧ ⟦GAP: delivering⟧ bon nuef y ⟦GAP: bringing⟧ ⟦GAP: warnings⟧ acioche che popul nia ⟦GAP: excuse⟧ do Die ⟦GAP: after⟧ ⟦GAP: coming⟧ de ⟦GAP: messengers⟧ Die ⟦GAP: powerful⟧ y ⟦GAP: wise⟧.
 
-**4:166** enveze Die lors ⟦GAP: witness⟧ da chel ël ⟦GAP: revealed⟧ da se ël ⟦GAP: revealed⟧ ⟦GAP: it⟧ con si ⟦GAP: knowledge⟧ y ⟦GAP: angels⟧ lors ⟦GAP: witness⟧ ⟦GAP: though⟧ Die ⟦GAP: sufficient⟧ ⟦GAP: witness⟧.
+**4:166** enveze Die ⟦GAP: bears⟧ ⟦GAP: witness⟧ da chel ël ⟦GAP: revealed⟧ da se ël ⟦GAP: revealed⟧ ⟦GAP: it⟧ con si ⟦GAP: knowledge⟧ y ⟦GAP: angels⟧ ⟦GAP: bear⟧ ⟦GAP: witness⟧ ⟦GAP: though⟧ Die ⟦GAP: sufficient⟧ ⟦GAP: witness⟧.
 
 **4:167** ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ y ⟦GAP: repel⟧ de Die tru ⟦GAP: gone⟧ ⟦GAP: far⟧ ⟦GAP: astray⟧.
 
@@ -1441,9 +1441,9 @@ held open with it.
 
 **5:1** O se chi ⟦GAP: believe⟧ ⟦GAP: fulfill⟧ ⟦GAP: your⟧ ⟦GAP: commitments⟧ ⟦GAP: livestock⟧ tier ⟦GAP: permitted⟧ per se ora ⟦GAP: those⟧ ⟦GAP: specified⟧ da se enveze ne ⟦GAP: wild⟧ ⟦GAP: game⟧ entant se te ⟦GAP: pilgrim⟧ ⟦GAP: sanctity⟧ Die decret cochemei ël ⟦GAP: wills⟧.
 
-**5:2** O se chi ⟦GAP: believe⟧ ne viuler Die ⟦GAP: sacraments⟧ ⟦GAP: nor⟧ sant mens ⟦GAP: nor⟧ ⟦GAP: offerings⟧ ⟦GAP: nor⟧ ⟦GAP: garlanded⟧ ⟦GAP: nor⟧ ⟦GAP: those⟧ seurastant per sant cesa ⟦GAP: seeking⟧ ⟦GAP: blessings⟧ de si ⟦GAP: lord⟧ y apurvazion canche se ciancané ⟦GAP: pilgrim⟧ ⟦GAP: sanctity⟧ se nrescida y lascer ne ⟦GAP: hatred⟧ de popul chi ⟦GAP: barred⟧ se de sant ⟦GAP: mosque⟧ ⟦GAP: incite⟧ se da ⟦GAP: aggression⟧ y ⟦GAP: cooperate⟧ con un autr te ⟦GAP: virtuous⟧ condujer y ⟦GAP: conscience⟧ y ne ⟦GAP: cooperate⟧ con un autr te ⟦GAP: sin⟧ y ⟦GAP: hostility⟧ y ⟦GAP: fear⟧ Die Die ⟦GAP: severe⟧ te pena.
+**5:2** O se chi ⟦GAP: believe⟧ ne viuler Die ⟦GAP: sacraments⟧ ⟦GAP: nor⟧ sant mens ⟦GAP: nor⟧ ⟦GAP: offerings⟧ ⟦GAP: nor⟧ ⟦GAP: garlanded⟧ ⟦GAP: nor⟧ ⟦GAP: those⟧ seurastant per sant cesa ⟦GAP: seeking⟧ ⟦GAP: blessings⟧ de si ⟦GAP: lord⟧ y apurvazion canche se ⟦GAP: left⟧ ⟦GAP: pilgrim⟧ ⟦GAP: sanctity⟧ se nrescida y lascer ne ⟦GAP: hatred⟧ de popul chi ⟦GAP: barred⟧ se de sant ⟦GAP: mosque⟧ ⟦GAP: incite⟧ se da ⟦GAP: aggression⟧ y ⟦GAP: cooperate⟧ con un autr te ⟦GAP: virtuous⟧ condujer y ⟦GAP: conscience⟧ y ne ⟦GAP: cooperate⟧ con un autr te ⟦GAP: sin⟧ y ⟦GAP: hostility⟧ y ⟦GAP: fear⟧ Die Die ⟦GAP: severe⟧ te pena.
 
-**5:3** pruibid per se ⟦GAP: carrion⟧ ⟦GAP: blood⟧ ⟦GAP: flesh⟧ de ⟦GAP: swine⟧ y tier ⟦GAP: dedicated⟧ da auter co Die nce ⟦GAP: flesh⟧ de tier ⟦GAP: strangled⟧ ⟦GAP: killed⟧ ⟦GAP: violently⟧ ⟦GAP: killed⟧ te uton ⟦GAP: gored⟧ da mort ⟦GAP: mangled⟧ te ⟦GAP: wild⟧ tier ora chel se ⟦GAP: rescue⟧ y tier ⟦GAP: sacrificed⟧ sun ⟦GAP: altars⟧ y eserziter de stipuler ⟦GAP: lots⟧ per ⟦GAP: it⟧ ⟦GAP: immoral⟧ anché ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ ⟦GAP: despaired⟧ de ⟦GAP: your⟧ religion acioche ne ⟦GAP: fear⟧ ⟦GAP: them⟧ enveze ⟦GAP: fear⟧ ca anché ie ⟦GAP: perfected⟧ ⟦GAP: your⟧ religion per se y ⟦GAP: completed⟧ ⟦GAP: my⟧ ⟦GAP: favor⟧ ⟦GAP: upon⟧ se y aproer Islam ajache religion per se enveze chi ⟦GAP: compelled⟧ te ⟦GAP: hunger⟧ con nia ⟦GAP: intent⟧ de ⟦GAP: wrongdoing⟧ Die ⟦GAP: forgiving⟧ y ⟦GAP: merciful⟧.
+**5:3** pruibid per se ⟦GAP: carrion⟧ ⟦GAP: blood⟧ ⟦GAP: flesh⟧ de ⟦GAP: swine⟧ y tier ⟦GAP: dedicated⟧ da auter co Die nce ⟦GAP: flesh⟧ de tier ⟦GAP: strangled⟧ ⟦GAP: killed⟧ ⟦GAP: violently⟧ ⟦GAP: killed⟧ te ⟦GAP: fall⟧ ⟦GAP: gored⟧ da mort ⟦GAP: mangled⟧ te ⟦GAP: wild⟧ tier ora chel se ⟦GAP: rescue⟧ y tier ⟦GAP: sacrificed⟧ sun ⟦GAP: altars⟧ y eserziter de ⟦GAP: drawing⟧ ⟦GAP: lots⟧ per ⟦GAP: it⟧ ⟦GAP: immoral⟧ anché ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ ⟦GAP: despaired⟧ de ⟦GAP: your⟧ religion acioche ne ⟦GAP: fear⟧ ⟦GAP: them⟧ enveze ⟦GAP: fear⟧ ca anché ie ⟦GAP: perfected⟧ ⟦GAP: your⟧ religion per se y ⟦GAP: completed⟧ ⟦GAP: my⟧ ⟦GAP: favor⟧ ⟦GAP: upon⟧ se y aproer Islam ajache religion per se enveze chi ⟦GAP: compelled⟧ te ⟦GAP: hunger⟧ con nia ⟦GAP: intent⟧ de ⟦GAP: wrongdoing⟧ Die ⟦GAP: forgiving⟧ y ⟦GAP: merciful⟧.
 
 **5:4** se damander se chel ⟦GAP: permitted⟧ per ⟦GAP: them⟧ dì ⟦GAP: permitted⟧ per se duc bon cossa ⟦GAP: including⟧ chel educher cian y ⟦GAP: falcons⟧ pië per se se educher ⟦GAP: them⟧ aldò da chel Die ⟦GAP: taught⟧ se acioche ⟦GAP: eat⟧ de chel se pië per se y pronunzier Die inom sön ⟦GAP: it⟧ y ⟦GAP: fear⟧ Die Die ⟦GAP: swift⟧ te ⟦GAP: reckoning⟧.
 
@@ -1495,7 +1495,7 @@ held open with it.
 
 **5:28** sce se ⟦GAP: extend⟧ ⟦GAP: your⟧ man da ⟦GAP: kill⟧ ca ie ne ⟦GAP: extend⟧ ⟦GAP: my⟧ man da ⟦GAP: kill⟧ se per ie ⟦GAP: fear⟧ Die ⟦GAP: lord⟧ de tiera.
 
-**5:29** ie plutost se lors ⟦GAP: my⟧ ⟦GAP: sin⟧ y ⟦GAP: your⟧ ⟦GAP: sin⟧ y se ⟦GAP: become⟧ danter ⟦GAP: inmates⟧ de ⟦GAP: fire⟧ chësc ⟦GAP: reward⟧ per ⟦GAP: evildoers⟧.
+**5:29** ie plutost se ⟦GAP: bear⟧ ⟦GAP: my⟧ ⟦GAP: sin⟧ y ⟦GAP: your⟧ ⟦GAP: sin⟧ y se ⟦GAP: become⟧ danter ⟦GAP: inmates⟧ de ⟦GAP: fire⟧ chësc ⟦GAP: reward⟧ per ⟦GAP: evildoers⟧.
 
 **5:30** donca si ⟦GAP: soul⟧ ⟦GAP: prompted⟧ ël da ⟦GAP: kill⟧ si ⟦GAP: brother⟧ acioche ël ⟦GAP: killed⟧ ël y ⟦GAP: became⟧ un de ⟦GAP: losers⟧.
 
@@ -1503,7 +1503,7 @@ held open with it.
 
 **5:32** ajache de che se ⟦GAP: ordained⟧ per ⟦GAP: children⟧ de Israel che chi ⟦GAP: kills⟧ persona ⟦GAP: unless⟧ ⟦GAP: it⟧ per ⟦GAP: murder⟧ o ⟦GAP: corruption⟧ sun tera ⟦GAP: it⟧ ajache sce ël ⟦GAP: killed⟧ ⟦GAP: whole⟧ de ⟦GAP: mankind⟧ y chi ⟦GAP: saves⟧ ⟦GAP: it⟧ ⟦GAP: it⟧ ajache sce ël ⟦GAP: saved⟧ ⟦GAP: whole⟧ de ⟦GAP: mankind⟧ ⟦GAP: our⟧ ⟦GAP: messengers⟧ ⟦GAP: came⟧ da ⟦GAP: them⟧ con ⟦GAP: clarifications⟧ enveze ⟦GAP: even⟧ ⟦GAP: after⟧ che truep de ⟦GAP: them⟧ ⟦GAP: continue⟧ da ⟦GAP: commit⟧ ⟦GAP: excesses⟧ te ⟦GAP: land⟧.
 
-**5:33** pena per ⟦GAP: those⟧ chi ⟦GAP: fight⟧ Die y si ⟦GAP: messenger⟧ y ⟦GAP: strive⟧ da defujion ⟦GAP: corruption⟧ sun tera che se ⟦GAP: killed⟧ o ⟦GAP: crucified⟧ o si man y ⟦GAP: feet⟧ ⟦GAP: cut⟧ emaner sun ⟦GAP: opposite⟧ ⟦GAP: sides⟧ o ⟦GAP: banished⟧ de ⟦GAP: land⟧ che da ⟦GAP: disgrace⟧ ⟦GAP: them⟧ te chest vita y te ⟦GAP: hereafter⟧ se ⟦GAP: terrible⟧ pena.
+**5:33** pena per ⟦GAP: those⟧ chi ⟦GAP: fight⟧ Die y si ⟦GAP: messenger⟧ y ⟦GAP: strive⟧ da defujion ⟦GAP: corruption⟧ sun tera che se ⟦GAP: killed⟧ o ⟦GAP: crucified⟧ o si man y ⟦GAP: feet⟧ ⟦GAP: cut⟧ ⟦GAP: off⟧ sun ⟦GAP: opposite⟧ ⟦GAP: sides⟧ o ⟦GAP: banished⟧ de ⟦GAP: land⟧ che da ⟦GAP: disgrace⟧ ⟦GAP: them⟧ te chest vita y te ⟦GAP: hereafter⟧ se ⟦GAP: terrible⟧ pena.
 
 **5:34** ora per ⟦GAP: those⟧ chi ⟦GAP: repent⟧ do se ⟦GAP: apprehend⟧ ⟦GAP: them⟧ acioche savei che Die ⟦GAP: forgiving⟧ y ⟦GAP: merciful⟧.
 
@@ -1535,13 +1535,13 @@ held open with it.
 
 **5:48** y se ⟦GAP: revealed⟧ da se ⟦GAP: book⟧ con ⟦GAP: truth⟧ cunvalider ⟦GAP: scripture⟧ che ⟦GAP: preceded⟧ ⟦GAP: it⟧ y ⟦GAP: superseding⟧ ⟦GAP: it⟧ acioche ⟦GAP: judge⟧ danter ⟦GAP: them⟧ aldò da chel Die ⟦GAP: revealed⟧ y ne ⟦GAP: follow⟧ si ⟦GAP: desires⟧ sce se ⟦GAP: differ⟧ de ⟦GAP: truth⟧ che ⟦GAP: come⟧ da se per uniuno de se se assenier lege y moda Die ⟦GAP: willed⟧ ël ⟦GAP: made⟧ se unic nazion enveze ël proa se per chel ël ⟦GAP: given⟧ se acioche ⟦GAP: compete⟧ te ⟦GAP: righteousness⟧ da Die ⟦GAP: your⟧ ⟦GAP: return⟧ duc de se donca ël nfurmer se de chel se cunflic.
 
-**5:49** y ⟦GAP: judge⟧ danter ⟦GAP: them⟧ aldò da chel Die ⟦GAP: revealed⟧ y ne ⟦GAP: follow⟧ si ⟦GAP: desires⟧ y ⟦GAP: beware⟧ de ⟦GAP: them⟧ ⟦GAP: lest⟧ se ⟦GAP: lure⟧ se ⟦GAP: away⟧ de cert de chel Die ⟦GAP: revealed⟧ da se enveze sce se ⟦GAP: turn⟧ ⟦GAP: away⟧ savei che Die destiner da scioper ⟦GAP: them⟧ con cert de si ⟦GAP: sins⟧ te dat gran truep popul corompe.
+**5:49** y ⟦GAP: judge⟧ danter ⟦GAP: them⟧ aldò da chel Die ⟦GAP: revealed⟧ y ne ⟦GAP: follow⟧ si ⟦GAP: desires⟧ y ⟦GAP: beware⟧ de ⟦GAP: them⟧ ⟦GAP: lest⟧ se ⟦GAP: lure⟧ se ⟦GAP: away⟧ de cert de chel Die ⟦GAP: revealed⟧ da se enveze sce se ⟦GAP: turn⟧ ⟦GAP: away⟧ savei che Die destiner da ⟦GAP: strike⟧ ⟦GAP: them⟧ con cert de si ⟦GAP: sins⟧ te dat gran truep popul corompe.
 
 **5:50** ⟦GAP: it⟧ lege de tëmp de ⟦GAP: ignorance⟧ che se ⟦GAP: desire⟧ chi ⟦GAP: better⟧ co Die te ⟦GAP: judgment⟧ per popul chi cert.
 
 **5:51** O se chi ⟦GAP: believe⟧ ne tò Jews y Christians ajache ⟦GAP: allies⟧ cert de ⟦GAP: them⟧ ⟦GAP: allies⟧ de un autr chi de se ⟦GAP: allies⟧ se con ⟦GAP: them⟧ un de ⟦GAP: them⟧ Die ne ⟦GAP: guide⟧ ⟦GAP: wrongdoing⟧ popul.
 
-**5:52** se udëi ⟦GAP: those⟧ te ⟦GAP: whose⟧ ⟦GAP: hearts⟧ malatia raza encontra ⟦GAP: them⟧ se dì se ⟦GAP: fear⟧ ⟦GAP: wheel⟧ de cajo ⟦GAP: turn⟧ contra ca enveze ⟦GAP: perhaps⟧ Die ⟦GAP: bring⟧ ⟦GAP: about⟧ ⟦GAP: victory⟧ o cert ⟦GAP: event⟧ de si fé ⟦GAP: thereupon⟧ se ⟦GAP: regret⟧ chel se ⟦GAP: concealed⟧ dé se.
+**5:52** se udëi ⟦GAP: those⟧ te ⟦GAP: whose⟧ ⟦GAP: hearts⟧ malatia ⟦GAP: racing⟧ encontra ⟦GAP: them⟧ se dì se ⟦GAP: fear⟧ ⟦GAP: wheel⟧ de cajo ⟦GAP: turn⟧ contra ca enveze ⟦GAP: perhaps⟧ Die ⟦GAP: bring⟧ ⟦GAP: about⟧ ⟦GAP: victory⟧ o cert ⟦GAP: event⟧ de si fé ⟦GAP: thereupon⟧ se ⟦GAP: regret⟧ chel se ⟦GAP: concealed⟧ ⟦GAP: within⟧ se.
 
 **5:53** ⟦GAP: those⟧ chi ⟦GAP: believe⟧ dì chest un chi ⟦GAP: swore⟧ te Die con si ⟦GAP: strongest⟧ jurament che se con se si at ⟦GAP: failed⟧ acioche se ⟦GAP: became⟧ ⟦GAP: losers⟧.
 
@@ -1551,7 +1551,7 @@ held open with it.
 
 **5:56** chi ⟦GAP: allies⟧ se con Die y si ⟦GAP: messenger⟧ y ⟦GAP: those⟧ chi ⟦GAP: believe⟧ ⟦GAP: surely⟧ ⟦GAP: party⟧ de Die ⟦GAP: victorious⟧.
 
-**5:57** O se chi ⟦GAP: believe⟧ ne ⟦GAP: befriend⟧ ⟦GAP: those⟧ chi tò ⟦GAP: your⟧ religion te ⟦GAP: mockery⟧ y ajache sportif se de danter ⟦GAP: those⟧ chi ⟦GAP: given⟧ ⟦GAP: scripture⟧ do se o ⟦GAP: disbelievers⟧ y ⟦GAP: obey⟧ Die sce se ⟦GAP: believers⟧.
+**5:57** O se chi ⟦GAP: believe⟧ ne ⟦GAP: befriend⟧ ⟦GAP: those⟧ chi tò ⟦GAP: your⟧ religion te ⟦GAP: mockery⟧ y ajache ⟦GAP: sport⟧ se de danter ⟦GAP: those⟧ chi ⟦GAP: given⟧ ⟦GAP: scripture⟧ do se o ⟦GAP: disbelievers⟧ y ⟦GAP: obey⟧ Die sce se ⟦GAP: believers⟧.
 
 **5:58** canche se cherder da ⟦GAP: prayer⟧ se tò ⟦GAP: it⟧ ajache ⟦GAP: joke⟧ y ⟦GAP: trifle⟧ che ajache se popul chi ne rejon.
 
@@ -1569,7 +1569,7 @@ held open with it.
 
 **5:65** popul de Scriputure ⟦GAP: believed⟧ y ⟦GAP: righteous⟧ se ⟦GAP: remitted⟧ si ⟦GAP: sins⟧ y ⟦GAP: admitted⟧ ⟦GAP: them⟧ te ⟦GAP: gardens⟧ de ⟦GAP: bliss⟧.
 
-**5:66** se usserver Torah y Gospel y chel ⟦GAP: revealed⟧ da ⟦GAP: them⟧ de si ⟦GAP: lord⟧ se ⟦GAP: consumed⟧ ⟦GAP: amply⟧ de ⟦GAP: above⟧ ⟦GAP: them⟧ y de sot si ⟦GAP: feet⟧ danter ⟦GAP: them⟧ ⟦GAP: moderate⟧ comuniter enveze ⟦GAP: evil⟧ chel truep de ⟦GAP: them⟧ ⟦GAP: doing⟧.
+**5:66** se usserver Torah y Gospel y chel ⟦GAP: revealed⟧ da ⟦GAP: them⟧ de si ⟦GAP: lord⟧ se ⟦GAP: consumed⟧ ⟦GAP: amply⟧ de ⟦GAP: above⟧ ⟦GAP: them⟧ y de sot si ⟦GAP: feet⟧ danter ⟦GAP: them⟧ ⟦GAP: moderate⟧ ⟦GAP: community⟧ enveze ⟦GAP: evil⟧ chel truep de ⟦GAP: them⟧ ⟦GAP: doing⟧.
 
 **5:67** O ⟦GAP: messenger⟧ ⟦GAP: convey⟧ chel ⟦GAP: revealed⟧ da se de ⟦GAP: your⟧ ⟦GAP: lord⟧ enveze sce se ne donca se ne ⟦GAP: delivered⟧ si nutizia y Die ⟦GAP: protect⟧ se de popul Die ne ⟦GAP: guide⟧ ⟦GAP: disbelieving⟧ popul.
 
@@ -1591,7 +1591,7 @@ held open with it.
 
 **5:76** dì se ⟦GAP: worship⟧ nce Die chel nia facultà da ⟦GAP: harm⟧ o pro se enveze Die ël udir savei.
 
-**5:77** dì O popul de ⟦GAP: scripture⟧ ne ⟦GAP: exaggerate⟧ te ⟦GAP: your⟧ religion ⟦GAP: beyond⟧ ⟦GAP: truth⟧ y ne ⟦GAP: follow⟧ minonga de popul chi ⟦GAP: went⟧ ⟦GAP: astray⟧ do y ⟦GAP: misled⟧ truep y se ⟦GAP: strayed⟧ emaner bilanz moda.
+**5:77** dì O popul de ⟦GAP: scripture⟧ ne ⟦GAP: exaggerate⟧ te ⟦GAP: your⟧ religion ⟦GAP: beyond⟧ ⟦GAP: truth⟧ y ne ⟦GAP: follow⟧ minonga de popul chi ⟦GAP: went⟧ ⟦GAP: astray⟧ do y ⟦GAP: misled⟧ truep y se ⟦GAP: strayed⟧ ⟦GAP: off⟧ bilanz moda.
 
 **5:78** ⟦GAP: cursed⟧ ⟦GAP: those⟧ chi ⟦GAP: disbelieved⟧ de danter ⟦GAP: children⟧ de Israel te lingaz de David y Jesus muton de Mary che ajache se ⟦GAP: rebelled⟧ y aussei da ⟦GAP: transgress⟧.
 
@@ -1657,9 +1657,9 @@ held open with it.
 
 **5:109** sun dì canche Die ⟦GAP: gather⟧ ⟦GAP: messengers⟧ donca dì chel ⟦GAP: response⟧ se ⟦GAP: given⟧ se dì se nia ⟦GAP: knowledge⟧ ⟦GAP: it⟧ se chi savei de ⟦GAP: unseen⟧.
 
-**5:110** canche Die dì O Jesus muton de Mary ⟦GAP: recall⟧ ⟦GAP: my⟧ ⟦GAP: favor⟧ ⟦GAP: upon⟧ se y ⟦GAP: upon⟧ ⟦GAP: your⟧ oma co ie sustenir se con Holy spirt se ⟦GAP: spoke⟧ da popul de ⟦GAP: crib⟧ y te ⟦GAP: maturity⟧ co ie ⟦GAP: taught⟧ se ⟦GAP: scripture⟧ y ⟦GAP: wisdom⟧ y Torah y Gospel y ⟦GAP: recall⟧ che se ⟦GAP: molded⟧ de ⟦GAP: clay⟧ forma de ⟦GAP: bird⟧ te ⟦GAP: my⟧ partir y donca se ⟦GAP: breathed⟧ te ⟦GAP: it⟧ y ⟦GAP: it⟧ ⟦GAP: became⟧ ⟦GAP: bird⟧ te ⟦GAP: my⟧ partir y se ⟦GAP: healed⟧ vierc y ⟦GAP: leprous⟧ te ⟦GAP: my⟧ partir y se ⟦GAP: revived⟧ ⟦GAP: dead⟧ te ⟦GAP: my⟧ partir y ⟦GAP: recall⟧ che ie ⟦GAP: restrained⟧ ⟦GAP: children⟧ de Israel de se canche se ⟦GAP: brought⟧ ⟦GAP: them⟧ ⟦GAP: clear⟧ ⟦GAP: miracles⟧ enveze ⟦GAP: those⟧ chi ⟦GAP: disbelieved⟧ danter ⟦GAP: them⟧ ⟦GAP: said⟧ chest nia enveze ⟦GAP: obvious⟧ ⟦GAP: sorcery⟧.
+**5:110** canche Die dì O Jesus muton de Mary ⟦GAP: recall⟧ ⟦GAP: my⟧ ⟦GAP: favor⟧ ⟦GAP: upon⟧ se y ⟦GAP: upon⟧ ⟦GAP: your⟧ oma co ie sustenir se con Holy spirt se ⟦GAP: spoke⟧ da popul de ⟦GAP: crib⟧ y te ⟦GAP: maturity⟧ co ie ⟦GAP: taught⟧ se ⟦GAP: scripture⟧ y ⟦GAP: wisdom⟧ y Torah y Gospel y ⟦GAP: recall⟧ che se ⟦GAP: molded⟧ de ⟦GAP: clay⟧ forma de ⟦GAP: bird⟧ te ⟦GAP: my⟧ ⟦GAP: leave⟧ y donca se ⟦GAP: breathed⟧ te ⟦GAP: it⟧ y ⟦GAP: it⟧ ⟦GAP: became⟧ ⟦GAP: bird⟧ te ⟦GAP: my⟧ ⟦GAP: leave⟧ y se ⟦GAP: healed⟧ vierc y ⟦GAP: leprous⟧ te ⟦GAP: my⟧ ⟦GAP: leave⟧ y se ⟦GAP: revived⟧ ⟦GAP: dead⟧ te ⟦GAP: my⟧ ⟦GAP: leave⟧ y ⟦GAP: recall⟧ che ie ⟦GAP: restrained⟧ ⟦GAP: children⟧ de Israel de se canche se ⟦GAP: brought⟧ ⟦GAP: them⟧ ⟦GAP: clear⟧ ⟦GAP: miracles⟧ enveze ⟦GAP: those⟧ chi ⟦GAP: disbelieved⟧ danter ⟦GAP: them⟧ ⟦GAP: said⟧ chest nia enveze ⟦GAP: obvious⟧ ⟦GAP: sorcery⟧.
 
-**5:111** y canche ie ⟦GAP: inspired⟧ ⟦GAP: disciples⟧ ⟦GAP: believe⟧ te ca y te ⟦GAP: my⟧ ⟦GAP: messenger⟧ se ⟦GAP: said⟧ se ⟦GAP: believed⟧ acioche lors ⟦GAP: witness⟧ che se ⟦GAP: submitted⟧.
+**5:111** y canche ie ⟦GAP: inspired⟧ ⟦GAP: disciples⟧ ⟦GAP: believe⟧ te ca y te ⟦GAP: my⟧ ⟦GAP: messenger⟧ se ⟦GAP: said⟧ se ⟦GAP: believed⟧ acioche ⟦GAP: bear⟧ ⟦GAP: witness⟧ che se ⟦GAP: submitted⟧.
 
 **5:112** y canche ⟦GAP: disciples⟧ ⟦GAP: said⟧ 'O Jesus muton de Mary ⟦GAP: your⟧ ⟦GAP: lord⟧ bon da ⟦GAP: bring⟧ ju per ca ⟦GAP: feast⟧ de ⟦GAP: heaven⟧ ël ⟦GAP: said⟧ ⟦GAP: fear⟧ Die sce se ⟦GAP: believers⟧.
 
@@ -1712,7 +1712,7 @@ held open with it.
 
 **6:15** dì ie ⟦GAP: fear⟧ ie ⟦GAP: defy⟧ ⟦GAP: my⟧ ⟦GAP: lord⟧ pena de ⟦GAP: tremendous⟧ dì.
 
-**6:16** chi aurela sun che dì ël ⟦GAP: mercy⟧ sun ël che ⟦GAP: clear⟧ ⟦GAP: victory⟧.
+**6:16** chi ⟦GAP: spared⟧ sun che dì ël ⟦GAP: mercy⟧ sun ël che ⟦GAP: clear⟧ ⟦GAP: victory⟧.
 
 **6:17** sce Die ⟦GAP: touches⟧ se con ⟦GAP: adversity⟧ ⟦GAP: none⟧ desgorjer ⟦GAP: it⟧ ora ël y sce ël ⟦GAP: touches⟧ se con bon ël ⟦GAP: capable⟧ de ⟦GAP: everything⟧.
 
@@ -1750,7 +1750,7 @@ held open with it.
 
 **6:34** auter ⟦GAP: messengers⟧ do se ⟦GAP: rejected⟧ enveze se ⟦GAP: endured⟧ ⟦GAP: rejection⟧ y ⟦GAP: persecution⟧ nchin ⟦GAP: our⟧ alesirer ⟦GAP: came⟧ da ⟦GAP: them⟧ aló nia muder da Die parola nuef de ⟦GAP: messengers⟧ ⟦GAP: already⟧ arjonjer se.
 
-**6:35** sce se abiné si ⟦GAP: rejection⟧ ⟦GAP: hard⟧ da lors donca sce se ⟦GAP: seek⟧ ⟦GAP: tunnel⟧ te tera o ⟦GAP: stairway⟧ te ⟦GAP: heaven⟧ y ⟦GAP: bring⟧ ⟦GAP: them⟧ ⟦GAP: sign⟧ Die ⟦GAP: willed⟧ ël ⟦GAP: gathered⟧ ⟦GAP: them⟧ da ⟦GAP: guidance⟧ acioche ne de ⟦GAP: ignorant⟧.
+**6:35** sce se abiné si ⟦GAP: rejection⟧ ⟦GAP: hard⟧ da ⟦GAP: bear⟧ donca sce se ⟦GAP: seek⟧ ⟦GAP: tunnel⟧ te tera o ⟦GAP: stairway⟧ te ⟦GAP: heaven⟧ y ⟦GAP: bring⟧ ⟦GAP: them⟧ ⟦GAP: sign⟧ Die ⟦GAP: willed⟧ ël ⟦GAP: gathered⟧ ⟦GAP: them⟧ da ⟦GAP: guidance⟧ acioche ne de ⟦GAP: ignorant⟧.
 
 **6:36** ⟦GAP: only⟧ ⟦GAP: those⟧ chi scuter respuender ajache per ⟦GAP: dead⟧ Die ⟦GAP: resurrect⟧ ⟦GAP: them⟧ donca da ël se ⟦GAP: returned⟧.
 
@@ -1770,7 +1770,7 @@ held open with it.
 
 **6:44** donca canche se ⟦GAP: disregarded⟧ chel se ⟦GAP: reminded⟧ de se daviert per ⟦GAP: them⟧ ⟦GAP: gates⟧ de duc cossa nchin canche se ⟦GAP: delighted⟧ te chel se ⟦GAP: given⟧ se ⟦GAP: seized⟧ ⟦GAP: them⟧ ⟦GAP: suddenly⟧ y te ⟦GAP: once⟧ se te ⟦GAP: despair⟧.
 
-**6:45** ⟦GAP: thus⟧ ultim ⟦GAP: remnant⟧ de popul chi ⟦GAP: wrong⟧ ⟦GAP: cut⟧ emaner y ⟦GAP: praise⟧ da Die ⟦GAP: lord⟧ de tiera.
+**6:45** ⟦GAP: thus⟧ ultim ⟦GAP: remnant⟧ de popul chi ⟦GAP: wrong⟧ ⟦GAP: cut⟧ ⟦GAP: off⟧ y ⟦GAP: praise⟧ da Die ⟦GAP: lord⟧ de tiera.
 
 **6:46** dì se ⟦GAP: considered⟧ sce Die ⟦GAP: took⟧ ⟦GAP: away⟧ ⟦GAP: your⟧ udir y ⟦GAP: your⟧ ⟦GAP: sight⟧ y ⟦GAP: set⟧ ⟦GAP: seal⟧ sun ⟦GAP: your⟧ ⟦GAP: hearts⟧ chel Die auter co Die ⟦GAP: restore⟧ ⟦GAP: them⟧ da se ⟦GAP: note⟧ co se ⟦GAP: explain⟧ ⟦GAP: revelations⟧ te ⟦GAP: various⟧ moda ⟦GAP: yet⟧ se purempò ⟦GAP: turn⟧ ⟦GAP: away⟧.
 
@@ -1784,7 +1784,7 @@ held open with it.
 
 **6:51** y ⟦GAP: warn⟧ con ⟦GAP: it⟧ ⟦GAP: those⟧ chi ⟦GAP: fear⟧ da ⟦GAP: gathered⟧ do si ⟦GAP: lord⟧ se nia ⟦GAP: protector⟧ o ⟦GAP: intercessor⟧ ⟦GAP: apart⟧ de ël ⟦GAP: perhaps⟧ se ⟦GAP: grow⟧ te ⟦GAP: piety⟧.
 
-**6:52** y ne avisé ⟦GAP: away⟧ ⟦GAP: those⟧ chi cherder ⟦GAP: upon⟧ si ⟦GAP: lord⟧ ⟦GAP: morning⟧ y ⟦GAP: evening⟧ ⟦GAP: seeking⟧ si ⟦GAP: attention⟧ se ne ⟦GAP: accountable⟧ per ⟦GAP: them⟧ te nia moda ⟦GAP: nor⟧ se ⟦GAP: accountable⟧ per se te nia moda sce se avisé ⟦GAP: them⟧ ⟦GAP: away⟧ se un de ⟦GAP: unjust⟧.
+**6:52** y ne ⟦GAP: drive⟧ ⟦GAP: away⟧ ⟦GAP: those⟧ chi cherder ⟦GAP: upon⟧ si ⟦GAP: lord⟧ ⟦GAP: morning⟧ y ⟦GAP: evening⟧ ⟦GAP: seeking⟧ si ⟦GAP: attention⟧ se ne ⟦GAP: accountable⟧ per ⟦GAP: them⟧ te nia moda ⟦GAP: nor⟧ se ⟦GAP: accountable⟧ per se te nia moda sce se ⟦GAP: drive⟧ ⟦GAP: them⟧ ⟦GAP: away⟧ se un de ⟦GAP: unjust⟧.
 
 **6:53** ⟦GAP: thus⟧ se ⟦GAP: try⟧ cert de ⟦GAP: them⟧ te mesun de auter che se dì chest un ⟦GAP: whom⟧ Die ⟦GAP: favored⟧ de danter ca Die ne ⟦GAP: aware⟧ de ⟦GAP: appreciative⟧.
 
@@ -1798,7 +1798,7 @@ held open with it.
 
 **6:58** dì sce ie ⟦GAP: possessed⟧ chel se ⟦GAP: seek⟧ ca da ⟦GAP: hasten⟧ materia danter se y ca ⟦GAP: settled⟧ Die ben ⟦GAP: aware⟧ de ⟦GAP: unjust⟧.
 
-**6:59** con ël ⟦GAP: keys⟧ de ⟦GAP: unseen⟧ ⟦GAP: none⟧ savei ⟦GAP: them⟧ ora ël y ël savei ⟦GAP: everything⟧ sun ⟦GAP: land⟧ y te ⟦GAP: sea⟧ ne ⟦GAP: leaf⟧ uton enveze ël savei ⟦GAP: it⟧ y aló ne unic ⟦GAP: grain⟧ te ⟦GAP: darkness⟧ de tera ⟦GAP: nor⟧ aló zeche ⟦GAP: wet⟧ o sut enveze te ⟦GAP: clear⟧ ⟦GAP: record⟧.
+**6:59** con ël ⟦GAP: keys⟧ de ⟦GAP: unseen⟧ ⟦GAP: none⟧ savei ⟦GAP: them⟧ ora ël y ël savei ⟦GAP: everything⟧ sun ⟦GAP: land⟧ y te ⟦GAP: sea⟧ ne ⟦GAP: leaf⟧ ⟦GAP: falls⟧ enveze ël savei ⟦GAP: it⟧ y aló ne unic ⟦GAP: grain⟧ te ⟦GAP: darkness⟧ de tera ⟦GAP: nor⟧ aló zeche ⟦GAP: wet⟧ o sut enveze te ⟦GAP: clear⟧ ⟦GAP: record⟧.
 
 **6:60** ⟦GAP: it⟧ ël chi tò se te ⟦GAP: night⟧ y ël savei chel se ⟦GAP: earn⟧ te dì donca ël ⟦GAP: raises⟧ se ⟦GAP: up⟧ te ⟦GAP: it⟧ nchin fisser termin ⟦GAP: fulfilled⟧ donca da ël ⟦GAP: your⟧ ⟦GAP: return⟧ donca ël nfurmer se de chel se aussei da.
 
@@ -1870,7 +1870,7 @@ held open with it.
 
 **6:94** se ⟦GAP: come⟧ da ca ndividualmënter canche ajache se ⟦GAP: created⟧ se prim tëmp partir do se ⟦GAP: everything⟧ se ⟦GAP: gave⟧ se se ne udëi con se ⟦GAP: your⟧ ⟦GAP: intercessors⟧ ⟦GAP: those⟧ se ⟦GAP: claimed⟧ ⟦GAP: your⟧ ⟦GAP: partners⟧ ⟦GAP: link⟧ danter se ⟦GAP: cut⟧ y chel se ⟦GAP: asserted⟧ ⟦GAP: failed⟧ se.
 
-**6:95** ⟦GAP: it⟧ Die chi ⟦GAP: splits⟧ ⟦GAP: grain⟧ y udëi ël ⟦GAP: brings⟧ viver de ⟦GAP: dead⟧ y ël ⟦GAP: brings⟧ ⟦GAP: dead⟧ de viver chësc Die acioche co se ⟦GAP: deviate⟧.
+**6:95** ⟦GAP: it⟧ Die chi ⟦GAP: splits⟧ ⟦GAP: grain⟧ y ⟦GAP: seed⟧ ël ⟦GAP: brings⟧ viver de ⟦GAP: dead⟧ y ël ⟦GAP: brings⟧ ⟦GAP: dead⟧ de viver chësc Die acioche co se ⟦GAP: deviate⟧.
 
 **6:96** ⟦GAP: it⟧ ël chi romper ⟦GAP: dawn⟧ y ël ⟦GAP: made⟧ ⟦GAP: night⟧ per rest y surëdl y ⟦GAP: moon⟧ per cont chësc despusizion de ⟦GAP: almighty⟧ ⟦GAP: all-knowing⟧.
 
@@ -1896,7 +1896,7 @@ held open with it.
 
 **6:107** Die ⟦GAP: willed⟧ se ne eserziter ⟦GAP: idolatry⟧ se ne ⟦GAP: appoint⟧ se ajache ⟦GAP: guardian⟧ sön ⟦GAP: them⟧ y se ne ⟦GAP: manager⟧ sön ⟦GAP: them⟧.
 
-**6:108** ne ⟦GAP: insult⟧ ⟦GAP: those⟧ se cherder ⟦GAP: upon⟧ nce Die ⟦GAP: lest⟧ se ⟦GAP: insult⟧ Die fòra de ⟦GAP: hostility⟧ y ⟦GAP: ignorance⟧ se ⟦GAP: made⟧ snola da uni comuniter si ⟦GAP: deeds⟧ donca da si ⟦GAP: lord⟧ si ⟦GAP: return⟧ y ël nfurmer ⟦GAP: them⟧ de chel se aussei da.
+**6:108** ne ⟦GAP: insult⟧ ⟦GAP: those⟧ se cherder ⟦GAP: upon⟧ nce Die ⟦GAP: lest⟧ se ⟦GAP: insult⟧ Die fòra de ⟦GAP: hostility⟧ y ⟦GAP: ignorance⟧ se ⟦GAP: made⟧ ⟦GAP: attractive⟧ da uni ⟦GAP: community⟧ si ⟦GAP: deeds⟧ donca da si ⟦GAP: lord⟧ si ⟦GAP: return⟧ y ël nfurmer ⟦GAP: them⟧ de chel se aussei da.
 
 **6:109** se ⟦GAP: swear⟧ te Die con si ⟦GAP: most⟧ ⟦GAP: solemn⟧ jurament che sce ⟦GAP: miracle⟧ da ⟦GAP: come⟧ da ⟦GAP: them⟧ se ⟦GAP: believe⟧ te ⟦GAP: it⟧ dì ⟦GAP: miracles⟧ ⟦GAP: only⟧ con Die enveze co se savei ⟦GAP: even⟧ sce ⟦GAP: it⟧ ⟦GAP: come⟧ se purempò ne ⟦GAP: believe⟧.
 
@@ -1936,7 +1936,7 @@ held open with it.
 
 **6:127** per ⟦GAP: them⟧ cesa de pesc con si ⟦GAP: lord⟧ y ël si ⟦GAP: master⟧ ajache de chel se aussei da.
 
-**6:128** sun dì canche ël ⟦GAP: gathers⟧ ⟦GAP: them⟧ duc adum O reunion de ⟦GAP: jinn⟧ se mpreja ⟦GAP: multitudes⟧ de uman si ⟦GAP: adherents⟧ danter ⟦GAP: mankind⟧ dì ⟦GAP: our⟧ ⟦GAP: lord⟧ se ⟦GAP: profited⟧ de un autr enveze se arjonjer termin che se assenier per ca ël dì ⟦GAP: fire⟧ ⟦GAP: your⟧ ⟦GAP: dwelling⟧ ⟦GAP: wherein⟧ se rester ora ajache Die ⟦GAP: wills⟧ ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: wise⟧ y nfurmer.
+**6:128** sun dì canche ël ⟦GAP: gathers⟧ ⟦GAP: them⟧ duc adum O reunion de ⟦GAP: jinn⟧ se ⟦GAP: exploited⟧ ⟦GAP: multitudes⟧ de uman si ⟦GAP: adherents⟧ danter ⟦GAP: mankind⟧ dì ⟦GAP: our⟧ ⟦GAP: lord⟧ se ⟦GAP: profited⟧ de un autr enveze se arjonjer termin che se assenier per ca ël dì ⟦GAP: fire⟧ ⟦GAP: your⟧ ⟦GAP: dwelling⟧ ⟦GAP: wherein⟧ se rester ora ajache Die ⟦GAP: wills⟧ ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: wise⟧ y nfurmer.
 
 **6:129** ⟦GAP: thus⟧ se fé cert de ⟦GAP: wrongdoers⟧ ⟦GAP: befriend⟧ un autr ajache de chel se aussei da.
 
@@ -1984,7 +1984,7 @@ held open with it.
 
 **6:151** dì ⟦GAP: come⟧ lascer ca dì se chel ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: forbidden⟧ se che se ⟦GAP: associate⟧ nia con ël che se ⟦GAP: honor⟧ ⟦GAP: your⟧ genitor che se ne ⟦GAP: kill⟧ ⟦GAP: your⟧ ⟦GAP: children⟧ ajache de ⟦GAP: poverty⟧ se ⟦GAP: provide⟧ per se y per ⟦GAP: them⟧ che se ne ⟦GAP: come⟧ vejin ⟦GAP: indecencies⟧ sce ⟦GAP: outward⟧ o ⟦GAP: inward⟧ y che se ne ⟦GAP: kill⟧ ⟦GAP: soul⟧ chel Die ⟦GAP: sanctified⟧ ora te andament de giustizia duc chest ël ⟦GAP: enjoined⟧ ⟦GAP: upon⟧ se acioche che se capir.
 
-**6:152** y ne ⟦GAP: come⟧ vejin ben de ⟦GAP: orphan⟧ ora con ⟦GAP: best⟧ ⟦GAP: intentions⟧ nchin ël arjonjer ⟦GAP: maturity⟧ y dé pien peis y pien mesura ⟦GAP: equitably⟧ se ne ⟦GAP: burden⟧ nia ⟦GAP: soul⟧ ⟦GAP: beyond⟧ si capazità y canche se rujené ⟦GAP: fair⟧ ⟦GAP: even⟧ sce ⟦GAP: it⟧ nterest śaré relatif y ⟦GAP: fulfill⟧ ⟦GAP: your⟧ ⟦GAP: covenant⟧ con Die duc chest ël ⟦GAP: enjoined⟧ ⟦GAP: upon⟧ se acioche che se tò ⟦GAP: heed⟧.
+**6:152** y ne ⟦GAP: come⟧ vejin ben de ⟦GAP: orphan⟧ ora con ⟦GAP: best⟧ ⟦GAP: intentions⟧ nchin ël arjonjer ⟦GAP: maturity⟧ y dé pien peis y pien mesura ⟦GAP: equitably⟧ se ne ⟦GAP: burden⟧ nia ⟦GAP: soul⟧ ⟦GAP: beyond⟧ si capazità y canche se rujené ⟦GAP: fair⟧ ⟦GAP: even⟧ sce ⟦GAP: it⟧ nterest ⟦GAP: close⟧ relatif y ⟦GAP: fulfill⟧ ⟦GAP: your⟧ ⟦GAP: covenant⟧ con Die duc chest ël ⟦GAP: enjoined⟧ ⟦GAP: upon⟧ se acioche che se tò ⟦GAP: heed⟧.
 
 **6:153** chest ⟦GAP: my⟧ tru ⟦GAP: straight⟧ acioche ⟦GAP: follow⟧ ⟦GAP: it⟧ y ne ⟦GAP: follow⟧ auter tru ⟦GAP: lest⟧ se desvier se de si tru duc chest ël ⟦GAP: enjoined⟧ ⟦GAP: upon⟧ se che se ⟦GAP: refrain⟧ de ⟦GAP: wrongdoing⟧.
 
@@ -1998,7 +1998,7 @@ held open with it.
 
 **6:158** se ⟦GAP: waiting⟧ per zeche enveze per ⟦GAP: angels⟧ da ⟦GAP: come⟧ da ⟦GAP: them⟧ o per ⟦GAP: your⟧ ⟦GAP: lord⟧ da ⟦GAP: arrive⟧ o per cert de ⟦GAP: your⟧ Lord’s ⟦GAP: signs⟧ da ⟦GAP: come⟧ sun dì canche cert de ⟦GAP: your⟧ Lord’s ⟦GAP: signs⟧ ⟦GAP: come⟧ nia ⟦GAP: soul⟧ pro de si crëidum ⟦GAP: unless⟧ ⟦GAP: it⟧ ⟦GAP: believed⟧ ⟦GAP: previously⟧ o ⟦GAP: earned⟧ ⟦GAP: goodness⟧ per si crëidum dì ⟦GAP: wait⟧ se nce ⟦GAP: waiting⟧.
 
-**6:159** ajache per ⟦GAP: those⟧ chi spartir si religion y ⟦GAP: became⟧ ⟦GAP: sects⟧ se nia da con ⟦GAP: them⟧ si cassa rest con Die donca ël nfurmer ⟦GAP: them⟧ de chel se aussei da.
+**6:159** ajache per ⟦GAP: those⟧ chi spartir si religion y ⟦GAP: became⟧ ⟦GAP: sects⟧ se nia da con ⟦GAP: them⟧ si ⟦GAP: case⟧ rest con Die donca ël nfurmer ⟦GAP: them⟧ de chel se aussei da.
 
 **6:160** chi ⟦GAP: comes⟧ ⟦GAP: up⟧ con bon ⟦GAP: deed⟧ diesc tëmp si coche y chi ⟦GAP: comes⟧ ⟦GAP: up⟧ con ⟦GAP: evil⟧ ⟦GAP: deed⟧ ⟦GAP: repaid⟧ ⟦GAP: only⟧ con si sostitutif se ne ⟦GAP: wronged⟧.
 
@@ -2008,7 +2008,7 @@ held open with it.
 
 **6:163** nia ⟦GAP: associate⟧ ël ⟦GAP: thus⟧ ie cumander y ie prim de ⟦GAP: those⟧ chi someter.
 
-**6:164** dì ie da ⟦GAP: seek⟧ ⟦GAP: lord⟧ auter co Die canche ël ⟦GAP: lord⟧ de duc cossa nia ⟦GAP: soul⟧ giapé ora chel ⟦GAP: it⟧ spieter y nia ⟦GAP: soul⟧ lors ⟦GAP: burdens⟧ de autr donca da ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: your⟧ ⟦GAP: return⟧ donca ël nfurmer se respet ⟦GAP: your⟧ cunflic.
+**6:164** dì ie da ⟦GAP: seek⟧ ⟦GAP: lord⟧ auter co Die canche ël ⟦GAP: lord⟧ de duc cossa nia ⟦GAP: soul⟧ giapé ora chel ⟦GAP: it⟧ spieter y nia ⟦GAP: soul⟧ ⟦GAP: bears⟧ ⟦GAP: burdens⟧ de autr donca da ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: your⟧ ⟦GAP: return⟧ donca ël nfurmer se respet ⟦GAP: your⟧ cunflic.
 
 **6:165** ⟦GAP: it⟧ ël chi ⟦GAP: made⟧ se ⟦GAP: successors⟧ sun tera y ⟦GAP: raised⟧ cert de se te degré sön auter te orden da proa se per chel ël ⟦GAP: given⟧ se ⟦GAP: your⟧ ⟦GAP: lord⟧ snel te retribuzion y ël ⟦GAP: forgiving⟧ y ⟦GAP: merciful⟧.
 
@@ -2047,7 +2047,7 @@ held open with it.
 
 **7:16** ël ⟦GAP: said⟧ ajache se ⟦GAP: lured⟧ ca ie ⟦GAP: waylay⟧ ⟦GAP: them⟧ sun ⟦GAP: your⟧ ⟦GAP: straight⟧ tru.
 
-**7:17** donca ie ⟦GAP: come⟧ te ⟦GAP: them⟧ de do ⟦GAP: them⟧ y de do ⟦GAP: them⟧ y de si dërt y de si ciancané y se ne abiné ⟦GAP: most⟧ de ⟦GAP: them⟧ ⟦GAP: appreciative⟧.
+**7:17** donca ie ⟦GAP: come⟧ te ⟦GAP: them⟧ de do ⟦GAP: them⟧ y de do ⟦GAP: them⟧ y de si dërt y de si ⟦GAP: left⟧ y se ne abiné ⟦GAP: most⟧ de ⟦GAP: them⟧ ⟦GAP: appreciative⟧.
 
 **7:18** ël ⟦GAP: said⟧ giapé fòra de ⟦GAP: it⟧ ⟦GAP: despised⟧ y ⟦GAP: vanquished⟧ chi danter ⟦GAP: them⟧ ⟦GAP: follows⟧ se ie ⟦GAP: fill⟧ ⟦GAP: up⟧ ⟦GAP: hell⟧ con se duc.
 
@@ -2057,11 +2057,11 @@ held open with it.
 
 **7:21** y ël ⟦GAP: swore⟧ da ⟦GAP: them⟧ ie ⟦GAP: sincere⟧ ⟦GAP: advisor⟧ da se.
 
-**7:22** acioche ël ⟦GAP: lured⟧ ⟦GAP: them⟧ con ⟦GAP: deceit⟧ y canche se savei lën si ⟦GAP: nakedness⟧ ⟦GAP: became⟧ ⟦GAP: evident⟧ da ⟦GAP: them⟧ y se ⟦GAP: began⟧ ⟦GAP: covering⟧ se con partir de ⟦GAP: garden⟧ y si ⟦GAP: lord⟧ cherder fòra da ⟦GAP: them⟧ ie ne proibir se de chest lën y dì da se che ⟦GAP: satan⟧ ⟦GAP: sworn⟧ ⟦GAP: enemy⟧ da se.
+**7:22** acioche ël ⟦GAP: lured⟧ ⟦GAP: them⟧ con ⟦GAP: deceit⟧ y canche se savei lën si ⟦GAP: nakedness⟧ ⟦GAP: became⟧ ⟦GAP: evident⟧ da ⟦GAP: them⟧ y se ⟦GAP: began⟧ ⟦GAP: covering⟧ se con ⟦GAP: leaves⟧ de ⟦GAP: garden⟧ y si ⟦GAP: lord⟧ cherder fòra da ⟦GAP: them⟧ ie ne proibir se de chest lën y dì da se che ⟦GAP: satan⟧ ⟦GAP: sworn⟧ ⟦GAP: enemy⟧ da se.
 
 **7:23** se ⟦GAP: said⟧ ⟦GAP: our⟧ ⟦GAP: lord⟧ se fat ⟦GAP: wrong⟧ da ⟦GAP: ourselves⟧ ⟦GAP: unless⟧ se ⟦GAP: forgive⟧ ca y ⟦GAP: mercy⟧ sun ca se danter ⟦GAP: losers⟧.
 
-**7:24** ël ⟦GAP: said⟧ uton cert de se ⟦GAP: enemies⟧ da un autr sun tera se abitazion y ⟦GAP: livelihood⟧ per entant.
+**7:24** ël ⟦GAP: said⟧ ⟦GAP: fall⟧ cert de se ⟦GAP: enemies⟧ da un autr sun tera se abitazion y ⟦GAP: livelihood⟧ per entant.
 
 **7:25** ël ⟦GAP: said⟧ te ⟦GAP: it⟧ se viver y te ⟦GAP: it⟧ se morir y de ⟦GAP: it⟧ se ⟦GAP: brought⟧ fòra.
 
@@ -2095,7 +2095,7 @@ held open with it.
 
 **7:40** ⟦GAP: those⟧ chi ⟦GAP: reject⟧ ⟦GAP: our⟧ ⟦GAP: revelations⟧ y nce ⟦GAP: arrogant⟧ da ⟦GAP: uphold⟧ ⟦GAP: them⟧ usc de ⟦GAP: heaven⟧ ne daviert per ⟦GAP: them⟧ ⟦GAP: nor⟧ se ⟦GAP: enter⟧ ⟦GAP: paradise⟧ nchin ⟦GAP: camel⟧ dé per ogle de ⟦GAP: needle⟧ ⟦GAP: thus⟧ se ⟦GAP: repay⟧ ⟦GAP: guilty⟧.
 
-**7:41** per ⟦GAP: them⟧ ⟦GAP: couch⟧ de ⟦GAP: hell⟧ y ⟦GAP: above⟧ ⟦GAP: them⟧ bilanz de ⟦GAP: fire⟧ ⟦GAP: thus⟧ se ⟦GAP: repay⟧ ⟦GAP: wrongdoers⟧.
+**7:41** per ⟦GAP: them⟧ ⟦GAP: couch⟧ de ⟦GAP: hell⟧ y ⟦GAP: above⟧ ⟦GAP: them⟧ ⟦GAP: sheets⟧ de ⟦GAP: fire⟧ ⟦GAP: thus⟧ se ⟦GAP: repay⟧ ⟦GAP: wrongdoers⟧.
 
 **7:42** ajache per ⟦GAP: those⟧ chi ⟦GAP: believe⟧ y ⟦GAP: righteous⟧ at se ⟦GAP: never⟧ ⟦GAP: burden⟧ nia ⟦GAP: soul⟧ ⟦GAP: beyond⟧ si capazità chest abitant de ⟦GAP: garden⟧ ⟦GAP: abiding⟧ ⟦GAP: therein⟧ ⟦GAP: eternally⟧.
 
@@ -2125,11 +2125,11 @@ held open with it.
 
 **7:55** cherder ⟦GAP: upon⟧ ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: humbly⟧ y ⟦GAP: privately⟧ ël ne ⟦GAP: love⟧ ⟦GAP: aggressors⟧.
 
-**7:56** y ne corompe sun tera ⟦GAP: after⟧ si ⟦GAP: reformation⟧ y ⟦GAP: pray⟧ da ël con ⟦GAP: fear⟧ y ⟦GAP: hope⟧ Die ⟦GAP: mercy⟧ śaré da ⟦GAP: doers⟧ de bon.
+**7:56** y ne corompe sun tera ⟦GAP: after⟧ si ⟦GAP: reformation⟧ y ⟦GAP: pray⟧ da ël con ⟦GAP: fear⟧ y ⟦GAP: hope⟧ Die ⟦GAP: mercy⟧ ⟦GAP: close⟧ da ⟦GAP: doers⟧ de bon.
 
-**7:57** ⟦GAP: it⟧ ël chi mander ⟦GAP: wind⟧ ⟦GAP: ahead⟧ de si ⟦GAP: mercy⟧ donca canche se ⟦GAP: gathered⟧ ⟦GAP: up⟧ pesoch ⟦GAP: clouds⟧ se avisé ⟦GAP: them⟧ da ⟦GAP: dead⟧ ⟦GAP: land⟧ ulache se fé aga ⟦GAP: come⟧ ju y con ⟦GAP: it⟧ se ⟦GAP: bring⟧ fòra duc ⟦GAP: kinds⟧ de ⟦GAP: fruits⟧ ⟦GAP: thus⟧ se ⟦GAP: bring⟧ fòra ⟦GAP: dead⟧ ⟦GAP: perhaps⟧ se spidler.
+**7:57** ⟦GAP: it⟧ ël chi mander ⟦GAP: wind⟧ ⟦GAP: ahead⟧ de si ⟦GAP: mercy⟧ donca canche se ⟦GAP: gathered⟧ ⟦GAP: up⟧ pesoch ⟦GAP: clouds⟧ se ⟦GAP: drive⟧ ⟦GAP: them⟧ da ⟦GAP: dead⟧ ⟦GAP: land⟧ ulache se fé aga ⟦GAP: come⟧ ju y con ⟦GAP: it⟧ se ⟦GAP: bring⟧ fòra duc ⟦GAP: kinds⟧ de ⟦GAP: fruits⟧ ⟦GAP: thus⟧ se ⟦GAP: bring⟧ fòra ⟦GAP: dead⟧ ⟦GAP: perhaps⟧ se spidler.
 
-**7:58** ajache per bon ⟦GAP: land⟧ ⟦GAP: it⟧ rater si produjer te partir de si ⟦GAP: lord⟧ enveze ajache per ⟦GAP: bad⟧ ⟦GAP: it⟧ produjer nia enveze ⟦GAP: hardship⟧ y ⟦GAP: misery⟧ ⟦GAP: thus⟧ se ⟦GAP: explain⟧ ⟦GAP: revelations⟧ te ⟦GAP: various⟧ moda per popul chi ⟦GAP: thankful⟧.
+**7:58** ajache per bon ⟦GAP: land⟧ ⟦GAP: it⟧ rater si produjer te ⟦GAP: leave⟧ de si ⟦GAP: lord⟧ enveze ajache per ⟦GAP: bad⟧ ⟦GAP: it⟧ produjer nia enveze ⟦GAP: hardship⟧ y ⟦GAP: misery⟧ ⟦GAP: thus⟧ se ⟦GAP: explain⟧ ⟦GAP: revelations⟧ te ⟦GAP: various⟧ moda per popul chi ⟦GAP: thankful⟧.
 
 **7:59** se ⟦GAP: sent⟧ Noah da si popul ël ⟦GAP: said⟧ O ⟦GAP: my⟧ popul ⟦GAP: worship⟧ Die se nia Die auter co ël ie ⟦GAP: fear⟧ per se pena de ⟦GAP: tremendous⟧ dì.
 
@@ -2157,7 +2157,7 @@ held open with it.
 
 **7:71** ël ⟦GAP: said⟧ Condemnation y ⟦GAP: wrath⟧ ⟦GAP: befallen⟧ se de ⟦GAP: your⟧ ⟦GAP: lord⟧ se ⟦GAP: arguing⟧ con ca sön inom chel se y ⟦GAP: your⟧ ⟦GAP: ancestors⟧ ⟦GAP: invented⟧ per chel Die ⟦GAP: sent⟧ ju nia autorità canche ⟦GAP: wait⟧ ie ⟦GAP: waiting⟧ con se.
 
-**7:72** acioche se ⟦GAP: saved⟧ ël y ⟦GAP: those⟧ con ël te ⟦GAP: mercy⟧ de ca y se ⟦GAP: cut⟧ emaner ⟦GAP: roots⟧ de ⟦GAP: those⟧ chi ⟦GAP: rejected⟧ ⟦GAP: our⟧ ⟦GAP: revelations⟧ y ne ⟦GAP: believers⟧.
+**7:72** acioche se ⟦GAP: saved⟧ ël y ⟦GAP: those⟧ con ël te ⟦GAP: mercy⟧ de ca y se ⟦GAP: cut⟧ ⟦GAP: off⟧ ⟦GAP: roots⟧ de ⟦GAP: those⟧ chi ⟦GAP: rejected⟧ ⟦GAP: our⟧ ⟦GAP: revelations⟧ y ne ⟦GAP: believers⟧.
 
 **7:73** y da Thamood si ⟦GAP: brother⟧ Saleh ël ⟦GAP: said⟧ O ⟦GAP: my⟧ popul ⟦GAP: worship⟧ Die se nia Die auter co ël Clarification ⟦GAP: come⟧ da se de ⟦GAP: your⟧ ⟦GAP: lord⟧ chest ⟦GAP: she-camel⟧ de Die ⟦GAP: sign⟧ per se acioche partir si da vardé sun Die tera y si nia ⟦GAP: harm⟧ ⟦GAP: lest⟧ ⟦GAP: painful⟧ pena ⟦GAP: seizes⟧ se.
 
@@ -2171,7 +2171,7 @@ held open with it.
 
 **7:78** ⟦GAP: whereupon⟧ ⟦GAP: quake⟧ ⟦GAP: overtook⟧ ⟦GAP: them⟧ y se ⟦GAP: became⟧ ⟦GAP: lifeless⟧ ⟦GAP: bodies⟧ te si cesa.
 
-**7:79** donca ël ⟦GAP: turned⟧ ⟦GAP: away⟧ de ⟦GAP: them⟧ y ⟦GAP: said⟧ O ⟦GAP: my⟧ popul ie ⟦GAP: delivered⟧ da se nutizia de ⟦GAP: my⟧ ⟦GAP: lord⟧ y ie ⟦GAP: advised⟧ se enveze se ne coche ⟦GAP: those⟧ chi dé consulenza.
+**7:79** donca ël ⟦GAP: turned⟧ ⟦GAP: away⟧ de ⟦GAP: them⟧ y ⟦GAP: said⟧ O ⟦GAP: my⟧ popul ie ⟦GAP: delivered⟧ da se nutizia de ⟦GAP: my⟧ ⟦GAP: lord⟧ y ie ⟦GAP: advised⟧ se enveze se ne ⟦GAP: like⟧ ⟦GAP: those⟧ chi dé consulenza.
 
 **7:80** y ⟦GAP: lot⟧ canche ël ⟦GAP: said⟧ da si popul se ⟦GAP: commit⟧ ⟦GAP: lewdness⟧ nia popul nzaul ⟦GAP: ever⟧ cumetù do se.
 
@@ -2213,7 +2213,7 @@ held open with it.
 
 **7:99** se ⟦GAP: feel⟧ ⟦GAP: safe⟧ de Die ⟦GAP: plan⟧ ⟦GAP: none⟧ ⟦GAP: feel⟧ ⟦GAP: safe⟧ de Die ⟦GAP: plan⟧ ora perder popul.
 
-**7:100** ⟦GAP: it⟧ ne ⟦GAP: guidance⟧ per ⟦GAP: those⟧ chi ⟦GAP: inherit⟧ ⟦GAP: land⟧ ⟦GAP: after⟧ si abitant che sce se ⟦GAP: willed⟧ se scioper ⟦GAP: them⟧ per si ⟦GAP: sins⟧ y ⟦GAP: seal⟧ ⟦GAP: up⟧ si ⟦GAP: hearts⟧ acioche che se ne udir.
+**7:100** ⟦GAP: it⟧ ne ⟦GAP: guidance⟧ per ⟦GAP: those⟧ chi ⟦GAP: inherit⟧ ⟦GAP: land⟧ ⟦GAP: after⟧ si abitant che sce se ⟦GAP: willed⟧ se ⟦GAP: strike⟧ ⟦GAP: them⟧ per si ⟦GAP: sins⟧ y ⟦GAP: seal⟧ ⟦GAP: up⟧ si ⟦GAP: hearts⟧ acioche che se ne udir.
 
 **7:101** chest paesc se ⟦GAP: narrate⟧ da se cert de si ⟦GAP: tales⟧ si ⟦GAP: messengers⟧ ⟦GAP: came⟧ da ⟦GAP: them⟧ con ⟦GAP: clear⟧ ⟦GAP: signs⟧ enveze se ne ⟦GAP: believe⟧ te chel se ⟦GAP: rejected⟧ ⟦GAP: previously⟧ ⟦GAP: thus⟧ Die ⟦GAP: seals⟧ ⟦GAP: hearts⟧ de ⟦GAP: disbelievers⟧.
 
@@ -2235,7 +2235,7 @@ held open with it.
 
 **7:110** ël volei da ⟦GAP: evict⟧ se de ⟦GAP: your⟧ ⟦GAP: land⟧ acioche chel se ⟦GAP: recommend⟧.
 
-**7:111** se ⟦GAP: said⟧ meter ël emaner y si ⟦GAP: brother⟧ y mander ⟦GAP: heralds⟧ da ⟦GAP: cities⟧.
+**7:111** se ⟦GAP: said⟧ meter ël ⟦GAP: off⟧ y si ⟦GAP: brother⟧ y mander ⟦GAP: heralds⟧ da ⟦GAP: cities⟧.
 
 **7:112** y lascer ⟦GAP: them⟧ ⟦GAP: bring⟧ se uni ⟦GAP: skillful⟧ ⟦GAP: magician⟧.
 
@@ -2261,13 +2261,13 @@ held open with it.
 
 **7:123** Pharaoh ⟦GAP: said⟧ se ⟦GAP: believe⟧ te ël do ie ⟦GAP: given⟧ se cunsens chest ⟦GAP: surely⟧ ⟦GAP: conspiracy⟧ se ⟦GAP: schemed⟧ te zità te orden da ⟦GAP: expel⟧ si popul de ⟦GAP: it⟧ se ⟦GAP: surely⟧ savei.
 
-**7:124** ie ⟦GAP: cut⟧ emaner ⟦GAP: your⟧ man y ⟦GAP: your⟧ ⟦GAP: feet⟧ sun ⟦GAP: opposite⟧ ⟦GAP: sides⟧ donca ie ⟦GAP: crucify⟧ se duc.
+**7:124** ie ⟦GAP: cut⟧ ⟦GAP: off⟧ ⟦GAP: your⟧ man y ⟦GAP: your⟧ ⟦GAP: feet⟧ sun ⟦GAP: opposite⟧ ⟦GAP: sides⟧ donca ie ⟦GAP: crucify⟧ se duc.
 
 **7:125** se ⟦GAP: said⟧ ⟦GAP: it⟧ da ⟦GAP: our⟧ ⟦GAP: lord⟧ che se ⟦GAP: return⟧.
 
 **7:126** se tò ⟦GAP: vengeance⟧ sun ca ⟦GAP: only⟧ ajache se ⟦GAP: believed⟧ te ⟦GAP: signs⟧ de ⟦GAP: our⟧ ⟦GAP: lord⟧ canche se ⟦GAP: come⟧ da ca ⟦GAP: our⟧ ⟦GAP: lord⟧ ⟦GAP: pour⟧ fòra ⟦GAP: patience⟧ ⟦GAP: upon⟧ ca y rezever ⟦GAP: our⟧ ⟦GAP: souls⟧ te ⟦GAP: submission⟧.
 
-**7:127** seurastant de Pharaoh's popul ⟦GAP: said⟧ se lascer Moses y si popul gaujer ⟦GAP: trouble⟧ te ⟦GAP: land⟧ y ⟦GAP: forsake⟧ se y ⟦GAP: your⟧ Die ël ⟦GAP: said⟧ se ⟦GAP: kill⟧ si muton y aurela si ⟦GAP: women⟧ se assolut facultà sön ⟦GAP: them⟧.
+**7:127** seurastant de Pharaoh's popul ⟦GAP: said⟧ se lascer Moses y si popul gaujer ⟦GAP: trouble⟧ te ⟦GAP: land⟧ y ⟦GAP: forsake⟧ se y ⟦GAP: your⟧ Die ël ⟦GAP: said⟧ se ⟦GAP: kill⟧ si muton y ⟦GAP: spare⟧ si ⟦GAP: women⟧ se assolut facultà sön ⟦GAP: them⟧.
 
 **7:128** Moses ⟦GAP: said⟧ da si popul ⟦GAP: seek⟧ alesirer te Die y ⟦GAP: patient⟧ tera ⟦GAP: belongs⟧ da Die ël dé ⟦GAP: it⟧ te ⟦GAP: inheritance⟧ da ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ de si ⟦GAP: servants⟧ y ⟦GAP: future⟧ ⟦GAP: belongs⟧ da ⟦GAP: righteous⟧.
 
@@ -2295,7 +2295,7 @@ held open with it.
 
 **7:140** ël ⟦GAP: said⟧ ie ⟦GAP: seek⟧ per se Die auter co Die canche ël ⟦GAP: favored⟧ se sön duc auter popul.
 
-**7:141** ⟦GAP: remember⟧ co se ⟦GAP: saved⟧ se de Pharaoh’s popul chi sometù se da ⟦GAP: worst⟧ de ⟦GAP: sufferings⟧ ⟦GAP: killing⟧ ⟦GAP: your⟧ muton y aurela ⟦GAP: your⟧ ⟦GAP: women⟧ te che ⟦GAP: tremendous⟧ ⟦GAP: trial⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧.
+**7:141** ⟦GAP: remember⟧ co se ⟦GAP: saved⟧ se de Pharaoh’s popul chi sometù se da ⟦GAP: worst⟧ de ⟦GAP: sufferings⟧ ⟦GAP: killing⟧ ⟦GAP: your⟧ muton y ⟦GAP: sparing⟧ ⟦GAP: your⟧ ⟦GAP: women⟧ te che ⟦GAP: tremendous⟧ ⟦GAP: trial⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧.
 
 **7:142** y se ⟦GAP: appointed⟧ da Moses trenta ⟦GAP: nights⟧ y ⟦GAP: completed⟧ ⟦GAP: them⟧ con diesc y ⟦GAP: thus⟧ tëmp ⟦GAP: appointed⟧ te si ⟦GAP: lord⟧ caranta ⟦GAP: nights⟧ y Moses ⟦GAP: said⟧ da si ⟦GAP: brother⟧ Aaron tò ⟦GAP: my⟧ luega danter ⟦GAP: my⟧ popul y ⟦GAP: upright⟧ y ne ⟦GAP: follow⟧ moda de ⟦GAP: mischief-makers⟧.
 
@@ -2331,9 +2331,9 @@ held open with it.
 
 **7:158** dì O popul ie ⟦GAP: messenger⟧ de Die da se duc ël da ⟦GAP: whom⟧ ⟦GAP: belongs⟧ ⟦GAP: kingdom⟧ de ⟦GAP: heavens⟧ y tera aló nia Die enveze ël ël dé vita y gaujer mort acioche ⟦GAP: believe⟧ te Die y si ⟦GAP: messenger⟧ ⟦GAP: unlettered⟧ ⟦GAP: prophet⟧ chi ⟦GAP: believes⟧ te Die y si parola y ⟦GAP: follow⟧ ël che se ⟦GAP: guided⟧.
 
-**7:159** danter popul de Moses comuniter che ⟦GAP: guides⟧ te ⟦GAP: truth⟧ y ⟦GAP: thereby⟧ giustizia.
+**7:159** danter popul de Moses ⟦GAP: community⟧ che ⟦GAP: guides⟧ te ⟦GAP: truth⟧ y ⟦GAP: thereby⟧ giustizia.
 
-**7:160** se spartir ⟦GAP: them⟧ te dodesc ⟦GAP: tribal⟧ ⟦GAP: communities⟧ y se ⟦GAP: inspired⟧ Moses canche si popul damander ël per zeche da ⟦GAP: drink⟧ scioper crep con ⟦GAP: your⟧ ⟦GAP: staff⟧ ⟦GAP: whereupon⟧ dodesc ansciuda ⟦GAP: gushed⟧ de ⟦GAP: it⟧ uniuno grupa recunesciud si ⟦GAP: drinking-place⟧ y se ⟦GAP: shaded⟧ ⟦GAP: them⟧ con ⟦GAP: clouds⟧ y se ⟦GAP: sent⟧ ju ⟦GAP: upon⟧ ⟦GAP: them⟧ ⟦GAP: manna⟧ y caia ⟦GAP: eat⟧ de bon cossa se ⟦GAP: provided⟧ per se se ne ⟦GAP: wrong⟧ ca enveze se aussei da ⟦GAP: wrong⟧ si ⟦GAP: own⟧ ⟦GAP: selves⟧.
+**7:160** se spartir ⟦GAP: them⟧ te dodesc ⟦GAP: tribal⟧ ⟦GAP: communities⟧ y se ⟦GAP: inspired⟧ Moses canche si popul damander ël per zeche da ⟦GAP: drink⟧ ⟦GAP: strike⟧ crep con ⟦GAP: your⟧ ⟦GAP: staff⟧ ⟦GAP: whereupon⟧ dodesc ⟦GAP: springs⟧ ⟦GAP: gushed⟧ de ⟦GAP: it⟧ uniuno grupa recunesciud si ⟦GAP: drinking-place⟧ y se ⟦GAP: shaded⟧ ⟦GAP: them⟧ con ⟦GAP: clouds⟧ y se ⟦GAP: sent⟧ ju ⟦GAP: upon⟧ ⟦GAP: them⟧ ⟦GAP: manna⟧ y caia ⟦GAP: eat⟧ de bon cossa se ⟦GAP: provided⟧ per se se ne ⟦GAP: wrong⟧ ca enveze se aussei da ⟦GAP: wrong⟧ si ⟦GAP: own⟧ ⟦GAP: selves⟧.
 
 **7:161** y ⟦GAP: it⟧ ⟦GAP: said⟧ da ⟦GAP: them⟧ ⟦GAP: settle⟧ chest paesc y ⟦GAP: eat⟧ ⟦GAP: therein⟧ cochemei se ⟦GAP: wish⟧ y rujené ⟦GAP: modestly⟧ y ⟦GAP: enter⟧ ⟦GAP: gate⟧ te ⟦GAP: humility⟧ se ⟦GAP: forgive⟧ ⟦GAP: your⟧ ⟦GAP: sins⟧ y ⟦GAP: promote⟧ ⟦GAP: righteous⟧.
 
@@ -2355,7 +2355,7 @@ held open with it.
 
 **7:170** ⟦GAP: those⟧ chi ⟦GAP: adhere⟧ da ⟦GAP: scripture⟧ y eserziter ⟦GAP: prayer⟧ se ne ⟦GAP: waste⟧ ⟦GAP: reward⟧ de ⟦GAP: reformers⟧.
 
-**7:171** y canche se ⟦GAP: suspended⟧ crep sön ⟦GAP: them⟧ ajache sce ⟦GAP: it⟧ ⟦GAP: umbrella⟧ y se pensier ⟦GAP: it⟧ uton sun ⟦GAP: them⟧ ⟦GAP: hold⟧ ⟦GAP: fast⟧ da chel se ⟦GAP: given⟧ se y ⟦GAP: remember⟧ chel ⟦GAP: it⟧ ⟦GAP: contains⟧ acioche che se ⟦GAP: saved⟧.
+**7:171** y canche se ⟦GAP: suspended⟧ crep sön ⟦GAP: them⟧ ajache sce ⟦GAP: it⟧ ⟦GAP: umbrella⟧ y se pensier ⟦GAP: it⟧ ⟦GAP: fall⟧ sun ⟦GAP: them⟧ ⟦GAP: hold⟧ ⟦GAP: fast⟧ da chel se ⟦GAP: given⟧ se y ⟦GAP: remember⟧ chel ⟦GAP: it⟧ ⟦GAP: contains⟧ acioche che se ⟦GAP: saved⟧.
 
 **7:172** y canche ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: summoned⟧ ⟦GAP: descendants⟧ de Adam y ⟦GAP: made⟧ ⟦GAP: them⟧ ⟦GAP: testify⟧ ⟦GAP: about⟧ se ie ne ⟦GAP: your⟧ ⟦GAP: lord⟧ se ⟦GAP: said⟧ sci se ⟦GAP: testify⟧ ⟦GAP: thus⟧ se ⟦GAP: cannot⟧ dì sun dì de ⟦GAP: resurrection⟧ se ⟦GAP: unaware⟧ de chest.
 
@@ -2375,7 +2375,7 @@ held open with it.
 
 **7:180** da Die ⟦GAP: belong⟧ ⟦GAP: most⟧ ⟦GAP: beautiful⟧ inom acioche cherder ël te ⟦GAP: them⟧ y ⟦GAP: disregard⟧ ⟦GAP: those⟧ chi ⟦GAP: blaspheme⟧ si inom se ⟦GAP: repaid⟧ per chel se aussei da.
 
-**7:181** danter ⟦GAP: those⟧ se ⟦GAP: created⟧ comuniter se ⟦GAP: guide⟧ te ⟦GAP: truth⟧ y giustizia ⟦GAP: thereby⟧.
+**7:181** danter ⟦GAP: those⟧ se ⟦GAP: created⟧ ⟦GAP: community⟧ se ⟦GAP: guide⟧ te ⟦GAP: truth⟧ y giustizia ⟦GAP: thereby⟧.
 
 **7:182** ajache per ⟦GAP: those⟧ chi ⟦GAP: reject⟧ ⟦GAP: our⟧ nutizia se ⟦GAP: gradually⟧ condujer ⟦GAP: them⟧ de ulache se ne savei.
 
@@ -2403,7 +2403,7 @@ held open with it.
 
 **7:194** ⟦GAP: those⟧ se cherder ⟦GAP: upon⟧ nce Die ⟦GAP: servants⟧ coche se acioche cherder ⟦GAP: upon⟧ ⟦GAP: them⟧ y lascer ⟦GAP: them⟧ respuender se sce se ⟦GAP: truthful⟧.
 
-**7:195** se ⟦GAP: feet⟧ con chel se jì o se man con chel se scioper o se ogle con chel se udëi o se ⟦GAP: ears⟧ con chel se udir dì cherder ⟦GAP: upon⟧ ⟦GAP: your⟧ ⟦GAP: partners⟧ donca ⟦GAP: plot⟧ contra ca y ne ⟦GAP: wait⟧.
+**7:195** se ⟦GAP: feet⟧ con chel se jì o se man con chel se ⟦GAP: strike⟧ o se ogle con chel se udëi o se ⟦GAP: ears⟧ con chel se udir dì cherder ⟦GAP: upon⟧ ⟦GAP: your⟧ ⟦GAP: partners⟧ donca ⟦GAP: plot⟧ contra ca y ne ⟦GAP: wait⟧.
 
 **7:196** ⟦GAP: my⟧ ⟦GAP: master⟧ Die ël chi ⟦GAP: sent⟧ ju ⟦GAP: book⟧ y ël tò cura de ⟦GAP: righteous⟧.
 
@@ -2415,7 +2415,7 @@ held open with it.
 
 **7:200** y canche ⟦GAP: suggestion⟧ de ⟦GAP: satan⟧ ⟦GAP: assails⟧ se tò asil con Die ël udir y savei.
 
-**7:201** ⟦GAP: those⟧ chi ⟦GAP: righteous⟧ canche ⟦GAP: impulse⟧ de ⟦GAP: satan⟧ scioper ⟦GAP: them⟧ se ⟦GAP: remind⟧ se y ⟦GAP: immediately⟧ udëi ⟦GAP: clearly⟧.
+**7:201** ⟦GAP: those⟧ chi ⟦GAP: righteous⟧ canche ⟦GAP: impulse⟧ de ⟦GAP: satan⟧ ⟦GAP: strikes⟧ ⟦GAP: them⟧ se ⟦GAP: remind⟧ se y ⟦GAP: immediately⟧ udëi ⟦GAP: clearly⟧.
 
 **7:202** enveze si ⟦GAP: brethren⟧ condujer ⟦GAP: them⟧ ⟦GAP: relentlessly⟧ te fal y se ⟦GAP: never⟧ arester curt.
 
@@ -2423,7 +2423,7 @@ held open with it.
 
 **7:204** canche Quran ⟦GAP: recited⟧ scuter da ⟦GAP: it⟧ y retribuzion ⟦GAP: attention⟧ acioche che se ⟦GAP: experience⟧ ⟦GAP: mercy⟧.
 
-**7:205** y ⟦GAP: remember⟧ ⟦GAP: your⟧ ⟦GAP: lord⟧ dé ⟦GAP: yourself⟧ ⟦GAP: humbly⟧ y ⟦GAP: fearfully⟧ y ⟦GAP: quietly⟧ te ⟦GAP: morning⟧ y ⟦GAP: evening⟧ y ne de ⟦GAP: neglectful⟧.
+**7:205** y ⟦GAP: remember⟧ ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: within⟧ ⟦GAP: yourself⟧ ⟦GAP: humbly⟧ y ⟦GAP: fearfully⟧ y ⟦GAP: quietly⟧ te ⟦GAP: morning⟧ y ⟦GAP: evening⟧ y ne de ⟦GAP: neglectful⟧.
 
 **7:206** ⟦GAP: those⟧ chi te ⟦GAP: presence⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ ne nce stolz da ⟦GAP: worship⟧ ël se ⟦GAP: recite⟧ si ⟦GAP: praises⟧ y da ël se ⟦GAP: bow⟧ ju.
 
@@ -2452,19 +2452,19 @@ held open with it.
 
 **8:11** ël ⟦GAP: made⟧ ⟦GAP: drowsiness⟧ ⟦GAP: overcome⟧ se ajache garanzia de ël y ël ⟦GAP: sent⟧ ju ⟦GAP: upon⟧ se aga de ⟦GAP: sky⟧ da ⟦GAP: cleanse⟧ se con ⟦GAP: it⟧ y da ⟦GAP: rid⟧ se de ⟦GAP: satan⟧ ⟦GAP: pollution⟧ y da ⟦GAP: fortify⟧ ⟦GAP: your⟧ ⟦GAP: hearts⟧ y da ⟦GAP: strengthen⟧ ⟦GAP: your⟧ ⟦GAP: foothold⟧.
 
-**8:12** ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: inspired⟧ ⟦GAP: angels⟧ ie con se acioche sustenir ⟦GAP: those⟧ chi ⟦GAP: believe⟧ ie ⟦GAP: cast⟧ ⟦GAP: terror⟧ te ⟦GAP: hearts⟧ de ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ acioche scioper ⟦GAP: above⟧ ⟦GAP: necks⟧ y scioper emaner uni ⟦GAP: fingertip⟧ de si.
+**8:12** ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: inspired⟧ ⟦GAP: angels⟧ ie con se acioche sustenir ⟦GAP: those⟧ chi ⟦GAP: believe⟧ ie ⟦GAP: cast⟧ ⟦GAP: terror⟧ te ⟦GAP: hearts⟧ de ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ acioche ⟦GAP: strike⟧ ⟦GAP: above⟧ ⟦GAP: necks⟧ y ⟦GAP: strike⟧ ⟦GAP: off⟧ uni ⟦GAP: fingertip⟧ de si.
 
 **8:13** che ajache se ⟦GAP: opposed⟧ Die y si ⟦GAP: messenger⟧ chi cuntrastea Die y si ⟦GAP: messenger⟧ Die ⟦GAP: severe⟧ te retribuzion.
 
 **8:14** ca ⟦GAP: it⟧ acioche savei ⟦GAP: it⟧ per ⟦GAP: disbelievers⟧ aló ⟦GAP: suffering⟧ de ⟦GAP: fire⟧.
 
-**8:15** O se chi ⟦GAP: believe⟧ canche se ⟦GAP: meet⟧ ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ sun merz ⟦GAP: never⟧ ⟦GAP: turn⟧ ⟦GAP: your⟧ insom sun ⟦GAP: them⟧.
+**8:15** O se chi ⟦GAP: believe⟧ canche se ⟦GAP: meet⟧ ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ sun ⟦GAP: march⟧ ⟦GAP: never⟧ ⟦GAP: turn⟧ ⟦GAP: your⟧ insom sun ⟦GAP: them⟧.
 
 **8:16** zachei chi ⟦GAP: turns⟧ si insom sun ⟦GAP: them⟧ sun che dì ora entant ⟦GAP: maneuvering⟧ per ⟦GAP: battle⟧ o da ⟦GAP: join⟧ autr grupa ⟦GAP: incurred⟧ ⟦GAP: wrath⟧ de Die y si ⟦GAP: abode⟧ ⟦GAP: hell⟧ chel ⟦GAP: miserable⟧ destinazion.
 
 **8:17** ⟦GAP: it⟧ ne se chi ⟦GAP: killed⟧ ⟦GAP: them⟧ enveze ⟦GAP: it⟧ Die chi ⟦GAP: killed⟧ ⟦GAP: them⟧ y ⟦GAP: it⟧ ne se chi ⟦GAP: launched⟧ canche se ⟦GAP: launched⟧ enveze ⟦GAP: it⟧ Die chi ⟦GAP: launched⟧ che ël ⟦GAP: bestow⟧ ⟦GAP: upon⟧ ⟦GAP: believers⟧ ⟦GAP: excellent⟧ ⟦GAP: reward⟧ Die udir y savei.
 
-**8:18** chësc cassa Die ⟦GAP: undermine⟧ ⟦GAP: strategy⟧ de ⟦GAP: disbelievers⟧.
+**8:18** chësc ⟦GAP: case⟧ Die ⟦GAP: undermine⟧ ⟦GAP: strategy⟧ de ⟦GAP: disbelievers⟧.
 
 **8:19** sce se ⟦GAP: desire⟧ ⟦GAP: verdict⟧ ⟦GAP: verdict⟧ ⟦GAP: come⟧ da se y sce se ⟦GAP: desist⟧ ⟦GAP: it⟧ ⟦GAP: best⟧ per se y sce se ⟦GAP: return⟧ se ⟦GAP: return⟧ y ⟦GAP: your⟧ ⟦GAP: troops⟧ cochemei ⟦GAP: numerous⟧ ne pro se Die con ⟦GAP: believers⟧.
 
@@ -2522,21 +2522,21 @@ held open with it.
 
 **8:46** y ⟦GAP: obey⟧ Die y si ⟦GAP: messenger⟧ y ne cunflic ⟦GAP: lest⟧ se ⟦GAP: falter⟧ y perder ⟦GAP: your⟧ snait y ⟦GAP: steadfast⟧ Die con ⟦GAP: steadfast⟧.
 
-**8:47** y ne coche ⟦GAP: those⟧ chi ciancané si cesa ⟦GAP: boastfully⟧ prestazion emaner do popul y ⟦GAP: barring⟧ auter de tru de Die Die ⟦GAP: comprehends⟧ chel se.
+**8:47** y ne coche ⟦GAP: those⟧ chi ⟦GAP: left⟧ si cesa ⟦GAP: boastfully⟧ prestazion ⟦GAP: off⟧ do popul y ⟦GAP: barring⟧ auter de tru de Die Die ⟦GAP: comprehends⟧ chel se.
 
 **8:48** ⟦GAP: satan⟧ ⟦GAP: made⟧ si ⟦GAP: deeds⟧ resulter bon da ⟦GAP: them⟧ y ⟦GAP: said⟧ se ⟦GAP: cannot⟧ ⟦GAP: defeated⟧ te nia popul anché y ie te ⟦GAP: your⟧ ⟦GAP: side⟧ enveze canche doi ⟦GAP: armies⟧ ⟦GAP: came⟧ te ⟦GAP: sight⟧ de un autr ël ⟦GAP: turned⟧ sun si ⟦GAP: heels⟧ y ⟦GAP: said⟧ ie ⟦GAP: innocent⟧ de se ie udëi chel se ne udëi ie ⟦GAP: fear⟧ Die Die ⟦GAP: severe⟧ te pena.
 
 **8:49** ⟦GAP: hypocrites⟧ y ⟦GAP: those⟧ te ⟦GAP: whose⟧ ⟦GAP: hearts⟧ malatia ⟦GAP: said⟧ si religion ⟦GAP: deluded⟧ chest popul enveze chi meter si ⟦GAP: trust⟧ te Die Die ⟦GAP: mighty⟧ y ⟦GAP: wise⟧.
 
-**8:50** sce ⟦GAP: only⟧ se udëi ajache ⟦GAP: angels⟧ tò ⟦GAP: away⟧ ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ scioper si ⟦GAP: faces⟧ y si insom savei ⟦GAP: agony⟧ de ⟦GAP: burning⟧.
+**8:50** sce ⟦GAP: only⟧ se udëi ajache ⟦GAP: angels⟧ tò ⟦GAP: away⟧ ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ ⟦GAP: striking⟧ si ⟦GAP: faces⟧ y si insom savei ⟦GAP: agony⟧ de ⟦GAP: burning⟧.
 
 **8:51** che ajache de chel ⟦GAP: your⟧ man cumetù y ajache Die ne ⟦GAP: unjust⟧ da ⟦GAP: servants⟧.
 
 **8:52** coche ⟦GAP: behavior⟧ de popul de Pharaoh y ⟦GAP: those⟧ do ⟦GAP: them⟧ se ⟦GAP: rejected⟧ ⟦GAP: signs⟧ de Die acioche Die ⟦GAP: seized⟧ ⟦GAP: them⟧ per si ⟦GAP: sins⟧ Die ⟦GAP: powerful⟧ ⟦GAP: severe⟧ te pena.
 
-**8:53** che ajache Die ⟦GAP: never⟧ muder ⟦GAP: blessing⟧ ël ⟦GAP: bestowed⟧ sun popul ⟦GAP: unless⟧ se muder chel dé se y ajache Die udir y savei.
+**8:53** che ajache Die ⟦GAP: never⟧ muder ⟦GAP: blessing⟧ ël ⟦GAP: bestowed⟧ sun popul ⟦GAP: unless⟧ se muder chel ⟦GAP: within⟧ se y ajache Die udir y savei.
 
-**8:54** chësc cassa con popul de Pharaoh y ⟦GAP: those⟧ do ⟦GAP: them⟧ se ⟦GAP: denied⟧ ⟦GAP: signs⟧ de si ⟦GAP: lord⟧ acioche se ⟦GAP: annihilated⟧ ⟦GAP: them⟧ per si ⟦GAP: wrongs⟧ y se ⟦GAP: drowned⟧ popul de Pharaoh se duc ⟦GAP: evildoers⟧.
+**8:54** chësc ⟦GAP: case⟧ con popul de Pharaoh y ⟦GAP: those⟧ do ⟦GAP: them⟧ se ⟦GAP: denied⟧ ⟦GAP: signs⟧ de si ⟦GAP: lord⟧ acioche se ⟦GAP: annihilated⟧ ⟦GAP: them⟧ per si ⟦GAP: wrongs⟧ y se ⟦GAP: drowned⟧ popul de Pharaoh se duc ⟦GAP: evildoers⟧.
 
 **8:55** ⟦GAP: worst⟧ de ⟦GAP: creatures⟧ te Die ⟦GAP: view⟧ ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ se nia crëidum.
 
@@ -2544,11 +2544,11 @@ held open with it.
 
 **8:57** sce se ⟦GAP: confront⟧ ⟦GAP: them⟧ te ⟦GAP: battle⟧ fé de ⟦GAP: them⟧ ⟦GAP: fearsome⟧ ⟦GAP: example⟧ per ⟦GAP: those⟧ chi ⟦GAP: follow⟧ ⟦GAP: them⟧ che se tò ⟦GAP: heed⟧.
 
-**8:58** sce se ⟦GAP: fear⟧ tradiment sun pert de popul romper emaner con ⟦GAP: them⟧ te coche moda Die ne coche ⟦GAP: treacherous⟧.
+**8:58** sce se ⟦GAP: fear⟧ tradiment sun pert de popul romper ⟦GAP: off⟧ con ⟦GAP: them⟧ te coche moda Die ne ⟦GAP: like⟧ ⟦GAP: treacherous⟧.
 
 **8:59** lascer ne ⟦GAP: disbelievers⟧ ⟦GAP: assume⟧ che se ⟦GAP: ahead⟧ se ne ⟦GAP: escape⟧.
 
-**8:60** y precostitur contra ⟦GAP: them⟧ duc facultà se cogner y duc ⟦GAP: cavalry⟧ se ⟦GAP: mobilize⟧ da ⟦GAP: terrify⟧ ⟦GAP: thereby⟧ Die ⟦GAP: enemies⟧ y ⟦GAP: your⟧ ⟦GAP: enemies⟧ y auter nce ⟦GAP: them⟧ ⟦GAP: whom⟧ se ne savei enveze Die savei ⟦GAP: them⟧ cochemei se ⟦GAP: spend⟧ te Die moda ⟦GAP: repaid⟧ da se te pien y se ne ⟦GAP: wronged⟧.
+**8:60** y precostitur contra ⟦GAP: them⟧ duc facultà se ⟦GAP: muster⟧ y duc ⟦GAP: cavalry⟧ se ⟦GAP: mobilize⟧ da ⟦GAP: terrify⟧ ⟦GAP: thereby⟧ Die ⟦GAP: enemies⟧ y ⟦GAP: your⟧ ⟦GAP: enemies⟧ y auter nce ⟦GAP: them⟧ ⟦GAP: whom⟧ se ne savei enveze Die savei ⟦GAP: them⟧ cochemei se ⟦GAP: spend⟧ te Die moda ⟦GAP: repaid⟧ da se te pien y se ne ⟦GAP: wronged⟧.
 
 **8:61** enveze sce se ⟦GAP: incline⟧ encontra pesc donca ⟦GAP: incline⟧ encontra ⟦GAP: it⟧ y meter ⟦GAP: your⟧ ⟦GAP: trust⟧ te Die ël udir savei.
 
@@ -2556,11 +2556,11 @@ held open with it.
 
 **8:63** y ël unì si ⟦GAP: hearts⟧ se ⟦GAP: spent⟧ ⟦GAP: everything⟧ sun tera se ne unì si ⟦GAP: hearts⟧ enveze Die unì ⟦GAP: them⟧ adum ël ⟦GAP: mighty⟧ y ⟦GAP: wise⟧.
 
-**8:64** O ⟦GAP: prophet⟧ cont sun Die y sun ⟦GAP: believers⟧ chi ⟦GAP: followed⟧ se.
+**8:64** O ⟦GAP: prophet⟧ ⟦GAP: count⟧ sun Die y sun ⟦GAP: believers⟧ chi ⟦GAP: followed⟧ se.
 
 **8:65** O ⟦GAP: prophet⟧ ⟦GAP: rouse⟧ ⟦GAP: believers⟧ da ⟦GAP: battle⟧ sce aló vint ⟦GAP: steadfast⟧ danter se se ⟦GAP: defeat⟧ doi ⟦GAP: hundred⟧ y sce aló ⟦GAP: hundred⟧ de se se ⟦GAP: defeat⟧ ⟦GAP: thousand⟧ de ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ ajache se popul chi ne capir.
 
-**8:66** Die śën ⟦GAP: lightened⟧ ⟦GAP: your⟧ ⟦GAP: burden⟧ savei che aló ⟦GAP: weakness⟧ te se sce aló ⟦GAP: hundred⟧ ⟦GAP: steadfast⟧ danter se se ⟦GAP: defeat⟧ doi ⟦GAP: hundred⟧ y sce aló ⟦GAP: thousand⟧ de se se ⟦GAP: defeat⟧ doi ⟦GAP: thousand⟧ te Die partir Die con ⟦GAP: steadfast⟧.
+**8:66** Die śën ⟦GAP: lightened⟧ ⟦GAP: your⟧ ⟦GAP: burden⟧ savei che aló ⟦GAP: weakness⟧ te se sce aló ⟦GAP: hundred⟧ ⟦GAP: steadfast⟧ danter se se ⟦GAP: defeat⟧ doi ⟦GAP: hundred⟧ y sce aló ⟦GAP: thousand⟧ de se se ⟦GAP: defeat⟧ doi ⟦GAP: thousand⟧ te Die ⟦GAP: leave⟧ Die con ⟦GAP: steadfast⟧.
 
 **8:67** ⟦GAP: it⟧ ne per ⟦GAP: prophet⟧ da tò ⟦GAP: prisoners⟧ do ël ⟦GAP: subdued⟧ ⟦GAP: land⟧ se ⟦GAP: desire⟧ materia de chest tiera enveze Die ⟦GAP: desires⟧ ⟦GAP: hereafter⟧ Die ⟦GAP: strong⟧ y ⟦GAP: wise⟧.
 
@@ -2599,7 +2599,7 @@ held open with it.
 
 **9:8** co ⟦GAP: whenever⟧ se ⟦GAP: overcome⟧ se se respet nience ⟦GAP: kinship⟧ ⟦GAP: nor⟧ tratat con se se ⟦GAP: satisfy⟧ se con ⟦GAP: lip⟧ servije enveze si ⟦GAP: hearts⟧ ⟦GAP: refuse⟧ y ⟦GAP: most⟧ de ⟦GAP: them⟧ ⟦GAP: immoral⟧.
 
-**9:9** se sindacat ⟦GAP: away⟧ Die ⟦GAP: revelations⟧ per ⟦GAP: cheap⟧ priesc acioche se ⟦GAP: barred⟧ auter de si tru co ⟦GAP: evil⟧ chel se.
+**9:9** se ⟦GAP: traded⟧ ⟦GAP: away⟧ Die ⟦GAP: revelations⟧ per ⟦GAP: cheap⟧ priesc acioche se ⟦GAP: barred⟧ auter de si tru co ⟦GAP: evil⟧ chel se.
 
 **9:10** encontra ⟦GAP: believer⟧ se respet nience ⟦GAP: kinship⟧ ⟦GAP: nor⟧ tratat chest ⟦GAP: transgressors⟧.
 
@@ -2613,7 +2613,7 @@ held open with it.
 
 **9:15** y ël desgorjer ⟦GAP: anger⟧ de si ⟦GAP: hearts⟧ Die ⟦GAP: redeems⟧ ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ Die ⟦GAP: knowledgeable⟧ y ⟦GAP: wise⟧.
 
-**9:16** o se ⟦GAP: think⟧ che se ciancané ⟦GAP: alone⟧ zenza Die ⟦GAP: identifying⟧ chel de se ⟦GAP: strive⟧ y tò nia ⟦GAP: supporters⟧ ⟦GAP: apart⟧ de Die si ⟦GAP: messenger⟧ y ⟦GAP: believers⟧ Die ben ⟦GAP: aware⟧ de chel se.
+**9:16** o se ⟦GAP: think⟧ che se ⟦GAP: left⟧ ⟦GAP: alone⟧ zenza Die ⟦GAP: identifying⟧ chel de se ⟦GAP: strive⟧ y tò nia ⟦GAP: supporters⟧ ⟦GAP: apart⟧ de Die si ⟦GAP: messenger⟧ y ⟦GAP: believers⟧ Die ben ⟦GAP: aware⟧ de chel se.
 
 **9:17** ⟦GAP: it⟧ ne per ⟦GAP: polytheists⟧ da ⟦GAP: attend⟧ Die luega de ⟦GAP: worship⟧ entant prufesser si ⟦GAP: disbelief⟧ chest si at te ⟦GAP: vain⟧ y te ⟦GAP: fire⟧ se ⟦GAP: abide⟧.
 
@@ -2665,7 +2665,7 @@ held open with it.
 
 **9:41** ⟦GAP: mobilize⟧ lum o pesoch y ⟦GAP: strive⟧ con ⟦GAP: your⟧ gudiment y ⟦GAP: your⟧ viver te gaujer de Die che ⟦GAP: better⟧ per se sce se ⟦GAP: only⟧ ⟦GAP: knew⟧.
 
-**9:42** ⟦GAP: gain⟧ ⟦GAP: immediate⟧ y jita mënder se ⟦GAP: followed⟧ se enveze lerch resulter nce dio per ⟦GAP: them⟧ purempò se ⟦GAP: swear⟧ te Die se bon se merz fòra con se se ⟦GAP: damn⟧ si ⟦GAP: own⟧ ⟦GAP: souls⟧ y Die savei che se ⟦GAP: lying⟧.
+**9:42** ⟦GAP: gain⟧ ⟦GAP: immediate⟧ y jita mënder se ⟦GAP: followed⟧ se enveze lerch resulter nce dio per ⟦GAP: them⟧ purempò se ⟦GAP: swear⟧ te Die se bon se ⟦GAP: marched⟧ fòra con se se ⟦GAP: damn⟧ si ⟦GAP: own⟧ ⟦GAP: souls⟧ y Die savei che se ⟦GAP: lying⟧.
 
 **9:43** Die grazia se ciuldì se dé ⟦GAP: them⟧ cunsens do ⟦GAP: it⟧ ⟦GAP: became⟧ ⟦GAP: clear⟧ da se chi ⟦GAP: truthful⟧ un y chi ⟦GAP: liars⟧.
 
@@ -2769,17 +2769,17 @@ held open with it.
 
 **9:93** enveze ⟦GAP: blame⟧ sun ⟦GAP: those⟧ chi damander se per ⟦GAP: exemption⟧ ⟦GAP: although⟧ se ⟦GAP: rich⟧ se ⟦GAP: content⟧ da con ⟦GAP: those⟧ chi rester do Die ⟦GAP: sealed⟧ si ⟦GAP: hearts⟧ acioche se ne savei.
 
-**9:94** se present ⟦GAP: excuses⟧ da se canche se ⟦GAP: return⟧ da ⟦GAP: them⟧ dì ne emaner ⟦GAP: excuses⟧ se ne ⟦GAP: trust⟧ se Die nfurmer ca de se y Die cialé ⟦GAP: your⟧ at y acioche ⟦GAP: messenger⟧ donca se ⟦GAP: returned⟧ da savei de ⟦GAP: invisible⟧ y ⟦GAP: visible⟧ y ël nfurmer se de chel se aussei da.
+**9:94** se present ⟦GAP: excuses⟧ da se canche se ⟦GAP: return⟧ da ⟦GAP: them⟧ dì ne ⟦GAP: offer⟧ ⟦GAP: excuses⟧ se ne ⟦GAP: trust⟧ se Die nfurmer ca de se y Die cialé ⟦GAP: your⟧ at y acioche ⟦GAP: messenger⟧ donca se ⟦GAP: returned⟧ da savei de ⟦GAP: invisible⟧ y ⟦GAP: visible⟧ y ël nfurmer se de chel se aussei da.
 
 **9:95** se ⟦GAP: swear⟧ da se te Die canche se ⟦GAP: return⟧ da ⟦GAP: them⟧ che se partir ⟦GAP: them⟧ ⟦GAP: alone⟧ acioche partir ⟦GAP: them⟧ ⟦GAP: alone⟧ se ⟦GAP: disgrace⟧ y si ⟦GAP: destiny⟧ ⟦GAP: hell⟧ ⟦GAP: reward⟧ per chel se aussei da ⟦GAP: earn⟧.
 
 **9:96** se ⟦GAP: swear⟧ da se che se ⟦GAP: accept⟧ ⟦GAP: them⟧ enveze ⟦GAP: even⟧ sce se ⟦GAP: accept⟧ ⟦GAP: them⟧ Die ne ⟦GAP: accept⟧ ⟦GAP: wicked⟧ popul.
 
-**9:97** Desert-Arabs ⟦GAP: most⟧ grief te ⟦GAP: disbelief⟧ y ⟦GAP: hypocrisy⟧ y ⟦GAP: most⟧ bonamenter da ⟦GAP: ignore⟧ limiter che Die ⟦GAP: revealed⟧ da si ⟦GAP: messenger⟧ Die savei y ⟦GAP: wise⟧.
+**9:97** Desert-Arabs ⟦GAP: most⟧ ⟦GAP: steeped⟧ te ⟦GAP: disbelief⟧ y ⟦GAP: hypocrisy⟧ y ⟦GAP: most⟧ bonamenter da ⟦GAP: ignore⟧ limiter che Die ⟦GAP: revealed⟧ da si ⟦GAP: messenger⟧ Die savei y ⟦GAP: wise⟧.
 
-**9:98** y danter Desert-Arabs ⟦GAP: those⟧ chi ⟦GAP: consider⟧ si cuntribut da ⟦GAP: fine⟧ y se ⟦GAP: wait⟧ per ⟦GAP: reversal⟧ de ⟦GAP: your⟧ patrimone ⟦GAP: upon⟧ ⟦GAP: them⟧ uton ⟦GAP: cycle⟧ de ⟦GAP: misfortune⟧ Die udir y savei.
+**9:98** y danter Desert-Arabs ⟦GAP: those⟧ chi ⟦GAP: consider⟧ si cuntribut da ⟦GAP: fine⟧ y se ⟦GAP: wait⟧ per ⟦GAP: reversal⟧ de ⟦GAP: your⟧ patrimone ⟦GAP: upon⟧ ⟦GAP: them⟧ ⟦GAP: fall⟧ ⟦GAP: cycle⟧ de ⟦GAP: misfortune⟧ Die udir y savei.
 
-**9:99** ⟦GAP: yet⟧ danter Desert-Arabs ⟦GAP: those⟧ chi ⟦GAP: believe⟧ te Die y ultim dì y ⟦GAP: consider⟧ si cuntribut da mesun encontra Die y ⟦GAP: prayers⟧ de ⟦GAP: messenger⟧ ⟦GAP: surely⟧ ⟦GAP: it⟧ stipuler ⟦GAP: them⟧ śaré y Die ⟦GAP: admit⟧ ⟦GAP: them⟧ te si ⟦GAP: mercy⟧ Die ⟦GAP: forgiving⟧ y ⟦GAP: compassionate⟧.
+**9:99** ⟦GAP: yet⟧ danter Desert-Arabs ⟦GAP: those⟧ chi ⟦GAP: believe⟧ te Die y ultim dì y ⟦GAP: consider⟧ si cuntribut da mesun encontra Die y ⟦GAP: prayers⟧ de ⟦GAP: messenger⟧ ⟦GAP: surely⟧ ⟦GAP: it⟧ ⟦GAP: draw⟧ ⟦GAP: them⟧ ⟦GAP: closer⟧ y Die ⟦GAP: admit⟧ ⟦GAP: them⟧ te si ⟦GAP: mercy⟧ Die ⟦GAP: forgiving⟧ y ⟦GAP: compassionate⟧.
 
 **9:100** Pioneers prim de Migrants y ⟦GAP: supporters⟧ y ⟦GAP: those⟧ chi ⟦GAP: followed⟧ ⟦GAP: them⟧ te ⟦GAP: righteousness⟧ Die ⟦GAP: pleased⟧ con ⟦GAP: them⟧ y se ⟦GAP: pleased⟧ con ël ël precostitur per ⟦GAP: them⟧ ⟦GAP: gardens⟧ sot chel ruf ⟦GAP: flow⟧ ulache se ⟦GAP: abide⟧ ⟦GAP: forever⟧ che ⟦GAP: sublime⟧ ⟦GAP: triumph⟧.
 
@@ -2795,7 +2795,7 @@ held open with it.
 
 **9:106** auter ⟦GAP: held⟧ te ⟦GAP: suspense⟧ ⟦GAP: awaiting⟧ Die decret ajache da sce ël ⟦GAP: punish⟧ ⟦GAP: them⟧ o ⟦GAP: accept⟧ si ⟦GAP: repentance⟧ Die ⟦GAP: aware⟧ y ⟦GAP: wise⟧.
 
-**9:107** donca aló ⟦GAP: those⟧ chi stabilir ⟦GAP: mosque⟧ da gaujer ⟦GAP: harm⟧ y ⟦GAP: disbelief⟧ y ⟦GAP: disunity⟧ danter ⟦GAP: believers⟧ y ajache ⟦GAP: outpost⟧ per ⟦GAP: those⟧ chi ⟦GAP: fight⟧ Die y si ⟦GAP: messenger⟧ se ⟦GAP: swear⟧ ⟦GAP: our⟧ ⟦GAP: intentions⟧ nia enveze bon enveze Die lors ⟦GAP: witness⟧ che se ⟦GAP: liars⟧.
+**9:107** donca aló ⟦GAP: those⟧ chi stabilir ⟦GAP: mosque⟧ da gaujer ⟦GAP: harm⟧ y ⟦GAP: disbelief⟧ y ⟦GAP: disunity⟧ danter ⟦GAP: believers⟧ y ajache ⟦GAP: outpost⟧ per ⟦GAP: those⟧ chi ⟦GAP: fight⟧ Die y si ⟦GAP: messenger⟧ se ⟦GAP: swear⟧ ⟦GAP: our⟧ ⟦GAP: intentions⟧ nia enveze bon enveze Die ⟦GAP: bears⟧ ⟦GAP: witness⟧ che se ⟦GAP: liars⟧.
 
 **9:108** ne ⟦GAP: stand⟧ te ⟦GAP: it⟧ ⟦GAP: ever⟧ ⟦GAP: mosque⟧ funded ⟦GAP: upon⟧ ⟦GAP: piety⟧ de prim dì ⟦GAP: worthier⟧ de ⟦GAP: your⟧ ⟦GAP: standing⟧ te ⟦GAP: it⟧ te ⟦GAP: it⟧ ⟦GAP: men⟧ chi ⟦GAP: love⟧ da ⟦GAP: purified⟧ Die ⟦GAP: loves⟧ ⟦GAP: those⟧ chi ⟦GAP: purify⟧ se.
 
@@ -2817,7 +2817,7 @@ held open with it.
 
 **9:117** Die ⟦GAP: redeemed⟧ ⟦GAP: prophet⟧ y ⟦GAP: emigrants⟧ y ⟦GAP: supporters⟧ ⟦GAP: those⟧ chi ⟦GAP: followed⟧ ël te ëura de ⟦GAP: difficulty⟧ ⟦GAP: after⟧ ⟦GAP: hearts⟧ de cert de ⟦GAP: them⟧ belau ⟦GAP: swerved⟧ donca ël grazia ⟦GAP: them⟧ ël ⟦GAP: kind⟧ encontra ⟦GAP: them⟧ ⟦GAP: compassionate⟧.
 
-**9:118** nce encontra trei chi ciancané do donca canche tera ajache ⟦GAP: vast⟧ ajache ⟦GAP: it⟧ śaré te sun ⟦GAP: them⟧ y si ⟦GAP: very⟧ ⟦GAP: souls⟧ śaré te sun ⟦GAP: them⟧ y se ⟦GAP: realized⟧ che aló nia asil de Die ora te ël ël ⟦GAP: redeemed⟧ ⟦GAP: them⟧ acioche che se ⟦GAP: repent⟧ Die Redeemer ⟦GAP: merciful⟧.
+**9:118** nce encontra trei chi ⟦GAP: left⟧ do donca canche tera ajache ⟦GAP: vast⟧ ajache ⟦GAP: it⟧ śaré te sun ⟦GAP: them⟧ y si ⟦GAP: very⟧ ⟦GAP: souls⟧ śaré te sun ⟦GAP: them⟧ y se ⟦GAP: realized⟧ che aló nia asil de Die ora te ël ël ⟦GAP: redeemed⟧ ⟦GAP: them⟧ acioche che se ⟦GAP: repent⟧ Die Redeemer ⟦GAP: merciful⟧.
 
 **9:119** O se chi ⟦GAP: believe⟧ ⟦GAP: conscious⟧ de Die y con ⟦GAP: sincere⟧.
 
@@ -2825,7 +2825,7 @@ held open with it.
 
 **9:121** ⟦GAP: nor⟧ se ⟦GAP: spend⟧ nia speisa pitl o gran ⟦GAP: nor⟧ se ⟦GAP: cross⟧ nia ⟦GAP: valley⟧ enveze ⟦GAP: it⟧ ⟦GAP: recorded⟧ da si creta che Die ⟦GAP: reward⟧ ⟦GAP: them⟧ te acordanza con ⟦GAP: best⟧ de si ⟦GAP: deeds⟧.
 
-**9:122** ⟦GAP: it⟧ ne ⟦GAP: advisable⟧ per ⟦GAP: believers⟧ da merz fòra ⟦GAP: altogether⟧ de uni partizion che merz fòra lascer grupa rester do da ⟦GAP: gain⟧ capir de religion y da ⟦GAP: notify⟧ si popul canche se ⟦GAP: returned⟧ da ⟦GAP: them⟧ che se ⟦GAP: beware⟧.
+**9:122** ⟦GAP: it⟧ ne ⟦GAP: advisable⟧ per ⟦GAP: believers⟧ da ⟦GAP: march⟧ fòra ⟦GAP: altogether⟧ de uni partizion che ⟦GAP: marches⟧ fòra lascer grupa rester do da ⟦GAP: gain⟧ capir de religion y da ⟦GAP: notify⟧ si popul canche se ⟦GAP: returned⟧ da ⟦GAP: them⟧ che se ⟦GAP: beware⟧.
 
 **9:123** O se chi ⟦GAP: believe⟧ ⟦GAP: fight⟧ ⟦GAP: those⟧ de ⟦GAP: disbelievers⟧ chi atentat se y lascer ⟦GAP: them⟧ abiné ⟦GAP: severity⟧ te se y savei che Die con ⟦GAP: righteous⟧.
 
@@ -2880,13 +2880,13 @@ held open with it.
 
 **10:18** y se ⟦GAP: worship⟧ nce Die chel nience ⟦GAP: harms⟧ ⟦GAP: them⟧ ⟦GAP: nor⟧ pro ⟦GAP: them⟧ y se dì chest ⟦GAP: our⟧ ⟦GAP: intercessors⟧ con Die dì se nfurmer Die ⟦GAP: about⟧ chel ël ne savei te ⟦GAP: heavens⟧ o sun tera ⟦GAP: glorified⟧ ël aut ⟦GAP: above⟧ assoziazion se fé.
 
-**10:19** ⟦GAP: mankind⟧ unic comuniter donca se ⟦GAP: differed⟧ ⟦GAP: it⟧ ne per ⟦GAP: prior⟧ decret de ⟦GAP: your⟧ ⟦GAP: lord⟧ materia sön chel se cunflic ⟦GAP: settled⟧.
+**10:19** ⟦GAP: mankind⟧ unic ⟦GAP: community⟧ donca se ⟦GAP: differed⟧ ⟦GAP: it⟧ ne per ⟦GAP: prior⟧ decret de ⟦GAP: your⟧ ⟦GAP: lord⟧ materia sön chel se cunflic ⟦GAP: settled⟧.
 
 **10:20** y se dì sce ⟦GAP: only⟧ ⟦GAP: miracle⟧ ⟦GAP: sent⟧ ju da ël de si ⟦GAP: lord⟧ dì ⟦GAP: realm⟧ de ⟦GAP: unseen⟧ ⟦GAP: belongs⟧ da Die acioche ⟦GAP: wait⟧ ie ⟦GAP: waiting⟧ con se.
 
 **10:21** canche se fé popul savei ⟦GAP: mercy⟧ ⟦GAP: after⟧ cert ⟦GAP: adversity⟧ ⟦GAP: touched⟧ ⟦GAP: them⟧ se ⟦GAP: begin⟧ da ⟦GAP: scheme⟧ contra ⟦GAP: our⟧ ⟦GAP: revelations⟧ dì Die ⟦GAP: swifter⟧ te ⟦GAP: scheming⟧ ⟦GAP: our⟧ ⟦GAP: envoys⟧ scriver ju chel se ⟦GAP: scheme⟧.
 
-**10:22** ⟦GAP: it⟧ ël chi trasport se anter ⟦GAP: land⟧ y ⟦GAP: sea⟧ nchin canche se sun ⟦GAP: ships⟧ ⟦GAP: sailing⟧ te ⟦GAP: favorable⟧ ⟦GAP: wind⟧ y ⟦GAP: rejoicing⟧ te ⟦GAP: it⟧ berdon ⟦GAP: wind⟧ ⟦GAP: arrives⟧ ⟦GAP: waves⟧ ⟦GAP: surge⟧ sön ⟦GAP: them⟧ de uni ⟦GAP: side⟧ y se ⟦GAP: realize⟧ che se ⟦GAP: besieged⟧ ⟦GAP: thereupon⟧ se ⟦GAP: pray⟧ da Die prufesser ⟦GAP: sincere⟧ ⟦GAP: devotion⟧ da ël sce se ⟦GAP: save⟧ ca de chest se danter ⟦GAP: appreciative⟧.
+**10:22** ⟦GAP: it⟧ ël chi trasport se anter ⟦GAP: land⟧ y ⟦GAP: sea⟧ nchin canche se sun ⟦GAP: ships⟧ ⟦GAP: sailing⟧ te ⟦GAP: favorable⟧ ⟦GAP: wind⟧ y ⟦GAP: rejoicing⟧ te ⟦GAP: it⟧ ⟦GAP: raging⟧ ⟦GAP: wind⟧ ⟦GAP: arrives⟧ ⟦GAP: waves⟧ ⟦GAP: surge⟧ sön ⟦GAP: them⟧ de uni ⟦GAP: side⟧ y se ⟦GAP: realize⟧ che se ⟦GAP: besieged⟧ ⟦GAP: thereupon⟧ se ⟦GAP: pray⟧ da Die prufesser ⟦GAP: sincere⟧ ⟦GAP: devotion⟧ da ël sce se ⟦GAP: save⟧ ca de chest se danter ⟦GAP: appreciative⟧.
 
 **10:23** enveze donca canche ël ⟦GAP: saved⟧ ⟦GAP: them⟧ se ⟦GAP: commit⟧ viulazion sun tera y ⟦GAP: oppose⟧ giustizia O popul ⟦GAP: your⟧ viulazion contra ⟦GAP: your⟧ ⟦GAP: own⟧ ⟦GAP: souls⟧ ⟦GAP: it⟧ gudiment de present vita donca da ca ⟦GAP: your⟧ ⟦GAP: return⟧ y se nfurmer se de chel se aussei da.
 
@@ -2936,7 +2936,7 @@ held open with it.
 
 **10:46** sce se manifester se cert de chel se ⟦GAP: promise⟧ ⟦GAP: them⟧ o tò se da ca si ⟦GAP: return⟧ Die ⟦GAP: witness⟧ da ⟦GAP: everything⟧ se.
 
-**10:47** uni comuniter ⟦GAP: messenger⟧ canche si ⟦GAP: messenger⟧ ⟦GAP: come⟧ ⟦GAP: judgment⟧ dé danter ⟦GAP: them⟧ con ⟦GAP: fairness⟧ y se ne ⟦GAP: wronged⟧.
+**10:47** uni ⟦GAP: community⟧ ⟦GAP: messenger⟧ canche si ⟦GAP: messenger⟧ ⟦GAP: come⟧ ⟦GAP: judgment⟧ dé danter ⟦GAP: them⟧ con ⟦GAP: fairness⟧ y se ne ⟦GAP: wronged⟧.
 
 **10:48** y se dì canche chest ⟦GAP: promise⟧ ⟦GAP: fulfilled⟧ sce se ⟦GAP: truthful⟧.
 
@@ -2944,13 +2944,13 @@ held open with it.
 
 **10:50** dì se ⟦GAP: considered⟧ sce si pena ⟦GAP: overtakes⟧ se te ⟦GAP: night⟧ o te dì chel pert de ⟦GAP: it⟧ ⟦GAP: guilty⟧ ⟦GAP: seek⟧ da ⟦GAP: hasten⟧.
 
-**10:51** donca canche ⟦GAP: it⟧ uton se ⟦GAP: believe⟧ te ⟦GAP: it⟧ śën canche do se ⟦GAP: tried⟧ da ⟦GAP: hasten⟧ ⟦GAP: it⟧.
+**10:51** donca canche ⟦GAP: it⟧ ⟦GAP: falls⟧ se ⟦GAP: believe⟧ te ⟦GAP: it⟧ śën canche do se ⟦GAP: tried⟧ da ⟦GAP: hasten⟧ ⟦GAP: it⟧.
 
 **10:52** donca ⟦GAP: it⟧ ⟦GAP: said⟧ da ⟦GAP: those⟧ chi ⟦GAP: wrong⟧ savei ⟦GAP: torment⟧ de ⟦GAP: eternity⟧ se ⟦GAP: rewarded⟧ ora per chel se aussei da.
 
 **10:53** y se ⟦GAP: inquire⟧ de se ⟦GAP: it⟧ ⟦GAP: true⟧ dì sci te ⟦GAP: my⟧ ⟦GAP: lord⟧ ⟦GAP: it⟧ ⟦GAP: true⟧ y se ⟦GAP: cannot⟧ schiver ⟦GAP: it⟧.
 
-**10:54** uni ⟦GAP: soul⟧ chel fat ⟦GAP: wrong⟧ ⟦GAP: possessed⟧ ⟦GAP: everything⟧ sun tera ⟦GAP: it⟧ emaner ⟦GAP: it⟧ ajache ⟦GAP: ransom⟧ se ⟦GAP: hide⟧ ⟦GAP: remorse⟧ canche se ⟦GAP: witness⟧ ⟦GAP: suffering⟧ y ⟦GAP: it⟧ ⟦GAP: judge⟧ danter ⟦GAP: them⟧ ⟦GAP: equitably⟧ y se ne ⟦GAP: wronged⟧.
+**10:54** uni ⟦GAP: soul⟧ chel fat ⟦GAP: wrong⟧ ⟦GAP: possessed⟧ ⟦GAP: everything⟧ sun tera ⟦GAP: it⟧ ⟦GAP: offer⟧ ⟦GAP: it⟧ ajache ⟦GAP: ransom⟧ se ⟦GAP: hide⟧ ⟦GAP: remorse⟧ canche se ⟦GAP: witness⟧ ⟦GAP: suffering⟧ y ⟦GAP: it⟧ ⟦GAP: judge⟧ danter ⟦GAP: them⟧ ⟦GAP: equitably⟧ y se ne ⟦GAP: wronged⟧.
 
 **10:55** ⟦GAP: assuredly⟧ da Die ⟦GAP: belongs⟧ ⟦GAP: everything⟧ te ⟦GAP: heavens⟧ y tera ⟦GAP: assuredly⟧ ⟦GAP: promise⟧ de Die ⟦GAP: true⟧ enveze ⟦GAP: most⟧ de ⟦GAP: them⟧ ne savei.
 
@@ -2986,7 +2986,7 @@ held open with it.
 
 **10:71** y ⟦GAP: relate⟧ da ⟦GAP: them⟧ ⟦GAP: story⟧ de Noah canche ël ⟦GAP: said⟧ da si popul O ⟦GAP: my⟧ popul sce ⟦GAP: my⟧ ⟦GAP: presence⟧ danter se y ⟦GAP: my⟧ ⟦GAP: reminding⟧ se de Die ⟦GAP: signs⟧ nce truep per se donca te Die ie meter ⟦GAP: my⟧ ⟦GAP: trust⟧ acioche ⟦GAP: come⟧ da delibrazion se y ⟦GAP: your⟧ ⟦GAP: partners⟧ y ne lascer materia ⟦GAP: perplex⟧ se donca porter fòra ⟦GAP: your⟧ delibrazion sun ca y ne ⟦GAP: hold⟧ insom.
 
-**10:72** enveze sce se ⟦GAP: turn⟧ ⟦GAP: away⟧ ie ne damander se per nia ⟦GAP: wage⟧ ⟦GAP: my⟧ ⟦GAP: wage⟧ uton ⟦GAP: only⟧ sun Die y ie cumander da de ⟦GAP: those⟧ chi someter.
+**10:72** enveze sce se ⟦GAP: turn⟧ ⟦GAP: away⟧ ie ne damander se per nia ⟦GAP: wage⟧ ⟦GAP: my⟧ ⟦GAP: wage⟧ ⟦GAP: falls⟧ ⟦GAP: only⟧ sun Die y ie cumander da de ⟦GAP: those⟧ chi someter.
 
 **10:73** enveze se ⟦GAP: denounced⟧ ël acioche se ⟦GAP: saved⟧ ël y ⟦GAP: those⟧ con ël te ⟦GAP: ark⟧ y se ⟦GAP: made⟧ ⟦GAP: them⟧ ⟦GAP: successors⟧ y se ⟦GAP: drowned⟧ ⟦GAP: those⟧ chi ⟦GAP: rejected⟧ ⟦GAP: our⟧ ⟦GAP: signs⟧ acioche ⟦GAP: consider⟧ cajo de ⟦GAP: those⟧ chi ⟦GAP: warned⟧.
 
@@ -3042,7 +3042,7 @@ held open with it.
 
 **10:99** ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: willed⟧ duc sun tera ⟦GAP: believed⟧ se ⟦GAP: compel⟧ popul da ⟦GAP: become⟧ ⟦GAP: believers⟧.
 
-**10:100** nia ⟦GAP: soul⟧ ⟦GAP: believe⟧ ora te Die partir y ël ⟦GAP: lays⟧ ⟦GAP: disgrace⟧ ⟦GAP: upon⟧ ⟦GAP: those⟧ chi ⟦GAP: refuse⟧ da capir.
+**10:100** nia ⟦GAP: soul⟧ ⟦GAP: believe⟧ ora te Die ⟦GAP: leave⟧ y ël ⟦GAP: lays⟧ ⟦GAP: disgrace⟧ ⟦GAP: upon⟧ ⟦GAP: those⟧ chi ⟦GAP: refuse⟧ da capir.
 
 **10:101** dì cialé te chel te ⟦GAP: heavens⟧ y tera enveze ⟦GAP: signs⟧ y ⟦GAP: warnings⟧ de nia ⟦GAP: avail⟧ per popul chi ne ⟦GAP: believe⟧.
 
@@ -3067,13 +3067,13 @@ held open with it.
 
 **11:1** ⟦GAP: alif⟧ Lam Ra ⟦GAP: scripture⟧ ⟦GAP: whose⟧ ⟦GAP: verses⟧ ⟦GAP: perfected⟧ donca ⟦GAP: elaborated⟧ de un chi ⟦GAP: wise⟧ y nfurmer.
 
-**11:2** che se ⟦GAP: worship⟧ ⟦GAP: none⟧ enveze Die ie ⟦GAP: warner⟧ da se de ël y lors de bon nuef.
+**11:2** che se ⟦GAP: worship⟧ ⟦GAP: none⟧ enveze Die ie ⟦GAP: warner⟧ da se de ël y ⟦GAP: bearer⟧ de bon nuef.
 
 **11:3** y damander ⟦GAP: your⟧ ⟦GAP: lord⟧ per ⟦GAP: forgiveness⟧ y ⟦GAP: repent⟧ da ël ël ⟦GAP: provide⟧ se con bon ⟦GAP: sustenance⟧ nchin stat termin y ⟦GAP: bestow⟧ si grazia sun uni ⟦GAP: possessor⟧ de ⟦GAP: virtue⟧ enveze sce se ⟦GAP: turn⟧ ⟦GAP: away⟧ donca ie ⟦GAP: fear⟧ per se pena de ⟦GAP: grievous⟧ dì.
 
 **11:4** da Die ⟦GAP: your⟧ ⟦GAP: return⟧ y ël ⟦GAP: capable⟧ de duc cossa.
 
-**11:5** se ⟦GAP: wrap⟧ si ⟦GAP: chests⟧ da ⟦GAP: hide⟧ de ël enveze ⟦GAP: even⟧ ajache se ⟦GAP: cover⟧ se con si guant ël savei chel se ⟦GAP: conceal⟧ y chel se ⟦GAP: reveal⟧ ël savei chel ⟦GAP: lies⟧ dé ⟦GAP: hearts⟧.
+**11:5** se ⟦GAP: wrap⟧ si ⟦GAP: chests⟧ da ⟦GAP: hide⟧ de ël enveze ⟦GAP: even⟧ ajache se ⟦GAP: cover⟧ se con si guant ël savei chel se ⟦GAP: conceal⟧ y chel se ⟦GAP: reveal⟧ ël savei chel ⟦GAP: lies⟧ ⟦GAP: within⟧ ⟦GAP: hearts⟧.
 
 **11:6** aló nia tramuder ⟦GAP: creature⟧ sun tera enveze si ⟦GAP: sustenance⟧ depënd sun Die y ël savei ulache ⟦GAP: it⟧ viver y ulache ⟦GAP: it⟧ rest ⟦GAP: everything⟧ te ⟦GAP: clear⟧ ⟦GAP: book⟧.
 
@@ -3133,7 +3133,7 @@ held open with it.
 
 **11:34** ⟦GAP: my⟧ consulenza ne pro se truep ajache ie volei da ⟦GAP: advise⟧ se sce Die ⟦GAP: desires⟧ da ⟦GAP: confound⟧ se ël ⟦GAP: your⟧ ⟦GAP: lord⟧ y da ël se ⟦GAP: returned⟧.
 
-**11:35** o se dì ël ⟦GAP: made⟧ ⟦GAP: it⟧ ⟦GAP: up⟧ dì sce ie ⟦GAP: made⟧ ⟦GAP: it⟧ ⟦GAP: up⟧ ⟦GAP: upon⟧ ca uton ⟦GAP: my⟧ reat y ie ⟦GAP: innocent⟧ de reat se ⟦GAP: commit⟧.
+**11:35** o se dì ël ⟦GAP: made⟧ ⟦GAP: it⟧ ⟦GAP: up⟧ dì sce ie ⟦GAP: made⟧ ⟦GAP: it⟧ ⟦GAP: up⟧ ⟦GAP: upon⟧ ca ⟦GAP: falls⟧ ⟦GAP: my⟧ reat y ie ⟦GAP: innocent⟧ de reat se ⟦GAP: commit⟧.
 
 **11:36** y ⟦GAP: it⟧ ⟦GAP: revealed⟧ da Noah ⟦GAP: none⟧ de ⟦GAP: your⟧ popul ⟦GAP: believe⟧ ora ⟦GAP: those⟧ chi ⟦GAP: already⟧ ⟦GAP: believed⟧ acioche ne ⟦GAP: grieve⟧ sön chel se.
 
@@ -3141,7 +3141,7 @@ held open with it.
 
 **11:38** ajache ël ⟦GAP: building⟧ ⟦GAP: ark⟧ ⟦GAP: whenever⟧ cert de si popul dé te ël se ⟦GAP: ridiculed⟧ ël ël ⟦GAP: said⟧ sce se ⟦GAP: ridicule⟧ ca se ⟦GAP: ridicule⟧ se canche ajache se ⟦GAP: ridicule⟧.
 
-**11:39** se ⟦GAP: surely⟧ savei ⟦GAP: upon⟧ ⟦GAP: whom⟧ ⟦GAP: come⟧ ⟦GAP: torment⟧ che ⟦GAP: abase⟧ ël y ⟦GAP: upon⟧ ⟦GAP: whom⟧ uton ultim ⟦GAP: torment⟧.
+**11:39** se ⟦GAP: surely⟧ savei ⟦GAP: upon⟧ ⟦GAP: whom⟧ ⟦GAP: come⟧ ⟦GAP: torment⟧ che ⟦GAP: abase⟧ ël y ⟦GAP: upon⟧ ⟦GAP: whom⟧ ⟦GAP: fall⟧ ultim ⟦GAP: torment⟧.
 
 **11:40** nchin canche ⟦GAP: our⟧ cumander ⟦GAP: came⟧ y ⟦GAP: volcano⟧ ⟦GAP: erupted⟧ se ⟦GAP: said⟧ Board te ⟦GAP: it⟧ ⟦GAP: pair⟧ de uni ⟦GAP: kind⟧ y ⟦GAP: your⟧ familia ora ⟦GAP: those⟧ contra ⟦GAP: whom⟧ sentenza ⟦GAP: already⟧ dé y ⟦GAP: those⟧ chi ⟦GAP: believed⟧ enveze ⟦GAP: those⟧ chi ⟦GAP: believed⟧ con ël ⟦GAP: only⟧ degun.
 
@@ -3167,7 +3167,7 @@ held open with it.
 
 **11:51** O ⟦GAP: my⟧ popul ie damander se nia ⟦GAP: wage⟧ per ⟦GAP: it⟧ ⟦GAP: my⟧ ⟦GAP: wage⟧ ⟦GAP: lies⟧ con ël chi ⟦GAP: originated⟧ ca se ne capir.
 
-**11:52** O ⟦GAP: my⟧ popul damander ⟦GAP: forgiveness⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ y ⟦GAP: repent⟧ da ël ël ⟦GAP: release⟧ ⟦GAP: sky⟧ ⟦GAP: pouring⟧ ju ⟦GAP: upon⟧ se y ⟦GAP: add⟧ tier da ⟦GAP: your⟧ tier y ne ⟦GAP: turn⟧ ⟦GAP: away⟧ y ⟦GAP: wicked⟧.
+**11:52** O ⟦GAP: my⟧ popul damander ⟦GAP: forgiveness⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ y ⟦GAP: repent⟧ da ël ël ⟦GAP: release⟧ ⟦GAP: sky⟧ ⟦GAP: pouring⟧ ju ⟦GAP: upon⟧ se y ⟦GAP: add⟧ ⟦GAP: strength⟧ da ⟦GAP: your⟧ ⟦GAP: strength⟧ y ne ⟦GAP: turn⟧ ⟦GAP: away⟧ y ⟦GAP: wicked⟧.
 
 **11:53** se ⟦GAP: said⟧ O Hud se ne ⟦GAP: bring⟧ ca nia ⟦GAP: evidence⟧ y se ne ⟦GAP: about⟧ da ⟦GAP: abandon⟧ ⟦GAP: our⟧ Die te ⟦GAP: your⟧ parola y se ne ⟦GAP: believers⟧ te se.
 
@@ -3223,9 +3223,9 @@ held open with it.
 
 **11:79** se ⟦GAP: said⟧ se savei ben che se nia dërt da ⟦GAP: your⟧ ⟦GAP: daughters⟧ y se savei ben chel se volei.
 
-**11:80** ël ⟦GAP: said⟧ sce ⟦GAP: only⟧ ie tier da arester se o ⟦GAP: rely⟧ sun cert ⟦GAP: strong⟧ sustenir.
+**11:80** ël ⟦GAP: said⟧ sce ⟦GAP: only⟧ ie ⟦GAP: strength⟧ da arester se o ⟦GAP: rely⟧ sun cert ⟦GAP: strong⟧ sustenir.
 
-**11:81** se ⟦GAP: said⟧ O ⟦GAP: lot⟧ se ⟦GAP: envoys⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ se ne arjonjer se acioche ⟦GAP: set⟧ fòra con ⟦GAP: your⟧ familia ⟦GAP: during⟧ ⟦GAP: cover⟧ de ⟦GAP: night⟧ y lascer ⟦GAP: none⟧ de se cialé insom ora per ⟦GAP: your⟧ eila ëila ⟦GAP: struck⟧ te chel scioper ⟦GAP: them⟧ si ⟦GAP: appointed⟧ tëmp ⟦GAP: morning⟧ ne ⟦GAP: morning⟧ vejin.
+**11:81** se ⟦GAP: said⟧ O ⟦GAP: lot⟧ se ⟦GAP: envoys⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ se ne arjonjer se acioche ⟦GAP: set⟧ fòra con ⟦GAP: your⟧ familia ⟦GAP: during⟧ ⟦GAP: cover⟧ de ⟦GAP: night⟧ y lascer ⟦GAP: none⟧ de se cialé insom ora per ⟦GAP: your⟧ eila ëila ⟦GAP: struck⟧ te chel ⟦GAP: strike⟧ ⟦GAP: them⟧ si ⟦GAP: appointed⟧ tëmp ⟦GAP: morning⟧ ne ⟦GAP: morning⟧ vejin.
 
 **11:82** y canche ⟦GAP: our⟧ cumander ⟦GAP: came⟧ ⟦GAP: about⟧ se ⟦GAP: turned⟧ ⟦GAP: it⟧ ⟦GAP: upside⟧ ju y se plovei ju sun ⟦GAP: it⟧ ⟦GAP: stones⟧ de ⟦GAP: baked⟧ ⟦GAP: clay⟧.
 
@@ -3235,7 +3235,7 @@ held open with it.
 
 **11:85** O ⟦GAP: my⟧ popul dé pien mesura y pien peis te duc ⟦GAP: fairness⟧ y ne ⟦GAP: cheat⟧ popul fòra de si dërt y ne defujion ⟦GAP: corruption⟧ te ⟦GAP: land⟧.
 
-**11:86** chel ciancané te Die ⟦GAP: best⟧ per se sce se ⟦GAP: believers⟧ y ie ne ⟦GAP: guardian⟧ sön se.
+**11:86** chel ⟦GAP: left⟧ te Die ⟦GAP: best⟧ per se sce se ⟦GAP: believers⟧ y ie ne ⟦GAP: guardian⟧ sön se.
 
 **11:87** se ⟦GAP: said⟧ O Shuaib ⟦GAP: your⟧ ⟦GAP: prayer⟧ cumander se che se ⟦GAP: abandon⟧ chel ⟦GAP: our⟧ ⟦GAP: ancestors⟧ ⟦GAP: worship⟧ o ⟦GAP: doing⟧ con ⟦GAP: our⟧ ⟦GAP: wealth⟧ chel se volei se un chi ⟦GAP: intelligent⟧ y ⟦GAP: wise⟧.
 
@@ -3299,7 +3299,7 @@ held open with it.
 
 **11:117** ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: never⟧ ⟦GAP: destroy⟧ paesc ⟦GAP: wrongfully⟧ entant si abitant ⟦GAP: righteous⟧.
 
-**11:118** ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: willed⟧ ël ⟦GAP: made⟧ umanità un comuniter enveze se ⟦GAP: continue⟧ da ⟦GAP: differ⟧.
+**11:118** ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: willed⟧ ël ⟦GAP: made⟧ umanità un ⟦GAP: community⟧ enveze se ⟦GAP: continue⟧ da ⟦GAP: differ⟧.
 
 **11:119** ora ⟦GAP: those⟧ sun ⟦GAP: whom⟧ ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: mercy⟧ per che rejon ël ⟦GAP: created⟧ ⟦GAP: them⟧ parola de ⟦GAP: your⟧ ⟦GAP: lord⟧ final ie ⟦GAP: fill⟧ ⟦GAP: hell⟧ con ⟦GAP: jinn⟧ y uman ⟦GAP: altogether⟧.
 
@@ -3346,7 +3346,7 @@ held open with it.
 
 **12:16** y se ⟦GAP: came⟧ da si pere te ⟦GAP: evening⟧ ⟦GAP: weeping⟧.
 
-**12:17** se ⟦GAP: said⟧ O pere se ⟦GAP: went⟧ emaner raza un autr y ciancané Joseph te ⟦GAP: our⟧ ⟦GAP: belongings⟧ y ⟦GAP: wolf⟧ ⟦GAP: ate⟧ ël enveze se ne ⟦GAP: believe⟧ ca ⟦GAP: even⟧ ⟦GAP: though⟧ se ⟦GAP: truthful⟧.
+**12:17** se ⟦GAP: said⟧ O pere se ⟦GAP: went⟧ ⟦GAP: off⟧ ⟦GAP: racing⟧ un autr y ⟦GAP: left⟧ Joseph te ⟦GAP: our⟧ ⟦GAP: belongings⟧ y ⟦GAP: wolf⟧ ⟦GAP: ate⟧ ël enveze se ne ⟦GAP: believe⟧ ca ⟦GAP: even⟧ ⟦GAP: though⟧ se ⟦GAP: truthful⟧.
 
 **12:18** y se ⟦GAP: brought⟧ si ⟦GAP: shirt⟧ con ⟦GAP: fake⟧ ⟦GAP: blood⟧ sun ⟦GAP: it⟧ ël ⟦GAP: said⟧ ⟦GAP: your⟧ ⟦GAP: souls⟧ ⟦GAP: enticed⟧ se da zeche enveze ⟦GAP: patience⟧ ⟦GAP: beautiful⟧ y Die ⟦GAP: my⟧ alesirer contra chel se ⟦GAP: describe⟧.
 
@@ -3362,7 +3362,7 @@ held open with it.
 
 **12:24** ëila ⟦GAP: desired⟧ ël y ël ⟦GAP: desired⟧ si ël ne ⟦GAP: seen⟧ proa de si ⟦GAP: lord⟧ ⟦GAP: it⟧ ⟦GAP: thus⟧ che se desvier ⟦GAP: evil⟧ y ⟦GAP: indecency⟧ ⟦GAP: away⟧ de ël ël un de ⟦GAP: our⟧ leal ⟦GAP: servants⟧.
 
-**12:25** ajache se raza encontra usc ëila ⟦GAP: tore⟧ si ⟦GAP: shirt⟧ de do te usc se ⟦GAP: ran⟧ te si ⟦GAP: husband⟧ ëila ⟦GAP: said⟧ chel pena per ël chi ⟦GAP: desired⟧ da ⟦GAP: dishonor⟧ ⟦GAP: your⟧ eila ora mperjunamënt o ⟦GAP: painful⟧ pena.
+**12:25** ajache se ⟦GAP: raced⟧ encontra usc ëila ⟦GAP: tore⟧ si ⟦GAP: shirt⟧ de do te usc se ⟦GAP: ran⟧ te si ⟦GAP: husband⟧ ëila ⟦GAP: said⟧ chel pena per ël chi ⟦GAP: desired⟧ da ⟦GAP: dishonor⟧ ⟦GAP: your⟧ eila ora mperjunamënt o ⟦GAP: painful⟧ pena.
 
 **12:26** ël ⟦GAP: said⟧ ⟦GAP: it⟧ ëila chi ⟦GAP: tried⟧ da ⟦GAP: seduce⟧ ca ⟦GAP: witness⟧ de si ⟦GAP: household⟧ ⟦GAP: suggested⟧ sce si ⟦GAP: shirt⟧ ⟦GAP: torn⟧ de dan donca ëila ⟦GAP: told⟧ ⟦GAP: truth⟧ y ël ⟦GAP: liar⟧.
 
@@ -3384,7 +3384,7 @@ held open with it.
 
 **12:35** donca ⟦GAP: it⟧ ⟦GAP: occurred⟧ da ⟦GAP: them⟧ ⟦GAP: after⟧ se ⟦GAP: seen⟧ ⟦GAP: signs⟧ da ⟦GAP: imprison⟧ ël per entant.
 
-**12:36** doi junëza ⟦GAP: entered⟧ ⟦GAP: prison⟧ con ël un de ⟦GAP: them⟧ ⟦GAP: said⟧ ie udëi ⟦GAP: myself⟧ stampa ⟦GAP: wine⟧ auter ⟦GAP: said⟧ ie udëi ⟦GAP: myself⟧ dejeujament pan sun ⟦GAP: my⟧ seurastant de chel ⟦GAP: birds⟧ ⟦GAP: eating⟧ dì ca si ⟦GAP: interpretation⟧ se udëi che se un de ⟦GAP: righteous⟧.
+**12:36** doi junëza ⟦GAP: entered⟧ ⟦GAP: prison⟧ con ël un de ⟦GAP: them⟧ ⟦GAP: said⟧ ie udëi ⟦GAP: myself⟧ stampa ⟦GAP: wine⟧ auter ⟦GAP: said⟧ ie udëi ⟦GAP: myself⟧ ⟦GAP: carrying⟧ pan sun ⟦GAP: my⟧ seurastant de chel ⟦GAP: birds⟧ ⟦GAP: eating⟧ dì ca si ⟦GAP: interpretation⟧ se udëi che se un de ⟦GAP: righteous⟧.
 
 **12:37** ël ⟦GAP: said⟧ nia spëisa ⟦GAP: served⟧ da se enveze ie nfurmer se ⟦GAP: about⟧ ⟦GAP: it⟧ do se rezever ⟦GAP: it⟧ che cert de chel ⟦GAP: my⟧ ⟦GAP: lord⟧ ⟦GAP: taught⟧ ca ie ⟦GAP: forsaken⟧ ⟦GAP: tradition⟧ de popul chi ne ⟦GAP: believe⟧ te Die y respet ⟦GAP: hereafter⟧ se ⟦GAP: deniers⟧.
 
@@ -3504,7 +3504,7 @@ held open with it.
 
 **12:95** se ⟦GAP: said⟧ te Die se purempò te ⟦GAP: your⟧ vedleza ⟦GAP: confusion⟧.
 
-**12:96** donca canche lors de bon nuef ⟦GAP: arrived⟧ ël ⟦GAP: laid⟧ ⟦GAP: it⟧ sön si ⟦GAP: face⟧ y ël ⟦GAP: regained⟧ si ⟦GAP: sight⟧ ël ⟦GAP: said⟧ ie ne dì da se che ie savei de Die chel se ne savei.
+**12:96** donca canche ⟦GAP: bearer⟧ de bon nuef ⟦GAP: arrived⟧ ël ⟦GAP: laid⟧ ⟦GAP: it⟧ sön si ⟦GAP: face⟧ y ël ⟦GAP: regained⟧ si ⟦GAP: sight⟧ ël ⟦GAP: said⟧ ie ne dì da se che ie savei de Die chel se ne savei.
 
 **12:97** se ⟦GAP: said⟧ pere ⟦GAP: pray⟧ per ⟦GAP: forgiveness⟧ de ⟦GAP: our⟧ ⟦GAP: sins⟧ se ⟦GAP: indeed⟧ te ⟦GAP: fault⟧.
 
@@ -3551,19 +3551,19 @@ held open with it.
 
 **13:6** y se ⟦GAP: urge⟧ se da ⟦GAP: hasten⟧ ⟦GAP: evil⟧ do bon ⟦GAP: though⟧ ⟦GAP: examples⟧ dé ⟦GAP: away⟧ do ⟦GAP: them⟧ ⟦GAP: your⟧ ⟦GAP: lord⟧ pien de ⟦GAP: forgiveness⟧ encontra popul per si ⟦GAP: wrongdoings⟧ ⟦GAP: yet⟧ ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: severe⟧ te retribuzion.
 
-**13:7** ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ dì ciuldì ⟦GAP: miracle⟧ ne ⟦GAP: sent⟧ ju da ël de si ⟦GAP: lord⟧ se ⟦GAP: only⟧ ⟦GAP: warner⟧ y da uni comuniter ⟦GAP: guide⟧.
+**13:7** ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ dì ciuldì ⟦GAP: miracle⟧ ne ⟦GAP: sent⟧ ju da ël de si ⟦GAP: lord⟧ se ⟦GAP: only⟧ ⟦GAP: warner⟧ y da uni ⟦GAP: community⟧ ⟦GAP: guide⟧.
 
-**13:8** Die savei chel uni ⟦GAP: female⟧ lors y uni ⟦GAP: increase⟧ y ⟦GAP: decrease⟧ de ⟦GAP: wombs⟧ con ël ⟦GAP: everything⟧ te mesura.
+**13:8** Die savei chel uni ⟦GAP: female⟧ ⟦GAP: bears⟧ y uni ⟦GAP: increase⟧ y ⟦GAP: decrease⟧ de ⟦GAP: wombs⟧ con ël ⟦GAP: everything⟧ te mesura.
 
 **13:9** savei de ⟦GAP: invisible⟧ y ⟦GAP: visible⟧ Grand ⟦GAP: supreme⟧.
 
 **13:10** ⟦GAP: it⟧ stes sce un de se ⟦GAP: conceals⟧ si ⟦GAP: speech⟧ o detlarer ⟦GAP: it⟧ sce ël ⟦GAP: goes⟧ te ⟦GAP: hiding⟧ te ⟦GAP: night⟧ o ⟦GAP: goes⟧ fòra te dì.
 
-**13:11** ël suzescion do ël y do ël ⟦GAP: protecting⟧ ël te Die cumander Die ne muder cundizion de popul nchin se muder chel dé se y sce Die ⟦GAP: wills⟧ nia ⟦GAP: hardship⟧ per popul aló nia ⟦GAP: turning⟧ ⟦GAP: it⟧ insom y ⟦GAP: apart⟧ de ël se nia ⟦GAP: protector⟧.
+**13:11** ël suzescion do ël y do ël ⟦GAP: protecting⟧ ël te Die cumander Die ne muder cundizion de popul nchin se muder chel ⟦GAP: within⟧ se y sce Die ⟦GAP: wills⟧ nia ⟦GAP: hardship⟧ per popul aló nia ⟦GAP: turning⟧ ⟦GAP: it⟧ insom y ⟦GAP: apart⟧ de ël se nia ⟦GAP: protector⟧.
 
 **13:12** ⟦GAP: it⟧ ël chi manifester se ⟦GAP: lightening⟧ gaujer ⟦GAP: fear⟧ y ⟦GAP: hope⟧ y ël produjer pesoch ⟦GAP: clouds⟧.
 
-**13:13** ⟦GAP: thunder⟧ ⟦GAP: praises⟧ si gloria y acioche ⟦GAP: angels⟧ te ⟦GAP: awe⟧ de ël y ël mander ⟦GAP: thunderbolts⟧ scioper con ⟦GAP: them⟧ ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ ⟦GAP: yet⟧ se ⟦GAP: argue⟧ ⟦GAP: about⟧ Die entant ël ⟦GAP: tremendous⟧ te.
+**13:13** ⟦GAP: thunder⟧ ⟦GAP: praises⟧ si gloria y acioche ⟦GAP: angels⟧ te ⟦GAP: awe⟧ de ël y ël mander ⟦GAP: thunderbolts⟧ ⟦GAP: striking⟧ con ⟦GAP: them⟧ ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ ⟦GAP: yet⟧ se ⟦GAP: argue⟧ ⟦GAP: about⟧ Die entant ël ⟦GAP: tremendous⟧ te.
 
 **13:14** da ël ⟦GAP: belongs⟧ cherder da ⟦GAP: truth⟧ ⟦GAP: those⟧ se cherder ⟦GAP: upon⟧ nce ël ne respuender da ⟦GAP: them⟧ con zeche ora ajache zachei chi toch si man encontra aga acioche che ⟦GAP: it⟧ arjonjer si ⟦GAP: mouth⟧ enveze ⟦GAP: it⟧ ne arjonjer ⟦GAP: it⟧ ⟦GAP: prayers⟧ de ⟦GAP: unbelievers⟧ ⟦GAP: only⟧ te ⟦GAP: vain⟧.
 
@@ -3597,9 +3597,9 @@ held open with it.
 
 **13:29** per ⟦GAP: those⟧ chi ⟦GAP: believe⟧ y ⟦GAP: righteous⟧ ⟦GAP: deeds⟧ per ⟦GAP: them⟧ ⟦GAP: happiness⟧ y ⟦GAP: beautiful⟧ ⟦GAP: return⟧.
 
-**13:30** ⟦GAP: thus⟧ se ⟦GAP: sent⟧ se danter comuniter do chel auter ⟦GAP: communities⟧ dé ⟦GAP: away⟧ che se ⟦GAP: recite⟧ da ⟦GAP: them⟧ chel se ⟦GAP: revealed⟧ da se ⟦GAP: yet⟧ se ⟦GAP: deny⟧ Benevolent un dì ël ⟦GAP: my⟧ ⟦GAP: lord⟧ aló nia Die enveze ël te ël ie ⟦GAP: trust⟧ y da ël ⟦GAP: my⟧ ⟦GAP: repentance⟧.
+**13:30** ⟦GAP: thus⟧ se ⟦GAP: sent⟧ se danter ⟦GAP: community⟧ do chel auter ⟦GAP: communities⟧ dé ⟦GAP: away⟧ che se ⟦GAP: recite⟧ da ⟦GAP: them⟧ chel se ⟦GAP: revealed⟧ da se ⟦GAP: yet⟧ se ⟦GAP: deny⟧ Benevolent un dì ël ⟦GAP: my⟧ ⟦GAP: lord⟧ aló nia Die enveze ël te ël ie ⟦GAP: trust⟧ y da ël ⟦GAP: my⟧ ⟦GAP: repentance⟧.
 
-**13:31** ⟦GAP: even⟧ sce aló Quran te chel crep ⟦GAP: set⟧ te mozion o te chel tera ⟦GAP: shattered⟧ o te chel ⟦GAP: dead⟧ ⟦GAP: made⟧ da rujené te dat uni delibrazion rest con Die ⟦GAP: believers⟧ ne dé ⟦GAP: up⟧ y ⟦GAP: realize⟧ che Die ⟦GAP: willed⟧ ël ⟦GAP: guided⟧ duc umanità Disasters ⟦GAP: continue⟧ da scioper ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ ajache de si ⟦GAP: deeds⟧ o se uton vejin si cesa nchin Die ⟦GAP: promise⟧ ⟦GAP: comes⟧ ⟦GAP: true⟧ Die ⟦GAP: never⟧ romper ⟦GAP: promise⟧.
+**13:31** ⟦GAP: even⟧ sce aló Quran te chel crep ⟦GAP: set⟧ te mozion o te chel tera ⟦GAP: shattered⟧ o te chel ⟦GAP: dead⟧ ⟦GAP: made⟧ da rujené te dat uni delibrazion rest con Die ⟦GAP: believers⟧ ne dé ⟦GAP: up⟧ y ⟦GAP: realize⟧ che Die ⟦GAP: willed⟧ ël ⟦GAP: guided⟧ duc umanità Disasters ⟦GAP: continue⟧ da ⟦GAP: strike⟧ ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ ajache de si ⟦GAP: deeds⟧ o se ⟦GAP: fall⟧ vejin si cesa nchin Die ⟦GAP: promise⟧ ⟦GAP: comes⟧ ⟦GAP: true⟧ Die ⟦GAP: never⟧ romper ⟦GAP: promise⟧.
 
 **13:32** ⟦GAP: messengers⟧ do se ⟦GAP: ridiculed⟧ enveze ie acurder ⟦GAP: disbelievers⟧ ⟦GAP: respite⟧ y donca ie ⟦GAP: seized⟧ ⟦GAP: them⟧ chel pena ⟦GAP: it⟧.
 
@@ -3638,7 +3638,7 @@ held open with it.
 
 **14:5** se ⟦GAP: sent⟧ Moses con ⟦GAP: our⟧ ⟦GAP: signs⟧ ⟦GAP: bring⟧ ⟦GAP: your⟧ popul fòra de ⟦GAP: darkness⟧ te lum y ⟦GAP: remind⟧ ⟦GAP: them⟧ de dì de Die te che ⟦GAP: signs⟧ per uni ⟦GAP: patient⟧ y ⟦GAP: thankful⟧ persona.
 
-**14:6** Moses ⟦GAP: said⟧ da si popul ⟦GAP: remember⟧ Die ⟦GAP: blessings⟧ ⟦GAP: upon⟧ se ajache ël ⟦GAP: delivered⟧ se de popul de Pharaoh chi ⟦GAP: inflicted⟧ sun se ⟦GAP: terrible⟧ ⟦GAP: suffering⟧ ⟦GAP: slaughtering⟧ ⟦GAP: your⟧ muton entant aurela ⟦GAP: your⟧ ⟦GAP: daughters⟧ te che ⟦GAP: serious⟧ ⟦GAP: trial⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧.
+**14:6** Moses ⟦GAP: said⟧ da si popul ⟦GAP: remember⟧ Die ⟦GAP: blessings⟧ ⟦GAP: upon⟧ se ajache ël ⟦GAP: delivered⟧ se de popul de Pharaoh chi ⟦GAP: inflicted⟧ sun se ⟦GAP: terrible⟧ ⟦GAP: suffering⟧ ⟦GAP: slaughtering⟧ ⟦GAP: your⟧ muton entant ⟦GAP: sparing⟧ ⟦GAP: your⟧ ⟦GAP: daughters⟧ te che ⟦GAP: serious⟧ ⟦GAP: trial⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧.
 
 **14:7** y canche ⟦GAP: your⟧ ⟦GAP: lord⟧ promulgher sce se dé dilan ie acurder se ⟦GAP: increase⟧ enveze sce se ⟦GAP: ungrateful⟧ ⟦GAP: my⟧ pena ⟦GAP: severe⟧.
 
@@ -3648,7 +3648,7 @@ held open with it.
 
 **14:10** si ⟦GAP: messengers⟧ ⟦GAP: said⟧ aló nia ⟦GAP: doubt⟧ ⟦GAP: about⟧ Die fé de ⟦GAP: heavens⟧ y tera ël cherder se da ⟦GAP: forgive⟧ se ⟦GAP: your⟧ ⟦GAP: sins⟧ y da ⟦GAP: defer⟧ se nchin stat termin se ⟦GAP: said⟧ se ⟦GAP: only⟧ uman coche ca se volei da ⟦GAP: turn⟧ ca ⟦GAP: away⟧ de chel ⟦GAP: our⟧ ⟦GAP: ancestors⟧ ⟦GAP: worship⟧ acioche ⟦GAP: bring⟧ ca ⟦GAP: clear⟧ proa.
 
-**14:11** si ⟦GAP: messengers⟧ ⟦GAP: said⟧ da ⟦GAP: them⟧ se ⟦GAP: only⟧ uman coche se enveze Die ⟦GAP: favors⟧ ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ de danter si ⟦GAP: servants⟧ se ⟦GAP: cannot⟧ ⟦GAP: possibly⟧ manifester se nia proa ora te partir de Die te Die lascer fedel meter si ⟦GAP: trust⟧.
+**14:11** si ⟦GAP: messengers⟧ ⟦GAP: said⟧ da ⟦GAP: them⟧ se ⟦GAP: only⟧ uman coche se enveze Die ⟦GAP: favors⟧ ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ de danter si ⟦GAP: servants⟧ se ⟦GAP: cannot⟧ ⟦GAP: possibly⟧ manifester se nia proa ora te ⟦GAP: leave⟧ de Die te Die lascer fedel meter si ⟦GAP: trust⟧.
 
 **14:12** y ciuldì se ne ⟦GAP: trust⟧ te Die canche ël ⟦GAP: guided⟧ ca te ⟦GAP: our⟧ moda se ⟦GAP: persevere⟧ te ⟦GAP: face⟧ de ⟦GAP: your⟧ ⟦GAP: persecution⟧ y ⟦GAP: upon⟧ Die ⟦GAP: reliant⟧ ⟦GAP: rely⟧.
 
@@ -3672,7 +3672,7 @@ held open with it.
 
 **14:22** y ⟦GAP: satan⟧ dì canche ⟦GAP: issue⟧ ⟦GAP: settled⟧ Die ⟦GAP: promised⟧ se ⟦GAP: promise⟧ de ⟦GAP: truth⟧ y ie ⟦GAP: promised⟧ se enveze ie ⟦GAP: failed⟧ se ie nia autorità sön se ora che ie cherder se y se respuender ca acioche ne ⟦GAP: blame⟧ ca enveze ⟦GAP: blame⟧ ⟦GAP: yourselves⟧ ie ⟦GAP: cannot⟧ ⟦GAP: come⟧ da ⟦GAP: your⟧ ⟦GAP: aid⟧ ⟦GAP: nor⟧ se ⟦GAP: come⟧ da ⟦GAP: my⟧ ⟦GAP: aid⟧ ie ⟦GAP: reject⟧ ⟦GAP: your⟧ ⟦GAP: associating⟧ con ca te ⟦GAP: past⟧ ⟦GAP: wrongdoers⟧ ⟦GAP: torment⟧ ⟦GAP: most⟧ ⟦GAP: painful⟧.
 
-**14:23** enveze ⟦GAP: those⟧ chi ⟦GAP: believed⟧ y bon ⟦GAP: deeds⟧ ⟦GAP: admitted⟧ te ⟦GAP: gardens⟧ sot chel ruf ⟦GAP: flow⟧ da rester ⟦GAP: therein⟧ ⟦GAP: forever⟧ te partir de si ⟦GAP: lord⟧ si ⟦GAP: greeting⟧ ⟦GAP: therein⟧ pesc.
+**14:23** enveze ⟦GAP: those⟧ chi ⟦GAP: believed⟧ y bon ⟦GAP: deeds⟧ ⟦GAP: admitted⟧ te ⟦GAP: gardens⟧ sot chel ruf ⟦GAP: flow⟧ da rester ⟦GAP: therein⟧ ⟦GAP: forever⟧ te ⟦GAP: leave⟧ de si ⟦GAP: lord⟧ si ⟦GAP: greeting⟧ ⟦GAP: therein⟧ pesc.
 
 **14:24** se ne udëi co Die present ⟦GAP: parable⟧ bon parola coche bon lën si ⟦GAP: root⟧ azienda y si ⟦GAP: branches⟧ te ⟦GAP: sky⟧.
 
@@ -3688,7 +3688,7 @@ held open with it.
 
 **14:30** y se ⟦GAP: set⟧ ⟦GAP: up⟧ ⟦GAP: rivals⟧ da Die te orden da condujer ⟦GAP: away⟧ de si tru dì goder ⟦GAP: yourselves⟧ ⟦GAP: your⟧ destinazion ⟦GAP: fire⟧.
 
-**14:31** dì ⟦GAP: my⟧ ⟦GAP: servants⟧ chi ⟦GAP: believed⟧ da ⟦GAP: perform⟧ ⟦GAP: prayers⟧ y da dé de chel se ⟦GAP: given⟧ ⟦GAP: them⟧ ⟦GAP: secretly⟧ y ⟦GAP: publicly⟧ do dì ⟦GAP: comes⟧ te chel aló nience sindacat ⟦GAP: nor⟧ ⟦GAP: friendship⟧.
+**14:31** dì ⟦GAP: my⟧ ⟦GAP: servants⟧ chi ⟦GAP: believed⟧ da ⟦GAP: perform⟧ ⟦GAP: prayers⟧ y da dé de chel se ⟦GAP: given⟧ ⟦GAP: them⟧ ⟦GAP: secretly⟧ y ⟦GAP: publicly⟧ do dì ⟦GAP: comes⟧ te chel aló nience ⟦GAP: trading⟧ ⟦GAP: nor⟧ ⟦GAP: friendship⟧.
 
 **14:32** Die ël chi ⟦GAP: created⟧ ⟦GAP: heavens⟧ y tera y mander ju aga de ⟦GAP: sky⟧ y con ⟦GAP: it⟧ produjer ⟦GAP: fruits⟧ per ⟦GAP: your⟧ ⟦GAP: sustenance⟧ y ël cumetù ⟦GAP: ships⟧ da ⟦GAP: your⟧ servije ⟦GAP: sailing⟧ per ⟦GAP: sea⟧ te si cumander y ël cumetù ruf da ⟦GAP: your⟧ servije.
 
@@ -3737,7 +3737,7 @@ held open with it.
 
 **15:1** ⟦GAP: alif⟧ Lam Ra chest ⟦GAP: verses⟧ de ⟦GAP: book⟧ Quran che fé cossa ⟦GAP: clear⟧.
 
-**15:2** ⟦GAP: perhaps⟧ ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ coche da ⟦GAP: become⟧ Muslims.
+**15:2** ⟦GAP: perhaps⟧ ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ ⟦GAP: like⟧ da ⟦GAP: become⟧ Muslims.
 
 **15:3** partir ⟦GAP: them⟧ da ⟦GAP: eat⟧ y goder y ⟦GAP: lulled⟧ te ⟦GAP: hope⟧ se abiné fòra.
 
@@ -3753,7 +3753,7 @@ held open with it.
 
 **15:9** ⟦GAP: surely⟧ se ⟦GAP: revealed⟧ nutizia y se ⟦GAP: surely⟧ ⟦GAP: preserve⟧ ⟦GAP: it⟧.
 
-**15:10** se ⟦GAP: sent⟧ auter do se da forma ⟦GAP: communities⟧.
+**15:10** se ⟦GAP: sent⟧ auter do se da ⟦GAP: former⟧ ⟦GAP: communities⟧.
 
 **15:11** enveze nia ⟦GAP: messenger⟧ ⟦GAP: came⟧ da ⟦GAP: them⟧ enveze se ⟦GAP: ridiculed⟧ ël.
 
@@ -3791,7 +3791,7 @@ held open with it.
 
 **15:28** ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: said⟧ da ⟦GAP: angels⟧ ie ⟦GAP: creating⟧ uman de ⟦GAP: clay⟧ de ⟦GAP: molded⟧ ⟦GAP: mud⟧.
 
-**15:29** canche ie forma ël y ⟦GAP: breathed⟧ te ël de ⟦GAP: my⟧ spirt uton ju ⟦GAP: prostrating⟧ do ël.
+**15:29** canche ie forma ël y ⟦GAP: breathed⟧ te ël de ⟦GAP: my⟧ spirt ⟦GAP: fall⟧ ju ⟦GAP: prostrating⟧ do ël.
 
 **15:30** acioche ⟦GAP: angels⟧ ⟦GAP: prostrated⟧ se duc adum.
 
@@ -3823,7 +3823,7 @@ held open with it.
 
 **15:44** ⟦GAP: it⟧ set usc per uniuno usc assenier ⟦GAP: class⟧.
 
-**15:45** enveze ⟦GAP: righteous⟧ te ⟦GAP: gardens⟧ con ansciuda.
+**15:45** enveze ⟦GAP: righteous⟧ te ⟦GAP: gardens⟧ con ⟦GAP: springs⟧.
 
 **15:46** ⟦GAP: enter⟧ ⟦GAP: it⟧ te pesc y garanzia.
 
@@ -3946,13 +3946,13 @@ held open with it.
 
 **16:5** y ⟦GAP: livestock⟧ ël ⟦GAP: created⟧ ⟦GAP: them⟧ per se te ⟦GAP: them⟧ ⟦GAP: warmth⟧ y pro per se y de ⟦GAP: them⟧ se ⟦GAP: eat⟧.
 
-**16:6** y aló ⟦GAP: beauty⟧ te ⟦GAP: them⟧ per se canche se ⟦GAP: bring⟧ ⟦GAP: them⟧ cesa y canche se avisé ⟦GAP: them⟧ da mont.
+**16:6** y aló ⟦GAP: beauty⟧ te ⟦GAP: them⟧ per se canche se ⟦GAP: bring⟧ ⟦GAP: them⟧ cesa y canche se ⟦GAP: drive⟧ ⟦GAP: them⟧ da mont.
 
 **16:7** y se porter ⟦GAP: your⟧ cèria da teritore se ne arjonjer zenza gran ⟦GAP: hardship⟧ ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: clement⟧ y ⟦GAP: merciful⟧.
 
 **16:8** y ⟦GAP: horses⟧ y ⟦GAP: mules⟧ y musciat per se da ⟦GAP: ride⟧ y per ⟦GAP: luxury⟧ y ël ⟦GAP: creates⟧ chel se ne savei.
 
-**16:9** ⟦GAP: it⟧ per Die da ngali fòra tru enveze cert de ⟦GAP: them⟧ ⟦GAP: flawed⟧ ël ⟦GAP: willed⟧ ël ⟦GAP: guided⟧ se duc.
+**16:9** ⟦GAP: it⟧ per Die da ⟦GAP: point⟧ fòra tru enveze cert de ⟦GAP: them⟧ ⟦GAP: flawed⟧ ël ⟦GAP: willed⟧ ël ⟦GAP: guided⟧ se duc.
 
 **16:10** ⟦GAP: it⟧ ël chi mander ju per se de ⟦GAP: sky⟧ aga de ⟦GAP: it⟧ ⟦GAP: drink⟧ y con ⟦GAP: it⟧ ⟦GAP: grows⟧ ⟦GAP: vegetation⟧ per vardé.
 
@@ -3980,7 +3980,7 @@ held open with it.
 
 **16:22** ⟦GAP: your⟧ Die un Die ajache per ⟦GAP: those⟧ chi ne ⟦GAP: believe⟧ te ⟦GAP: hereafter⟧ si ⟦GAP: hearts⟧ te ⟦GAP: denial⟧ y se ⟦GAP: arrogant⟧.
 
-**16:23** zenza ⟦GAP: doubt⟧ Die savei chel se ⟦GAP: conceal⟧ y chel se ⟦GAP: reveal⟧ ël ne coche ⟦GAP: arrogant⟧.
+**16:23** zenza ⟦GAP: doubt⟧ Die savei chel se ⟦GAP: conceal⟧ y chel se ⟦GAP: reveal⟧ ël ne ⟦GAP: like⟧ ⟦GAP: arrogant⟧.
 
 **16:24** y canche ⟦GAP: it⟧ ⟦GAP: said⟧ da ⟦GAP: them⟧ chel ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: sent⟧ ju se dì ⟦GAP: legends⟧ de ⟦GAP: ancients⟧.
 
@@ -4006,7 +4006,7 @@ held open with it.
 
 **16:35** ⟦GAP: idolaters⟧ dì Die ⟦GAP: willed⟧ se ne ⟦GAP: worship⟧ zeche nce ël nience ca ⟦GAP: nor⟧ ⟦GAP: our⟧ ⟦GAP: ancestors⟧ ⟦GAP: nor⟧ se pruibid zeche nce si ⟦GAP: prohibitions⟧ ⟦GAP: those⟧ do ⟦GAP: them⟧ ⟦GAP: likewise⟧ ⟦GAP: messengers⟧ respunsabl per zeche enveze ⟦GAP: clear⟧ comunicazion.
 
-**16:36** da uni comuniter se ⟦GAP: sent⟧ ⟦GAP: messenger⟧ ⟦GAP: worship⟧ Die y schiver ⟦GAP: idolatry⟧ cert de ⟦GAP: them⟧ Die ⟦GAP: guided⟧ entant auter ⟦GAP: deserved⟧ ⟦GAP: misguidance⟧ acioche ⟦GAP: travel⟧ per tera y udëi chel cajo de ⟦GAP: deniers⟧.
+**16:36** da uni ⟦GAP: community⟧ se ⟦GAP: sent⟧ ⟦GAP: messenger⟧ ⟦GAP: worship⟧ Die y schiver ⟦GAP: idolatry⟧ cert de ⟦GAP: them⟧ Die ⟦GAP: guided⟧ entant auter ⟦GAP: deserved⟧ ⟦GAP: misguidance⟧ acioche ⟦GAP: travel⟧ per tera y udëi chel cajo de ⟦GAP: deniers⟧.
 
 **16:37** ⟦GAP: even⟧ ⟦GAP: though⟧ se nterest ⟦GAP: about⟧ si ⟦GAP: guidance⟧ Die ne ⟦GAP: guide⟧ ⟦GAP: those⟧ chi ⟦GAP: misguide⟧ y se nia ⟦GAP: saviors⟧.
 
@@ -4030,7 +4030,7 @@ held open with it.
 
 **16:47** o che ël ne ⟦GAP: seize⟧ ⟦GAP: them⟧ entant te ⟦GAP: dread⟧ ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: gentle⟧ y ⟦GAP: merciful⟧.
 
-**16:48** se ne usserver chel Die ⟦GAP: created⟧ si ⟦GAP: shadows⟧ ⟦GAP: revolve⟧ de dërt y ciancané ⟦GAP: bowing⟧ da Die ajache se ⟦GAP: shrink⟧ ⟦GAP: away⟧.
+**16:48** se ne usserver chel Die ⟦GAP: created⟧ si ⟦GAP: shadows⟧ ⟦GAP: revolve⟧ de dërt y ⟦GAP: left⟧ ⟦GAP: bowing⟧ da Die ajache se ⟦GAP: shrink⟧ ⟦GAP: away⟧.
 
 **16:49** da Die ⟦GAP: bows⟧ ju ⟦GAP: everything⟧ te ⟦GAP: heavens⟧ y ⟦GAP: everything⟧ sun tera uni viver ⟦GAP: creature⟧ y ⟦GAP: angels⟧ y zenza stolz.
 
@@ -4102,23 +4102,23 @@ held open with it.
 
 **16:83** se ⟦GAP: recognize⟧ Die ⟦GAP: blessing⟧ enveze donca ⟦GAP: deny⟧ ⟦GAP: it⟧ ajache ⟦GAP: most⟧ de ⟦GAP: them⟧ ⟦GAP: ungrateful⟧.
 
-**16:84** sun dì canche se ⟦GAP: raise⟧ ⟦GAP: up⟧ ⟦GAP: witness⟧ de uni comuniter ⟦GAP: those⟧ chi ⟦GAP: disbelieved⟧ ne ⟦GAP: permitted⟧ ⟦GAP: nor⟧ se ⟦GAP: excused⟧.
+**16:84** sun dì canche se ⟦GAP: raise⟧ ⟦GAP: up⟧ ⟦GAP: witness⟧ de uni ⟦GAP: community⟧ ⟦GAP: those⟧ chi ⟦GAP: disbelieved⟧ ne ⟦GAP: permitted⟧ ⟦GAP: nor⟧ se ⟦GAP: excused⟧.
 
 **16:85** canche ⟦GAP: those⟧ chi ⟦GAP: wrong⟧ udëi pena ⟦GAP: it⟧ ne ⟦GAP: lightened⟧ per ⟦GAP: them⟧ ⟦GAP: nor⟧ se ⟦GAP: reprieved⟧.
 
-**16:86** y canche ⟦GAP: idolaters⟧ udëi si ⟦GAP: associates⟧ se dì ⟦GAP: our⟧ ⟦GAP: lord⟧ chest ⟦GAP: our⟧ ⟦GAP: associates⟧ ⟦GAP: whom⟧ se aussei da ⟦GAP: invoke⟧ nce se se scioper insom te ⟦GAP: them⟧ con dì ⟦GAP: surely⟧ se ⟦GAP: liars⟧.
+**16:86** y canche ⟦GAP: idolaters⟧ udëi si ⟦GAP: associates⟧ se dì ⟦GAP: our⟧ ⟦GAP: lord⟧ chest ⟦GAP: our⟧ ⟦GAP: associates⟧ ⟦GAP: whom⟧ se aussei da ⟦GAP: invoke⟧ nce se se ⟦GAP: strike⟧ insom te ⟦GAP: them⟧ con dì ⟦GAP: surely⟧ se ⟦GAP: liars⟧.
 
-**16:87** sun che dì se emaner si ⟦GAP: submission⟧ da Die y chel se ⟦GAP: invented⟧ ⟦GAP: abandon⟧ ⟦GAP: them⟧.
+**16:87** sun che dì se ⟦GAP: offer⟧ si ⟦GAP: submission⟧ da Die y chel se ⟦GAP: invented⟧ ⟦GAP: abandon⟧ ⟦GAP: them⟧.
 
 **16:88** ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ y ⟦GAP: obstruct⟧ de Die tru se ⟦GAP: add⟧ pena da si pena sun raport de ⟦GAP: mischief⟧ se aussei da fé.
 
-**16:89** sun dì canche se ⟦GAP: raise⟧ te uni comuniter ⟦GAP: witness⟧ contra ⟦GAP: them⟧ de danter ⟦GAP: them⟧ y ⟦GAP: bring⟧ se ajache ⟦GAP: witness⟧ contra chest se ⟦GAP: revealed⟧ da se ⟦GAP: book⟧ ajache ⟦GAP: explanation⟧ de duc cossa y ⟦GAP: guidance⟧ y ⟦GAP: mercy⟧ y bon nuef per ⟦GAP: those⟧ chi someter.
+**16:89** sun dì canche se ⟦GAP: raise⟧ te uni ⟦GAP: community⟧ ⟦GAP: witness⟧ contra ⟦GAP: them⟧ de danter ⟦GAP: them⟧ y ⟦GAP: bring⟧ se ajache ⟦GAP: witness⟧ contra chest se ⟦GAP: revealed⟧ da se ⟦GAP: book⟧ ajache ⟦GAP: explanation⟧ de duc cossa y ⟦GAP: guidance⟧ y ⟦GAP: mercy⟧ y bon nuef per ⟦GAP: those⟧ chi someter.
 
 **16:90** Die cumander giustizia y ⟦GAP: goodness⟧ y ⟦GAP: generosity⟧ encontra relatif y ël proibir ⟦GAP: immorality⟧ y ⟦GAP: injustice⟧ y ⟦GAP: oppression⟧ ël ⟦GAP: advises⟧ se acioche che se tò ⟦GAP: heed⟧.
 
 **16:91** ⟦GAP: fulfill⟧ Die ⟦GAP: covenant⟧ canche se fé ⟦GAP: covenant⟧ y ne romper ⟦GAP: your⟧ jurament ⟦GAP: after⟧ ratificher ⟦GAP: them⟧ se ⟦GAP: made⟧ Die ⟦GAP: your⟧ ⟦GAP: guarantor⟧ y Die savei chel se.
 
-**16:92** y ne coche si chi ⟦GAP: unravels⟧ si ⟦GAP: yarn⟧ romper ⟦GAP: it⟧ te franjer ⟦GAP: after⟧ ëila ⟦GAP: spun⟧ ⟦GAP: it⟧ ⟦GAP: strongly⟧ ⟦GAP: nor⟧ aussei ⟦GAP: your⟧ jurament ajache mesun de ⟦GAP: deception⟧ danter se ajache un comuniter plu ⟦GAP: prosperous⟧ co autr Die proa se ⟦GAP: thereby⟧ sun dì de ⟦GAP: resurrection⟧ ël fé ⟦GAP: clear⟧ da se ⟦GAP: everything⟧ se cunflic ⟦GAP: about⟧.
+**16:92** y ne coche si chi ⟦GAP: unravels⟧ si ⟦GAP: yarn⟧ romper ⟦GAP: it⟧ te ⟦GAP: pieces⟧ ⟦GAP: after⟧ ëila ⟦GAP: spun⟧ ⟦GAP: it⟧ ⟦GAP: strongly⟧ ⟦GAP: nor⟧ aussei ⟦GAP: your⟧ jurament ajache mesun de ⟦GAP: deception⟧ danter se ajache un ⟦GAP: community⟧ plu ⟦GAP: prosperous⟧ co autr Die proa se ⟦GAP: thereby⟧ sun dì de ⟦GAP: resurrection⟧ ël fé ⟦GAP: clear⟧ da se ⟦GAP: everything⟧ se cunflic ⟦GAP: about⟧.
 
 **16:93** Die ⟦GAP: willed⟧ ël ⟦GAP: made⟧ se un ⟦GAP: congregation⟧ enveze ël partir ⟦GAP: astray⟧ ⟦GAP: whom⟧ ël ⟦GAP: wills⟧ y ël ⟦GAP: guides⟧ ⟦GAP: whom⟧ ël ⟦GAP: wills⟧ y se ⟦GAP: surely⟧ cuestion ⟦GAP: about⟧ chel se aussei da.
 
@@ -4146,7 +4146,7 @@ held open with it.
 
 **16:105** ⟦GAP: it⟧ ⟦GAP: those⟧ chi ne ⟦GAP: believe⟧ te Die ⟦GAP: revelations⟧ chi ⟦GAP: fabricate⟧ ⟦GAP: falsehood⟧ chest ⟦GAP: liars⟧.
 
-**16:106** chi renunzier crëidum te Die ⟦GAP: after⟧ ⟦GAP: believed⟧ ora per zachei chi ⟦GAP: compelled⟧ entant si ⟦GAP: heart⟧ rest ⟦GAP: securely⟧ te crëidum enveze chi ⟦GAP: willingly⟧ daviert ⟦GAP: up⟧ si ⟦GAP: heart⟧ da ⟦GAP: disbelief⟧ ⟦GAP: upon⟧ ⟦GAP: them⟧ uton ⟦GAP: wrath⟧ de Die y per ⟦GAP: them⟧ ⟦GAP: tremendous⟧ ⟦GAP: torment⟧.
+**16:106** chi renunzier crëidum te Die ⟦GAP: after⟧ ⟦GAP: believed⟧ ora per zachei chi ⟦GAP: compelled⟧ entant si ⟦GAP: heart⟧ rest ⟦GAP: securely⟧ te crëidum enveze chi ⟦GAP: willingly⟧ daviert ⟦GAP: up⟧ si ⟦GAP: heart⟧ da ⟦GAP: disbelief⟧ ⟦GAP: upon⟧ ⟦GAP: them⟧ ⟦GAP: falls⟧ ⟦GAP: wrath⟧ de Die y per ⟦GAP: them⟧ ⟦GAP: tremendous⟧ ⟦GAP: torment⟧.
 
 **16:107** che ajache se ⟦GAP: preferred⟧ ⟦GAP: worldly⟧ vita da ⟦GAP: hereafter⟧ y ajache Die ne ⟦GAP: guide⟧ popul chi ⟦GAP: refuse⟧.
 
@@ -4207,7 +4207,7 @@ held open with it.
 
 **17:6** donca se ⟦GAP: gave⟧ se insom ⟦GAP: your⟧ ⟦GAP: turn⟧ contra ⟦GAP: them⟧ y ⟦GAP: supplied⟧ se con ⟦GAP: wealth⟧ y ⟦GAP: children⟧ y ⟦GAP: made⟧ se plu ⟦GAP: numerous⟧.
 
-**17:7** sce se at ⟦GAP: righteousness⟧ se at ⟦GAP: righteousness⟧ per ⟦GAP: yourselves⟧ y sce se ⟦GAP: commit⟧ ⟦GAP: evil⟧ se acioche contra ⟦GAP: yourselves⟧ donca canche segondo ⟦GAP: promise⟧ ⟦GAP: comes⟧ ⟦GAP: true⟧ se fé ⟦GAP: your⟧ ⟦GAP: faces⟧ ⟦GAP: filled⟧ con peina y ⟦GAP: enter⟧ Temple ajache se ⟦GAP: entered⟧ ⟦GAP: it⟧ prim tëmp y ⟦GAP: utterly⟧ ⟦GAP: destroy⟧ duc che uton te si facultà.
+**17:7** sce se at ⟦GAP: righteousness⟧ se at ⟦GAP: righteousness⟧ per ⟦GAP: yourselves⟧ y sce se ⟦GAP: commit⟧ ⟦GAP: evil⟧ se acioche contra ⟦GAP: yourselves⟧ donca canche segondo ⟦GAP: promise⟧ ⟦GAP: comes⟧ ⟦GAP: true⟧ se fé ⟦GAP: your⟧ ⟦GAP: faces⟧ ⟦GAP: filled⟧ con peina y ⟦GAP: enter⟧ Temple ajache se ⟦GAP: entered⟧ ⟦GAP: it⟧ prim tëmp y ⟦GAP: utterly⟧ ⟦GAP: destroy⟧ duc che ⟦GAP: falls⟧ te si facultà.
 
 **17:8** ⟦GAP: perhaps⟧ ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: mercy⟧ sun se enveze sce se ⟦GAP: revert⟧ se ⟦GAP: revert⟧ se ⟦GAP: made⟧ ⟦GAP: hell⟧ ⟦GAP: prison⟧ per ⟦GAP: disbelievers⟧.
 
@@ -4267,7 +4267,7 @@ held open with it.
 
 **17:36** y ne ⟦GAP: occupy⟧ ⟦GAP: yourself⟧ con chel se nia ⟦GAP: knowledge⟧ de udir y ⟦GAP: sight⟧ y ⟦GAP: brains⟧ duc chest cuestion.
 
-**17:37** y ne jì ⟦GAP: proudly⟧ sun tera se nience ⟦GAP: pierce⟧ tera ⟦GAP: nor⟧ se fulimant crep te ⟦GAP: height⟧.
+**17:37** y ne jì ⟦GAP: proudly⟧ sun tera se nience ⟦GAP: pierce⟧ tera ⟦GAP: nor⟧ se ⟦GAP: match⟧ crep te ⟦GAP: height⟧.
 
 **17:38** ⟦GAP: evil⟧ de duc chest ⟦GAP: disliked⟧ te ⟦GAP: your⟧ ⟦GAP: lord⟧.
 
@@ -4339,13 +4339,13 @@ held open with it.
 
 **17:72** enveze chi vierc te chest ël vierc te ⟦GAP: hereafter⟧ y ⟦GAP: further⟧ ⟦GAP: astray⟧ de moda.
 
-**17:73** se belau ⟦GAP: lured⟧ se ⟦GAP: away⟧ de chel se ⟦GAP: revealed⟧ da se acioche che se ⟦GAP: invent⟧ zeche ⟦GAP: else⟧ te ⟦GAP: our⟧ inom te che cassa se ⟦GAP: taken⟧ se per ⟦GAP: friend⟧.
+**17:73** se belau ⟦GAP: lured⟧ se ⟦GAP: away⟧ de chel se ⟦GAP: revealed⟧ da se acioche che se ⟦GAP: invent⟧ zeche ⟦GAP: else⟧ te ⟦GAP: our⟧ inom te che ⟦GAP: case⟧ se ⟦GAP: taken⟧ se per ⟦GAP: friend⟧.
 
 **17:74** se ne ⟦GAP: given⟧ se ⟦GAP: stability⟧ se ⟦GAP: inclined⟧ encontra ⟦GAP: them⟧ pitl.
 
 **17:75** donca se ⟦GAP: made⟧ se savei ⟦GAP: double⟧ te vita y ⟦GAP: double⟧ te mort donca se ⟦GAP: found⟧ per ⟦GAP: yourself⟧ nia alesirer contra ca.
 
-**17:76** se belau ⟦GAP: provoked⟧ se da ⟦GAP: expel⟧ se de ⟦GAP: land⟧ te che cassa se ne ultim ⟦GAP: after⟧ se ora ⟦GAP: briefly⟧.
+**17:76** se belau ⟦GAP: provoked⟧ se da ⟦GAP: expel⟧ se de ⟦GAP: land⟧ te che ⟦GAP: case⟧ se ne ultim ⟦GAP: after⟧ se ora ⟦GAP: briefly⟧.
 
 **17:77** ⟦GAP: tradition⟧ de ⟦GAP: messengers⟧ se ⟦GAP: sent⟧ do se se abiné nia muder te ⟦GAP: our⟧ mesura.
 
@@ -4355,7 +4355,7 @@ held open with it.
 
 **17:80** y dì ⟦GAP: my⟧ ⟦GAP: lord⟧ condujer ca te per ntreda de ⟦GAP: truth⟧ y condujer ca fòra per usc de ⟦GAP: truth⟧ y acurder ca de se sustenir facultà.
 
-**17:81** y dì ⟦GAP: truth⟧ ⟦GAP: come⟧ y ⟦GAP: falsehood⟧ ⟦GAP: withered⟧ ⟦GAP: away⟧ per ⟦GAP: falsehood⟧ ⟦GAP: bound⟧ da con ⟦GAP: away⟧.
+**17:81** y dì ⟦GAP: truth⟧ ⟦GAP: come⟧ y ⟦GAP: falsehood⟧ ⟦GAP: withered⟧ ⟦GAP: away⟧ per ⟦GAP: falsehood⟧ ⟦GAP: bound⟧ da ⟦GAP: wither⟧ ⟦GAP: away⟧.
 
 **17:82** se mander ju te Quran ⟦GAP: healing⟧ y ⟦GAP: mercy⟧ per ⟦GAP: believers⟧ enveze ⟦GAP: it⟧ ⟦GAP: increases⟧ ⟦GAP: wrongdoers⟧ ⟦GAP: only⟧ te perder.
 
@@ -4373,11 +4373,11 @@ held open with it.
 
 **17:89** se manifester per ⟦GAP: mankind⟧ te chest Quran uni ⟦GAP: kind⟧ de ⟦GAP: similitude⟧ enveze ⟦GAP: most⟧ popul ⟦GAP: insist⟧ sun ⟦GAP: denying⟧ ⟦GAP: truth⟧.
 
-**17:90** y se ⟦GAP: said⟧ se ne ⟦GAP: believe⟧ te se ⟦GAP: unless⟧ se fé ansciuda ⟦GAP: burst⟧ de tera per ca.
+**17:90** y se ⟦GAP: said⟧ se ne ⟦GAP: believe⟧ te se ⟦GAP: unless⟧ se fé ⟦GAP: spring⟧ ⟦GAP: burst⟧ de tera per ca.
 
 **17:91** o se ⟦GAP: garden⟧ de ⟦GAP: palms⟧ y ⟦GAP: vines⟧ donca gaujer ruf da ⟦GAP: gush⟧ ⟦GAP: pouring⟧ per ⟦GAP: them⟧.
 
-**17:92** o fé ⟦GAP: sky⟧ uton sun ca te franjer ajache se ⟦GAP: claim⟧ o ⟦GAP: bring⟧ Die y ⟦GAP: angels⟧ do ca.
+**17:92** o fé ⟦GAP: sky⟧ ⟦GAP: fall⟧ sun ca te ⟦GAP: pieces⟧ ajache se ⟦GAP: claim⟧ o ⟦GAP: bring⟧ Die y ⟦GAP: angels⟧ do ca.
 
 **17:93** o se ⟦GAP: possess⟧ cesa de ⟦GAP: gold⟧ o se ⟦GAP: ascend⟧ te ⟦GAP: sky⟧ ⟦GAP: even⟧ donca se ne ⟦GAP: believe⟧ te ⟦GAP: your⟧ ⟦GAP: ascension⟧ ⟦GAP: unless⟧ se ⟦GAP: bring⟧ ju per ca ⟦GAP: book⟧ che se ⟦GAP: read⟧ dì gloria da ⟦GAP: my⟧ ⟦GAP: lord⟧ ie zeche enveze uman ⟦GAP: messenger⟧.
 
@@ -4399,19 +4399,19 @@ held open with it.
 
 **17:102** ël ⟦GAP: said⟧ se savei che ⟦GAP: none⟧ ⟦GAP: sent⟧ chest ju ora ⟦GAP: lord⟧ de ⟦GAP: heavens⟧ y tera ogle ⟦GAP: openers⟧ y ie ⟦GAP: think⟧ che se Pharaoh ⟦GAP: doomed⟧.
 
-**17:103** ël ressolver da ⟦GAP: scare⟧ ⟦GAP: them⟧ emaner ⟦GAP: land⟧ enveze se ⟦GAP: drowned⟧ ël y ⟦GAP: those⟧ con ël ⟦GAP: altogether⟧.
+**17:103** ël ressolver da ⟦GAP: scare⟧ ⟦GAP: them⟧ ⟦GAP: off⟧ ⟦GAP: land⟧ enveze se ⟦GAP: drowned⟧ ël y ⟦GAP: those⟧ con ël ⟦GAP: altogether⟧.
 
 **17:104** ⟦GAP: after⟧ ël se ⟦GAP: said⟧ da ⟦GAP: children⟧ de Israel ⟦GAP: inhabit⟧ ⟦GAP: land⟧ y canche ⟦GAP: promise⟧ de ⟦GAP: hereafter⟧ ⟦GAP: arrives⟧ se ⟦GAP: bring⟧ se duc adum.
 
-**17:105** con ⟦GAP: truth⟧ se ⟦GAP: sent⟧ ⟦GAP: it⟧ ju y con ⟦GAP: truth⟧ ⟦GAP: it⟧ ⟦GAP: descended⟧ se ⟦GAP: sent⟧ se ⟦GAP: only⟧ ajache lors de bon nuef y ⟦GAP: warner⟧.
+**17:105** con ⟦GAP: truth⟧ se ⟦GAP: sent⟧ ⟦GAP: it⟧ ju y con ⟦GAP: truth⟧ ⟦GAP: it⟧ ⟦GAP: descended⟧ se ⟦GAP: sent⟧ se ⟦GAP: only⟧ ajache ⟦GAP: bearer⟧ de bon nuef y ⟦GAP: warner⟧.
 
 **17:106** Quran chel se ⟦GAP: unfolded⟧ ⟦GAP: gradually⟧ che se ⟦GAP: recite⟧ da popul sön tëmp y se ⟦GAP: revealed⟧ ⟦GAP: it⟧ te ⟦GAP: stages⟧.
 
-**17:107** dì ⟦GAP: believe⟧ te ⟦GAP: it⟧ o ne ⟦GAP: believe⟧ ⟦GAP: those⟧ chi ⟦GAP: given⟧ ⟦GAP: knowledge⟧ do ⟦GAP: it⟧ canche ⟦GAP: it⟧ ⟦GAP: recited⟧ da ⟦GAP: them⟧ se uton da si ⟦GAP: chins⟧ ⟦GAP: prostrating⟧.
+**17:107** dì ⟦GAP: believe⟧ te ⟦GAP: it⟧ o ne ⟦GAP: believe⟧ ⟦GAP: those⟧ chi ⟦GAP: given⟧ ⟦GAP: knowledge⟧ do ⟦GAP: it⟧ canche ⟦GAP: it⟧ ⟦GAP: recited⟧ da ⟦GAP: them⟧ se ⟦GAP: fall⟧ da si ⟦GAP: chins⟧ ⟦GAP: prostrating⟧.
 
 **17:108** y se dì gloria da ⟦GAP: our⟧ ⟦GAP: lord⟧ ⟦GAP: promise⟧ de ⟦GAP: our⟧ ⟦GAP: lord⟧ ⟦GAP: fulfilled⟧.
 
-**17:109** y se uton da si ⟦GAP: chins⟧ ⟦GAP: weeping⟧ y ⟦GAP: it⟧ ⟦GAP: adds⟧ da si ⟦GAP: humility⟧.
+**17:109** y se ⟦GAP: fall⟧ da si ⟦GAP: chins⟧ ⟦GAP: weeping⟧ y ⟦GAP: it⟧ ⟦GAP: adds⟧ da si ⟦GAP: humility⟧.
 
 **17:110** dì cherder ël Die o cherder ël ⟦GAP: most⟧ ⟦GAP: merciful⟧ ⟦GAP: whichever⟧ inom se aussei da ël ⟦GAP: belong⟧ ⟦GAP: best⟧ inom y nience ⟦GAP: loud⟧ te ⟦GAP: your⟧ ⟦GAP: prayer⟧ ⟦GAP: nor⟧ ⟦GAP: silent⟧ te ⟦GAP: it⟧ enveze ⟦GAP: follow⟧ andament te danter.
 
@@ -4452,15 +4452,15 @@ held open with it.
 
 **18:16** śën che se ⟦GAP: withdrawn⟧ de ⟦GAP: them⟧ y de chel se ⟦GAP: worship⟧ nce Die tò asil te ⟦GAP: cave⟧ y ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: unfold⟧ si ⟦GAP: mercy⟧ per se y ⟦GAP: set⟧ ⟦GAP: your⟧ ⟦GAP: affair⟧ encontra ⟦GAP: ease⟧.
 
-**18:17** se ⟦GAP: seen⟧ surëdl canche ⟦GAP: it⟧ ⟦GAP: rose⟧ ⟦GAP: veering⟧ ⟦GAP: away⟧ de si ⟦GAP: cave⟧ encontra dërt y canche ⟦GAP: it⟧ ⟦GAP: sets⟧ tramuder ⟦GAP: away⟧ de ⟦GAP: them⟧ da ciancané ajache se ⟦GAP: lay⟧ te ⟦GAP: midst⟧ de ⟦GAP: cave⟧ che un de Die ⟦GAP: wonders⟧ ël ⟦GAP: whom⟧ Die ⟦GAP: guides⟧ ⟦GAP: truly⟧ ⟦GAP: guided⟧ enveze ël ⟦GAP: whom⟧ ël ⟦GAP: misguides⟧ per ël se abiné nia diret ⟦GAP: friend⟧.
+**18:17** se ⟦GAP: seen⟧ surëdl canche ⟦GAP: it⟧ ⟦GAP: rose⟧ ⟦GAP: veering⟧ ⟦GAP: away⟧ de si ⟦GAP: cave⟧ encontra dërt y canche ⟦GAP: it⟧ ⟦GAP: sets⟧ tramuder ⟦GAP: away⟧ de ⟦GAP: them⟧ da ⟦GAP: left⟧ ajache se ⟦GAP: lay⟧ te ⟦GAP: midst⟧ de ⟦GAP: cave⟧ che un de Die ⟦GAP: wonders⟧ ël ⟦GAP: whom⟧ Die ⟦GAP: guides⟧ ⟦GAP: truly⟧ ⟦GAP: guided⟧ enveze ël ⟦GAP: whom⟧ ël ⟦GAP: misguides⟧ per ël se abiné nia diret ⟦GAP: friend⟧.
 
-**18:18** se ⟦GAP: think⟧ ⟦GAP: them⟧ ⟦GAP: awake⟧ ⟦GAP: although⟧ se ⟦GAP: asleep⟧ y se ⟦GAP: turned⟧ ⟦GAP: them⟧ sön da dërt y da ciancané con si cian toch si ⟦GAP: paws⟧ anter ⟦GAP: threshold⟧ se cialé te ⟦GAP: them⟧ se ⟦GAP: turned⟧ ⟦GAP: away⟧ de ⟦GAP: them⟧ te ⟦GAP: flight⟧ y ⟦GAP: filled⟧ con ⟦GAP: fear⟧ de ⟦GAP: them⟧.
+**18:18** se ⟦GAP: think⟧ ⟦GAP: them⟧ ⟦GAP: awake⟧ ⟦GAP: although⟧ se ⟦GAP: asleep⟧ y se ⟦GAP: turned⟧ ⟦GAP: them⟧ sön da dërt y da ⟦GAP: left⟧ con si cian toch si ⟦GAP: paws⟧ anter ⟦GAP: threshold⟧ se cialé te ⟦GAP: them⟧ se ⟦GAP: turned⟧ ⟦GAP: away⟧ de ⟦GAP: them⟧ te ⟦GAP: flight⟧ y ⟦GAP: filled⟧ con ⟦GAP: fear⟧ de ⟦GAP: them⟧.
 
 **18:19** ⟦GAP: even⟧ acioche se ⟦GAP: awakened⟧ ⟦GAP: them⟧ acioche che se damander un autr rujené danter ⟦GAP: them⟧ ⟦GAP: said⟧ co dio se rester se ⟦GAP: said⟧ se rester dì o pert de dì se ⟦GAP: said⟧ ⟦GAP: your⟧ ⟦GAP: lord⟧ savei ⟦GAP: best⟧ co dio se rester mander un de se da zità con chest muneida de ⟦GAP: yours⟧ y lascer ël udëi chel spëisa ⟦GAP: most⟧ aldò y lascer ël ⟦GAP: bring⟧ se cert despusizion ⟦GAP: thereof⟧ y lascer ël ⟦GAP: gentle⟧ y lascer nia un ⟦GAP: become⟧ ⟦GAP: aware⟧ de se.
 
 **18:20** sce se ⟦GAP: discover⟧ se se ⟦GAP: stone⟧ se o forza se insom te si religion donca se ⟦GAP: never⟧ ⟦GAP: saved⟧.
 
-**18:21** acioche ⟦GAP: it⟧ che se gaujer ⟦GAP: them⟧ da ⟦GAP: discovered⟧ che se savei che ⟦GAP: promise⟧ de Die ⟦GAP: true⟧ y che de ëura aló nia ⟦GAP: doubt⟧ ajache se cunflic si cassa danter se se ⟦GAP: said⟧ ⟦GAP: build⟧ sön ⟦GAP: them⟧ ⟦GAP: building⟧ si ⟦GAP: lord⟧ savei ⟦GAP: best⟧ ⟦GAP: about⟧ ⟦GAP: them⟧ ⟦GAP: those⟧ chi ⟦GAP: prevailed⟧ sön si cassa ⟦GAP: said⟧ se ⟦GAP: set⟧ ⟦GAP: up⟧ sön ⟦GAP: them⟧ luega de ⟦GAP: worship⟧.
+**18:21** acioche ⟦GAP: it⟧ che se gaujer ⟦GAP: them⟧ da ⟦GAP: discovered⟧ che se savei che ⟦GAP: promise⟧ de Die ⟦GAP: true⟧ y che de ëura aló nia ⟦GAP: doubt⟧ ajache se cunflic si ⟦GAP: case⟧ danter se se ⟦GAP: said⟧ ⟦GAP: build⟧ sön ⟦GAP: them⟧ ⟦GAP: building⟧ si ⟦GAP: lord⟧ savei ⟦GAP: best⟧ ⟦GAP: about⟧ ⟦GAP: them⟧ ⟦GAP: those⟧ chi ⟦GAP: prevailed⟧ sön si ⟦GAP: case⟧ ⟦GAP: said⟧ se ⟦GAP: set⟧ ⟦GAP: up⟧ sön ⟦GAP: them⟧ luega de ⟦GAP: worship⟧.
 
 **18:22** se dì trei y si ⟦GAP: fourth⟧ si cian y se dì cinch y si ⟦GAP: sixth⟧ si cian ⟦GAP: guessing⟧ te ⟦GAP: unknown⟧ y se dì set y si ⟦GAP: eighth⟧ si cian dì ⟦GAP: my⟧ ⟦GAP: lord⟧ savei ⟦GAP: best⟧ si numer ⟦GAP: none⟧ savei ⟦GAP: them⟧ ora degun acioche ne ⟦GAP: argue⟧ nterest ⟦GAP: them⟧ ora con ⟦GAP: obvious⟧ ⟦GAP: argument⟧ y ne ⟦GAP: consult⟧ nia de ⟦GAP: them⟧ ⟦GAP: about⟧ ⟦GAP: them⟧.
 
@@ -4500,7 +4500,7 @@ held open with it.
 
 **18:40** ⟦GAP: perhaps⟧ ⟦GAP: my⟧ ⟦GAP: lord⟧ dé ca zeche ⟦GAP: better⟧ co ⟦GAP: your⟧ ⟦GAP: garden⟧ y ⟦GAP: release⟧ ⟦GAP: upon⟧ ⟦GAP: it⟧ ⟦GAP: thunderbolts⟧ de ⟦GAP: sky⟧ acioche ⟦GAP: it⟧ ⟦GAP: becomes⟧ ⟦GAP: barren⟧ ⟦GAP: waste⟧.
 
-**18:41** o si aga ⟦GAP: sink⟧ te tera y se ⟦GAP: unable⟧ da stipuler ⟦GAP: it⟧.
+**18:41** o si aga ⟦GAP: sink⟧ te tera y se ⟦GAP: unable⟧ da ⟦GAP: draw⟧ ⟦GAP: it⟧.
 
 **18:42** y danejer śaré te sun si ⟦GAP: crops⟧ y acioche ël ⟦GAP: began⟧ ⟦GAP: wringing⟧ si man sön chel ël ⟦GAP: invested⟧ te ⟦GAP: it⟧ ajache ⟦GAP: it⟧ ⟦GAP: lays⟧ ⟦GAP: fallen⟧ ⟦GAP: upon⟧ si ⟦GAP: trellises⟧ y ël dì ie ⟦GAP: wish⟧ ie ⟦GAP: never⟧ assozied zachei con ⟦GAP: my⟧ ⟦GAP: lord⟧.
 
@@ -4572,7 +4572,7 @@ held open with it.
 
 **18:76** ël ⟦GAP: said⟧ sce ie damander se ⟦GAP: about⟧ zeche ⟦GAP: after⟧ chest donca ne ⟦GAP: keep⟧ azienda con ca se rezever ⟦GAP: excuses⟧ de ca.
 
-**18:77** acioche se ⟦GAP: set⟧ fòra nchin canche se arjonjer popul de paesc se damander ⟦GAP: them⟧ per spëisa enveze se ⟦GAP: refused⟧ da emaner ⟦GAP: them⟧ ⟦GAP: hospitality⟧ aló se ⟦GAP: found⟧ ⟦GAP: wall⟧ ⟦GAP: about⟧ da ⟦GAP: collapse⟧ y ël ⟦GAP: repaired⟧ ⟦GAP: it⟧ ël ⟦GAP: said⟧ sce se volei se giapé ⟦GAP: payment⟧ per ⟦GAP: it⟧.
+**18:77** acioche se ⟦GAP: set⟧ fòra nchin canche se arjonjer popul de paesc se damander ⟦GAP: them⟧ per spëisa enveze se ⟦GAP: refused⟧ da ⟦GAP: offer⟧ ⟦GAP: them⟧ ⟦GAP: hospitality⟧ aló se ⟦GAP: found⟧ ⟦GAP: wall⟧ ⟦GAP: about⟧ da ⟦GAP: collapse⟧ y ël ⟦GAP: repaired⟧ ⟦GAP: it⟧ ël ⟦GAP: said⟧ sce se volei se giapé ⟦GAP: payment⟧ per ⟦GAP: it⟧.
 
 **18:78** ël ⟦GAP: said⟧ chest pert danter se y ca ie dì se ⟦GAP: interpretation⟧ de chel se ⟦GAP: unable⟧ da ⟦GAP: endure⟧.
 
@@ -4580,7 +4580,7 @@ held open with it.
 
 **18:80** ajache per mut si genitor ⟦GAP: believers⟧ y se ⟦GAP: feared⟧ ël ⟦GAP: overwhelm⟧ ⟦GAP: them⟧ con ⟦GAP: oppression⟧ y ⟦GAP: disbelief⟧.
 
-**18:81** acioche se volei si ⟦GAP: lord⟧ da remplazer ël con zachei ⟦GAP: better⟧ te ⟦GAP: purity⟧ y śaré da ⟦GAP: mercy⟧.
+**18:81** acioche se volei si ⟦GAP: lord⟧ da remplazer ël con zachei ⟦GAP: better⟧ te ⟦GAP: purity⟧ y ⟦GAP: closer⟧ da ⟦GAP: mercy⟧.
 
 **18:82** y ajache per ⟦GAP: wall⟧ ⟦GAP: it⟧ ⟦GAP: belonged⟧ da doi ⟦GAP: orphaned⟧ mut te paesc sot ⟦GAP: it⟧ ⟦GAP: treasure⟧ che ⟦GAP: belonged⟧ da ⟦GAP: them⟧ si pere ⟦GAP: righteous⟧ berba ⟦GAP: your⟧ ⟦GAP: lord⟧ volei ⟦GAP: them⟧ da arjonjer si ⟦GAP: maturity⟧ y donca ⟦GAP: extract⟧ si ⟦GAP: treasure⟧ ajache ⟦GAP: mercy⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ ie ne ⟦GAP: it⟧ de ⟦GAP: my⟧ ⟦GAP: own⟧ ⟦GAP: accord⟧ chest ⟦GAP: interpretation⟧ de chel se ⟦GAP: unable⟧ da ⟦GAP: endure⟧.
 
@@ -4590,7 +4590,7 @@ held open with it.
 
 **18:85** ël ⟦GAP: pursued⟧ cert andament.
 
-**18:86** nchin canche ël arjonjer ⟦GAP: setting⟧ de surëdl ël ⟦GAP: found⟧ ⟦GAP: it⟧ ⟦GAP: setting⟧ te ⟦GAP: murky⟧ ansciuda y ⟦GAP: found⟧ popul te si ⟦GAP: vicinity⟧ se ⟦GAP: said⟧ O Zul-Qarnain se sibe ⟦GAP: inflict⟧ pena o ⟦GAP: else⟧ trater ⟦GAP: them⟧ ⟦GAP: kindly⟧.
+**18:86** nchin canche ël arjonjer ⟦GAP: setting⟧ de surëdl ël ⟦GAP: found⟧ ⟦GAP: it⟧ ⟦GAP: setting⟧ te ⟦GAP: murky⟧ ⟦GAP: spring⟧ y ⟦GAP: found⟧ popul te si ⟦GAP: vicinity⟧ se ⟦GAP: said⟧ O Zul-Qarnain se sibe ⟦GAP: inflict⟧ pena o ⟦GAP: else⟧ trater ⟦GAP: them⟧ ⟦GAP: kindly⟧.
 
 **18:87** ël ⟦GAP: said⟧ ajache per ël chi ⟦GAP: wrong⟧ se ⟦GAP: penalize⟧ ël donca ël ⟦GAP: returned⟧ da si ⟦GAP: lord⟧ y ël ⟦GAP: punish⟧ ël con ⟦GAP: unheard-of⟧ ⟦GAP: torment⟧.
 
@@ -4604,11 +4604,11 @@ held open with it.
 
 **18:92** donca ël ⟦GAP: pursued⟧ andament.
 
-**18:93** nchin canche ël arjonjer ngali ⟦GAP: separating⟧ doi ⟦GAP: barriers⟧ ël ⟦GAP: found⟧ ⟦GAP: beside⟧ ⟦GAP: them⟧ popul chi canche capir chel ⟦GAP: said⟧.
+**18:93** nchin canche ël arjonjer ⟦GAP: point⟧ ⟦GAP: separating⟧ doi ⟦GAP: barriers⟧ ël ⟦GAP: found⟧ ⟦GAP: beside⟧ ⟦GAP: them⟧ popul chi canche capir chel ⟦GAP: said⟧.
 
 **18:94** se ⟦GAP: said⟧ O Zul-Qarnain Gog y Magog defujion moda te ⟦GAP: land⟧ se retribuzion se da ⟦GAP: build⟧ danter ca y ⟦GAP: them⟧ ⟦GAP: wall⟧.
 
-**18:95** ël ⟦GAP: said⟧ chel ⟦GAP: my⟧ ⟦GAP: lord⟧ ⟦GAP: empowered⟧ ca con ⟦GAP: better⟧ enveze ⟦GAP: assist⟧ ca con tier y ie ⟦GAP: build⟧ danter se y ⟦GAP: them⟧ ⟦GAP: dam⟧.
+**18:95** ël ⟦GAP: said⟧ chel ⟦GAP: my⟧ ⟦GAP: lord⟧ ⟦GAP: empowered⟧ ca con ⟦GAP: better⟧ enveze ⟦GAP: assist⟧ ca con ⟦GAP: strength⟧ y ie ⟦GAP: build⟧ danter se y ⟦GAP: them⟧ ⟦GAP: dam⟧.
 
 **18:96** ⟦GAP: bring⟧ ca ⟦GAP: blocks⟧ de ⟦GAP: iron⟧ acioche che canche ël livel ⟦GAP: up⟧ danter doi ⟦GAP: cliffs⟧ ël ⟦GAP: said⟧ ⟦GAP: blow⟧ y ⟦GAP: turned⟧ ⟦GAP: it⟧ te ⟦GAP: fire⟧ ël ⟦GAP: said⟧ ⟦GAP: bring⟧ ca ⟦GAP: tar⟧ da ⟦GAP: pour⟧ sön ⟦GAP: it⟧.
 
@@ -4691,15 +4691,15 @@ held open with it.
 
 **19:24** ⟦GAP: whereupon⟧ ël cherder si de sot si ne pensier ⟦GAP: your⟧ ⟦GAP: lord⟧ luega ⟦GAP: stream⟧ sot se.
 
-**19:25** y ⟦GAP: shake⟧ ⟦GAP: trunk⟧ de ⟦GAP: palm-tree⟧ encontra se y ⟦GAP: it⟧ ⟦GAP: drop⟧ ⟦GAP: ripe⟧ data te se.
+**19:25** y ⟦GAP: shake⟧ ⟦GAP: trunk⟧ de ⟦GAP: palm-tree⟧ encontra se y ⟦GAP: it⟧ ⟦GAP: drop⟧ ⟦GAP: ripe⟧ ⟦GAP: dates⟧ te se.
 
 **19:26** acioche ⟦GAP: eat⟧ y ⟦GAP: drink⟧ y ⟦GAP: consoled⟧ y sce se udëi nia uman dì ie ⟦GAP: vowed⟧ ⟦GAP: fast⟧ da ⟦GAP: beneficent⟧ acioche ie ne rujené da nia uman anché.
 
-**19:27** donca ëila ⟦GAP: came⟧ da si popul dejeujament ël se ⟦GAP: said⟧ O Mary se fat zeche ⟦GAP: terrible⟧.
+**19:27** donca ëila ⟦GAP: came⟧ da si popul ⟦GAP: carrying⟧ ël se ⟦GAP: said⟧ O Mary se fat zeche ⟦GAP: terrible⟧.
 
 **19:28** O ⟦GAP: sister⟧ de Aaron ⟦GAP: your⟧ pere ne ⟦GAP: evil⟧ berba y ⟦GAP: your⟧ oma ne ⟦GAP: whore⟧.
 
-**19:29** acioche ëila ngali da ël se ⟦GAP: said⟧ co se rujené da ⟦GAP: infant⟧ te ⟦GAP: crib⟧.
+**19:29** acioche ëila ⟦GAP: pointed⟧ da ël se ⟦GAP: said⟧ co se rujené da ⟦GAP: infant⟧ te ⟦GAP: crib⟧.
 
 **19:30** ël ⟦GAP: said⟧ ie ⟦GAP: servant⟧ de Die ël ⟦GAP: given⟧ ca ⟦GAP: scripture⟧ y ⟦GAP: made⟧ ca ⟦GAP: prophet⟧.
 
@@ -4757,7 +4757,7 @@ held open with it.
 
 **19:57** y se ⟦GAP: raised⟧ ël da aut cèria.
 
-**19:58** chest cert de ⟦GAP: prophets⟧ Die ⟦GAP: blessed⟧ de ⟦GAP: descendants⟧ de Adam y de ⟦GAP: those⟧ se ⟦GAP: carried⟧ con Noah y de ⟦GAP: descendants⟧ de Abraham y Israel y de ⟦GAP: those⟧ se ⟦GAP: guided⟧ y adoter ⟦GAP: whenever⟧ ⟦GAP: revelations⟧ de ⟦GAP: beneficent⟧ ⟦GAP: recited⟧ da ⟦GAP: them⟧ se uton ju ⟦GAP: prostrating⟧ y ⟦GAP: weeping⟧.
+**19:58** chest cert de ⟦GAP: prophets⟧ Die ⟦GAP: blessed⟧ de ⟦GAP: descendants⟧ de Adam y de ⟦GAP: those⟧ se ⟦GAP: carried⟧ con Noah y de ⟦GAP: descendants⟧ de Abraham y Israel y de ⟦GAP: those⟧ se ⟦GAP: guided⟧ y adoter ⟦GAP: whenever⟧ ⟦GAP: revelations⟧ de ⟦GAP: beneficent⟧ ⟦GAP: recited⟧ da ⟦GAP: them⟧ se ⟦GAP: fall⟧ ju ⟦GAP: prostrating⟧ y ⟦GAP: weeping⟧.
 
 **19:59** enveze se ⟦GAP: succeeded⟧ te ⟦GAP: generations⟧ chi ⟦GAP: lost⟧ ⟦GAP: prayers⟧ y ⟦GAP: followed⟧ si ⟦GAP: appetites⟧ se ⟦GAP: meet⟧ ⟦GAP: perdition⟧.
 
@@ -4803,7 +4803,7 @@ held open with it.
 
 **19:80** donca se ⟦GAP: inherit⟧ de ël chel ël rujené de y ël ⟦GAP: come⟧ da ca ⟦GAP: alone⟧.
 
-**19:81** y se ⟦GAP: took⟧ nce Die auter Die da per ⟦GAP: them⟧ ⟦GAP: source⟧ de tier.
+**19:81** y se ⟦GAP: took⟧ nce Die auter Die da per ⟦GAP: them⟧ ⟦GAP: source⟧ de ⟦GAP: strength⟧.
 
 **19:82** te nia mesun se ⟦GAP: reject⟧ si ⟦GAP: worship⟧ de ⟦GAP: them⟧ y ⟦GAP: become⟧ ⟦GAP: opponents⟧ da ⟦GAP: them⟧.
 
@@ -4813,7 +4813,7 @@ held open with it.
 
 **19:85** sun dì canche se ⟦GAP: gather⟧ ⟦GAP: righteous⟧ da ⟦GAP: most⟧ ⟦GAP: merciful⟧ ajache ⟦GAP: guests⟧.
 
-**19:86** y si ⟦GAP: sinners⟧ te ⟦GAP: hell⟧ coche tier da aga.
+**19:86** y ⟦GAP: herd⟧ ⟦GAP: sinners⟧ te ⟦GAP: hell⟧ coche tier da aga.
 
 **19:87** se nia facultà de ⟦GAP: intercession⟧ ora per zachei chi ⟦GAP: agreement⟧ con ⟦GAP: most⟧ ⟦GAP: merciful⟧.
 
@@ -4821,7 +4821,7 @@ held open with it.
 
 **19:89** se ⟦GAP: come⟧ ⟦GAP: up⟧ con zeche ⟦GAP: monstrous⟧.
 
-**19:90** te chel ⟦GAP: heavens⟧ belau ⟦GAP: rupture⟧ y tera ⟦GAP: splits⟧ y crep uton y ⟦GAP: crumble⟧.
+**19:90** te chel ⟦GAP: heavens⟧ belau ⟦GAP: rupture⟧ y tera ⟦GAP: splits⟧ y crep ⟦GAP: fall⟧ y ⟦GAP: crumble⟧.
 
 **19:91** ajache se atribuir muton da ⟦GAP: most⟧ ⟦GAP: merciful⟧.
 
@@ -4864,7 +4864,7 @@ held open with it.
 
 **20:11** donca canche ël arjonjer ⟦GAP: it⟧ ël cherder O Moses.
 
-**20:12** ie ie ⟦GAP: your⟧ ⟦GAP: lord⟧ tò emaner ⟦GAP: your⟧ ⟦GAP: shoes⟧ se te sant ⟦GAP: valley⟧ de Tuwa.
+**20:12** ie ie ⟦GAP: your⟧ ⟦GAP: lord⟧ tò ⟦GAP: off⟧ ⟦GAP: your⟧ ⟦GAP: shoes⟧ se te sant ⟦GAP: valley⟧ de Tuwa.
 
 **20:13** ie ⟦GAP: chosen⟧ se acioche scuter da chel ⟦GAP: revealed⟧.
 
@@ -4872,11 +4872,11 @@ held open with it.
 
 **20:15** ëura ⟦GAP: coming⟧ enveze ie ⟦GAP: keep⟧ ⟦GAP: it⟧ belau ⟦GAP: hidden⟧ acioche che uniuno ⟦GAP: soul⟧ ⟦GAP: paid⟧ per chel ⟦GAP: it⟧ ⟦GAP: endeavors⟧.
 
-**20:16** y ne lascer ël chi ⟦GAP: denies⟧ ⟦GAP: it⟧ y ⟦GAP: follows⟧ si ⟦GAP: desire⟧ ⟦GAP: turn⟧ se ⟦GAP: away⟧ de ⟦GAP: it⟧ ⟦GAP: lest⟧ se uton.
+**20:16** y ne lascer ël chi ⟦GAP: denies⟧ ⟦GAP: it⟧ y ⟦GAP: follows⟧ si ⟦GAP: desire⟧ ⟦GAP: turn⟧ se ⟦GAP: away⟧ de ⟦GAP: it⟧ ⟦GAP: lest⟧ se ⟦GAP: fall⟧.
 
 **20:17** y chel che te ⟦GAP: your⟧ ⟦GAP: right-hand⟧ O Moses.
 
-**20:18** ël ⟦GAP: said⟧ chest ⟦GAP: my⟧ ⟦GAP: staff⟧ ie ⟦GAP: lean⟧ sun ⟦GAP: it⟧ y si ⟦GAP: my⟧ biscia con ⟦GAP: it⟧ y ie auter aussei per ⟦GAP: it⟧.
+**20:18** ël ⟦GAP: said⟧ chest ⟦GAP: my⟧ ⟦GAP: staff⟧ ie ⟦GAP: lean⟧ sun ⟦GAP: it⟧ y ⟦GAP: herd⟧ ⟦GAP: my⟧ biscia con ⟦GAP: it⟧ y ie auter aussei per ⟦GAP: it⟧.
 
 **20:19** ël ⟦GAP: said⟧ ⟦GAP: throw⟧ ⟦GAP: it⟧ O Moses.
 
@@ -4936,7 +4936,7 @@ held open with it.
 
 **20:47** ⟦GAP: approach⟧ ël y dì se ⟦GAP: messengers⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ acioche lascer ⟦GAP: children⟧ de Israel jì con ca y ne ⟦GAP: torment⟧ ⟦GAP: them⟧ se ⟦GAP: bring⟧ se ⟦GAP: sign⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ y pesc ⟦GAP: upon⟧ ël chi ⟦GAP: follows⟧ ⟦GAP: guidance⟧.
 
-**20:48** ⟦GAP: it⟧ ⟦GAP: revealed⟧ da ca che pena uton ⟦GAP: upon⟧ ël chi ⟦GAP: disbelieves⟧ y ⟦GAP: turns⟧ ⟦GAP: away⟧.
+**20:48** ⟦GAP: it⟧ ⟦GAP: revealed⟧ da ca che pena ⟦GAP: falls⟧ ⟦GAP: upon⟧ ël chi ⟦GAP: disbelieves⟧ y ⟦GAP: turns⟧ ⟦GAP: away⟧.
 
 **20:49** ël ⟦GAP: said⟧ chi ⟦GAP: your⟧ ⟦GAP: lord⟧ O Moses.
 
@@ -4954,7 +4954,7 @@ held open with it.
 
 **20:56** se manifester ël ⟦GAP: our⟧ ⟦GAP: signs⟧ duc de ⟦GAP: them⟧ enveze ël ⟦GAP: denied⟧ y ⟦GAP: refused⟧.
 
-**20:57** ël ⟦GAP: said⟧ se ⟦GAP: come⟧ da ca da avisé ca fòra de ⟦GAP: our⟧ ⟦GAP: land⟧ con ⟦GAP: your⟧ ⟦GAP: magic⟧ O Moses.
+**20:57** ël ⟦GAP: said⟧ se ⟦GAP: come⟧ da ca da ⟦GAP: drive⟧ ca fòra de ⟦GAP: our⟧ ⟦GAP: land⟧ con ⟦GAP: your⟧ ⟦GAP: magic⟧ O Moses.
 
 **20:58** se produjer per se ⟦GAP: magic⟧ coche ⟦GAP: it⟧ acioche fé ⟦GAP: appointment⟧ danter ca y se chel se ne ⟦GAP: miss⟧ nience ca ⟦GAP: nor⟧ se te zentrel luega.
 
@@ -4966,15 +4966,15 @@ held open with it.
 
 **20:62** se ⟦GAP: disagreed⟧ danter se sön si ⟦GAP: affair⟧ y ⟦GAP: conferred⟧ ⟦GAP: secretly⟧.
 
-**20:63** se ⟦GAP: said⟧ chest doi ⟦GAP: magicians⟧ chi volei da avisé se fòra de ⟦GAP: your⟧ ⟦GAP: land⟧ con si ⟦GAP: magic⟧ y da ⟦GAP: abolish⟧ ⟦GAP: your⟧ ⟦GAP: exemplary⟧ moda de vita.
+**20:63** se ⟦GAP: said⟧ chest doi ⟦GAP: magicians⟧ chi volei da ⟦GAP: drive⟧ se fòra de ⟦GAP: your⟧ ⟦GAP: land⟧ con si ⟦GAP: magic⟧ y da ⟦GAP: abolish⟧ ⟦GAP: your⟧ ⟦GAP: exemplary⟧ moda de vita.
 
 **20:64** acioche ⟦GAP: settle⟧ ⟦GAP: your⟧ ⟦GAP: plan⟧ y ⟦GAP: come⟧ ajache un dan anché chi ⟦GAP: gains⟧ ⟦GAP: upper⟧ man ⟦GAP: succeed⟧.
 
 **20:65** se ⟦GAP: said⟧ O Moses sibe se ⟦GAP: throw⟧ o se prim da ⟦GAP: throw⟧.
 
-**20:66** ël ⟦GAP: said⟧ se ⟦GAP: throw⟧ y ⟦GAP: suddenly⟧ si ⟦GAP: ropes⟧ y sporjer resulter da ël ajache de si ⟦GAP: magic⟧ da ⟦GAP: crawling⟧ ⟦GAP: swiftly⟧.
+**20:66** ël ⟦GAP: said⟧ se ⟦GAP: throw⟧ y ⟦GAP: suddenly⟧ si ⟦GAP: ropes⟧ y ⟦GAP: sticks⟧ resulter da ël ajache de si ⟦GAP: magic⟧ da ⟦GAP: crawling⟧ ⟦GAP: swiftly⟧.
 
-**20:67** acioche Moses ⟦GAP: felt⟧ ⟦GAP: apprehensive⟧ dé se.
+**20:67** acioche Moses ⟦GAP: felt⟧ ⟦GAP: apprehensive⟧ ⟦GAP: within⟧ se.
 
 **20:68** se ⟦GAP: said⟧ ne ⟦GAP: afraid⟧ se ⟦GAP: uppermost⟧.
 
@@ -4982,7 +4982,7 @@ held open with it.
 
 **20:70** y ⟦GAP: magicians⟧ ⟦GAP: fell⟧ ju ⟦GAP: prostrate⟧ se ⟦GAP: said⟧ se ⟦GAP: believed⟧ te ⟦GAP: lord⟧ de Aaron y Moses.
 
-**20:71** ël ⟦GAP: said⟧ se ⟦GAP: believe⟧ te ël do ie ⟦GAP: given⟧ se cunsens ël ⟦GAP: your⟧ seurastant chi ⟦GAP: taught⟧ se ⟦GAP: magic⟧ ie ⟦GAP: cut⟧ emaner ⟦GAP: your⟧ man y ⟦GAP: your⟧ ⟦GAP: feet⟧ sun ⟦GAP: alternate⟧ ⟦GAP: sides⟧ y ie ⟦GAP: crucify⟧ se sun ⟦GAP: trunks⟧ de ⟦GAP: palm-trees⟧ donca se savei chel de ca plu ⟦GAP: severe⟧ te pena y plu ultim.
+**20:71** ël ⟦GAP: said⟧ se ⟦GAP: believe⟧ te ël do ie ⟦GAP: given⟧ se cunsens ël ⟦GAP: your⟧ seurastant chi ⟦GAP: taught⟧ se ⟦GAP: magic⟧ ie ⟦GAP: cut⟧ ⟦GAP: off⟧ ⟦GAP: your⟧ man y ⟦GAP: your⟧ ⟦GAP: feet⟧ sun ⟦GAP: alternate⟧ ⟦GAP: sides⟧ y ie ⟦GAP: crucify⟧ se sun ⟦GAP: trunks⟧ de ⟦GAP: palm-trees⟧ donca se savei chel de ca plu ⟦GAP: severe⟧ te pena y plu ultim.
 
 **20:72** se ⟦GAP: said⟧ se ne ⟦GAP: prefer⟧ se da proa che ⟦GAP: come⟧ da ca y ël chi ⟦GAP: created⟧ ca acioche ⟦GAP: issue⟧ cochemei ⟦GAP: judgment⟧ se ⟦GAP: wish⟧ da ⟦GAP: issue⟧ se ⟦GAP: only⟧ mesura te chest ⟦GAP: lowly⟧ vita.
 
@@ -4994,7 +4994,7 @@ held open with it.
 
 **20:76** ⟦GAP: gardens⟧ de Perpetuity sot chel ruf ⟦GAP: flow⟧ ⟦GAP: dwelling⟧ ⟦GAP: therein⟧ ⟦GAP: forever⟧ che ⟦GAP: reward⟧ per ël chi ⟦GAP: purifies⟧ se.
 
-**20:77** y se ⟦GAP: inspired⟧ Moses ⟦GAP: travel⟧ te ⟦GAP: night⟧ con ⟦GAP: my⟧ ⟦GAP: servants⟧ y scioper per ⟦GAP: them⟧ sut tru anter ⟦GAP: sea⟧ ne ⟦GAP: fearing⟧ ⟦GAP: overtaken⟧ ⟦GAP: nor⟧ pensier.
+**20:77** y se ⟦GAP: inspired⟧ Moses ⟦GAP: travel⟧ te ⟦GAP: night⟧ con ⟦GAP: my⟧ ⟦GAP: servants⟧ y ⟦GAP: strike⟧ per ⟦GAP: them⟧ sut tru anter ⟦GAP: sea⟧ ne ⟦GAP: fearing⟧ ⟦GAP: overtaken⟧ ⟦GAP: nor⟧ pensier.
 
 **20:78** Pharaoh ⟦GAP: pursued⟧ ⟦GAP: them⟧ con si ⟦GAP: troops⟧ enveze ⟦GAP: sea⟧ ⟦GAP: overwhelmed⟧ ⟦GAP: them⟧ y ⟦GAP: completely⟧ ⟦GAP: engulfed⟧ ⟦GAP: them⟧.
 
@@ -5082,7 +5082,7 @@ held open with it.
 
 **20:120** enveze ⟦GAP: satan⟧ ⟦GAP: whispered⟧ da ël ël ⟦GAP: said⟧ O Adam ie manifester se lën de ⟦GAP: immortality⟧ y ⟦GAP: kingdom⟧ che ⟦GAP: never⟧ ⟦GAP: decays⟧.
 
-**20:121** y acioche se ⟦GAP: ate⟧ de ⟦GAP: it⟧ ⟦GAP: whereupon⟧ si ⟦GAP: bodies⟧ ⟦GAP: became⟧ ⟦GAP: visible⟧ da ⟦GAP: them⟧ y se ⟦GAP: started⟧ ⟦GAP: covering⟧ se con partir de ⟦GAP: garden⟧ ⟦GAP: thus⟧ Adam ⟦GAP: disobeyed⟧ si ⟦GAP: lord⟧ y ⟦GAP: fell⟧.
+**20:121** y acioche se ⟦GAP: ate⟧ de ⟦GAP: it⟧ ⟦GAP: whereupon⟧ si ⟦GAP: bodies⟧ ⟦GAP: became⟧ ⟦GAP: visible⟧ da ⟦GAP: them⟧ y se ⟦GAP: started⟧ ⟦GAP: covering⟧ se con ⟦GAP: leaves⟧ de ⟦GAP: garden⟧ ⟦GAP: thus⟧ Adam ⟦GAP: disobeyed⟧ si ⟦GAP: lord⟧ y ⟦GAP: fell⟧.
 
 **20:122** enveze donca si ⟦GAP: lord⟧ ⟦GAP: recalled⟧ ël y grazia ël y ⟦GAP: guided⟧ ël.
 
@@ -5100,13 +5100,13 @@ held open with it.
 
 **20:129** ⟦GAP: it⟧ ne per parola che ⟦GAP: issued⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: inevitable⟧ ⟦GAP: happened⟧ enveze aló ⟦GAP: appointed⟧ termin.
 
-**20:130** acioche lors ⟦GAP: patiently⟧ chel se dì y ⟦GAP: celebrate⟧ ⟦GAP: praises⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ do ⟦GAP: rising⟧ de surëdl y do si ⟦GAP: setting⟧ y ⟦GAP: during⟧ ëura de ⟦GAP: night⟧ ⟦GAP: glorify⟧ ël y te cunfin de dì che se ⟦GAP: satisfied⟧.
+**20:130** acioche ⟦GAP: bear⟧ ⟦GAP: patiently⟧ chel se dì y ⟦GAP: celebrate⟧ ⟦GAP: praises⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ do ⟦GAP: rising⟧ de surëdl y do si ⟦GAP: setting⟧ y ⟦GAP: during⟧ ëura de ⟦GAP: night⟧ ⟦GAP: glorify⟧ ël y te cunfin de dì che se ⟦GAP: satisfied⟧.
 
 **20:131** y ne ⟦GAP: extend⟧ ⟦GAP: your⟧ ⟦GAP: glance⟧ encontra chel se ⟦GAP: given⟧ cert ⟦GAP: classes⟧ de ⟦GAP: them⟧ da goder ⟦GAP: splendor⟧ de vita de chest tiera che se proa ⟦GAP: them⟧ ⟦GAP: thereby⟧ ⟦GAP: your⟧ Lord’s despusizion ⟦GAP: better⟧ y plu ultim.
 
 **20:132** y ⟦GAP: exhort⟧ ⟦GAP: your⟧ popul da ⟦GAP: pray⟧ y ⟦GAP: patiently⟧ ⟦GAP: adhere⟧ da ⟦GAP: it⟧ se damander de se nia ⟦GAP: sustenance⟧ enveze ⟦GAP: it⟧ se chi sustenir se bon fin che per ⟦GAP: righteousness⟧.
 
-**20:133** y se dì ciuldì ël ne ⟦GAP: bring⟧ ca ⟦GAP: miracle⟧ de si ⟦GAP: lord⟧ se ne ⟦GAP: given⟧ ⟦GAP: enough⟧ ⟦GAP: miracles⟧ te forma ⟦GAP: scriptures⟧.
+**20:133** y se dì ciuldì ël ne ⟦GAP: bring⟧ ca ⟦GAP: miracle⟧ de si ⟦GAP: lord⟧ se ne ⟦GAP: given⟧ ⟦GAP: enough⟧ ⟦GAP: miracles⟧ te ⟦GAP: former⟧ ⟦GAP: scriptures⟧.
 
 **20:134** se ⟦GAP: destroyed⟧ ⟦GAP: them⟧ con pena do ël se ⟦GAP: said⟧ ⟦GAP: our⟧ ⟦GAP: lord⟧ sce ⟦GAP: only⟧ se ⟦GAP: sent⟧ ca ⟦GAP: messenger⟧ se ⟦GAP: followed⟧ ⟦GAP: your⟧ ⟦GAP: revelations⟧ do se ⟦GAP: humiliated⟧ y ⟦GAP: disgraced⟧.
 
@@ -5147,13 +5147,13 @@ held open with it.
 
 **21:16** se ne ⟦GAP: create⟧ ⟦GAP: sky⟧ y tera y chel danter ⟦GAP: them⟧ per ⟦GAP: amusement⟧.
 
-**21:17** sce se volei ⟦GAP: amusement⟧ se ⟦GAP: found⟧ ⟦GAP: it⟧ dé ca se da acioche.
+**21:17** sce se volei ⟦GAP: amusement⟧ se ⟦GAP: found⟧ ⟦GAP: it⟧ ⟦GAP: within⟧ ca se da acioche.
 
 **21:18** te dat se ⟦GAP: hurl⟧ ⟦GAP: truth⟧ contra ⟦GAP: falsehood⟧ y ⟦GAP: it⟧ ⟦GAP: crushes⟧ ⟦GAP: it⟧ acioche ⟦GAP: it⟧ ⟦GAP: vanishes⟧ ⟦GAP: woe⟧ ⟦GAP: unto⟧ se per chel se ⟦GAP: describe⟧.
 
 **21:19** da ël ⟦GAP: belongs⟧ duc te ⟦GAP: heavens⟧ y tera ⟦GAP: those⟧ vejin ël ne nce stolz da ⟦GAP: worship⟧ ël ⟦GAP: nor⟧ se ⟦GAP: waver⟧.
 
-**21:20** se ⟦GAP: praise⟧ ⟦GAP: night⟧ y dì zenza ⟦GAP: ever⟧ montl.
+**21:20** se ⟦GAP: praise⟧ ⟦GAP: night⟧ y dì zenza ⟦GAP: ever⟧ ⟦GAP: tiring⟧.
 
 **21:21** o se ⟦GAP: taken⟧ da se Die de tera chi ⟦GAP: resurrect⟧.
 
@@ -5191,7 +5191,7 @@ held open with it.
 
 **21:38** y se dì canche chest ⟦GAP: promise⟧ ⟦GAP: come⟧ ⟦GAP: true⟧ sce se ⟦GAP: truthful⟧.
 
-**21:39** sce ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ ⟦GAP: only⟧ ⟦GAP: knew⟧ canche se ⟦GAP: cannot⟧ ⟦GAP: keep⟧ ⟦GAP: fire⟧ emaner si ⟦GAP: faces⟧ y emaner si insom y se ne alesirer.
+**21:39** sce ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ ⟦GAP: only⟧ ⟦GAP: knew⟧ canche se ⟦GAP: cannot⟧ ⟦GAP: keep⟧ ⟦GAP: fire⟧ ⟦GAP: off⟧ si ⟦GAP: faces⟧ y ⟦GAP: off⟧ si insom y se ne alesirer.
 
 **21:40** te dat ⟦GAP: it⟧ ⟦GAP: come⟧ ⟦GAP: upon⟧ ⟦GAP: them⟧ ⟦GAP: suddenly⟧ y ⟦GAP: bewilder⟧ ⟦GAP: them⟧ se ne bon da ⟦GAP: repel⟧ ⟦GAP: it⟧ y se ne ⟦GAP: reprieved⟧.
 
@@ -5225,11 +5225,11 @@ held open with it.
 
 **21:55** se ⟦GAP: said⟧ se dì ca ⟦GAP: truth⟧ o se canche jughé.
 
-**21:56** ël ⟦GAP: said⟧ ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: lord⟧ de ⟦GAP: heavens⟧ y tera un chi ⟦GAP: created⟧ ⟦GAP: them⟧ y ie lors ⟦GAP: witness⟧ da che.
+**21:56** ël ⟦GAP: said⟧ ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: lord⟧ de ⟦GAP: heavens⟧ y tera un chi ⟦GAP: created⟧ ⟦GAP: them⟧ y ie ⟦GAP: bear⟧ ⟦GAP: witness⟧ da che.
 
 **21:57** te Die ie ⟦GAP: plan⟧ per ⟦GAP: your⟧ ⟦GAP: statues⟧ ⟦GAP: after⟧ se ⟦GAP: gone⟧ ⟦GAP: away⟧.
 
-**21:58** acioche ël redujer ⟦GAP: them⟧ te franjer ora per si ⟦GAP: biggest⟧ che se ⟦GAP: return⟧ da ⟦GAP: it⟧.
+**21:58** acioche ël redujer ⟦GAP: them⟧ te ⟦GAP: pieces⟧ ora per si ⟦GAP: biggest⟧ che se ⟦GAP: return⟧ da ⟦GAP: it⟧.
 
 **21:59** se ⟦GAP: said⟧ chi chest da ⟦GAP: our⟧ Die ël ⟦GAP: certainly⟧ un de ⟦GAP: wrongdoers⟧.
 
@@ -5269,7 +5269,7 @@ held open with it.
 
 **21:77** y se sustenir ël contra popul chi ⟦GAP: rejected⟧ ⟦GAP: our⟧ ⟦GAP: signs⟧ se ⟦GAP: evil⟧ popul acioche se ⟦GAP: drowned⟧ ⟦GAP: them⟧ duc.
 
-**21:78** y David y Solomon canche se ⟦GAP: gave⟧ ⟦GAP: judgment⟧ te cassa de ciamp canche cert popul biscia ⟦GAP: wandered⟧ ⟦GAP: therein⟧ te ⟦GAP: night⟧ y se ⟦GAP: witnesses⟧ da si ⟦GAP: judgment⟧.
+**21:78** y David y Solomon canche se ⟦GAP: gave⟧ ⟦GAP: judgment⟧ te ⟦GAP: case⟧ de ciamp canche cert popul biscia ⟦GAP: wandered⟧ ⟦GAP: therein⟧ te ⟦GAP: night⟧ y se ⟦GAP: witnesses⟧ da si ⟦GAP: judgment⟧.
 
 **21:79** y acioche se ⟦GAP: made⟧ Solomon capir ⟦GAP: it⟧ y da uniuno se ⟦GAP: gave⟧ ⟦GAP: wisdom⟧ y ⟦GAP: knowledge⟧ y se sometù crep ⟦GAP: along⟧ con David da cianter ⟦GAP: our⟧ ⟦GAP: praises⟧ y ⟦GAP: birds⟧ ajache ben ⟦GAP: surely⟧ se.
 
@@ -5297,7 +5297,7 @@ held open with it.
 
 **21:91** y ëila chi ⟦GAP: guarded⟧ si ⟦GAP: virginity⟧ se ⟦GAP: breathed⟧ te si de ⟦GAP: our⟧ spirt y ⟦GAP: made⟧ si y si muton ⟦GAP: sign⟧ da tiera.
 
-**21:92** chest comuniter de ⟦GAP: yours⟧ un comuniter y ie ⟦GAP: your⟧ ⟦GAP: lord⟧ acioche ⟦GAP: worship⟧ ca.
+**21:92** chest ⟦GAP: community⟧ de ⟦GAP: yours⟧ un ⟦GAP: community⟧ y ie ⟦GAP: your⟧ ⟦GAP: lord⟧ acioche ⟦GAP: worship⟧ ca.
 
 **21:93** enveze se ⟦GAP: splintered⟧ se te ⟦GAP: factions⟧ se duc ⟦GAP: return⟧ da ca.
 
@@ -5317,7 +5317,7 @@ held open with it.
 
 **21:101** ajache per ⟦GAP: those⟧ chi ⟦GAP: deserved⟧ ⟦GAP: goodness⟧ de ca chest ⟦GAP: kept⟧ ⟦GAP: away⟧ de ⟦GAP: it⟧.
 
-**21:102** se ne udir si si y se ⟦GAP: forever⟧ ⟦GAP: abide⟧ te chel si ⟦GAP: hearts⟧ ⟦GAP: desire⟧.
+**21:102** se ne udir si ⟦GAP: hissing⟧ y se ⟦GAP: forever⟧ ⟦GAP: abide⟧ te chel si ⟦GAP: hearts⟧ ⟦GAP: desire⟧.
 
 **21:103** ⟦GAP: supreme⟧ ⟦GAP: fear⟧ ne pensier ⟦GAP: them⟧ y ⟦GAP: angels⟧ rezever ⟦GAP: them⟧ chest ⟦GAP: your⟧ dì chel se ⟦GAP: promised⟧.
 
@@ -5350,7 +5350,7 @@ held open with it.
 
 **22:4** ⟦GAP: it⟧ decret per ël che chi ⟦GAP: follows⟧ ël ël ⟦GAP: misguide⟧ ël y condujer ël da ⟦GAP: torment⟧ de ⟦GAP: blaze⟧.
 
-**22:5** O popul sce se te ⟦GAP: doubt⟧ ⟦GAP: about⟧ ⟦GAP: resurrection⟧ se ⟦GAP: created⟧ se de ⟦GAP: dust⟧ donca de pitl ⟦GAP: drop⟧ donca de ⟦GAP: clinging⟧ ⟦GAP: clot⟧ donca de ⟦GAP: lump⟧ de ⟦GAP: flesh⟧ ⟦GAP: partly⟧ ⟦GAP: developed⟧ y ⟦GAP: partly⟧ ⟦GAP: undeveloped⟧ te orden da ⟦GAP: clarify⟧ cossa per se y se ⟦GAP: settle⟧ te ⟦GAP: wombs⟧ cochemei se per ⟦GAP: designated⟧ termin y donca se ⟦GAP: bring⟧ se fòra ajache ⟦GAP: infants⟧ nchin se arjonjer ⟦GAP: your⟧ pien tier y cert de se dé ⟦GAP: away⟧ y cert de se ⟦GAP: returned⟧ da ⟦GAP: vilest⟧ vedleza acioche che ël ne savei ⟦GAP: after⟧ ⟦GAP: known⟧ y se udëi tera purempò enveze canche se mander ju aga sun ⟦GAP: it⟧ ⟦GAP: it⟧ ⟦GAP: vibrates⟧ y ⟦GAP: swells⟧ y ⟦GAP: grows⟧ duc ⟦GAP: kinds⟧ de ⟦GAP: lovely⟧ ⟦GAP: pairs⟧.
+**22:5** O popul sce se te ⟦GAP: doubt⟧ ⟦GAP: about⟧ ⟦GAP: resurrection⟧ se ⟦GAP: created⟧ se de ⟦GAP: dust⟧ donca de pitl ⟦GAP: drop⟧ donca de ⟦GAP: clinging⟧ ⟦GAP: clot⟧ donca de ⟦GAP: lump⟧ de ⟦GAP: flesh⟧ ⟦GAP: partly⟧ ⟦GAP: developed⟧ y ⟦GAP: partly⟧ ⟦GAP: undeveloped⟧ te orden da ⟦GAP: clarify⟧ cossa per se y se ⟦GAP: settle⟧ te ⟦GAP: wombs⟧ cochemei se per ⟦GAP: designated⟧ termin y donca se ⟦GAP: bring⟧ se fòra ajache ⟦GAP: infants⟧ nchin se arjonjer ⟦GAP: your⟧ pien ⟦GAP: strength⟧ y cert de se dé ⟦GAP: away⟧ y cert de se ⟦GAP: returned⟧ da ⟦GAP: vilest⟧ vedleza acioche che ël ne savei ⟦GAP: after⟧ ⟦GAP: known⟧ y se udëi tera purempò enveze canche se mander ju aga sun ⟦GAP: it⟧ ⟦GAP: it⟧ ⟦GAP: vibrates⟧ y ⟦GAP: swells⟧ y ⟦GAP: grows⟧ duc ⟦GAP: kinds⟧ de ⟦GAP: lovely⟧ ⟦GAP: pairs⟧.
 
 **22:6** che ajache Die ⟦GAP: truth⟧ y ajache ël dé vita da ⟦GAP: dead⟧ y ajache ël ⟦GAP: capable⟧ de ⟦GAP: everything⟧.
 
@@ -5362,11 +5362,11 @@ held open with it.
 
 **22:10** che per chel ⟦GAP: your⟧ man ⟦GAP: advanced⟧ y ajache Die ne ⟦GAP: unjust⟧ da ⟦GAP: servants⟧.
 
-**22:11** y danter popul ël chi ⟦GAP: worships⟧ Die sun ⟦GAP: edge⟧ canche zeche bon ⟦GAP: comes⟧ si moda ël ⟦GAP: content⟧ con ⟦GAP: it⟧ enveze canche ⟦GAP: ordeal⟧ scioper ël ël fé ⟦GAP: turnaround⟧ ël perder chest tiera y ⟦GAP: next⟧ che ⟦GAP: obvious⟧ perder.
+**22:11** y danter popul ël chi ⟦GAP: worships⟧ Die sun ⟦GAP: edge⟧ canche zeche bon ⟦GAP: comes⟧ si moda ël ⟦GAP: content⟧ con ⟦GAP: it⟧ enveze canche ⟦GAP: ordeal⟧ ⟦GAP: strikes⟧ ël ël fé ⟦GAP: turnaround⟧ ël perder chest tiera y ⟦GAP: next⟧ che ⟦GAP: obvious⟧ perder.
 
 **22:12** ël ⟦GAP: invokes⟧ enveze de Die chel nience ⟦GAP: harm⟧ ël ⟦GAP: nor⟧ pro ël che ⟦GAP: far⟧ ⟦GAP: straying⟧.
 
-**22:13** ël ⟦GAP: invokes⟧ un ⟦GAP: whose⟧ ⟦GAP: harm⟧ śaré co si pro chel ⟦GAP: miserable⟧ ⟦GAP: master⟧ chel ⟦GAP: miserable⟧ ⟦GAP: companion⟧.
+**22:13** ël ⟦GAP: invokes⟧ un ⟦GAP: whose⟧ ⟦GAP: harm⟧ ⟦GAP: closer⟧ co si pro chel ⟦GAP: miserable⟧ ⟦GAP: master⟧ chel ⟦GAP: miserable⟧ ⟦GAP: companion⟧.
 
 **22:14** Die ⟦GAP: admit⟧ ⟦GAP: those⟧ chi ⟦GAP: believe⟧ y ⟦GAP: righteous⟧ ⟦GAP: deeds⟧ te ⟦GAP: gardens⟧ sot chel ruf ⟦GAP: flow⟧ Die cochemei ël ⟦GAP: wills⟧.
 
@@ -5394,7 +5394,7 @@ held open with it.
 
 **22:26** se manifester Abraham ⟦GAP: location⟧ de cesa ne ⟦GAP: associate⟧ zeche con ca y ⟦GAP: purify⟧ ⟦GAP: my⟧ cesa per ⟦GAP: those⟧ chi ⟦GAP: circle⟧ ⟦GAP: around⟧ y ⟦GAP: those⟧ chi ⟦GAP: stand⟧ da ⟦GAP: pray⟧ y ⟦GAP: those⟧ chi ⟦GAP: kneel⟧ y ⟦GAP: prostrate⟧.
 
-**22:27** y publicher ⟦GAP: pilgrimage⟧ da umanità se ⟦GAP: come⟧ da se sun ⟦GAP: foot⟧ y sun uni trasport se ⟦GAP: come⟧ de uni ⟦GAP: distant⟧ ngali.
+**22:27** y publicher ⟦GAP: pilgrimage⟧ da umanità se ⟦GAP: come⟧ da se sun ⟦GAP: foot⟧ y sun uni trasport se ⟦GAP: come⟧ de uni ⟦GAP: distant⟧ ⟦GAP: point⟧.
 
 **22:28** che se ⟦GAP: witness⟧ pro per se y ⟦GAP: celebrate⟧ inom de Die ⟦GAP: during⟧ ⟦GAP: appointed⟧ dì per ⟦GAP: providing⟧ ⟦GAP: them⟧ con tier ⟦GAP: livestock⟧ acioche ⟦GAP: eat⟧ de ⟦GAP: it⟧ y ⟦GAP: feed⟧ ⟦GAP: unfortunate⟧ ⟦GAP: poor⟧.
 
@@ -5412,7 +5412,7 @@ held open with it.
 
 **22:35** ⟦GAP: those⟧ ⟦GAP: whose⟧ ⟦GAP: hearts⟧ ⟦GAP: tremble⟧ canche Die referiment y ⟦GAP: those⟧ chi ⟦GAP: endure⟧ chel ⟦GAP: befallen⟧ ⟦GAP: them⟧ y ⟦GAP: those⟧ chi ⟦GAP: perform⟧ ⟦GAP: prayer⟧ y ⟦GAP: spend⟧ de chel se ⟦GAP: provided⟧ per ⟦GAP: them⟧.
 
-**22:36** se ⟦GAP: made⟧ tier ⟦GAP: offerings⟧ ⟦GAP: emblems⟧ de Die per se te ⟦GAP: them⟧ ⟦GAP: goodness⟧ per se acioche pronunzier Die inom ⟦GAP: upon⟧ ⟦GAP: them⟧ ajache se cunsuntif ⟦GAP: up⟧ donca canche se ⟦GAP: fallen⟧ sun si ⟦GAP: sides⟧ ⟦GAP: eat⟧ de ⟦GAP: them⟧ y ⟦GAP: feed⟧ ⟦GAP: contented⟧ y ⟦GAP: beggar⟧ ⟦GAP: thus⟧ se sometù ⟦GAP: them⟧ da se che se ⟦GAP: thankful⟧.
+**22:36** se ⟦GAP: made⟧ tier ⟦GAP: offerings⟧ ⟦GAP: emblems⟧ de Die per se te ⟦GAP: them⟧ ⟦GAP: goodness⟧ per se acioche pronunzier Die inom ⟦GAP: upon⟧ ⟦GAP: them⟧ ajache se ⟦GAP: line⟧ ⟦GAP: up⟧ donca canche se ⟦GAP: fallen⟧ sun si ⟦GAP: sides⟧ ⟦GAP: eat⟧ de ⟦GAP: them⟧ y ⟦GAP: feed⟧ ⟦GAP: contented⟧ y ⟦GAP: beggar⟧ ⟦GAP: thus⟧ se sometù ⟦GAP: them⟧ da se che se ⟦GAP: thankful⟧.
 
 **22:37** nience si ⟦GAP: flesh⟧ ⟦GAP: nor⟧ si ⟦GAP: blood⟧ ⟦GAP: ever⟧ arjonjer Die chel arjonjer ël ⟦GAP: righteousness⟧ de se ⟦GAP: thus⟧ ël ⟦GAP: subdued⟧ ⟦GAP: them⟧ da se che se ⟦GAP: glorify⟧ Die per ⟦GAP: guiding⟧ se y dé bon nuef da ⟦GAP: charitable⟧.
 
@@ -5430,9 +5430,9 @@ held open with it.
 
 **22:44** y abitant de Median y Moses ⟦GAP: denied⟧ donca ie ⟦GAP: reprieved⟧ ⟦GAP: those⟧ chi ⟦GAP: disbelieved⟧ enveze donca ie ⟦GAP: seized⟧ ⟦GAP: them⟧ acioche co ⟦GAP: my⟧ ⟦GAP: rejection⟧.
 
-**22:45** co truep paesc se ⟦GAP: destroyed⟧ entant ⟦GAP: it⟧ ⟦GAP: doing⟧ ⟦GAP: wrong⟧ se ⟦GAP: lie⟧ te danejer con purempò ben y ⟦GAP: lofty⟧ ⟦GAP: mansions⟧.
+**22:45** co truep paesc se ⟦GAP: destroyed⟧ entant ⟦GAP: it⟧ ⟦GAP: doing⟧ ⟦GAP: wrong⟧ se ⟦GAP: lie⟧ te danejer con purempò ⟦GAP: wells⟧ y ⟦GAP: lofty⟧ ⟦GAP: mansions⟧.
 
-**22:46** se ne jita te ⟦GAP: land⟧ y ⟦GAP: minds⟧ da rejon con o ⟦GAP: ears⟧ da scuter con ⟦GAP: it⟧ ne ogle che jì vierc enveze ⟦GAP: it⟧ ⟦GAP: hearts⟧ dé ⟦GAP: chests⟧ che jì vierc.
+**22:46** se ne jita te ⟦GAP: land⟧ y ⟦GAP: minds⟧ da rejon con o ⟦GAP: ears⟧ da scuter con ⟦GAP: it⟧ ne ogle che jì vierc enveze ⟦GAP: it⟧ ⟦GAP: hearts⟧ ⟦GAP: within⟧ ⟦GAP: chests⟧ che jì vierc.
 
 **22:47** y se damander se da ⟦GAP: hasten⟧ pena enveze Die ⟦GAP: never⟧ romper si ⟦GAP: promise⟧ dì con ⟦GAP: your⟧ ⟦GAP: lord⟧ coche ⟦GAP: thousand⟧ an de ⟦GAP: your⟧ cont.
 
@@ -5470,7 +5470,7 @@ held open with it.
 
 **22:64** da ël ⟦GAP: belongs⟧ ⟦GAP: everything⟧ te ⟦GAP: heavens⟧ y ⟦GAP: everything⟧ sun tera Die ⟦GAP: rich⟧ ⟦GAP: praised⟧.
 
-**22:65** se ne udëi che Die ⟦GAP: made⟧ ⟦GAP: everything⟧ sun tera ⟦GAP: subservient⟧ da se co ⟦GAP: ships⟧ ⟦GAP: sail⟧ te ⟦GAP: sea⟧ te si cumander che ël ⟦GAP: holds⟧ ⟦GAP: up⟧ ⟦GAP: sky⟧ ⟦GAP: lest⟧ ⟦GAP: it⟧ uton sun tera ora te si cunsens Die ⟦GAP: gracious⟧ encontra popul ⟦GAP: most⟧ ⟦GAP: merciful⟧.
+**22:65** se ne udëi che Die ⟦GAP: made⟧ ⟦GAP: everything⟧ sun tera ⟦GAP: subservient⟧ da se co ⟦GAP: ships⟧ ⟦GAP: sail⟧ te ⟦GAP: sea⟧ te si cumander che ël ⟦GAP: holds⟧ ⟦GAP: up⟧ ⟦GAP: sky⟧ ⟦GAP: lest⟧ ⟦GAP: it⟧ ⟦GAP: falls⟧ sun tera ora te si cunsens Die ⟦GAP: gracious⟧ encontra popul ⟦GAP: most⟧ ⟦GAP: merciful⟧.
 
 **22:66** y ⟦GAP: it⟧ ël chi dé se vita donca fé se morir donca ⟦GAP: revives⟧ se uman ⟦GAP: unappreciative⟧.
 
@@ -5525,9 +5525,9 @@ held open with it.
 
 **23:12** se ⟦GAP: created⟧ berba de ⟦GAP: extract⟧ de ⟦GAP: clay⟧.
 
-**23:13** donca se ⟦GAP: made⟧ ël udëi te segurer ⟦GAP: repository⟧.
+**23:13** donca se ⟦GAP: made⟧ ël ⟦GAP: seed⟧ te segurer ⟦GAP: repository⟧.
 
-**23:14** donca se ⟦GAP: developed⟧ udëi te ⟦GAP: clot⟧ donca se ⟦GAP: developed⟧ ⟦GAP: clot⟧ te ⟦GAP: lump⟧ donca se ⟦GAP: developed⟧ ⟦GAP: lump⟧ te ⟦GAP: bones⟧ donca se berdon ⟦GAP: bones⟧ con ⟦GAP: flesh⟧ donca se produjer ⟦GAP: it⟧ te autr ⟦GAP: creature⟧ ⟦GAP: most⟧ ⟦GAP: blessed⟧ Die ⟦GAP: best⟧ de ⟦GAP: creators⟧.
+**23:14** donca se ⟦GAP: developed⟧ ⟦GAP: seed⟧ te ⟦GAP: clot⟧ donca se ⟦GAP: developed⟧ ⟦GAP: clot⟧ te ⟦GAP: lump⟧ donca se ⟦GAP: developed⟧ ⟦GAP: lump⟧ te ⟦GAP: bones⟧ donca se berdon ⟦GAP: bones⟧ con ⟦GAP: flesh⟧ donca se produjer ⟦GAP: it⟧ te autr ⟦GAP: creature⟧ ⟦GAP: most⟧ ⟦GAP: blessed⟧ Die ⟦GAP: best⟧ de ⟦GAP: creators⟧.
 
 **23:15** donca ⟦GAP: after⟧ che se morir.
 
@@ -5539,7 +5539,7 @@ held open with it.
 
 **23:19** con ⟦GAP: it⟧ se produjer per se ⟦GAP: gardens⟧ de ⟦GAP: palms⟧ y ⟦GAP: vines⟧ rater ⟦GAP: abundant⟧ ⟦GAP: fruit⟧ per se da ⟦GAP: eat⟧.
 
-**23:20** y lën ansciuda fòra de ⟦GAP: mount⟧ Sinai produjer ⟦GAP: oil⟧ y ⟦GAP: seasoning⟧ per ⟦GAP: those⟧ chi ⟦GAP: eat⟧.
+**23:20** y lën ⟦GAP: springing⟧ fòra de ⟦GAP: mount⟧ Sinai produjer ⟦GAP: oil⟧ y ⟦GAP: seasoning⟧ per ⟦GAP: those⟧ chi ⟦GAP: eat⟧.
 
 **23:21** y aló ⟦GAP: lesson⟧ per se te ⟦GAP: livestock⟧ se dé se da ⟦GAP: drink⟧ de chel te si ⟦GAP: bellies⟧ y se truep pro te ⟦GAP: them⟧ y de ⟦GAP: them⟧ se ⟦GAP: eat⟧.
 
@@ -5587,7 +5587,7 @@ held open with it.
 
 **23:43** nia nazion ⟦GAP: advance⟧ si tëmp ⟦GAP: nor⟧ se ⟦GAP: postpone⟧ ⟦GAP: it⟧.
 
-**23:44** donca se ⟦GAP: sent⟧ ⟦GAP: our⟧ ⟦GAP: messengers⟧ te suzescion uni tëmp ⟦GAP: messenger⟧ ⟦GAP: came⟧ da si comuniter se cherder ël ⟦GAP: liar⟧ acioche se ⟦GAP: made⟧ ⟦GAP: them⟧ ⟦GAP: follow⟧ un autr y ⟦GAP: made⟧ ⟦GAP: them⟧ ⟦GAP: history⟧ acioche ⟦GAP: away⟧ con popul chi ne ⟦GAP: believe⟧.
+**23:44** donca se ⟦GAP: sent⟧ ⟦GAP: our⟧ ⟦GAP: messengers⟧ te suzescion uni tëmp ⟦GAP: messenger⟧ ⟦GAP: came⟧ da si ⟦GAP: community⟧ se cherder ël ⟦GAP: liar⟧ acioche se ⟦GAP: made⟧ ⟦GAP: them⟧ ⟦GAP: follow⟧ un autr y ⟦GAP: made⟧ ⟦GAP: them⟧ ⟦GAP: history⟧ acioche ⟦GAP: away⟧ con popul chi ne ⟦GAP: believe⟧.
 
 **23:45** donca se ⟦GAP: sent⟧ Moses y si ⟦GAP: brother⟧ Aaron con ⟦GAP: our⟧ ⟦GAP: signs⟧ y ⟦GAP: clear⟧ autorità.
 
@@ -5599,7 +5599,7 @@ held open with it.
 
 **23:49** y se ⟦GAP: gave⟧ Moses ⟦GAP: scripture⟧ che se ⟦GAP: guided⟧.
 
-**23:50** y se ⟦GAP: made⟧ Mary’s muton y si oma ⟦GAP: sign⟧ y se asil ⟦GAP: them⟧ sun aut tera con garanzia y ⟦GAP: flowing⟧ ansciuda.
+**23:50** y se ⟦GAP: made⟧ Mary’s muton y si oma ⟦GAP: sign⟧ y se asil ⟦GAP: them⟧ sun aut tera con garanzia y ⟦GAP: flowing⟧ ⟦GAP: springs⟧.
 
 **23:51** O ⟦GAP: messengers⟧ ⟦GAP: eat⟧ de bon cossa y at con ⟦GAP: integrity⟧ ie ⟦GAP: aware⟧ de chel se.
 
@@ -5611,7 +5611,7 @@ held open with it.
 
 **23:55** se ⟦GAP: assume⟧ che te ⟦GAP: furnishing⟧ ⟦GAP: them⟧ con ⟦GAP: wealth⟧ y ⟦GAP: children⟧.
 
-**23:56** se raza da dé ⟦GAP: them⟧ bon cossa te dat se nia ⟦GAP: idea⟧.
+**23:56** se ⟦GAP: race⟧ da dé ⟦GAP: them⟧ bon cossa te dat se nia ⟦GAP: idea⟧.
 
 **23:57** ⟦GAP: those⟧ chi de ⟦GAP: awe⟧ de si ⟦GAP: lord⟧ ⟦GAP: fearful⟧.
 
@@ -5621,7 +5621,7 @@ held open with it.
 
 **23:60** y ⟦GAP: those⟧ chi dé chel se dé entant si ⟦GAP: hearts⟧ ⟦GAP: quake⟧ savei che da si ⟦GAP: lord⟧ se ⟦GAP: return⟧.
 
-**23:61** ⟦GAP: it⟧ se chi raza encontra ⟦GAP: goodness⟧ ⟦GAP: it⟧ se chi arjonjer ⟦GAP: it⟧ prim.
+**23:61** ⟦GAP: it⟧ se chi ⟦GAP: race⟧ encontra ⟦GAP: goodness⟧ ⟦GAP: it⟧ se chi arjonjer ⟦GAP: it⟧ prim.
 
 **23:62** se ⟦GAP: never⟧ ⟦GAP: burden⟧ nia ⟦GAP: soul⟧ ⟦GAP: beyond⟧ si capazità y con ca ⟦GAP: record⟧ che dì ⟦GAP: truth⟧ y se ne ⟦GAP: wronged⟧.
 
@@ -5760,7 +5760,7 @@ held open with it.
 
 **24:10** ⟦GAP: it⟧ ne per Die grazia ⟦GAP: upon⟧ se y si ⟦GAP: mercy⟧ y che Die Conciliatory y ⟦GAP: wise⟧.
 
-**24:11** ⟦GAP: those⟧ chi ⟦GAP: perpetrated⟧ ⟦GAP: slander⟧ strisca de se ne ⟦GAP: consider⟧ ⟦GAP: it⟧ ⟦GAP: bad⟧ per se enveze ⟦GAP: it⟧ bon per se uniuno persona danter ⟦GAP: them⟧ lors si ⟦GAP: share⟧ te ⟦GAP: sin⟧ ajache per ël chi jughé majer ⟦GAP: role⟧ per ël ⟦GAP: terrible⟧ pena.
+**24:11** ⟦GAP: those⟧ chi ⟦GAP: perpetrated⟧ ⟦GAP: slander⟧ strisca de se ne ⟦GAP: consider⟧ ⟦GAP: it⟧ ⟦GAP: bad⟧ per se enveze ⟦GAP: it⟧ bon per se uniuno persona danter ⟦GAP: them⟧ ⟦GAP: bears⟧ si ⟦GAP: share⟧ te ⟦GAP: sin⟧ ajache per ël chi jughé majer ⟦GAP: role⟧ per ël ⟦GAP: terrible⟧ pena.
 
 **24:12** ciuldì canche se udir ⟦GAP: about⟧ ⟦GAP: it⟧ ⟦GAP: believing⟧ ⟦GAP: men⟧ y ⟦GAP: women⟧ ne ⟦GAP: think⟧ ben de un autr y dì chest ⟦GAP: obvious⟧ ⟦GAP: lie⟧.
 
@@ -5800,7 +5800,7 @@ held open with it.
 
 **24:30** dì ⟦GAP: believing⟧ ⟦GAP: men⟧ da ⟦GAP: restrain⟧ si cialé y da ⟦GAP: guard⟧ si privat che ⟦GAP: purer⟧ per ⟦GAP: them⟧ Die ⟦GAP: cognizant⟧ de chel se.
 
-**24:31** y dì ⟦GAP: believing⟧ ⟦GAP: women⟧ da ⟦GAP: restrain⟧ si cialé y da ⟦GAP: guard⟧ si privat y ne manifester si ⟦GAP: beauty⟧ ora chel ⟦GAP: apparent⟧ ⟦GAP: thereof⟧ y da stipuler si ⟦GAP: coverings⟧ sön si ⟦GAP: breasts⟧ y ne purter si ⟦GAP: beauty⟧ ora da si ⟦GAP: husbands⟧ si pere si ⟦GAP: husbands⟧ pere si muton si ⟦GAP: husbands⟧ muton si ⟦GAP: brothers⟧ si ⟦GAP: brothers⟧ muton si ⟦GAP: sisters⟧ muton si ⟦GAP: women⟧ chel si dërt man ⟦GAP: possess⟧ si ⟦GAP: male⟧ ⟦GAP: attendants⟧ chi nia ⟦GAP: sexual⟧ ⟦GAP: desires⟧ o ⟦GAP: children⟧ chi ne ⟦GAP: yet⟧ ⟦GAP: aware⟧ de ⟦GAP: nakedness⟧ de ⟦GAP: women⟧ y se ne scioper si ⟦GAP: feet⟧ da stipuler ⟦GAP: attention⟧ da si ⟦GAP: hidden⟧ ⟦GAP: beauty⟧ y ⟦GAP: repent⟧ da Die duc de se ⟦GAP: believers⟧ acioche che se ⟦GAP: succeed⟧.
+**24:31** y dì ⟦GAP: believing⟧ ⟦GAP: women⟧ da ⟦GAP: restrain⟧ si cialé y da ⟦GAP: guard⟧ si privat y ne manifester si ⟦GAP: beauty⟧ ora chel ⟦GAP: apparent⟧ ⟦GAP: thereof⟧ y da ⟦GAP: draw⟧ si ⟦GAP: coverings⟧ sön si ⟦GAP: breasts⟧ y ne purter si ⟦GAP: beauty⟧ ora da si ⟦GAP: husbands⟧ si pere si ⟦GAP: husbands⟧ pere si muton si ⟦GAP: husbands⟧ muton si ⟦GAP: brothers⟧ si ⟦GAP: brothers⟧ muton si ⟦GAP: sisters⟧ muton si ⟦GAP: women⟧ chel si dërt man ⟦GAP: possess⟧ si ⟦GAP: male⟧ ⟦GAP: attendants⟧ chi nia ⟦GAP: sexual⟧ ⟦GAP: desires⟧ o ⟦GAP: children⟧ chi ne ⟦GAP: yet⟧ ⟦GAP: aware⟧ de ⟦GAP: nakedness⟧ de ⟦GAP: women⟧ y se ne ⟦GAP: strike⟧ si ⟦GAP: feet⟧ da ⟦GAP: draw⟧ ⟦GAP: attention⟧ da si ⟦GAP: hidden⟧ ⟦GAP: beauty⟧ y ⟦GAP: repent⟧ da Die duc de se ⟦GAP: believers⟧ acioche che se ⟦GAP: succeed⟧.
 
 **24:32** y ⟦GAP: wed⟧ unic danter se y ⟦GAP: those⟧ chi ⟦GAP: fit⟧ danter ⟦GAP: your⟧ ⟦GAP: servants⟧ y ⟦GAP: maids⟧ sce se ⟦GAP: poor⟧ Die ⟦GAP: enrich⟧ ⟦GAP: them⟧ de si ⟦GAP: bounty⟧ Die All-Encompassing ⟦GAP: all-knowing⟧.
 
@@ -5808,11 +5808,11 @@ held open with it.
 
 **24:34** se ⟦GAP: sent⟧ ju da se ⟦GAP: clarifying⟧ ⟦GAP: revelations⟧ y ⟦GAP: examples⟧ de ⟦GAP: those⟧ chi dé sun do se y consulenza per ⟦GAP: righteous⟧.
 
-**24:35** Die lum de ⟦GAP: heavens⟧ y tera ⟦GAP: allegory⟧ de si lum che de ⟦GAP: niche⟧ te chel ⟦GAP: lamp⟧ ⟦GAP: lamp⟧ dé got got coche ⟦GAP: brilliant⟧ ⟦GAP: planet⟧ ⟦GAP: fueled⟧ te ⟦GAP: blessed⟧ lën ⟦GAP: olive⟧ lën nience ⟦GAP: eastern⟧ ⟦GAP: nor⟧ ⟦GAP: western⟧ si ⟦GAP: oil⟧ belau ⟦GAP: illuminate⟧ ⟦GAP: even⟧ sce nia ⟦GAP: fire⟧ ⟦GAP: touched⟧ ⟦GAP: it⟧ lum ⟦GAP: upon⟧ lum Die ⟦GAP: guides⟧ da si lum ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ Die ⟦GAP: thus⟧ ⟦GAP: cites⟧ ⟦GAP: parables⟧ per popul Die ⟦GAP: cognizant⟧ de ⟦GAP: everything⟧.
+**24:35** Die lum de ⟦GAP: heavens⟧ y tera ⟦GAP: allegory⟧ de si lum che de ⟦GAP: niche⟧ te chel ⟦GAP: lamp⟧ ⟦GAP: lamp⟧ ⟦GAP: within⟧ got got coche ⟦GAP: brilliant⟧ ⟦GAP: planet⟧ ⟦GAP: fueled⟧ te ⟦GAP: blessed⟧ lën ⟦GAP: olive⟧ lën nience ⟦GAP: eastern⟧ ⟦GAP: nor⟧ ⟦GAP: western⟧ si ⟦GAP: oil⟧ belau ⟦GAP: illuminate⟧ ⟦GAP: even⟧ sce nia ⟦GAP: fire⟧ ⟦GAP: touched⟧ ⟦GAP: it⟧ lum ⟦GAP: upon⟧ lum Die ⟦GAP: guides⟧ da si lum ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ Die ⟦GAP: thus⟧ ⟦GAP: cites⟧ ⟦GAP: parables⟧ per popul Die ⟦GAP: cognizant⟧ de ⟦GAP: everything⟧.
 
 **24:36** te cesa chel Die ⟦GAP: permitted⟧ da ⟦GAP: raised⟧ y si inom ⟦GAP: celebrated⟧ ⟦GAP: therein⟧ ël ⟦GAP: glorified⟧ ⟦GAP: therein⟧ ⟦GAP: morning⟧ y ⟦GAP: evening⟧.
 
-**24:37** te ⟦GAP: men⟧ chi nience sindacat ⟦GAP: nor⟧ cumerz desvier ⟦GAP: them⟧ de Die ⟦GAP: remembrance⟧ y de ⟦GAP: performing⟧ ⟦GAP: prayers⟧ y de dé ⟦GAP: alms⟧ se ⟦GAP: fear⟧ dì canche ⟦GAP: hearts⟧ y ⟦GAP: sights⟧ ⟦GAP: overturned⟧.
+**24:37** te ⟦GAP: men⟧ chi nience ⟦GAP: trading⟧ ⟦GAP: nor⟧ cumerz desvier ⟦GAP: them⟧ de Die ⟦GAP: remembrance⟧ y de ⟦GAP: performing⟧ ⟦GAP: prayers⟧ y de dé ⟦GAP: alms⟧ se ⟦GAP: fear⟧ dì canche ⟦GAP: hearts⟧ y ⟦GAP: sights⟧ ⟦GAP: overturned⟧.
 
 **24:38** Die ⟦GAP: reward⟧ ⟦GAP: them⟧ aldò da ⟦GAP: best⟧ de chel se y ël ⟦GAP: increase⟧ ⟦GAP: them⟧ de si ⟦GAP: bounty⟧ Die ⟦GAP: provides⟧ per ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ zenza ⟦GAP: reckoning⟧.
 
@@ -5824,7 +5824,7 @@ held open with it.
 
 **24:42** da Die ⟦GAP: belongs⟧ ⟦GAP: dominion⟧ de ⟦GAP: heavens⟧ y tera y da Die ⟦GAP: ultimate⟧ ⟦GAP: return⟧.
 
-**24:43** se ne ⟦GAP: seen⟧ co Die ⟦GAP: propels⟧ ⟦GAP: clouds⟧ donca ⟦GAP: brings⟧ ⟦GAP: them⟧ adum donca ⟦GAP: piles⟧ ⟦GAP: them⟧ te ⟦GAP: heap⟧ y se udëi plovei ⟦GAP: drops⟧ ⟦GAP: emerging⟧ de si ⟦GAP: midst⟧ co ël ⟦GAP: brings⟧ ju cèria de ⟦GAP: hail⟧ de ⟦GAP: sky⟧ scioper con ⟦GAP: it⟧ ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ y desvier ⟦GAP: it⟧ de ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ ⟦GAP: flash⟧ de si ⟦GAP: lightening⟧ belau ⟦GAP: snatches⟧ ⟦GAP: sight⟧ ⟦GAP: away⟧.
+**24:43** se ne ⟦GAP: seen⟧ co Die ⟦GAP: propels⟧ ⟦GAP: clouds⟧ donca ⟦GAP: brings⟧ ⟦GAP: them⟧ adum donca ⟦GAP: piles⟧ ⟦GAP: them⟧ te ⟦GAP: heap⟧ y se udëi plovei ⟦GAP: drops⟧ ⟦GAP: emerging⟧ de si ⟦GAP: midst⟧ co ël ⟦GAP: brings⟧ ju cèria de ⟦GAP: hail⟧ de ⟦GAP: sky⟧ ⟦GAP: striking⟧ con ⟦GAP: it⟧ ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ y desvier ⟦GAP: it⟧ de ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ ⟦GAP: flash⟧ de si ⟦GAP: lightening⟧ belau ⟦GAP: snatches⟧ ⟦GAP: sight⟧ ⟦GAP: away⟧.
 
 **24:44** Die ⟦GAP: alternates⟧ ⟦GAP: night⟧ y dì te che ⟦GAP: lesson⟧ per ⟦GAP: those⟧ chi ⟦GAP: insight⟧.
 
@@ -5858,13 +5858,13 @@ held open with it.
 
 **24:59** canche ⟦GAP: children⟧ danter se arjonjer ⟦GAP: puberty⟧ se damander cunsens ajache ⟦GAP: those⟧ do ⟦GAP: them⟧ damander cunsens Die ⟦GAP: thus⟧ ⟦GAP: clarifies⟧ si ⟦GAP: revelations⟧ per se Die ⟦GAP: knowledgeable⟧ y ⟦GAP: wise⟧.
 
-**24:60** ⟦GAP: women⟧ ⟦GAP: past⟧ vedleza de ⟦GAP: childbearing⟧ chi nia ⟦GAP: desire⟧ per matrimone ⟦GAP: commit⟧ nia ⟦GAP: wrong⟧ te tò emaner si fòra berdon ⟦GAP: provided⟧ se ne ⟦GAP: flaunt⟧ si ⟦GAP: finery⟧ enveze da mantenir ⟦GAP: modesty⟧ ⟦GAP: better⟧ per ⟦GAP: them⟧ Die udir y savei.
+**24:60** ⟦GAP: women⟧ ⟦GAP: past⟧ vedleza de ⟦GAP: childbearing⟧ chi nia ⟦GAP: desire⟧ per matrimone ⟦GAP: commit⟧ nia ⟦GAP: wrong⟧ te tò ⟦GAP: off⟧ si fòra berdon ⟦GAP: provided⟧ se ne ⟦GAP: flaunt⟧ si ⟦GAP: finery⟧ enveze da mantenir ⟦GAP: modesty⟧ ⟦GAP: better⟧ per ⟦GAP: them⟧ Die udir y savei.
 
 **24:61** aló nia ⟦GAP: blame⟧ sun vierc ⟦GAP: nor⟧ nia ⟦GAP: blame⟧ sun ⟦GAP: lame⟧ ⟦GAP: nor⟧ nia ⟦GAP: blame⟧ sun ⟦GAP: sick⟧ ⟦GAP: nor⟧ sun ⟦GAP: yourselves⟧ per ⟦GAP: eating⟧ te ⟦GAP: your⟧ cesa o ⟦GAP: your⟧ ⟦GAP: fathers’⟧ cesa o ⟦GAP: your⟧ ⟦GAP: mothers’⟧ cesa o ⟦GAP: your⟧ ⟦GAP: brothers’⟧ cesa o ⟦GAP: your⟧ ⟦GAP: sisters’⟧ cesa o cesa de ⟦GAP: your⟧ ⟦GAP: paternal⟧ berba o cesa de ⟦GAP: your⟧ ⟦GAP: paternal⟧ ⟦GAP: aunts⟧ o cesa de ⟦GAP: your⟧ ⟦GAP: maternal⟧ berba o cesa de ⟦GAP: your⟧ ⟦GAP: maternal⟧ ⟦GAP: aunts⟧ o ⟦GAP: those⟧ ⟦GAP: whose⟧ ⟦GAP: keys⟧ se ⟦GAP: own⟧ o cesa de ⟦GAP: your⟧ ⟦GAP: friends⟧ se ⟦GAP: commit⟧ nia ⟦GAP: wrong⟧ te ⟦GAP: eating⟧ adum o ⟦GAP: separately⟧ enveze canche se ⟦GAP: enter⟧ nia cesa ⟦GAP: greet⟧ un autr con ⟦GAP: greeting⟧ de Die ⟦GAP: blessed⟧ y bon Die ⟦GAP: thus⟧ ⟦GAP: explains⟧ ⟦GAP: revelations⟧ per se acioche che se capir.
 
 **24:62** ⟦GAP: believers⟧ ⟦GAP: those⟧ chi ⟦GAP: believe⟧ te Die y si ⟦GAP: messenger⟧ y canche se con ël per materia de populer nterest se ne partir nchin se damander ël per cunsens ⟦GAP: those⟧ chi damander ⟦GAP: your⟧ cunsens ⟦GAP: those⟧ chi ⟦GAP: believe⟧ te Die y si ⟦GAP: messenger⟧ acioche canche se damander ⟦GAP: your⟧ cunsens da ⟦GAP: attend⟧ da cert ⟦GAP: affair⟧ de si dé cunsens da nia de ⟦GAP: them⟧ se ⟦GAP: wish⟧ y damander Die ⟦GAP: forgiveness⟧ per ⟦GAP: them⟧ Die ⟦GAP: forgiving⟧ y ⟦GAP: merciful⟧.
 
-**24:63** ne ndrezer ⟦GAP: messenger⟧ te stes moda se ndrezer un autr Die savei ⟦GAP: those⟧ de se chi ⟦GAP: slip⟧ ⟦GAP: away⟧ ⟦GAP: using⟧ ⟦GAP: flimsy⟧ ⟦GAP: excuses⟧ acioche lascer ⟦GAP: those⟧ chi ⟦GAP: oppose⟧ si orden ⟦GAP: beware⟧ ⟦GAP: lest⟧ ⟦GAP: ordeal⟧ scioper ⟦GAP: them⟧ o ⟦GAP: painful⟧ pena ⟦GAP: befalls⟧ ⟦GAP: them⟧.
+**24:63** ne ndrezer ⟦GAP: messenger⟧ te stes moda se ndrezer un autr Die savei ⟦GAP: those⟧ de se chi ⟦GAP: slip⟧ ⟦GAP: away⟧ ⟦GAP: using⟧ ⟦GAP: flimsy⟧ ⟦GAP: excuses⟧ acioche lascer ⟦GAP: those⟧ chi ⟦GAP: oppose⟧ si orden ⟦GAP: beware⟧ ⟦GAP: lest⟧ ⟦GAP: ordeal⟧ ⟦GAP: strikes⟧ ⟦GAP: them⟧ o ⟦GAP: painful⟧ pena ⟦GAP: befalls⟧ ⟦GAP: them⟧.
 
 **24:64** ⟦GAP: surely⟧ da Die ⟦GAP: belongs⟧ ⟦GAP: everything⟧ te ⟦GAP: heavens⟧ y tera ël savei chel se ⟦GAP: about⟧ y sun dì se ⟦GAP: returned⟧ da ël ël nfurmer ⟦GAP: them⟧ de chel se Die pien ⟦GAP: knowledge⟧ de duc cossa.
 
@@ -5893,7 +5893,7 @@ held open with it.
 
 **25:11** te dat se ⟦GAP: denied⟧ ëura y se precostitur per ⟦GAP: those⟧ chi ⟦GAP: deny⟧ ëura ⟦GAP: blaze⟧.
 
-**25:12** canche ⟦GAP: it⟧ udëi ⟦GAP: them⟧ de ⟦GAP: distant⟧ luega se udir ⟦GAP: it⟧ berdon y ⟦GAP: roaring⟧.
+**25:12** canche ⟦GAP: it⟧ udëi ⟦GAP: them⟧ de ⟦GAP: distant⟧ luega se udir ⟦GAP: it⟧ ⟦GAP: raging⟧ y ⟦GAP: roaring⟧.
 
 **25:13** y canche se ⟦GAP: thrown⟧ te ⟦GAP: it⟧ te ⟦GAP: tight⟧ luega ⟦GAP: shackled⟧ se ⟦GAP: plead⟧ aló per mort.
 
@@ -5911,7 +5911,7 @@ held open with it.
 
 **25:20** se ⟦GAP: never⟧ ⟦GAP: sent⟧ nia ⟦GAP: messengers⟧ do se enveze se ⟦GAP: ate⟧ spëisa y jì te ⟦GAP: marketplaces⟧ y se ⟦GAP: made⟧ cert de se ⟦GAP: tempters⟧ per un autr se ⟦GAP: patient⟧ ⟦GAP: your⟧ ⟦GAP: lord⟧ for usserver.
 
-**25:21** ⟦GAP: those⟧ chi ne ⟦GAP: expect⟧ da ⟦GAP: meet⟧ ca dì sce ⟦GAP: only⟧ ⟦GAP: angels⟧ ⟦GAP: sent⟧ ju da ca o se udëi ⟦GAP: our⟧ ⟦GAP: lord⟧ se ⟦GAP: grown⟧ ⟦GAP: arrogant⟧ dé se y ⟦GAP: become⟧ ⟦GAP: excessively⟧ ⟦GAP: defiant⟧.
+**25:21** ⟦GAP: those⟧ chi ne ⟦GAP: expect⟧ da ⟦GAP: meet⟧ ca dì sce ⟦GAP: only⟧ ⟦GAP: angels⟧ ⟦GAP: sent⟧ ju da ca o se udëi ⟦GAP: our⟧ ⟦GAP: lord⟧ se ⟦GAP: grown⟧ ⟦GAP: arrogant⟧ ⟦GAP: within⟧ se y ⟦GAP: become⟧ ⟦GAP: excessively⟧ ⟦GAP: defiant⟧.
 
 **25:22** sun dì canche se udëi ⟦GAP: angels⟧ aló nia bon nuef per ⟦GAP: sinners⟧ sun che dì y se dì ⟦GAP: protective⟧ asil.
 
@@ -5959,7 +5959,7 @@ held open with it.
 
 **25:44** o se ⟦GAP: assume⟧ che ⟦GAP: most⟧ de ⟦GAP: them⟧ udir o capir se canche coche arment enveze ⟦GAP: even⟧ plu ⟦GAP: errant⟧ te si moda.
 
-**25:45** se ne udëi co ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: extends⟧ ⟦GAP: shadow⟧ ël ⟦GAP: willed⟧ ël ⟦GAP: made⟧ ⟦GAP: it⟧ purempò y se ⟦GAP: made⟧ surëdl ngali da ⟦GAP: it⟧.
+**25:45** se ne udëi co ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: extends⟧ ⟦GAP: shadow⟧ ël ⟦GAP: willed⟧ ël ⟦GAP: made⟧ ⟦GAP: it⟧ purempò y se ⟦GAP: made⟧ surëdl ⟦GAP: pointer⟧ da ⟦GAP: it⟧.
 
 **25:46** donca se ⟦GAP: withdraw⟧ ⟦GAP: it⟧ encontra ca ⟦GAP: gradually⟧.
 
@@ -6013,9 +6013,9 @@ held open with it.
 
 **25:71** chi ⟦GAP: repents⟧ y at ⟦GAP: righteously⟧ ⟦GAP: inclined⟧ encontra Die con ⟦GAP: repentance⟧.
 
-**25:72** y ⟦GAP: those⟧ chi ne lors ⟦GAP: false⟧ ⟦GAP: witness⟧ y canche se ⟦GAP: come⟧ anter ⟦GAP: indecencies⟧ se dé te con denità.
+**25:72** y ⟦GAP: those⟧ chi ne ⟦GAP: bear⟧ ⟦GAP: false⟧ ⟦GAP: witness⟧ y canche se ⟦GAP: come⟧ anter ⟦GAP: indecencies⟧ se dé te con denità.
 
-**25:73** y ⟦GAP: those⟧ chi canche ⟦GAP: reminded⟧ de ⟦GAP: revelations⟧ de si ⟦GAP: lord⟧ ne uton do ⟦GAP: them⟧ ⟦GAP: deaf⟧ y vierc.
+**25:73** y ⟦GAP: those⟧ chi canche ⟦GAP: reminded⟧ de ⟦GAP: revelations⟧ de si ⟦GAP: lord⟧ ne ⟦GAP: fall⟧ do ⟦GAP: them⟧ ⟦GAP: deaf⟧ y vierc.
 
 **25:74** y ⟦GAP: those⟧ chi dì ⟦GAP: our⟧ ⟦GAP: lord⟧ acurder ca ⟦GAP: delight⟧ te ⟦GAP: our⟧ ⟦GAP: spouses⟧ y ⟦GAP: our⟧ ⟦GAP: children⟧ y fé ca bon ⟦GAP: example⟧ per ⟦GAP: righteous⟧.
 
@@ -6096,7 +6096,7 @@ held open with it.
 
 **26:34** ël ⟦GAP: said⟧ da ⟦GAP: dignitaries⟧ ⟦GAP: around⟧ ël chest ⟦GAP: skilled⟧ ⟦GAP: magician⟧.
 
-**26:35** ël destiner da avisé se fòra de ⟦GAP: your⟧ ⟦GAP: land⟧ con si ⟦GAP: magic⟧ acioche chel se ⟦GAP: recommend⟧.
+**26:35** ël destiner da ⟦GAP: drive⟧ se fòra de ⟦GAP: your⟧ ⟦GAP: land⟧ con si ⟦GAP: magic⟧ acioche chel se ⟦GAP: recommend⟧.
 
 **26:36** se ⟦GAP: said⟧ ⟦GAP: delay⟧ ël y si ⟦GAP: brother⟧ y mander ⟦GAP: recruiters⟧ da ⟦GAP: cities⟧.
 
@@ -6114,7 +6114,7 @@ held open with it.
 
 **26:43** Moses ⟦GAP: said⟧ da ⟦GAP: them⟧ present chel se destiner da present.
 
-**26:44** acioche se ⟦GAP: threw⟧ si ⟦GAP: ropes⟧ y si sporjer y ⟦GAP: said⟧ te ⟦GAP: majesty⟧ de Pharaoh se ⟦GAP: winners⟧.
+**26:44** acioche se ⟦GAP: threw⟧ si ⟦GAP: ropes⟧ y si ⟦GAP: sticks⟧ y ⟦GAP: said⟧ te ⟦GAP: majesty⟧ de Pharaoh se ⟦GAP: winners⟧.
 
 **26:45** donca Moses ⟦GAP: threw⟧ si ⟦GAP: staff⟧ y ⟦GAP: behold⟧ ⟦GAP: it⟧ ⟦GAP: began⟧ ⟦GAP: swallowing⟧ si ⟦GAP: trickery⟧.
 
@@ -6124,7 +6124,7 @@ held open with it.
 
 **26:48** ⟦GAP: lord⟧ de Moses y Aaron.
 
-**26:49** ël ⟦GAP: said⟧ se ⟦GAP: believe⟧ te ël do ie ⟦GAP: given⟧ se cunsens ël ⟦GAP: your⟧ seurastant chi ⟦GAP: taught⟧ se ⟦GAP: magic⟧ se tosc savei ie ⟦GAP: cut⟧ emaner ⟦GAP: your⟧ man y ⟦GAP: feet⟧ sun ⟦GAP: opposite⟧ ⟦GAP: sides⟧ y ie ⟦GAP: crucify⟧ se duc.
+**26:49** ël ⟦GAP: said⟧ se ⟦GAP: believe⟧ te ël do ie ⟦GAP: given⟧ se cunsens ël ⟦GAP: your⟧ seurastant chi ⟦GAP: taught⟧ se ⟦GAP: magic⟧ se tosc savei ie ⟦GAP: cut⟧ ⟦GAP: off⟧ ⟦GAP: your⟧ man y ⟦GAP: feet⟧ sun ⟦GAP: opposite⟧ ⟦GAP: sides⟧ y ie ⟦GAP: crucify⟧ se duc.
 
 **26:50** se ⟦GAP: said⟧ nia ⟦GAP: problem⟧ da ⟦GAP: our⟧ ⟦GAP: lord⟧ se ⟦GAP: return⟧.
 
@@ -6140,7 +6140,7 @@ held open with it.
 
 **26:56** enveze se ⟦GAP: vigilant⟧ ⟦GAP: multitude⟧.
 
-**26:57** acioche se ⟦GAP: drove⟧ ⟦GAP: them⟧ fòra de ⟦GAP: gardens⟧ y ansciuda.
+**26:57** acioche se ⟦GAP: drove⟧ ⟦GAP: them⟧ fòra de ⟦GAP: gardens⟧ y ⟦GAP: springs⟧.
 
 **26:58** y ⟦GAP: treasures⟧ y ⟦GAP: noble⟧ ⟦GAP: dwellings⟧.
 
@@ -6152,7 +6152,7 @@ held open with it.
 
 **26:62** ël ⟦GAP: said⟧ nia ⟦GAP: my⟧ ⟦GAP: lord⟧ con ca ël ⟦GAP: guide⟧ ca.
 
-**26:63** se ⟦GAP: inspired⟧ Moses scioper ⟦GAP: sea⟧ con ⟦GAP: your⟧ ⟦GAP: staff⟧ ⟦GAP: whereupon⟧ ⟦GAP: it⟧ pert y uniuno pert coche ⟦GAP: huge⟧ ⟦GAP: hill⟧.
+**26:63** se ⟦GAP: inspired⟧ Moses ⟦GAP: strike⟧ ⟦GAP: sea⟧ con ⟦GAP: your⟧ ⟦GAP: staff⟧ ⟦GAP: whereupon⟧ ⟦GAP: it⟧ pert y uniuno pert coche ⟦GAP: huge⟧ ⟦GAP: hill⟧.
 
 **26:64** y aló se ⟦GAP: brought⟧ auter vejin.
 
@@ -6254,7 +6254,7 @@ held open with it.
 
 **26:113** si raport rest ⟦GAP: only⟧ con ⟦GAP: my⟧ ⟦GAP: lord⟧ sce se ⟦GAP: sense⟧.
 
-**26:114** y ie ne ⟦GAP: about⟧ da avisé ⟦GAP: away⟧ ⟦GAP: believers⟧.
+**26:114** y ie ne ⟦GAP: about⟧ da ⟦GAP: drive⟧ ⟦GAP: away⟧ ⟦GAP: believers⟧.
 
 **26:115** ie ⟦GAP: only⟧ ⟦GAP: clear⟧ ⟦GAP: warner⟧.
 
@@ -6286,7 +6286,7 @@ held open with it.
 
 **26:129** y se ⟦GAP: set⟧ ⟦GAP: up⟧ ⟦GAP: fortresses⟧ ⟦GAP: hoping⟧ da viver ⟦GAP: forever⟧.
 
-**26:130** y canche se scioper se scioper ⟦GAP: mercilessly⟧.
+**26:130** y canche se ⟦GAP: strike⟧ se ⟦GAP: strike⟧ ⟦GAP: mercilessly⟧.
 
 **26:131** acioche ⟦GAP: fear⟧ Die y ⟦GAP: obey⟧ ca.
 
@@ -6294,7 +6294,7 @@ held open with it.
 
 **26:133** ël ⟦GAP: supplied⟧ se con ⟦GAP: livestock⟧ y ⟦GAP: children⟧.
 
-**26:134** y ⟦GAP: gardens⟧ y ansciuda.
+**26:134** y ⟦GAP: gardens⟧ y ⟦GAP: springs⟧.
 
 **26:135** ie ⟦GAP: fear⟧ per se pena de ⟦GAP: awesome⟧ dì.
 
@@ -6318,9 +6318,9 @@ held open with it.
 
 **26:145** ie damander de se nia ⟦GAP: payment⟧ per ⟦GAP: it⟧ ⟦GAP: my⟧ ⟦GAP: payment⟧ ⟦GAP: only⟧ de ⟦GAP: lord⟧ de tiera.
 
-**26:146** se ciancané segurer te chel ca.
+**26:146** se ⟦GAP: left⟧ segurer te chel ca.
 
-**26:147** te ⟦GAP: gardens⟧ y ansciuda.
+**26:147** te ⟦GAP: gardens⟧ y ⟦GAP: springs⟧.
 
 **26:148** y ciamp y ⟦GAP: palm-trees⟧ ⟦GAP: whose⟧ ⟦GAP: fruits⟧ ⟦GAP: delicious⟧.
 
@@ -6400,7 +6400,7 @@ held open with it.
 
 **26:186** y se nia enveze berba coche ca y se ⟦GAP: think⟧ che se ⟦GAP: liar⟧.
 
-**26:187** acioche ⟦GAP: bring⟧ ju sun ca franjer de ⟦GAP: sky⟧ sce se ⟦GAP: truthful⟧.
+**26:187** acioche ⟦GAP: bring⟧ ju sun ca ⟦GAP: pieces⟧ de ⟦GAP: sky⟧ sce se ⟦GAP: truthful⟧.
 
 **26:188** ël ⟦GAP: said⟧ ⟦GAP: my⟧ ⟦GAP: lord⟧ ben ⟦GAP: aware⟧ de chel se.
 
@@ -6454,7 +6454,7 @@ held open with it.
 
 **26:213** acioche ne ⟦GAP: pray⟧ da autr Die con Die ⟦GAP: else⟧ se de ⟦GAP: those⟧ ⟦GAP: tormented⟧.
 
-**26:214** y ⟦GAP: warn⟧ ⟦GAP: your⟧ śaré relatif.
+**26:214** y ⟦GAP: warn⟧ ⟦GAP: your⟧ ⟦GAP: close⟧ relatif.
 
 **26:215** y ⟦GAP: lower⟧ ⟦GAP: your⟧ ⟦GAP: wing⟧ da ⟦GAP: those⟧ de ⟦GAP: believers⟧ chi ⟦GAP: follow⟧ se.
 
@@ -6499,7 +6499,7 @@ held open with it.
 
 **27:7** canche Moses ⟦GAP: said⟧ da si familia ie ⟦GAP: glimpsed⟧ ⟦GAP: fire⟧ ie ⟦GAP: bring⟧ se cert nuef de ⟦GAP: it⟧ o ⟦GAP: bring⟧ se ⟦GAP: firebrand⟧ che se ⟦GAP: warm⟧ ⟦GAP: yourselves⟧.
 
-**27:8** donca canche ël arjonjer ⟦GAP: it⟧ ël cherder ⟦GAP: blessed⟧ ël chi dé ⟦GAP: fire⟧ y ël chi ⟦GAP: around⟧ ⟦GAP: it⟧ y ⟦GAP: glorified⟧ Die ⟦GAP: lord⟧ de tiera.
+**27:8** donca canche ël arjonjer ⟦GAP: it⟧ ël cherder ⟦GAP: blessed⟧ ël chi ⟦GAP: within⟧ ⟦GAP: fire⟧ y ël chi ⟦GAP: around⟧ ⟦GAP: it⟧ y ⟦GAP: glorified⟧ Die ⟦GAP: lord⟧ de tiera.
 
 **27:9** O Moses ⟦GAP: it⟧ ie Die ⟦GAP: almighty⟧ ⟦GAP: wise⟧.
 
@@ -6649,7 +6649,7 @@ held open with it.
 
 **27:82** y canche parola ⟦GAP: fallen⟧ sun ⟦GAP: them⟧ se ⟦GAP: bring⟧ fòra per ⟦GAP: them⟧ de tera ⟦GAP: creature⟧ chel dì da ⟦GAP: them⟧ che popul ⟦GAP: uncertain⟧ de ⟦GAP: our⟧ ⟦GAP: revelations⟧.
 
-**27:83** sun dì canche se ⟦GAP: gather⟧ de uni comuniter grupa de ⟦GAP: those⟧ chi ⟦GAP: rejected⟧ ⟦GAP: our⟧ ⟦GAP: revelations⟧ y se ⟦GAP: restrained⟧.
+**27:83** sun dì canche se ⟦GAP: gather⟧ de uni ⟦GAP: community⟧ grupa de ⟦GAP: those⟧ chi ⟦GAP: rejected⟧ ⟦GAP: our⟧ ⟦GAP: revelations⟧ y se ⟦GAP: restrained⟧.
 
 **27:84** nchin canche se ⟦GAP: arrive⟧ ël dì se ⟦GAP: reject⟧ ⟦GAP: my⟧ ⟦GAP: revelations⟧ zenza ⟦GAP: comprehending⟧ ⟦GAP: them⟧ o chel ⟦GAP: it⟧ se ⟦GAP: doing⟧.
 
@@ -6680,7 +6680,7 @@ held open with it.
 
 **28:3** se ⟦GAP: narrate⟧ da se de ⟦GAP: history⟧ de Moses y Pharaoh te ⟦GAP: truth⟧ per popul chi ⟦GAP: believe⟧.
 
-**28:4** Pharaoh ⟦GAP: exalted⟧ se te ⟦GAP: land⟧ y spartir si popul te ⟦GAP: factions⟧ ël ⟦GAP: persecuted⟧ grupa de ⟦GAP: them⟧ ⟦GAP: slaughtering⟧ si muton entant aurela si ⟦GAP: daughters⟧ ël ⟦GAP: truly⟧ corompe.
+**28:4** Pharaoh ⟦GAP: exalted⟧ se te ⟦GAP: land⟧ y spartir si popul te ⟦GAP: factions⟧ ël ⟦GAP: persecuted⟧ grupa de ⟦GAP: them⟧ ⟦GAP: slaughtering⟧ si muton entant ⟦GAP: sparing⟧ si ⟦GAP: daughters⟧ ël ⟦GAP: truly⟧ corompe.
 
 **28:5** enveze se ⟦GAP: desired⟧ da ⟦GAP: favor⟧ ⟦GAP: those⟧ chi ⟦GAP: oppressed⟧ te ⟦GAP: land⟧ y da fé ⟦GAP: them⟧ ⟦GAP: leaders⟧ y da fé ⟦GAP: them⟧ ⟦GAP: inheritors⟧.
 
@@ -6710,19 +6710,19 @@ held open with it.
 
 **28:18** ⟦GAP: next⟧ ⟦GAP: morning⟧ ël ⟦GAP: went⟧ ⟦GAP: about⟧ te zità ⟦GAP: fearful⟧ y ⟦GAP: vigilant⟧ canche berba chi ⟦GAP: sought⟧ si assistenza dì do ⟦GAP: shouting⟧ fòra da ël Moses ⟦GAP: said⟧ da ël se ⟦GAP: clearly⟧ ⟦GAP: troublemaker⟧.
 
-**28:19** ajache ël ⟦GAP: about⟧ da scioper un chi si ⟦GAP: enemy⟧ ël ⟦GAP: said⟧ O Moses se destiner da ⟦GAP: kill⟧ ca ajache se ⟦GAP: killed⟧ zachei ⟦GAP: yesterday⟧ se ⟦GAP: only⟧ volei da ⟦GAP: bully⟧ te ⟦GAP: land⟧ y ne volei da ⟦GAP: peacemaker⟧.
+**28:19** ajache ël ⟦GAP: about⟧ da ⟦GAP: strike⟧ un chi si ⟦GAP: enemy⟧ ël ⟦GAP: said⟧ O Moses se destiner da ⟦GAP: kill⟧ ca ajache se ⟦GAP: killed⟧ zachei ⟦GAP: yesterday⟧ se ⟦GAP: only⟧ volei da ⟦GAP: bully⟧ te ⟦GAP: land⟧ y ne volei da ⟦GAP: peacemaker⟧.
 
 **28:20** y berba ⟦GAP: came⟧ de ⟦GAP: farthest⟧ pert de zità ⟦GAP: running⟧ ël ⟦GAP: said⟧ O Moses ⟦GAP: authorities⟧ ⟦GAP: considering⟧ ⟦GAP: killing⟧ se acioche partir ie dé se bon consulenza.
 
-**28:21** acioche ël ciancané ⟦GAP: fearful⟧ y ⟦GAP: vigilant⟧ ël ⟦GAP: said⟧ ⟦GAP: my⟧ ⟦GAP: lord⟧ ⟦GAP: deliver⟧ ca de ⟦GAP: wrongdoing⟧ popul.
+**28:21** acioche ël ⟦GAP: left⟧ ⟦GAP: fearful⟧ y ⟦GAP: vigilant⟧ ël ⟦GAP: said⟧ ⟦GAP: my⟧ ⟦GAP: lord⟧ ⟦GAP: deliver⟧ ca de ⟦GAP: wrongdoing⟧ popul.
 
 **28:22** ajache ël seurastant encontra Median ël ⟦GAP: said⟧ ⟦GAP: perhaps⟧ ⟦GAP: my⟧ ⟦GAP: lord⟧ ⟦GAP: guide⟧ ca da dërt moda.
 
-**28:23** y canche ël ⟦GAP: arrived⟧ te aga de Median ël ⟦GAP: found⟧ aló ⟦GAP: crowd⟧ de popul stipuler aga y ël nutizia doi ⟦GAP: women⟧ ⟦GAP: waiting⟧ sun ⟦GAP: side⟧ ël ⟦GAP: said⟧ chel materia con se se ⟦GAP: said⟧ se ⟦GAP: cannot⟧ stipuler aga nchin ⟦GAP: shepherds⟧ partir y ⟦GAP: our⟧ pere ⟦GAP: very⟧ vedleza berba.
+**28:23** y canche ël ⟦GAP: arrived⟧ te aga de Median ël ⟦GAP: found⟧ aló ⟦GAP: crowd⟧ de popul ⟦GAP: drawing⟧ aga y ël nutizia doi ⟦GAP: women⟧ ⟦GAP: waiting⟧ sun ⟦GAP: side⟧ ël ⟦GAP: said⟧ chel materia con se se ⟦GAP: said⟧ se ⟦GAP: cannot⟧ ⟦GAP: draw⟧ aga nchin ⟦GAP: shepherds⟧ partir y ⟦GAP: our⟧ pere ⟦GAP: very⟧ vedleza berba.
 
 **28:24** acioche ël ⟦GAP: drew⟧ aga per ⟦GAP: them⟧ y donca ⟦GAP: withdrew⟧ da ⟦GAP: shade⟧ y ⟦GAP: said⟧ ⟦GAP: my⟧ ⟦GAP: lord⟧ ie te ⟦GAP: dire⟧ esigenza de cochemei bon se mander ju da ca.
 
-**28:25** donca un de doi ⟦GAP: women⟧ ⟦GAP: approached⟧ ël jì ⟦GAP: bashfully⟧ ëila ⟦GAP: said⟧ ⟦GAP: my⟧ pere cherder se da ⟦GAP: reward⟧ se per stipuler aga per ca y canche ël ⟦GAP: came⟧ da ël y ⟦GAP: told⟧ ël ⟦GAP: story⟧ ël ⟦GAP: said⟧ ne ⟦GAP: fear⟧ se ⟦GAP: escaped⟧ de ⟦GAP: wrongdoing⟧ popul.
+**28:25** donca un de doi ⟦GAP: women⟧ ⟦GAP: approached⟧ ël jì ⟦GAP: bashfully⟧ ëila ⟦GAP: said⟧ ⟦GAP: my⟧ pere cherder se da ⟦GAP: reward⟧ se per ⟦GAP: drawing⟧ aga per ca y canche ël ⟦GAP: came⟧ da ël y ⟦GAP: told⟧ ël ⟦GAP: story⟧ ël ⟦GAP: said⟧ ne ⟦GAP: fear⟧ se ⟦GAP: escaped⟧ de ⟦GAP: wrongdoing⟧ popul.
 
 **28:26** un de doi ⟦GAP: women⟧ ⟦GAP: said⟧ pere ⟦GAP: hire⟧ ël ⟦GAP: best⟧ dependent per se ⟦GAP: strong⟧ y ⟦GAP: trustworthy⟧.
 
@@ -6780,7 +6780,7 @@ held open with it.
 
 **28:53** canche ⟦GAP: it⟧ ⟦GAP: recited⟧ da ⟦GAP: them⟧ se dì se ⟦GAP: believed⟧ te ⟦GAP: it⟧ ⟦GAP: it⟧ ⟦GAP: truth⟧ de ⟦GAP: our⟧ ⟦GAP: lord⟧ se Muslims ⟦GAP: prior⟧ da ⟦GAP: it⟧.
 
-**28:54** chest ⟦GAP: given⟧ si ⟦GAP: reward⟧ ⟦GAP: twice⟧ ajache se ⟦GAP: persevered⟧ y se cont ⟦GAP: evil⟧ con bon y de ⟦GAP: our⟧ despusizion da ⟦GAP: them⟧ se dé.
+**28:54** chest ⟦GAP: given⟧ si ⟦GAP: reward⟧ ⟦GAP: twice⟧ ajache se ⟦GAP: persevered⟧ y se ⟦GAP: counter⟧ ⟦GAP: evil⟧ con bon y de ⟦GAP: our⟧ despusizion da ⟦GAP: them⟧ se dé.
 
 **28:55** y canche se udir ⟦GAP: vain⟧ rujené se schiver ⟦GAP: it⟧ y dì se ⟦GAP: our⟧ ⟦GAP: deeds⟧ y se ⟦GAP: your⟧ ⟦GAP: deeds⟧ pesc ⟦GAP: upon⟧ se se ne ⟦GAP: desire⟧ ⟦GAP: ignorant⟧.
 
@@ -6822,11 +6822,11 @@ held open with it.
 
 **28:74** sun dì canche ël cherder da ⟦GAP: them⟧ y dì ulache ⟦GAP: my⟧ ⟦GAP: associates⟧ ⟦GAP: whom⟧ se aussei da ⟦GAP: claim⟧.
 
-**28:75** y se stipuler fòra de uni comuniter ⟦GAP: witness⟧ y dì produjer ⟦GAP: your⟧ ⟦GAP: evidence⟧ donca se ⟦GAP: realize⟧ che ⟦GAP: truth⟧ Die y ⟦GAP: those⟧ se aussei da ⟦GAP: invent⟧ ⟦GAP: forsaken⟧ ⟦GAP: them⟧.
+**28:75** y se ⟦GAP: draw⟧ fòra de uni ⟦GAP: community⟧ ⟦GAP: witness⟧ y dì produjer ⟦GAP: your⟧ ⟦GAP: evidence⟧ donca se ⟦GAP: realize⟧ che ⟦GAP: truth⟧ Die y ⟦GAP: those⟧ se aussei da ⟦GAP: invent⟧ ⟦GAP: forsaken⟧ ⟦GAP: them⟧.
 
 **28:76** Quaroon ⟦GAP: belonged⟧ da ⟦GAP: clan⟧ de Moses enveze ël ⟦GAP: oppressed⟧ ⟦GAP: them⟧ se ⟦GAP: given⟧ ël ⟦GAP: treasures⟧ ⟦GAP: keys⟧ de chel ⟦GAP: weigh⟧ ju grupa de ⟦GAP: strong⟧ ⟦GAP: men⟧ si popul ⟦GAP: said⟧ da ël ne ⟦GAP: exult⟧ Die ne ⟦GAP: love⟧ ⟦GAP: exultant⟧.
 
-**28:77** enveze ⟦GAP: seek⟧ con chel Die ⟦GAP: given⟧ se cesa de ⟦GAP: hereafter⟧ y ne ⟦GAP: neglect⟧ ⟦GAP: your⟧ ⟦GAP: share⟧ de chest tiera y ⟦GAP: charitable⟧ ajache Die ⟦GAP: charitable⟧ da se y ne ⟦GAP: seek⟧ ⟦GAP: corruption⟧ te ⟦GAP: land⟧ Die ne coche ⟦GAP: seekers⟧ de ⟦GAP: corruption⟧.
+**28:77** enveze ⟦GAP: seek⟧ con chel Die ⟦GAP: given⟧ se cesa de ⟦GAP: hereafter⟧ y ne ⟦GAP: neglect⟧ ⟦GAP: your⟧ ⟦GAP: share⟧ de chest tiera y ⟦GAP: charitable⟧ ajache Die ⟦GAP: charitable⟧ da se y ne ⟦GAP: seek⟧ ⟦GAP: corruption⟧ te ⟦GAP: land⟧ Die ne ⟦GAP: like⟧ ⟦GAP: seekers⟧ de ⟦GAP: corruption⟧.
 
 **28:78** ël ⟦GAP: said⟧ ie ⟦GAP: given⟧ duc chest sun raport de ⟦GAP: knowledge⟧ ie ⟦GAP: possess⟧ ël ne savei che Die ⟦GAP: destroyed⟧ truep ⟦GAP: generations⟧ do ël chi ⟦GAP: stronger⟧ co ël y ⟦GAP: possessed⟧ majer ⟦GAP: riches⟧ enveze ⟦GAP: guilty⟧ ne damander ⟦GAP: about⟧ si ⟦GAP: sins⟧.
 
@@ -6855,7 +6855,7 @@ held open with it.
 
 **29:1** ⟦GAP: alif⟧ Lam Meem.
 
-**29:2** popul ⟦GAP: supposed⟧ che se ciancané ⟦GAP: alone⟧ da dì se ⟦GAP: believe⟧ zenza meter da proa.
+**29:2** popul ⟦GAP: supposed⟧ che se ⟦GAP: left⟧ ⟦GAP: alone⟧ da dì se ⟦GAP: believe⟧ zenza meter da proa.
 
 **29:3** se proa ⟦GAP: those⟧ do ⟦GAP: them⟧ Die ⟦GAP: surely⟧ savei ⟦GAP: truthful⟧ y ël ⟦GAP: surely⟧ savei ⟦GAP: liars⟧.
 
@@ -6909,7 +6909,7 @@ held open with it.
 
 **29:28** y ⟦GAP: lot⟧ canche ël ⟦GAP: said⟧ da si popul se ⟦GAP: committing⟧ ⟦GAP: obscenity⟧ ne ⟦GAP: perpetrated⟧ do se te zachei te ⟦GAP: whole⟧ tiera.
 
-**29:29** se ⟦GAP: approach⟧ ⟦GAP: men⟧ y ⟦GAP: cut⟧ emaner moda y ⟦GAP: commit⟧ ⟦GAP: lewdness⟧ te ⟦GAP: your⟧ reunion enveze ⟦GAP: only⟧ ⟦GAP: response⟧ de si popul da dì ⟦GAP: bring⟧ ⟦GAP: upon⟧ ca Die pena sce se ⟦GAP: truthful⟧.
+**29:29** se ⟦GAP: approach⟧ ⟦GAP: men⟧ y ⟦GAP: cut⟧ ⟦GAP: off⟧ moda y ⟦GAP: commit⟧ ⟦GAP: lewdness⟧ te ⟦GAP: your⟧ reunion enveze ⟦GAP: only⟧ ⟦GAP: response⟧ de si popul da dì ⟦GAP: bring⟧ ⟦GAP: upon⟧ ca Die pena sce se ⟦GAP: truthful⟧.
 
 **29:30** ël ⟦GAP: said⟧ ⟦GAP: my⟧ ⟦GAP: lord⟧ alesirer ca contra popul de ⟦GAP: corruption⟧.
 
@@ -6921,11 +6921,11 @@ held open with it.
 
 **29:34** se ⟦GAP: bring⟧ ju ⟦GAP: upon⟧ popul de chest paesc ⟦GAP: scourge⟧ de ⟦GAP: heaven⟧ ajache de si ⟦GAP: wickedness⟧.
 
-**29:35** y se ciancané do ⟦GAP: clear⟧ ⟦GAP: trace⟧ de ⟦GAP: it⟧ per popul chi capir.
+**29:35** y se ⟦GAP: left⟧ do ⟦GAP: clear⟧ ⟦GAP: trace⟧ de ⟦GAP: it⟧ per popul chi capir.
 
 **29:36** y da Median si ⟦GAP: brother⟧ Shuaib ël ⟦GAP: said⟧ O ⟦GAP: my⟧ popul ⟦GAP: worship⟧ Die y ⟦GAP: anticipate⟧ ultim dì y ne defujion ⟦GAP: corruption⟧ te ⟦GAP: land⟧.
 
-**29:37** enveze se ⟦GAP: rejected⟧ ël acioche ⟦GAP: tremor⟧ ⟦GAP: overtook⟧ ⟦GAP: them⟧ y se ciancané ⟦GAP: motionless⟧ te si cesa.
+**29:37** enveze se ⟦GAP: rejected⟧ ël acioche ⟦GAP: tremor⟧ ⟦GAP: overtook⟧ ⟦GAP: them⟧ y se ⟦GAP: left⟧ ⟦GAP: motionless⟧ te si cesa.
 
 **29:38** y Aad y Thamood ⟦GAP: it⟧ ⟦GAP: become⟧ ⟦GAP: clear⟧ da se de si ⟦GAP: dwellings⟧ ⟦GAP: satan⟧ ⟦GAP: embellished⟧ per ⟦GAP: them⟧ si ⟦GAP: deeds⟧ ⟦GAP: barring⟧ ⟦GAP: them⟧ de tru ⟦GAP: even⟧ ⟦GAP: though⟧ se udëi.
 
@@ -7008,7 +7008,7 @@ held open with it.
 
 **30:7** se savei fòra ⟦GAP: aspect⟧ de ⟦GAP: worldly⟧ vita enveze se ⟦GAP: heedless⟧ de ⟦GAP: hereafter⟧.
 
-**30:8** se ne spidler dé se Die ne ⟦GAP: create⟧ ⟦GAP: heavens⟧ y tera y chel danter ⟦GAP: them⟧ ora con rejon y per ⟦GAP: specific⟧ dureda enveze ⟦GAP: most⟧ popul respet reunion si ⟦GAP: lord⟧ ⟦GAP: disbelievers⟧.
+**30:8** se ne spidler ⟦GAP: within⟧ se Die ne ⟦GAP: create⟧ ⟦GAP: heavens⟧ y tera y chel danter ⟦GAP: them⟧ ora con rejon y per ⟦GAP: specific⟧ dureda enveze ⟦GAP: most⟧ popul respet reunion si ⟦GAP: lord⟧ ⟦GAP: disbelievers⟧.
 
 **30:9** se ne ⟦GAP: travelled⟧ tera y ⟦GAP: seen⟧ co ⟦GAP: those⟧ do ⟦GAP: them⟧ fin ⟦GAP: up⟧ se plu ⟦GAP: powerful⟧ co ⟦GAP: them⟧ y se ⟦GAP: cultivated⟧ ⟦GAP: land⟧ y ⟦GAP: developed⟧ ⟦GAP: it⟧ plu co se ⟦GAP: developed⟧ ⟦GAP: it⟧ y si ⟦GAP: messengers⟧ ⟦GAP: came⟧ da ⟦GAP: them⟧ con ⟦GAP: clear⟧ ⟦GAP: signs⟧ Die ⟦GAP: never⟧ ⟦GAP: wrong⟧ ⟦GAP: them⟧ enveze se aussei da ⟦GAP: wrong⟧ se.
 
@@ -7080,15 +7080,15 @@ held open with it.
 
 **30:43** acioche ⟦GAP: devote⟧ ⟦GAP: yourself⟧ da ⟦GAP: upright⟧ religion do aló ⟦GAP: comes⟧ de Die dì che ⟦GAP: cannot⟧ ⟦GAP: averted⟧ sun che dì se ⟦GAP: shocked⟧.
 
-**30:44** chi ⟦GAP: disbelieves⟧ ⟦GAP: upon⟧ ël uton si ⟦GAP: disbelief⟧ y chi at ⟦GAP: righteously⟧ se precostitur per se.
+**30:44** chi ⟦GAP: disbelieves⟧ ⟦GAP: upon⟧ ël ⟦GAP: falls⟧ si ⟦GAP: disbelief⟧ y chi at ⟦GAP: righteously⟧ se precostitur per se.
 
 **30:45** acioche che ël ⟦GAP: reward⟧ ⟦GAP: those⟧ chi ⟦GAP: believed⟧ y fat ⟦GAP: righteous⟧ ⟦GAP: deeds⟧ fòra de si ⟦GAP: bounty⟧ ⟦GAP: indeed⟧ ël ne ⟦GAP: love⟧ ⟦GAP: ungrateful⟧.
 
-**30:46** y de si ⟦GAP: signs⟧ che ël mander ⟦GAP: winds⟧ lors bon nuef da dé se savei de si ⟦GAP: mercy⟧ y acioche che ⟦GAP: ships⟧ ⟦GAP: sail⟧ te si cumander y acioche che se ⟦GAP: seek⟧ de si ⟦GAP: bounty⟧ y acioche che se dé dilan.
+**30:46** y de si ⟦GAP: signs⟧ che ël mander ⟦GAP: winds⟧ ⟦GAP: bearing⟧ bon nuef da dé se savei de si ⟦GAP: mercy⟧ y acioche che ⟦GAP: ships⟧ ⟦GAP: sail⟧ te si cumander y acioche che se ⟦GAP: seek⟧ de si ⟦GAP: bounty⟧ y acioche che se dé dilan.
 
 **30:47** do se se ⟦GAP: sent⟧ ⟦GAP: messengers⟧ da si popul se ⟦GAP: came⟧ da ⟦GAP: them⟧ con ⟦GAP: clear⟧ proa donca se ⟦GAP: took⟧ ⟦GAP: revenge⟧ sun ⟦GAP: those⟧ chi ⟦GAP: sinned⟧ ⟦GAP: it⟧ ⟦GAP: incumbent⟧ sun ca da alesirer ⟦GAP: believers⟧.
 
-**30:48** Die ël chi mander ⟦GAP: winds⟧ se ⟦GAP: stir⟧ ⟦GAP: up⟧ ⟦GAP: clouds⟧ donca ël defujion ⟦GAP: them⟧ te ⟦GAP: sky⟧ ajache ël ⟦GAP: wills⟧ y ël romper ⟦GAP: them⟧ ⟦GAP: apart⟧ donca se udëi plovei ⟦GAP: drops⟧ ⟦GAP: issuing⟧ de si ⟦GAP: midst⟧ donca canche ël fé ⟦GAP: it⟧ uton ⟦GAP: upon⟧ ⟦GAP: whom⟧ ël ⟦GAP: wills⟧ de si ⟦GAP: servants⟧ ⟦GAP: behold⟧ se ⟦GAP: rejoice⟧.
+**30:48** Die ël chi mander ⟦GAP: winds⟧ se ⟦GAP: stir⟧ ⟦GAP: up⟧ ⟦GAP: clouds⟧ donca ël defujion ⟦GAP: them⟧ te ⟦GAP: sky⟧ ajache ël ⟦GAP: wills⟧ y ël romper ⟦GAP: them⟧ ⟦GAP: apart⟧ donca se udëi plovei ⟦GAP: drops⟧ ⟦GAP: issuing⟧ de si ⟦GAP: midst⟧ donca canche ël fé ⟦GAP: it⟧ ⟦GAP: fall⟧ ⟦GAP: upon⟧ ⟦GAP: whom⟧ ël ⟦GAP: wills⟧ de si ⟦GAP: servants⟧ ⟦GAP: behold⟧ se ⟦GAP: rejoice⟧.
 
 **30:49** ⟦GAP: although⟧ se do chest do ⟦GAP: it⟧ ⟦GAP: sent⟧ ju ⟦GAP: upon⟧ ⟦GAP: them⟧ te ⟦GAP: despair⟧.
 
@@ -7100,7 +7100,7 @@ held open with it.
 
 **30:53** ⟦GAP: nor⟧ se ⟦GAP: guide⟧ vierc fòra de si fal se fé udir ⟦GAP: only⟧ ⟦GAP: those⟧ chi ⟦GAP: believe⟧ te ⟦GAP: our⟧ ⟦GAP: signs⟧ y acioche ⟦GAP: submitted⟧.
 
-**30:54** Die ël chi ⟦GAP: created⟧ se ⟦GAP: weak⟧ donca ⟦GAP: after⟧ ⟦GAP: weakness⟧ ⟦GAP: gave⟧ se tier donca ⟦GAP: after⟧ tier ⟦GAP: gave⟧ se ⟦GAP: weakness⟧ y ⟦GAP: gray⟧ ⟦GAP: hair⟧ ël ⟦GAP: creates⟧ cochemei ël ⟦GAP: wills⟧ ël ⟦GAP: omniscient⟧ ⟦GAP: omnipotent⟧.
+**30:54** Die ël chi ⟦GAP: created⟧ se ⟦GAP: weak⟧ donca ⟦GAP: after⟧ ⟦GAP: weakness⟧ ⟦GAP: gave⟧ se ⟦GAP: strength⟧ donca ⟦GAP: after⟧ ⟦GAP: strength⟧ ⟦GAP: gave⟧ se ⟦GAP: weakness⟧ y ⟦GAP: gray⟧ ⟦GAP: hair⟧ ël ⟦GAP: creates⟧ cochemei ël ⟦GAP: wills⟧ ël ⟦GAP: omniscient⟧ ⟦GAP: omnipotent⟧.
 
 **30:55** sun dì canche ëura tò luega ⟦GAP: sinners⟧ ⟦GAP: swear⟧ se rester enveze ëura ⟦GAP: thus⟧ se ⟦GAP: deluded⟧.
 
@@ -7127,7 +7127,7 @@ held open with it.
 
 **31:5** chest ⟦GAP: upon⟧ ⟦GAP: guidance⟧ de si ⟦GAP: lord⟧ chest ⟦GAP: successful⟧.
 
-**31:6** danter popul ël chi sindacat te desvier ⟦GAP: tales⟧ destiner zenza ⟦GAP: knowledge⟧ da condujer ⟦GAP: away⟧ de Die moda y da fé ⟦GAP: mockery⟧ de ⟦GAP: it⟧ chest ⟦GAP: humiliating⟧ pena.
+**31:6** danter popul ël chi ⟦GAP: trades⟧ te desvier ⟦GAP: tales⟧ destiner zenza ⟦GAP: knowledge⟧ da condujer ⟦GAP: away⟧ de Die moda y da fé ⟦GAP: mockery⟧ de ⟦GAP: it⟧ chest ⟦GAP: humiliating⟧ pena.
 
 **31:7** y canche ⟦GAP: our⟧ ⟦GAP: verses⟧ ⟦GAP: recited⟧ da ël ël ⟦GAP: turns⟧ ⟦GAP: away⟧ te ⟦GAP: pride⟧ ajache ⟦GAP: though⟧ ël ne udir ⟦GAP: them⟧ ajache ⟦GAP: though⟧ aló ⟦GAP: deafness⟧ te si ⟦GAP: ears⟧ acioche nfurmer ël de ⟦GAP: painful⟧ pena.
 
@@ -7161,7 +7161,7 @@ held open with it.
 
 **31:22** chi someter se ⟦GAP: wholly⟧ da Die y ⟦GAP: doer⟧ de bon ⟦GAP: grasped⟧ ⟦GAP: most⟧ ⟦GAP: trustworthy⟧ trater con Die rest resultat de duc ⟦GAP: events⟧.
 
-**31:23** chi ⟦GAP: disbelieves⟧ lascer ne si ⟦GAP: disbelief⟧ ⟦GAP: sadden⟧ se da ca si ⟦GAP: return⟧ donca se nfurmer ⟦GAP: them⟧ de chel se Die savei chel ⟦GAP: lies⟧ dé ⟦GAP: hearts⟧.
+**31:23** chi ⟦GAP: disbelieves⟧ lascer ne si ⟦GAP: disbelief⟧ ⟦GAP: sadden⟧ se da ca si ⟦GAP: return⟧ donca se nfurmer ⟦GAP: them⟧ de chel se Die savei chel ⟦GAP: lies⟧ ⟦GAP: within⟧ ⟦GAP: hearts⟧.
 
 **31:24** se dé ⟦GAP: them⟧ pitl ⟦GAP: comfort⟧ donca se ⟦GAP: compel⟧ ⟦GAP: them⟧ da ⟦GAP: harsh⟧ ⟦GAP: torment⟧.
 
@@ -7216,7 +7216,7 @@ held open with it.
 
 **32:14** acioche savei ajache se ⟦GAP: forgot⟧ reunion de chest dì de ⟦GAP: yours⟧ se ⟦GAP: forgotten⟧ se acioche savei ⟦GAP: eternal⟧ ⟦GAP: torment⟧ per chel se aussei da.
 
-**32:15** se ⟦GAP: believe⟧ te ⟦GAP: our⟧ comunicazion ⟦GAP: those⟧ chi canche ⟦GAP: reminded⟧ de ⟦GAP: them⟧ uton ju ⟦GAP: prostrate⟧ y ⟦GAP: glorify⟧ si ⟦GAP: lord⟧ con ⟦GAP: praise⟧ y ne stolz.
+**32:15** se ⟦GAP: believe⟧ te ⟦GAP: our⟧ comunicazion ⟦GAP: those⟧ chi canche ⟦GAP: reminded⟧ de ⟦GAP: them⟧ ⟦GAP: fall⟧ ju ⟦GAP: prostrate⟧ y ⟦GAP: glorify⟧ si ⟦GAP: lord⟧ con ⟦GAP: praise⟧ y ne stolz.
 
 **32:16** si ⟦GAP: sides⟧ ⟦GAP: shun⟧ si ⟦GAP: beds⟧ ajache se ⟦GAP: pray⟧ da si ⟦GAP: lord⟧ fòra de ⟦GAP: reverence⟧ y ⟦GAP: hope⟧ y de ⟦GAP: our⟧ despusizion da ⟦GAP: them⟧ se dé.
 
@@ -7261,7 +7261,7 @@ held open with it.
 
 **33:5** cherder ⟦GAP: them⟧ ⟦GAP: after⟧ si pere che plu ⟦GAP: equitable⟧ con Die enveze sce se ne savei si pere donca ⟦GAP: your⟧ ⟦GAP: brethren⟧ te crëidum y ⟦GAP: your⟧ ⟦GAP: friends⟧ aló nia ⟦GAP: blame⟧ sun se sce se ⟦GAP: err⟧ ⟦GAP: therein⟧ ⟦GAP: barring⟧ chel ⟦GAP: your⟧ ⟦GAP: hearts⟧ ⟦GAP: premeditates⟧ Die ⟦GAP: forgiving⟧ y ⟦GAP: merciful⟧.
 
-**33:6** ⟦GAP: prophet⟧ plu cura de ⟦GAP: believers⟧ co se de se y si ⟦GAP: wives⟧ oma da ⟦GAP: them⟧ y ⟦GAP: blood-relatives⟧ śaré da un autr te Die ⟦GAP: book⟧ co ⟦GAP: believers⟧ o ⟦GAP: emigrants⟧ ⟦GAP: though⟧ se bon da ⟦GAP: your⟧ ⟦GAP: friends⟧ che ⟦GAP: inscribed⟧ te ⟦GAP: book⟧.
+**33:6** ⟦GAP: prophet⟧ plu cura de ⟦GAP: believers⟧ co se de se y si ⟦GAP: wives⟧ oma da ⟦GAP: them⟧ y ⟦GAP: blood-relatives⟧ ⟦GAP: closer⟧ da un autr te Die ⟦GAP: book⟧ co ⟦GAP: believers⟧ o ⟦GAP: emigrants⟧ ⟦GAP: though⟧ se bon da ⟦GAP: your⟧ ⟦GAP: friends⟧ che ⟦GAP: inscribed⟧ te ⟦GAP: book⟧.
 
 **33:7** ⟦GAP: recall⟧ che se rezever jurament de ⟦GAP: prophets⟧ y de se y de Noah y Abraham y Moses y Jesus muton de Mary se rezever de ⟦GAP: them⟧ ⟦GAP: solemn⟧ jurament.
 
@@ -7287,7 +7287,7 @@ held open with it.
 
 **33:18** Die ⟦GAP: already⟧ savei ⟦GAP: hinderers⟧ danter se y ⟦GAP: those⟧ chi dì da si ⟦GAP: brethren⟧ ⟦GAP: come⟧ y ⟦GAP: join⟧ ca ⟦GAP: rarely⟧ se ⟦GAP: mobilize⟧ per ⟦GAP: battle⟧.
 
-**33:19** ⟦GAP: stingy⟧ encontra se y canche ⟦GAP: fear⟧ ⟦GAP: approaches⟧ se udëi ⟦GAP: them⟧ ⟦GAP: staring⟧ te se si ogle śemel coche zachei ⟦GAP: fainting⟧ te mort donca canche ⟦GAP: panic⟧ sön se ⟦GAP: whip⟧ se con sciorf lingaz se ⟦GAP: resent⟧ se nia bon chest ⟦GAP: never⟧ ⟦GAP: believed⟧ acioche Die ⟦GAP: nullified⟧ si at materia ⟦GAP: easy⟧ per Die.
+**33:19** ⟦GAP: stingy⟧ encontra se y canche ⟦GAP: fear⟧ ⟦GAP: approaches⟧ se udëi ⟦GAP: them⟧ ⟦GAP: staring⟧ te se si ogle ⟦GAP: rolling⟧ coche zachei ⟦GAP: fainting⟧ te mort donca canche ⟦GAP: panic⟧ sön se ⟦GAP: whip⟧ se con sciorf lingaz se ⟦GAP: resent⟧ se nia bon chest ⟦GAP: never⟧ ⟦GAP: believed⟧ acioche Die ⟦GAP: nullified⟧ si at materia ⟦GAP: easy⟧ per Die.
 
 **33:20** se ⟦GAP: assumed⟧ che ⟦GAP: confederates⟧ ne ⟦GAP: withdrawn⟧ enveze ⟦GAP: confederates⟧ da ⟦GAP: advance⟧ se ⟦GAP: wish⟧ se te ⟦GAP: desert⟧ con Bedouins ⟦GAP: inquiring⟧ ⟦GAP: about⟧ ⟦GAP: your⟧ nuef y sce se danter se se fat pitl ⟦GAP: fighting⟧.
 
@@ -7299,7 +7299,7 @@ held open with it.
 
 **33:24** che Die ⟦GAP: reward⟧ ⟦GAP: truthful⟧ per si ⟦GAP: truthfulness⟧ y ⟦GAP: punish⟧ ⟦GAP: hypocrites⟧ sce ël ⟦GAP: wills⟧ o grazia ⟦GAP: them⟧ Die ⟦GAP: forgiving⟧ y ⟦GAP: merciful⟧.
 
-**33:25** Die ⟦GAP: repelled⟧ ⟦GAP: disbelievers⟧ te si ⟦GAP: rage⟧ se ⟦GAP: gained⟧ nia pro Die ⟦GAP: thus⟧ aurela ⟦GAP: believers⟧ ⟦GAP: combat⟧ Die ⟦GAP: strong⟧ y ⟦GAP: mighty⟧.
+**33:25** Die ⟦GAP: repelled⟧ ⟦GAP: disbelievers⟧ te si ⟦GAP: rage⟧ se ⟦GAP: gained⟧ nia pro Die ⟦GAP: thus⟧ ⟦GAP: spared⟧ ⟦GAP: believers⟧ ⟦GAP: combat⟧ Die ⟦GAP: strong⟧ y ⟦GAP: mighty⟧.
 
 **33:26** y ël ⟦GAP: brought⟧ ju de si ⟦GAP: strongholds⟧ ⟦GAP: those⟧ de popul de ⟦GAP: book⟧ chi insom ⟦GAP: them⟧ y ël ⟦GAP: threw⟧ ⟦GAP: terror⟧ te si ⟦GAP: hearts⟧ cert de ⟦GAP: them⟧ se ⟦GAP: killed⟧ y auter se ⟦GAP: took⟧ ⟦GAP: captive⟧.
 
@@ -7315,7 +7315,7 @@ held open with it.
 
 **33:32** O ⟦GAP: wives⟧ de ⟦GAP: prophet⟧ se ne coche nia auter ⟦GAP: women⟧ sce se usserver ⟦GAP: piety⟧ acioche ne rujené nce ⟦GAP: softly⟧ ⟦GAP: lest⟧ ⟦GAP: sick⟧ te ⟦GAP: heart⟧ ⟦GAP: lusts⟧ ⟦GAP: after⟧ se enveze rujené te aldò moda.
 
-**33:33** y ⟦GAP: settle⟧ te ⟦GAP: your⟧ cesa y ne manifester ⟦GAP: yourselves⟧ ajache te forma dì de ⟦GAP: ignorance⟧ y ⟦GAP: perform⟧ ⟦GAP: prayer⟧ y dé regolar ⟦GAP: charity⟧ y ⟦GAP: obey⟧ Die y si ⟦GAP: messenger⟧ Die ⟦GAP: desires⟧ da desgorjer duc ⟦GAP: impurity⟧ de se O popul de ⟦GAP: household⟧ y da ⟦GAP: purify⟧ se ⟦GAP: thoroughly⟧.
+**33:33** y ⟦GAP: settle⟧ te ⟦GAP: your⟧ cesa y ne manifester ⟦GAP: yourselves⟧ ajache te ⟦GAP: former⟧ dì de ⟦GAP: ignorance⟧ y ⟦GAP: perform⟧ ⟦GAP: prayer⟧ y dé regolar ⟦GAP: charity⟧ y ⟦GAP: obey⟧ Die y si ⟦GAP: messenger⟧ Die ⟦GAP: desires⟧ da desgorjer duc ⟦GAP: impurity⟧ de se O popul de ⟦GAP: household⟧ y da ⟦GAP: purify⟧ se ⟦GAP: thoroughly⟧.
 
 **33:34** y ⟦GAP: remember⟧ chel ⟦GAP: recited⟧ te ⟦GAP: your⟧ cesa de Die ⟦GAP: revelations⟧ y ⟦GAP: wisdom⟧ Die ⟦GAP: kind⟧ y nfurmer.
 
@@ -7323,7 +7323,7 @@ held open with it.
 
 **33:36** ⟦GAP: it⟧ ne per nia ⟦GAP: believer⟧ berba o eila canche Die y si ⟦GAP: messenger⟧ ⟦GAP: decided⟧ materia da lidëza de ⟦GAP: choice⟧ te si delibrazion chi ⟦GAP: disobeys⟧ Die y si ⟦GAP: messenger⟧ ⟦GAP: gone⟧ ⟦GAP: far⟧ ⟦GAP: astray⟧.
 
-**33:37** canche se ⟦GAP: said⟧ da ël ⟦GAP: whom⟧ Die ⟦GAP: blessed⟧ y se ⟦GAP: favored⟧ ⟦GAP: keep⟧ ⟦GAP: your⟧ eila da ⟦GAP: yourself⟧ y ⟦GAP: fear⟧ Die enveze se ⟦GAP: hid⟧ dé ⟦GAP: yourself⟧ chel Die da ⟦GAP: reveal⟧ y se ⟦GAP: feared⟧ popul enveze ⟦GAP: it⟧ Die se ⟦GAP: supposed⟧ da ⟦GAP: fear⟧ donca canche Zaid fin si ⟦GAP: relationship⟧ con si se ⟦GAP: gave⟧ si da se te matrimone che aló nia ⟦GAP: restriction⟧ per ⟦GAP: believers⟧ respet ⟦GAP: wives⟧ de si adotè muton canche si ⟦GAP: relationship⟧ fin cumander de Die ⟦GAP: fulfilled⟧.
+**33:37** canche se ⟦GAP: said⟧ da ël ⟦GAP: whom⟧ Die ⟦GAP: blessed⟧ y se ⟦GAP: favored⟧ ⟦GAP: keep⟧ ⟦GAP: your⟧ eila da ⟦GAP: yourself⟧ y ⟦GAP: fear⟧ Die enveze se ⟦GAP: hid⟧ ⟦GAP: within⟧ ⟦GAP: yourself⟧ chel Die da ⟦GAP: reveal⟧ y se ⟦GAP: feared⟧ popul enveze ⟦GAP: it⟧ Die se ⟦GAP: supposed⟧ da ⟦GAP: fear⟧ donca canche Zaid fin si ⟦GAP: relationship⟧ con si se ⟦GAP: gave⟧ si da se te matrimone che aló nia ⟦GAP: restriction⟧ per ⟦GAP: believers⟧ respet ⟦GAP: wives⟧ de si adotè muton canche si ⟦GAP: relationship⟧ fin cumander de Die ⟦GAP: fulfilled⟧.
 
 **33:38** aló nia ⟦GAP: blame⟧ sun ⟦GAP: prophet⟧ respet chel Die ⟦GAP: ordained⟧ per ël chësc ⟦GAP: pattern⟧ de Die danter ⟦GAP: those⟧ chi dé do cumander de Die assolut decret.
 
@@ -7339,9 +7339,9 @@ held open with it.
 
 **33:44** si ⟦GAP: greeting⟧ sun dì se ⟦GAP: meet⟧ ël pesc y ël precostitur per ⟦GAP: them⟧ ⟦GAP: generous⟧ ⟦GAP: reward⟧.
 
-**33:45** O ⟦GAP: prophet⟧ se ⟦GAP: sent⟧ se ajache ⟦GAP: witness⟧ y lors de bon nuef y ⟦GAP: warner⟧.
+**33:45** O ⟦GAP: prophet⟧ se ⟦GAP: sent⟧ se ajache ⟦GAP: witness⟧ y ⟦GAP: bearer⟧ de bon nuef y ⟦GAP: warner⟧.
 
-**33:46** y cherder encontra Die te si partir y ⟦GAP: illuminating⟧ ⟦GAP: beacon⟧.
+**33:46** y cherder encontra Die te si ⟦GAP: leave⟧ y ⟦GAP: illuminating⟧ ⟦GAP: beacon⟧.
 
 **33:47** y dé ⟦GAP: believers⟧ bon nuef che per ⟦GAP: them⟧ gran ⟦GAP: reward⟧.
 
@@ -7349,9 +7349,9 @@ held open with it.
 
 **33:49** O se chi ⟦GAP: believe⟧ canche se marider ⟦GAP: believing⟧ ⟦GAP: women⟧ enveze donca ⟦GAP: divorce⟧ ⟦GAP: them⟧ do se ⟦GAP: touched⟧ ⟦GAP: them⟧ aló nia ⟦GAP: waiting⟧ trat per se da usserver te respet da ⟦GAP: them⟧ enveze ⟦GAP: compensate⟧ ⟦GAP: them⟧ y ⟦GAP: release⟧ ⟦GAP: them⟧ te ⟦GAP: graceful⟧ moda.
 
-**33:50** O ⟦GAP: prophet⟧ se ⟦GAP: permitted⟧ da se ⟦GAP: your⟧ ⟦GAP: wives⟧ da ⟦GAP: whom⟧ se ⟦GAP: given⟧ si ⟦GAP: dowries⟧ y ⟦GAP: those⟧ se ⟦GAP: already⟧ ajache acurder da se te Die y ⟦GAP: daughters⟧ de ⟦GAP: your⟧ ⟦GAP: paternal⟧ berba y ⟦GAP: daughters⟧ de ⟦GAP: your⟧ ⟦GAP: paternal⟧ ⟦GAP: aunts⟧ y ⟦GAP: daughters⟧ de ⟦GAP: your⟧ ⟦GAP: maternal⟧ berba y ⟦GAP: daughters⟧ de ⟦GAP: your⟧ ⟦GAP: maternal⟧ ⟦GAP: aunts⟧ chi ⟦GAP: emigrated⟧ con se y ⟦GAP: believing⟧ eila chi ⟦GAP: offered⟧ se da ⟦GAP: prophet⟧ sce ⟦GAP: prophet⟧ ⟦GAP: desires⟧ da marider si ⟦GAP: exclusively⟧ per se y ne per ⟦GAP: believers⟧ se savei chel se ⟦GAP: ordained⟧ per ⟦GAP: them⟧ respet si ⟦GAP: wives⟧ y ⟦GAP: those⟧ si ⟦GAP: right-hands⟧ ⟦GAP: possess⟧ chest da aurela se nia ⟦GAP: difficulty⟧ Die ⟦GAP: forgiving⟧ y ⟦GAP: merciful⟧.
+**33:50** O ⟦GAP: prophet⟧ se ⟦GAP: permitted⟧ da se ⟦GAP: your⟧ ⟦GAP: wives⟧ da ⟦GAP: whom⟧ se ⟦GAP: given⟧ si ⟦GAP: dowries⟧ y ⟦GAP: those⟧ se ⟦GAP: already⟧ ajache acurder da se te Die y ⟦GAP: daughters⟧ de ⟦GAP: your⟧ ⟦GAP: paternal⟧ berba y ⟦GAP: daughters⟧ de ⟦GAP: your⟧ ⟦GAP: paternal⟧ ⟦GAP: aunts⟧ y ⟦GAP: daughters⟧ de ⟦GAP: your⟧ ⟦GAP: maternal⟧ berba y ⟦GAP: daughters⟧ de ⟦GAP: your⟧ ⟦GAP: maternal⟧ ⟦GAP: aunts⟧ chi ⟦GAP: emigrated⟧ con se y ⟦GAP: believing⟧ eila chi ⟦GAP: offered⟧ se da ⟦GAP: prophet⟧ sce ⟦GAP: prophet⟧ ⟦GAP: desires⟧ da marider si ⟦GAP: exclusively⟧ per se y ne per ⟦GAP: believers⟧ se savei chel se ⟦GAP: ordained⟧ per ⟦GAP: them⟧ respet si ⟦GAP: wives⟧ y ⟦GAP: those⟧ si ⟦GAP: right-hands⟧ ⟦GAP: possess⟧ chest da ⟦GAP: spare⟧ se nia ⟦GAP: difficulty⟧ Die ⟦GAP: forgiving⟧ y ⟦GAP: merciful⟧.
 
-**33:51** se ⟦GAP: defer⟧ nia de ⟦GAP: them⟧ se ⟦GAP: wish⟧ y rezever nia de ⟦GAP: them⟧ se ⟦GAP: wish⟧ se ⟦GAP: desire⟧ nia de ⟦GAP: those⟧ se ⟦GAP: deferred⟧ aló nia ⟦GAP: blame⟧ sun se chest plu ⟦GAP: proper⟧ acioche che se ⟦GAP: comforted⟧ y ne ⟦GAP: grieved⟧ y ⟦GAP: content⟧ con chel se ⟦GAP: given⟧ uniuno un de ⟦GAP: them⟧ Die savei chel dé ⟦GAP: your⟧ ⟦GAP: hearts⟧ Die ⟦GAP: omniscient⟧ y ⟦GAP: clement⟧.
+**33:51** se ⟦GAP: defer⟧ nia de ⟦GAP: them⟧ se ⟦GAP: wish⟧ y rezever nia de ⟦GAP: them⟧ se ⟦GAP: wish⟧ se ⟦GAP: desire⟧ nia de ⟦GAP: those⟧ se ⟦GAP: deferred⟧ aló nia ⟦GAP: blame⟧ sun se chest plu ⟦GAP: proper⟧ acioche che se ⟦GAP: comforted⟧ y ne ⟦GAP: grieved⟧ y ⟦GAP: content⟧ con chel se ⟦GAP: given⟧ uniuno un de ⟦GAP: them⟧ Die savei chel ⟦GAP: within⟧ ⟦GAP: your⟧ ⟦GAP: hearts⟧ Die ⟦GAP: omniscient⟧ y ⟦GAP: clement⟧.
 
 **33:52** ⟦GAP: beyond⟧ che nia auter ⟦GAP: women⟧ ⟦GAP: permissible⟧ per se ⟦GAP: nor⟧ se muder ⟦GAP: them⟧ per auter ⟦GAP: wives⟧ ⟦GAP: even⟧ sce se mirer si ⟦GAP: beauty⟧ ora ⟦GAP: those⟧ se ⟦GAP: already⟧ Die ⟦GAP: watchful⟧ sön duc cossa.
 
@@ -7365,7 +7365,7 @@ held open with it.
 
 **33:57** ⟦GAP: those⟧ chi ⟦GAP: insult⟧ Die y si ⟦GAP: messenger⟧ Die ⟦GAP: cursed⟧ ⟦GAP: them⟧ te chest vita y te ⟦GAP: hereafter⟧ y precostitur per ⟦GAP: them⟧ ⟦GAP: demeaning⟧ pena.
 
-**33:58** ⟦GAP: those⟧ chi ⟦GAP: harm⟧ ⟦GAP: believing⟧ ⟦GAP: men⟧ y ⟦GAP: believing⟧ ⟦GAP: women⟧ per at se ne ⟦GAP: commit⟧ lors ⟦GAP: burden⟧ de ⟦GAP: perjury⟧ y ⟦GAP: flagrant⟧ ⟦GAP: sin⟧.
+**33:58** ⟦GAP: those⟧ chi ⟦GAP: harm⟧ ⟦GAP: believing⟧ ⟦GAP: men⟧ y ⟦GAP: believing⟧ ⟦GAP: women⟧ per at se ne ⟦GAP: commit⟧ ⟦GAP: bear⟧ ⟦GAP: burden⟧ de ⟦GAP: perjury⟧ y ⟦GAP: flagrant⟧ ⟦GAP: sin⟧.
 
 **33:59** O ⟦GAP: prophet⟧ dì ⟦GAP: your⟧ ⟦GAP: wives⟧ y ⟦GAP: your⟧ ⟦GAP: daughters⟧ y ⟦GAP: women⟧ de ⟦GAP: believers⟧ da slunger si ⟦GAP: garments⟧ che plu ⟦GAP: proper⟧ acioche se recunesciud y ne ⟦GAP: harassed⟧ Die ⟦GAP: forgiving⟧ y ⟦GAP: merciful⟧.
 
@@ -7393,7 +7393,7 @@ held open with it.
 
 **33:71** ël ⟦GAP: rectify⟧ ⟦GAP: your⟧ condujer per se y ⟦GAP: forgive⟧ se ⟦GAP: your⟧ ⟦GAP: sins⟧ chi ⟦GAP: obeys⟧ Die y si ⟦GAP: messenger⟧ ⟦GAP: won⟧ gran ⟦GAP: victory⟧.
 
-**33:72** se ⟦GAP: offered⟧ ⟦GAP: trust⟧ da ⟦GAP: heavens⟧ y tera y crep enveze se ⟦GAP: refused⟧ da lors ⟦GAP: it⟧ y ⟦GAP: apprehensive⟧ de ⟦GAP: it⟧ enveze uman ⟦GAP: accepted⟧ ⟦GAP: it⟧ ël ⟦GAP: unfair⟧ y ⟦GAP: ignorant⟧.
+**33:72** se ⟦GAP: offered⟧ ⟦GAP: trust⟧ da ⟦GAP: heavens⟧ y tera y crep enveze se ⟦GAP: refused⟧ da ⟦GAP: bear⟧ ⟦GAP: it⟧ y ⟦GAP: apprehensive⟧ de ⟦GAP: it⟧ enveze uman ⟦GAP: accepted⟧ ⟦GAP: it⟧ ël ⟦GAP: unfair⟧ y ⟦GAP: ignorant⟧.
 
 **33:73** Die ⟦GAP: punish⟧ ⟦GAP: hypocrites⟧ ⟦GAP: men⟧ y ⟦GAP: women⟧ y ⟦GAP: idolaters⟧ ⟦GAP: men⟧ y ⟦GAP: women⟧ y Die ⟦GAP: redeem⟧ ⟦GAP: believers⟧ ⟦GAP: men⟧ y ⟦GAP: women⟧ Die Ever-Forgiving ⟦GAP: most⟧ ⟦GAP: merciful⟧.
 
@@ -7412,23 +7412,23 @@ held open with it.
 
 **34:6** ⟦GAP: those⟧ chi rezever ⟦GAP: knowledge⟧ savei che chel ⟦GAP: revealed⟧ da se de ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: truth⟧ y ⟦GAP: it⟧ ⟦GAP: guides⟧ da tru de ⟦GAP: majestic⟧ ⟦GAP: praiseworthy⟧.
 
-**34:7** ⟦GAP: those⟧ chi ⟦GAP: disbelieved⟧ ⟦GAP: said⟧ se ngali fòra da se berba chi dì se che ⟦GAP: once⟧ ⟦GAP: torn⟧ te ⟦GAP: shreds⟧ se te nuef criazion.
+**34:7** ⟦GAP: those⟧ chi ⟦GAP: disbelieved⟧ ⟦GAP: said⟧ se ⟦GAP: point⟧ fòra da se berba chi dì se che ⟦GAP: once⟧ ⟦GAP: torn⟧ te ⟦GAP: shreds⟧ se te nuef criazion.
 
 **34:8** ël ⟦GAP: invent⟧ ⟦GAP: lie⟧ ⟦GAP: about⟧ Die o aló ⟦GAP: madness⟧ te ël ⟦GAP: indeed⟧ ⟦GAP: those⟧ chi ne ⟦GAP: believe⟧ te ⟦GAP: hereafter⟧ te ⟦GAP: torment⟧ y ⟦GAP: far⟧ ⟦GAP: astray⟧.
 
-**34:9** se ne spidler ⟦GAP: upon⟧ chel ⟦GAP: lies⟧ do ⟦GAP: them⟧ y do ⟦GAP: them⟧ de ⟦GAP: heaven⟧ y tera sce se se fé tera ⟦GAP: cave⟧ te sot ⟦GAP: them⟧ o fé franjer de ⟦GAP: sky⟧ uton ju sun ⟦GAP: them⟧ te che ⟦GAP: sign⟧ per uni ⟦GAP: devout⟧ ⟦GAP: servant⟧.
+**34:9** se ne spidler ⟦GAP: upon⟧ chel ⟦GAP: lies⟧ do ⟦GAP: them⟧ y do ⟦GAP: them⟧ de ⟦GAP: heaven⟧ y tera sce se se fé tera ⟦GAP: cave⟧ te sot ⟦GAP: them⟧ o fé ⟦GAP: pieces⟧ de ⟦GAP: sky⟧ ⟦GAP: fall⟧ ju sun ⟦GAP: them⟧ te che ⟦GAP: sign⟧ per uni ⟦GAP: devout⟧ ⟦GAP: servant⟧.
 
 **34:10** se ⟦GAP: bestowed⟧ ⟦GAP: upon⟧ David ⟦GAP: favor⟧ de ca O crep y ⟦GAP: birds⟧ ⟦GAP: echo⟧ con ël y se ⟦GAP: softened⟧ ⟦GAP: iron⟧ per ël.
 
 **34:11** fé ⟦GAP: coats⟧ de ⟦GAP: armor⟧ y mesura ⟦GAP: links⟧ ben y at ⟦GAP: righteousness⟧ ie ⟦GAP: observant⟧ de ⟦GAP: everything⟧ se.
 
-**34:12** y per Solomon ⟦GAP: wind⟧ si ⟦GAP: outward⟧ jita un mens y si ⟦GAP: return⟧ jita un mens y se ⟦GAP: made⟧ ansciuda de ⟦GAP: tar⟧ ⟦GAP: flow⟧ per ël y aló ⟦GAP: sprites⟧ che at sot ël te partir de si ⟦GAP: lord⟧ enveze chi de ⟦GAP: them⟧ ⟦GAP: swerved⟧ de ⟦GAP: our⟧ cumander se fé ël savei de pena de ⟦GAP: inferno⟧.
+**34:12** y per Solomon ⟦GAP: wind⟧ si ⟦GAP: outward⟧ jita un mens y si ⟦GAP: return⟧ jita un mens y se ⟦GAP: made⟧ ⟦GAP: spring⟧ de ⟦GAP: tar⟧ ⟦GAP: flow⟧ per ël y aló ⟦GAP: sprites⟧ che at sot ël te ⟦GAP: leave⟧ de si ⟦GAP: lord⟧ enveze chi de ⟦GAP: them⟧ ⟦GAP: swerved⟧ de ⟦GAP: our⟧ cumander se fé ël savei de pena de ⟦GAP: inferno⟧.
 
 **34:13** se ⟦GAP: made⟧ per ël cochemei ël ⟦GAP: wished⟧ ⟦GAP: sanctuaries⟧ ⟦GAP: statues⟧ ⟦GAP: bowls⟧ coche ⟦GAP: pools⟧ y pesoch ⟦GAP: cauldrons⟧ O cesa de David at con ⟦GAP: appreciation⟧ enveze degun de ⟦GAP: my⟧ ⟦GAP: servants⟧ ⟦GAP: appreciative⟧.
 
 **34:14** donca canche se decret mort per ël nia ndicher si mort da ⟦GAP: them⟧ ora ⟦GAP: earthworm⟧ ⟦GAP: eating⟧ te si ⟦GAP: staff⟧ donca canche ël ⟦GAP: fell⟧ ju ⟦GAP: it⟧ ⟦GAP: became⟧ ⟦GAP: clear⟧ da ⟦GAP: sprites⟧ che se ⟦GAP: known⟧ ⟦GAP: unseen⟧ se ne rester te ⟦GAP: demeaning⟧ ⟦GAP: torment⟧.
 
-**34:15** te Sheba’s ⟦GAP: homeland⟧ aló aussei da ⟦GAP: wonder⟧ doi ⟦GAP: gardens⟧ sun dërt y sun ciancané ⟦GAP: eat⟧ de ⟦GAP: your⟧ Lord’s despusizion y dé dilan da ël bon ⟦GAP: land⟧ y ⟦GAP: forgiving⟧ ⟦GAP: lord⟧.
+**34:15** te Sheba’s ⟦GAP: homeland⟧ aló aussei da ⟦GAP: wonder⟧ doi ⟦GAP: gardens⟧ sun dërt y sun ⟦GAP: left⟧ ⟦GAP: eat⟧ de ⟦GAP: your⟧ Lord’s despusizion y dé dilan da ël bon ⟦GAP: land⟧ y ⟦GAP: forgiving⟧ ⟦GAP: lord⟧.
 
 **34:16** enveze se ⟦GAP: turned⟧ ⟦GAP: away⟧ acioche se ⟦GAP: unleashed⟧ contra ⟦GAP: them⟧ ⟦GAP: flood⟧ de ⟦GAP: dam⟧ y se muder si doi ⟦GAP: gardens⟧ con doi ⟦GAP: gardens⟧ de ante ⟦GAP: fruits⟧ ⟦GAP: thorny⟧ ⟦GAP: shrubs⟧ y ⟦GAP: meager⟧ ⟦GAP: harvest⟧.
 
@@ -7472,7 +7472,7 @@ held open with it.
 
 **34:36** dì ⟦GAP: my⟧ ⟦GAP: lord⟧ defujion fòra si ⟦GAP: bounty⟧ da ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ o ⟦GAP: restricts⟧ ⟦GAP: it⟧ enveze ⟦GAP: most⟧ popul ne savei.
 
-**34:37** ⟦GAP: it⟧ nience ⟦GAP: your⟧ ⟦GAP: wealth⟧ ⟦GAP: nor⟧ ⟦GAP: your⟧ ⟦GAP: children⟧ che ⟦GAP: bring⟧ se śaré da ca enveze ⟦GAP: it⟧ ël chi ⟦GAP: believes⟧ y bon ⟦GAP: deeds⟧ chest ⟦GAP: double⟧ ⟦GAP: reward⟧ per chel se y se ⟦GAP: reside⟧ te camera te pesc y garanzia.
+**34:37** ⟦GAP: it⟧ nience ⟦GAP: your⟧ ⟦GAP: wealth⟧ ⟦GAP: nor⟧ ⟦GAP: your⟧ ⟦GAP: children⟧ che ⟦GAP: bring⟧ se ⟦GAP: closer⟧ da ca enveze ⟦GAP: it⟧ ël chi ⟦GAP: believes⟧ y bon ⟦GAP: deeds⟧ chest ⟦GAP: double⟧ ⟦GAP: reward⟧ per chel se y se ⟦GAP: reside⟧ te camera te pesc y garanzia.
 
 **34:38** enveze ⟦GAP: those⟧ chi at contra ⟦GAP: our⟧ ⟦GAP: revelations⟧ ⟦GAP: seeking⟧ da ⟦GAP: undermine⟧ ⟦GAP: them⟧ ⟦GAP: those⟧ ⟦GAP: summoned⟧ da pena.
 
@@ -7490,7 +7490,7 @@ held open with it.
 
 **34:45** ⟦GAP: those⟧ do ⟦GAP: them⟧ nce ⟦GAP: denied⟧ ⟦GAP: truth⟧ ⟦GAP: yet⟧ se ne arjonjer ⟦GAP: one-tenth⟧ de chel se ⟦GAP: given⟧ ⟦GAP: them⟧ se ⟦GAP: rejected⟧ ⟦GAP: my⟧ ⟦GAP: messengers⟧ acioche co ⟦GAP: my⟧ ⟦GAP: disapproval⟧.
 
-**34:46** dì ie emaner se unic consulenza ⟦GAP: devote⟧ ⟦GAP: yourselves⟧ da Die te ⟦GAP: pairs⟧ o ndividualmënter y spidler aló nia ⟦GAP: madness⟧ te ⟦GAP: your⟧ ⟦GAP: friend⟧ ël canche ⟦GAP: warner⟧ da se do ⟦GAP: advent⟧ de ⟦GAP: severe⟧ pena.
+**34:46** dì ie ⟦GAP: offer⟧ se unic consulenza ⟦GAP: devote⟧ ⟦GAP: yourselves⟧ da Die te ⟦GAP: pairs⟧ o ndividualmënter y spidler aló nia ⟦GAP: madness⟧ te ⟦GAP: your⟧ ⟦GAP: friend⟧ ël canche ⟦GAP: warner⟧ da se do ⟦GAP: advent⟧ de ⟦GAP: severe⟧ pena.
 
 **34:47** dì cochemei ndenisazion ie damander de se ⟦GAP: yours⟧ ⟦GAP: my⟧ ndenisazion ⟦GAP: comes⟧ ⟦GAP: only⟧ de Die y ël ⟦GAP: witness⟧ sön duc cossa.
 
@@ -7525,9 +7525,9 @@ held open with it.
 
 **35:7** ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ ⟦GAP: suffer⟧ ⟦GAP: harsh⟧ pena enveze ⟦GAP: those⟧ chi ⟦GAP: believe⟧ y ⟦GAP: righteous⟧ ⟦GAP: deeds⟧ ⟦GAP: forgiveness⟧ y gran ⟦GAP: reward⟧.
 
-**35:8** chel de ël ⟦GAP: whose⟧ ⟦GAP: evil⟧ ⟦GAP: deed⟧ ⟦GAP: made⟧ snola da ël y acioche ël respet ⟦GAP: it⟧ ajache bon Die condujer ⟦GAP: astray⟧ ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ y ël ⟦GAP: guides⟧ ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ donca ne ⟦GAP: waste⟧ ⟦GAP: yourself⟧ peina sön ⟦GAP: them⟧ Die savei ⟦GAP: exactly⟧ chel se.
+**35:8** chel de ël ⟦GAP: whose⟧ ⟦GAP: evil⟧ ⟦GAP: deed⟧ ⟦GAP: made⟧ ⟦GAP: attractive⟧ da ël y acioche ël respet ⟦GAP: it⟧ ajache bon Die condujer ⟦GAP: astray⟧ ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ y ël ⟦GAP: guides⟧ ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ donca ne ⟦GAP: waste⟧ ⟦GAP: yourself⟧ peina sön ⟦GAP: them⟧ Die savei ⟦GAP: exactly⟧ chel se.
 
-**35:9** Die ël chi mander ⟦GAP: winds⟧ chel ⟦GAP: agitate⟧ ⟦GAP: clouds⟧ chel se avisé da ⟦GAP: dead⟧ ⟦GAP: land⟧ y ⟦GAP: thereby⟧ ⟦GAP: revive⟧ tera ⟦GAP: after⟧ ⟦GAP: it⟧ morir ⟦GAP: likewise⟧ ⟦GAP: resurrection⟧.
+**35:9** Die ël chi mander ⟦GAP: winds⟧ chel ⟦GAP: agitate⟧ ⟦GAP: clouds⟧ chel se ⟦GAP: drive⟧ da ⟦GAP: dead⟧ ⟦GAP: land⟧ y ⟦GAP: thereby⟧ ⟦GAP: revive⟧ tera ⟦GAP: after⟧ ⟦GAP: it⟧ morir ⟦GAP: likewise⟧ ⟦GAP: resurrection⟧.
 
 **35:10** chi ⟦GAP: desires⟧ ⟦GAP: honor⟧ duc ⟦GAP: honor⟧ ⟦GAP: belongs⟧ da Die da ël ⟦GAP: ascends⟧ ⟦GAP: speech⟧ che ⟦GAP: pure⟧ y ël ⟦GAP: elevates⟧ ⟦GAP: righteous⟧ condujer ajache per ⟦GAP: those⟧ chi ⟦GAP: plot⟧ ⟦GAP: evil⟧ ⟦GAP: terrible⟧ pena ⟦GAP: awaits⟧ ⟦GAP: them⟧ y ⟦GAP: planning⟧ de chest ⟦GAP: fail⟧.
 
@@ -7557,7 +7557,7 @@ held open with it.
 
 **35:23** se ⟦GAP: only⟧ ⟦GAP: warner⟧.
 
-**35:24** se ⟦GAP: sent⟧ se con ⟦GAP: truth⟧ lors de bon nuef y ⟦GAP: warner⟧ aló nia comuniter enveze ⟦GAP: warner⟧ dé per ⟦GAP: it⟧.
+**35:24** se ⟦GAP: sent⟧ se con ⟦GAP: truth⟧ ⟦GAP: bearer⟧ de bon nuef y ⟦GAP: warner⟧ aló nia ⟦GAP: community⟧ enveze ⟦GAP: warner⟧ dé per ⟦GAP: it⟧.
 
 **35:25** sce se ⟦GAP: disbelieve⟧ se ⟦GAP: those⟧ do ⟦GAP: them⟧ nce ⟦GAP: disbelieved⟧ si ⟦GAP: messengers⟧ ⟦GAP: came⟧ da ⟦GAP: them⟧ con ⟦GAP: clear⟧ proa con Psalms y con ⟦GAP: enlightening⟧ ⟦GAP: scripture⟧.
 
@@ -7567,13 +7567,13 @@ held open with it.
 
 **35:28** ⟦GAP: likewise⟧ uman ⟦GAP: beings⟧ tier y ⟦GAP: livestock⟧ ⟦GAP: come⟧ te ⟦GAP: various⟧ ⟦GAP: colors⟧ de danter si ⟦GAP: servants⟧ ⟦GAP: learned⟧ ⟦GAP: fear⟧ Die Die ⟦GAP: almighty⟧ Oft-Forgiving.
 
-**35:29** ⟦GAP: those⟧ chi ⟦GAP: recite⟧ ⟦GAP: book⟧ de Die y ⟦GAP: perform⟧ ⟦GAP: prayer⟧ y ⟦GAP: spend⟧ de chel se ⟦GAP: provided⟧ per ⟦GAP: them⟧ ⟦GAP: secretly⟧ y ⟦GAP: publicly⟧ ⟦GAP: expect⟧ sindacat che ne ⟦GAP: fail⟧.
+**35:29** ⟦GAP: those⟧ chi ⟦GAP: recite⟧ ⟦GAP: book⟧ de Die y ⟦GAP: perform⟧ ⟦GAP: prayer⟧ y ⟦GAP: spend⟧ de chel se ⟦GAP: provided⟧ per ⟦GAP: them⟧ ⟦GAP: secretly⟧ y ⟦GAP: publicly⟧ ⟦GAP: expect⟧ ⟦GAP: trade⟧ che ne ⟦GAP: fail⟧.
 
 **35:30** ël retribuzion ⟦GAP: them⟧ si spieter te pien y ⟦GAP: increase⟧ ⟦GAP: them⟧ de si ⟦GAP: bounty⟧ ël ⟦GAP: forgiving⟧ y ⟦GAP: appreciative⟧.
 
 **35:31** chel se ⟦GAP: inspired⟧ te se de ⟦GAP: book⟧ ⟦GAP: truth⟧ cunvalider chel ⟦GAP: preceded⟧ ⟦GAP: it⟧ Die ⟦GAP: well-informed⟧ de si ⟦GAP: servants⟧ ⟦GAP: all-seeing⟧.
 
-**35:32** donca se dé ⟦GAP: book⟧ da ⟦GAP: those⟧ de ⟦GAP: our⟧ ⟦GAP: servants⟧ ⟦GAP: whom⟧ se ⟦GAP: chose⟧ cert de ⟦GAP: them⟧ ⟦GAP: wrong⟧ si ⟦GAP: souls⟧ y cert ⟦GAP: follow⟧ mesan andament y cert te ⟦GAP: foremost⟧ te bon ⟦GAP: deeds⟧ te Die partir che gran ⟦GAP: blessing⟧.
+**35:32** donca se dé ⟦GAP: book⟧ da ⟦GAP: those⟧ de ⟦GAP: our⟧ ⟦GAP: servants⟧ ⟦GAP: whom⟧ se ⟦GAP: chose⟧ cert de ⟦GAP: them⟧ ⟦GAP: wrong⟧ si ⟦GAP: souls⟧ y cert ⟦GAP: follow⟧ mesan andament y cert te ⟦GAP: foremost⟧ te bon ⟦GAP: deeds⟧ te Die ⟦GAP: leave⟧ che gran ⟦GAP: blessing⟧.
 
 **35:33** ⟦GAP: gardens⟧ de Eden chel se ⟦GAP: enter⟧ se ⟦GAP: adorned⟧ ⟦GAP: therein⟧ con ⟦GAP: gold⟧ ⟦GAP: bracelets⟧ y ⟦GAP: pearls⟧ y si ⟦GAP: garments⟧ ⟦GAP: therein⟧ de ⟦GAP: silk⟧.
 
@@ -7581,7 +7581,7 @@ held open with it.
 
 **35:35** ël chi ⟦GAP: settled⟧ ca te cesa de Permanence te si grazia ulache ⟦GAP: boredom⟧ ne ⟦GAP: touch⟧ ca y ⟦GAP: fatigue⟧ ne ⟦GAP: afflict⟧ ca.
 
-**35:36** ajache per ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ per ⟦GAP: them⟧ ⟦GAP: fire⟧ de ⟦GAP: hell⟧ ⟦GAP: wherein⟧ se ⟦GAP: never⟧ ⟦GAP: finished⟧ emaner y morir ⟦GAP: nor⟧ si pena ⟦GAP: lightened⟧ per ⟦GAP: them⟧ ⟦GAP: thus⟧ se ⟦GAP: repay⟧ uni ⟦GAP: ingrate⟧.
+**35:36** ajache per ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ per ⟦GAP: them⟧ ⟦GAP: fire⟧ de ⟦GAP: hell⟧ ⟦GAP: wherein⟧ se ⟦GAP: never⟧ ⟦GAP: finished⟧ ⟦GAP: off⟧ y morir ⟦GAP: nor⟧ si pena ⟦GAP: lightened⟧ per ⟦GAP: them⟧ ⟦GAP: thus⟧ se ⟦GAP: repay⟧ uni ⟦GAP: ingrate⟧.
 
 **35:37** y se ⟦GAP: scream⟧ ⟦GAP: therein⟧ ⟦GAP: our⟧ ⟦GAP: lord⟧ lascer ca fòra y se at ⟦GAP: righteously⟧ autramenter de moda se aussei da at se ne dé se vita dio ⟦GAP: enough⟧ te chel zachei chi volei da capir ⟦GAP: understood⟧ y ⟦GAP: warner⟧ ⟦GAP: come⟧ da se acioche savei ⟦GAP: evildoers⟧ nia alesirer.
 
@@ -7591,13 +7591,13 @@ held open with it.
 
 **35:40** dì se ⟦GAP: considered⟧ ⟦GAP: those⟧ ⟦GAP: partners⟧ de ⟦GAP: yours⟧ che se ⟦GAP: worship⟧ enveze de Die manifester ca chel se ⟦GAP: created⟧ sun tera o se nia ⟦GAP: share⟧ te ⟦GAP: heavens⟧ o se ⟦GAP: given⟧ ⟦GAP: them⟧ ⟦GAP: book⟧ ⟦GAP: whose⟧ ⟦GAP: clear⟧ nseniament se ⟦GAP: follow⟧ te dat ⟦GAP: wrongdoers⟧ ⟦GAP: promise⟧ un autr nia enveze ⟦GAP: delusions⟧.
 
-**35:41** Die ⟦GAP: holds⟧ ⟦GAP: heavens⟧ y tera ⟦GAP: lest⟧ se uton ⟦GAP: apart⟧ y se da uton ⟦GAP: apart⟧ aló ⟦GAP: none⟧ da ⟦GAP: hold⟧ ⟦GAP: them⟧ adum ora ël ël ⟦GAP: most⟧ ⟦GAP: clement⟧ ⟦GAP: most⟧ ⟦GAP: forgiving⟧.
+**35:41** Die ⟦GAP: holds⟧ ⟦GAP: heavens⟧ y tera ⟦GAP: lest⟧ se ⟦GAP: fall⟧ ⟦GAP: apart⟧ y se da ⟦GAP: fall⟧ ⟦GAP: apart⟧ aló ⟦GAP: none⟧ da ⟦GAP: hold⟧ ⟦GAP: them⟧ adum ora ël ël ⟦GAP: most⟧ ⟦GAP: clement⟧ ⟦GAP: most⟧ ⟦GAP: forgiving⟧.
 
 **35:42** y se ⟦GAP: swore⟧ te Die con si ⟦GAP: solemn⟧ jurament che sce ⟦GAP: warner⟧ ⟦GAP: came⟧ da ⟦GAP: them⟧ se plu ⟦GAP: guided⟧ co nia auter popul ⟦GAP: yet⟧ canche ⟦GAP: warner⟧ ⟦GAP: came⟧ da ⟦GAP: them⟧ ⟦GAP: it⟧ ⟦GAP: only⟧ ⟦GAP: increased⟧ ⟦GAP: them⟧ te ⟦GAP: aversion⟧.
 
 **35:43** ⟦GAP: priding⟧ se sun tera y ⟦GAP: scheming⟧ ⟦GAP: evil⟧ enveze ⟦GAP: evil⟧ ⟦GAP: scheming⟧ ⟦GAP: overwhelms⟧ ⟦GAP: none⟧ enveze si ⟦GAP: authors⟧ se ⟦GAP: expect⟧ zeche enveze ⟦GAP: precedent⟧ de ⟦GAP: ancients⟧ se ne abiné nia muder te Die eserziter y se ne abiné nia muder da Die eserziter.
 
-**35:44** se ne jita te ⟦GAP: land⟧ y usserver cajo de ⟦GAP: those⟧ chi ⟦GAP: preceded⟧ ⟦GAP: them⟧ se ⟦GAP: superior⟧ da ⟦GAP: them⟧ te tier enveze nia ⟦GAP: defeat⟧ Die te ⟦GAP: heavens⟧ o sun tera ël ⟦GAP: indeed⟧ ⟦GAP: omniscient⟧ y ⟦GAP: omnipotent⟧.
+**35:44** se ne jita te ⟦GAP: land⟧ y usserver cajo de ⟦GAP: those⟧ chi ⟦GAP: preceded⟧ ⟦GAP: them⟧ se ⟦GAP: superior⟧ da ⟦GAP: them⟧ te ⟦GAP: strength⟧ enveze nia ⟦GAP: defeat⟧ Die te ⟦GAP: heavens⟧ o sun tera ël ⟦GAP: indeed⟧ ⟦GAP: omniscient⟧ y ⟦GAP: omnipotent⟧.
 
 **35:45** sce Die da ⟦GAP: punish⟧ popul per chel se ⟦GAP: earned⟧ ël ne partir unic viver ⟦GAP: creature⟧ sun si ⟦GAP: surface⟧ enveze ël ⟦GAP: defers⟧ ⟦GAP: them⟧ nchin stat tëmp donca canche si tëmp ⟦GAP: arrived⟧ Die ⟦GAP: observant⟧ de si ⟦GAP: creatures⟧.
 
@@ -7650,7 +7650,7 @@ held open with it.
 
 **36:23** ie tò auter Die enveze de ël sce ⟦GAP: merciful⟧ ⟦GAP: desires⟧ ⟦GAP: harm⟧ per ca si ⟦GAP: intercession⟧ ne ⟦GAP: avail⟧ ca te duc ⟦GAP: nor⟧ se ⟦GAP: save⟧ ca.
 
-**36:24** te che cassa ie ⟦GAP: completely⟧ ⟦GAP: lost⟧.
+**36:24** te che ⟦GAP: case⟧ ie ⟦GAP: completely⟧ ⟦GAP: lost⟧.
 
 **36:25** ie ⟦GAP: believed⟧ te ⟦GAP: your⟧ ⟦GAP: lord⟧ acioche scuter da ca.
 
@@ -7670,7 +7670,7 @@ held open with it.
 
 **36:33** y aló ⟦GAP: sign⟧ per ⟦GAP: them⟧ te ⟦GAP: dead⟧ ⟦GAP: land⟧ se dé ⟦GAP: it⟧ vita y produjer de ⟦GAP: it⟧ ⟦GAP: grains⟧ de chel se ⟦GAP: eat⟧.
 
-**36:34** y se luega te ⟦GAP: it⟧ ⟦GAP: gardens⟧ de ⟦GAP: palm-trees⟧ y ⟦GAP: vines⟧ y gaujer ansciuda da ⟦GAP: gush⟧ fòra de ⟦GAP: it⟧.
+**36:34** y se luega te ⟦GAP: it⟧ ⟦GAP: gardens⟧ de ⟦GAP: palm-trees⟧ y ⟦GAP: vines⟧ y gaujer ⟦GAP: springs⟧ da ⟦GAP: gush⟧ fòra de ⟦GAP: it⟧.
 
 **36:35** che se ⟦GAP: eat⟧ de si ⟦GAP: fruits⟧ ⟦GAP: although⟧ si man ne fé ⟦GAP: it⟧ se ne ⟦GAP: appreciative⟧.
 
@@ -7756,7 +7756,7 @@ held open with it.
 
 **36:76** acioche lascer si parola ne ⟦GAP: sadden⟧ se se savei chel se ⟦GAP: conceal⟧ y chel se ⟦GAP: reveal⟧.
 
-**36:77** uman ne ⟦GAP: consider⟧ che se ⟦GAP: created⟧ ël de udëi ⟦GAP: yet⟧ ël ⟦GAP: becomes⟧ ⟦GAP: fierce⟧ ⟦GAP: adversary⟧.
+**36:77** uman ne ⟦GAP: consider⟧ che se ⟦GAP: created⟧ ël de ⟦GAP: seed⟧ ⟦GAP: yet⟧ ël ⟦GAP: becomes⟧ ⟦GAP: fierce⟧ ⟦GAP: adversary⟧.
 
 **36:78** y ël produjer ⟦GAP: arguments⟧ contra ca y ël ⟦GAP: forgets⟧ si ⟦GAP: own⟧ criazion ël dì chi ⟦GAP: revive⟧ ⟦GAP: bones⟧ canche se ⟦GAP: decayed⟧.
 
@@ -7775,7 +7775,7 @@ held open with it.
 
 **37:1** te ⟦GAP: aligners⟧ ⟦GAP: aligning⟧.
 
-**37:2** y ⟦GAP: drivers⟧ avisé.
+**37:2** y ⟦GAP: drivers⟧ ⟦GAP: driving⟧.
 
 **37:3** y ⟦GAP: reciters⟧ de ⟦GAP: reminder⟧.
 
@@ -7927,7 +7927,7 @@ held open with it.
 
 **37:77** y se ⟦GAP: made⟧ si ⟦GAP: descendants⟧ ⟦GAP: survivors⟧.
 
-**37:78** y se ciancané referiment de ël danter ⟦GAP: those⟧ chi ⟦GAP: succeeded⟧.
+**37:78** y se ⟦GAP: left⟧ referiment de ël danter ⟦GAP: those⟧ chi ⟦GAP: succeeded⟧.
 
 **37:79** pesc ⟦GAP: upon⟧ Noah danter duc popul.
 
@@ -7957,7 +7957,7 @@ held open with it.
 
 **37:92** chel ⟦GAP: it⟧ con se che se ne rujené.
 
-**37:93** donca ël ⟦GAP: turned⟧ sun ⟦GAP: them⟧ scioper con si dërt man.
+**37:93** donca ël ⟦GAP: turned⟧ sun ⟦GAP: them⟧ ⟦GAP: striking⟧ con si dërt man.
 
 **37:94** y se ⟦GAP: came⟧ ⟦GAP: running⟧ encontra ël.
 
@@ -7987,7 +7987,7 @@ held open with it.
 
 **37:107** y se ⟦GAP: redeemed⟧ ël con gran ⟦GAP: sacrifice⟧.
 
-**37:108** y se ciancané con ël per ngali ⟦GAP: generations⟧.
+**37:108** y se ⟦GAP: left⟧ con ël per ngali ⟦GAP: generations⟧.
 
 **37:109** pesc ⟦GAP: upon⟧ Abraham.
 
@@ -8009,7 +8009,7 @@ held open with it.
 
 **37:118** y se ⟦GAP: guided⟧ ⟦GAP: them⟧ ⟦GAP: upon⟧ ⟦GAP: straight⟧ tru.
 
-**37:119** y se ciancané con ⟦GAP: them⟧ per ngali ⟦GAP: generations⟧.
+**37:119** y se ⟦GAP: left⟧ con ⟦GAP: them⟧ per ngali ⟦GAP: generations⟧.
 
 **37:120** pesc ⟦GAP: upon⟧ Moses y Aaron.
 
@@ -8029,7 +8029,7 @@ held open with it.
 
 **37:128** ora per Die ⟦GAP: sincere⟧ ⟦GAP: servants⟧.
 
-**37:129** y se ciancané con ël per ngali ⟦GAP: generations⟧.
+**37:129** y se ⟦GAP: left⟧ con ël per ngali ⟦GAP: generations⟧.
 
 **37:130** pesc ⟦GAP: upon⟧ cesa de Elijah.
 
@@ -8142,7 +8142,7 @@ held open with it.
 
 **38:1** Saad te ⟦GAP: renowned⟧ Quran.
 
-**38:2** ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ grief te ⟦GAP: arrogance⟧ y ⟦GAP: defiance⟧.
+**38:2** ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ ⟦GAP: steeped⟧ te ⟦GAP: arrogance⟧ y ⟦GAP: defiance⟧.
 
 **38:3** co truep ⟦GAP: generations⟧ se ⟦GAP: destroyed⟧ do ⟦GAP: them⟧ se ⟦GAP: cried⟧ fòra canche ⟦GAP: it⟧ nce tert da ⟦GAP: escape⟧.
 
@@ -8152,7 +8152,7 @@ held open with it.
 
 **38:6** ⟦GAP: notables⟧ danter ⟦GAP: them⟧ publicher jì sun y ⟦GAP: hold⟧ ⟦GAP: fast⟧ da ⟦GAP: your⟧ Die chest zeche ⟦GAP: planned⟧.
 
-**38:7** se ⟦GAP: never⟧ udir de chest te forma crëidum chest nia enveze ⟦GAP: fabrication⟧.
+**38:7** se ⟦GAP: never⟧ udir de chest te ⟦GAP: former⟧ crëidum chest nia enveze ⟦GAP: fabrication⟧.
 
 **38:8** nutizia ⟦GAP: sent⟧ ju da ël fòra de duc de ca te dat se ⟦GAP: doubtful⟧ de ⟦GAP: my⟧ ⟦GAP: warning⟧ te dat se ne ⟦GAP: yet⟧ savei ⟦GAP: my⟧ pena.
 
@@ -8226,7 +8226,7 @@ held open with it.
 
 **38:43** y se ⟦GAP: restored⟧ si familia per ël y si coche con ⟦GAP: them⟧ ajache ⟦GAP: mercy⟧ de ca y ⟦GAP: lesson⟧ per ⟦GAP: those⟧ chi ⟦GAP: possess⟧ ⟦GAP: insight⟧.
 
-**38:44** tò con ⟦GAP: your⟧ man ⟦GAP: bundle⟧ y scioper con ⟦GAP: it⟧ y ne romper ⟦GAP: your⟧ jurament se ⟦GAP: found⟧ ël ⟦GAP: patient⟧ chel ⟦GAP: excellent⟧ ⟦GAP: servant⟧ ël ⟦GAP: obedient⟧.
+**38:44** tò con ⟦GAP: your⟧ man ⟦GAP: bundle⟧ y ⟦GAP: strike⟧ con ⟦GAP: it⟧ y ne romper ⟦GAP: your⟧ jurament se ⟦GAP: found⟧ ël ⟦GAP: patient⟧ chel ⟦GAP: excellent⟧ ⟦GAP: servant⟧ ël ⟦GAP: obedient⟧.
 
 **38:45** y referiment ⟦GAP: our⟧ ⟦GAP: servants⟧ Abraham Isaac y Jacob ⟦GAP: endowed⟧ con ⟦GAP: ability⟧ y ⟦GAP: vision⟧.
 
@@ -8282,7 +8282,7 @@ held open with it.
 
 **38:71** ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: said⟧ da ⟦GAP: angels⟧ ie ⟦GAP: creating⟧ uman de ⟦GAP: clay⟧.
 
-**38:72** canche ie forma ël y ⟦GAP: breathed⟧ te ël de ⟦GAP: my⟧ spirt uton ⟦GAP: prostrate⟧ do ël.
+**38:72** canche ie forma ël y ⟦GAP: breathed⟧ te ël de ⟦GAP: my⟧ spirt ⟦GAP: fall⟧ ⟦GAP: prostrate⟧ do ël.
 
 **38:73** acioche ⟦GAP: angels⟧ ⟦GAP: fell⟧ ⟦GAP: prostrate⟧ duc de ⟦GAP: them⟧.
 
@@ -8331,7 +8331,7 @@ held open with it.
 
 **39:6** ël ⟦GAP: created⟧ se de un persona donca ⟦GAP: made⟧ de ⟦GAP: it⟧ si ⟦GAP: mate⟧ y ⟦GAP: brought⟧ ju ⟦GAP: livestock⟧ per se ot ⟦GAP: kinds⟧ te ⟦GAP: pairs⟧ ël ⟦GAP: creates⟧ se te ⟦GAP: wombs⟧ de ⟦GAP: your⟧ oma te ⟦GAP: successive⟧ furmazion te ⟦GAP: triple⟧ ⟦GAP: darkness⟧ chësc Die ⟦GAP: your⟧ ⟦GAP: lord⟧ si ⟦GAP: kingdom⟧ aló nia Die enveze ël acioche chel ⟦GAP: made⟧ se ⟦GAP: deviate⟧.
 
-**39:7** sce se ⟦GAP: disbelieve⟧ Die ndependënt de se ⟦GAP: yet⟧ ël ne aproer ⟦GAP: ingratitude⟧ sun pert de si ⟦GAP: servants⟧ y sce se ⟦GAP: thankful⟧ ël aproer che te se nia lors de ⟦GAP: burden⟧ lors ⟦GAP: burden⟧ de autr donca da ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: your⟧ ⟦GAP: return⟧ y ël nfurmer se de chel se aussei da ël ⟦GAP: aware⟧ de chel ⟦GAP: hearts⟧ ⟦GAP: contain⟧.
+**39:7** sce se ⟦GAP: disbelieve⟧ Die ndependënt de se ⟦GAP: yet⟧ ël ne aproer ⟦GAP: ingratitude⟧ sun pert de si ⟦GAP: servants⟧ y sce se ⟦GAP: thankful⟧ ël aproer che te se nia ⟦GAP: bearer⟧ de ⟦GAP: burden⟧ ⟦GAP: bear⟧ ⟦GAP: burden⟧ de autr donca da ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: your⟧ ⟦GAP: return⟧ y ël nfurmer se de chel se aussei da ël ⟦GAP: aware⟧ de chel ⟦GAP: hearts⟧ ⟦GAP: contain⟧.
 
 **39:8** canche cert ⟦GAP: adversity⟧ ⟦GAP: touches⟧ uman ël ⟦GAP: prays⟧ da si ⟦GAP: lord⟧ ⟦GAP: repenting⟧ da ël enveze donca canche ël cunferir sun ël grazia de si ël ⟦GAP: forgets⟧ chel ël ⟦GAP: praying⟧ per do y ël atribuir ⟦GAP: rivals⟧ da Die te orden da condujer ⟦GAP: astray⟧ de si moda dì goder ⟦GAP: your⟧ ⟦GAP: disbelief⟧ per pitl entant se danter ⟦GAP: inmates⟧ de ⟦GAP: fire⟧.
 
@@ -8349,7 +8349,7 @@ held open with it.
 
 **39:15** enveze se ⟦GAP: worship⟧ cochemei se ⟦GAP: wish⟧ nce ël dì ⟦GAP: losers⟧ ⟦GAP: those⟧ chi perder si ⟦GAP: souls⟧ y si popul sun dì de ⟦GAP: resurrection⟧ che ⟦GAP: indeed⟧ ⟦GAP: obvious⟧ perder.
 
-**39:16** se ⟦GAP: layers⟧ de ⟦GAP: fire⟧ ⟦GAP: above⟧ ⟦GAP: them⟧ y ⟦GAP: layers⟧ sot ⟦GAP: them⟧ che co Die scioper ⟦GAP: fear⟧ te si ⟦GAP: servants⟧ O ⟦GAP: my⟧ ⟦GAP: servants⟧ ⟦GAP: beware⟧ de ca.
+**39:16** se ⟦GAP: layers⟧ de ⟦GAP: fire⟧ ⟦GAP: above⟧ ⟦GAP: them⟧ y ⟦GAP: layers⟧ sot ⟦GAP: them⟧ che co Die ⟦GAP: strikes⟧ ⟦GAP: fear⟧ te si ⟦GAP: servants⟧ O ⟦GAP: my⟧ ⟦GAP: servants⟧ ⟦GAP: beware⟧ de ca.
 
 **39:17** ajache per ⟦GAP: those⟧ chi schiver ⟦GAP: worship⟧ de ⟦GAP: idols⟧ y ⟦GAP: devote⟧ se da Die si bon nuef acioche dé bon nuef da ⟦GAP: my⟧ ⟦GAP: servants⟧.
 
@@ -8359,7 +8359,7 @@ held open with it.
 
 **39:20** enveze ⟦GAP: those⟧ chi ⟦GAP: fear⟧ si ⟦GAP: lord⟧ ⟦GAP: mansions⟧ ⟦GAP: upon⟧ ⟦GAP: mansions⟧ ⟦GAP: built⟧ aut con ⟦GAP: streams⟧ ⟦GAP: flowing⟧ sot ⟦GAP: them⟧ ⟦GAP: promise⟧ de Die y Die ⟦GAP: never⟧ romper ⟦GAP: promise⟧.
 
-**39:21** se ne ⟦GAP: considered⟧ co Die mander ju aga de ⟦GAP: sky⟧ donca ël fé ⟦GAP: it⟧ ⟦GAP: flow⟧ te ⟦GAP: underground⟧ ben donca ël produjer con ⟦GAP: it⟧ ⟦GAP: plants⟧ de ⟦GAP: various⟧ ⟦GAP: colors⟧ donca se con y se udëi ⟦GAP: them⟧ ⟦GAP: yellowing⟧ donca ël ⟦GAP: turns⟧ ⟦GAP: them⟧ te ⟦GAP: debris⟧ ⟦GAP: surely⟧ te chest ⟦GAP: reminder⟧ per ⟦GAP: those⟧ con capir.
+**39:21** se ne ⟦GAP: considered⟧ co Die mander ju aga de ⟦GAP: sky⟧ donca ël fé ⟦GAP: it⟧ ⟦GAP: flow⟧ te ⟦GAP: underground⟧ ⟦GAP: wells⟧ donca ël produjer con ⟦GAP: it⟧ ⟦GAP: plants⟧ de ⟦GAP: various⟧ ⟦GAP: colors⟧ donca se ⟦GAP: wither⟧ y se udëi ⟦GAP: them⟧ ⟦GAP: yellowing⟧ donca ël ⟦GAP: turns⟧ ⟦GAP: them⟧ te ⟦GAP: debris⟧ ⟦GAP: surely⟧ te chest ⟦GAP: reminder⟧ per ⟦GAP: those⟧ con capir.
 
 **39:22** chel ⟦GAP: about⟧ zachei ⟦GAP: whose⟧ ⟦GAP: heart⟧ Die daviert da Islam acioche che ël ⟦GAP: follows⟧ lum de si ⟦GAP: lord⟧ ⟦GAP: woe⟧ da ⟦GAP: those⟧ ⟦GAP: whose⟧ ⟦GAP: hearts⟧ ⟦GAP: hardened⟧ contra referiment de Die ⟦GAP: those⟧ te manifester fal.
 
@@ -8397,7 +8397,7 @@ held open with it.
 
 **39:39** dì O ⟦GAP: my⟧ popul at aldò da ⟦GAP: your⟧ ⟦GAP: ability⟧ y acioche ie donca se savei.
 
-**39:40** chi rezever ⟦GAP: humiliating⟧ pena y sun ⟦GAP: whom⟧ uton ultim ⟦GAP: torment⟧.
+**39:40** chi rezever ⟦GAP: humiliating⟧ pena y sun ⟦GAP: whom⟧ ⟦GAP: fall⟧ ultim ⟦GAP: torment⟧.
 
 **39:41** se ⟦GAP: sent⟧ ju ⟦GAP: upon⟧ se ⟦GAP: book⟧ per ⟦GAP: mankind⟧ te ⟦GAP: truth⟧ ël chi ⟦GAP: follows⟧ ⟦GAP: guidance⟧ acioche per bon de si ⟦GAP: soul⟧ y ël chi ⟦GAP: strays⟧ te fal acioche da si ⟦GAP: detriment⟧ se ne si ⟦GAP: overseer⟧.
 
@@ -8480,7 +8480,7 @@ held open with it.
 
 **40:4** ⟦GAP: none⟧ ⟦GAP: argues⟧ contra Die ⟦GAP: revelations⟧ ora ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ acioche ne ⟦GAP: impressed⟧ te si ⟦GAP: activities⟧ te ⟦GAP: land⟧.
 
-**40:5** do ⟦GAP: them⟧ popul de Noah ⟦GAP: rejected⟧ ⟦GAP: truth⟧ ajache ⟦GAP: confederates⟧ ⟦GAP: after⟧ ⟦GAP: them⟧ uni comuniter ⟦GAP: plotted⟧ contra si ⟦GAP: messenger⟧ da ⟦GAP: capture⟧ ël y se ⟦GAP: argued⟧ con ⟦GAP: falsehood⟧ da ⟦GAP: defeat⟧ con ⟦GAP: it⟧ ⟦GAP: truth⟧ enveze ie ⟦GAP: seized⟧ ⟦GAP: them⟧ chel pena ⟦GAP: it⟧.
+**40:5** do ⟦GAP: them⟧ popul de Noah ⟦GAP: rejected⟧ ⟦GAP: truth⟧ ajache ⟦GAP: confederates⟧ ⟦GAP: after⟧ ⟦GAP: them⟧ uni ⟦GAP: community⟧ ⟦GAP: plotted⟧ contra si ⟦GAP: messenger⟧ da ⟦GAP: capture⟧ ël y se ⟦GAP: argued⟧ con ⟦GAP: falsehood⟧ da ⟦GAP: defeat⟧ con ⟦GAP: it⟧ ⟦GAP: truth⟧ enveze ie ⟦GAP: seized⟧ ⟦GAP: them⟧ chel pena ⟦GAP: it⟧.
 
 **40:6** ⟦GAP: thus⟧ sentenza de ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: became⟧ ⟦GAP: realized⟧ contra ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ che se da ⟦GAP: inmates⟧ de ⟦GAP: fire⟧.
 
@@ -8512,7 +8512,7 @@ held open with it.
 
 **40:20** Die ⟦GAP: judge⟧ con giustizia entant ⟦GAP: those⟧ ⟦GAP: whom⟧ se ⟦GAP: invoke⟧ nce ël ⟦GAP: cannot⟧ ⟦GAP: judge⟧ con zeche ⟦GAP: it⟧ Die chi udir udëi.
 
-**40:21** se ne ⟦GAP: travelled⟧ per tera y ⟦GAP: seen⟧ ⟦GAP: consequences⟧ per ⟦GAP: those⟧ do ⟦GAP: them⟧ se ⟦GAP: stronger⟧ co ⟦GAP: them⟧ y se ciancané plu ⟦GAP: impact⟧ sun tera enveze Die ⟦GAP: seized⟧ ⟦GAP: them⟧ per si ⟦GAP: sins⟧ y se nia ⟦GAP: defender⟧ contra Die.
+**40:21** se ne ⟦GAP: travelled⟧ per tera y ⟦GAP: seen⟧ ⟦GAP: consequences⟧ per ⟦GAP: those⟧ do ⟦GAP: them⟧ se ⟦GAP: stronger⟧ co ⟦GAP: them⟧ y se ⟦GAP: left⟧ plu ⟦GAP: impact⟧ sun tera enveze Die ⟦GAP: seized⟧ ⟦GAP: them⟧ per si ⟦GAP: sins⟧ y se nia ⟦GAP: defender⟧ contra Die.
 
 **40:22** che ajache si ⟦GAP: messengers⟧ aussei da ⟦GAP: come⟧ da ⟦GAP: them⟧ con ⟦GAP: clear⟧ proa enveze se ⟦GAP: disbelieved⟧ acioche Die ⟦GAP: seized⟧ ⟦GAP: them⟧ ël ⟦GAP: strong⟧ ⟦GAP: severe⟧ te retribuzion.
 
@@ -8520,7 +8520,7 @@ held open with it.
 
 **40:24** da Pharaoh Hamaan y Quaroon enveze se ⟦GAP: said⟧ ⟦GAP: lying⟧ ⟦GAP: sorcerer⟧.
 
-**40:25** donca canche ël ⟦GAP: came⟧ da ⟦GAP: them⟧ con ⟦GAP: truth⟧ de ca se ⟦GAP: said⟧ ⟦GAP: kill⟧ muton de ⟦GAP: those⟧ chi ⟦GAP: believed⟧ con ël y aurela si ⟦GAP: daughters⟧ enveze ⟦GAP: scheming⟧ de ⟦GAP: unbelievers⟧ ⟦GAP: only⟧ jì ⟦GAP: astray⟧.
+**40:25** donca canche ël ⟦GAP: came⟧ da ⟦GAP: them⟧ con ⟦GAP: truth⟧ de ca se ⟦GAP: said⟧ ⟦GAP: kill⟧ muton de ⟦GAP: those⟧ chi ⟦GAP: believed⟧ con ël y ⟦GAP: spare⟧ si ⟦GAP: daughters⟧ enveze ⟦GAP: scheming⟧ de ⟦GAP: unbelievers⟧ ⟦GAP: only⟧ jì ⟦GAP: astray⟧.
 
 **40:26** Pharaoh ⟦GAP: said⟧ partir ca da ⟦GAP: kill⟧ Moses y lascer ël apel da si ⟦GAP: lord⟧ ie ⟦GAP: fear⟧ ël muder ⟦GAP: your⟧ religion o defujion moda te ⟦GAP: land⟧.
 
@@ -8528,7 +8528,7 @@ held open with it.
 
 **40:28** ⟦GAP: believing⟧ berba de Pharaoh's familia chi ⟦GAP: concealed⟧ si crëidum ⟦GAP: said⟧ se jì da ⟦GAP: kill⟧ berba per dì ⟦GAP: my⟧ ⟦GAP: lord⟧ Die ⟦GAP: ’⟧ y ël ⟦GAP: brought⟧ se ⟦GAP: clear⟧ proa de ⟦GAP: your⟧ ⟦GAP: lord⟧ sce ël ⟦GAP: liar⟧ si ⟦GAP: lying⟧ ⟦GAP: rebound⟧ ⟦GAP: upon⟧ ël enveze sce ël ⟦GAP: truthful⟧ donca cert de chel ël ⟦GAP: promises⟧ se ⟦GAP: befall⟧ se Die ne ⟦GAP: guide⟧ ⟦GAP: extravagant⟧ ⟦GAP: imposter⟧.
 
-**40:29** O ⟦GAP: my⟧ popul ⟦GAP: yours⟧ ⟦GAP: dominion⟧ anché ⟦GAP: supreme⟧ te ⟦GAP: land⟧ enveze chi alesirer ca contra Die ⟦GAP: it⟧ uton ⟦GAP: upon⟧ ca Pharaoh ⟦GAP: said⟧ ie ne manifester se ora chel ie udëi y ie ne ⟦GAP: guide⟧ se ora da tru de previdenza.
+**40:29** O ⟦GAP: my⟧ popul ⟦GAP: yours⟧ ⟦GAP: dominion⟧ anché ⟦GAP: supreme⟧ te ⟦GAP: land⟧ enveze chi alesirer ca contra Die ⟦GAP: it⟧ ⟦GAP: fall⟧ ⟦GAP: upon⟧ ca Pharaoh ⟦GAP: said⟧ ie ne manifester se ora chel ie udëi y ie ne ⟦GAP: guide⟧ se ora da tru de previdenza.
 
 **40:30** un chi ⟦GAP: believed⟧ ⟦GAP: said⟧ O ⟦GAP: my⟧ popul ie ⟦GAP: fear⟧ per se coche de dì de ⟦GAP: confederates⟧.
 
@@ -8558,13 +8558,13 @@ held open with it.
 
 **40:43** zenza ⟦GAP: doubt⟧ chel se cherder ca da nia dì te chest tiera o te ⟦GAP: hereafter⟧ y ⟦GAP: our⟧ ⟦GAP: turning⟧ insom da Die y ⟦GAP: transgressors⟧ ⟦GAP: inmates⟧ de ⟦GAP: fire⟧.
 
-**40:44** se ⟦GAP: remember⟧ chel ie dì se acioche ie ⟦GAP: commit⟧ ⟦GAP: my⟧ cassa da Die Die ⟦GAP: observant⟧ de ⟦GAP: servants⟧.
+**40:44** se ⟦GAP: remember⟧ chel ie dì se acioche ie ⟦GAP: commit⟧ ⟦GAP: my⟧ ⟦GAP: case⟧ da Die Die ⟦GAP: observant⟧ de ⟦GAP: servants⟧.
 
 **40:45** acioche Die ⟦GAP: protected⟧ ël de ⟦GAP: evils⟧ de si ⟦GAP: scheming⟧ entant ⟦GAP: terrible⟧ ⟦GAP: torment⟧ ⟦GAP: besieged⟧ Pharaoh’s ⟦GAP: clan⟧.
 
 **40:46** ⟦GAP: fire⟧ se purter da ⟦GAP: it⟧ ⟦GAP: morning⟧ y ⟦GAP: evening⟧ y sun dì ëura tò luega ⟦GAP: admit⟧ ⟦GAP: clan⟧ de Pharaoh da ⟦GAP: most⟧ ⟦GAP: intense⟧ ⟦GAP: agony⟧.
 
-**40:47** ajache se ⟦GAP: quarrel⟧ te ⟦GAP: fire⟧ ⟦GAP: weak⟧ dì da ⟦GAP: those⟧ chi ⟦GAP: arrogant⟧ se ⟦GAP: followers⟧ de ⟦GAP: yours⟧ se donca aurela ca ⟦GAP: portion⟧ de ⟦GAP: fire⟧.
+**40:47** ajache se ⟦GAP: quarrel⟧ te ⟦GAP: fire⟧ ⟦GAP: weak⟧ dì da ⟦GAP: those⟧ chi ⟦GAP: arrogant⟧ se ⟦GAP: followers⟧ de ⟦GAP: yours⟧ se donca ⟦GAP: spare⟧ ca ⟦GAP: portion⟧ de ⟦GAP: fire⟧.
 
 **40:48** ⟦GAP: those⟧ chi ⟦GAP: arrogant⟧ dì se duc te ⟦GAP: it⟧ Die ⟦GAP: judge⟧ danter ⟦GAP: servants⟧.
 
@@ -8604,7 +8604,7 @@ held open with it.
 
 **40:66** dì ie pruibid de ⟦GAP: worship⟧ ⟦GAP: those⟧ se ⟦GAP: invoke⟧ nce Die śën che ⟦GAP: clear⟧ ⟦GAP: revelations⟧ ⟦GAP: come⟧ da ca de ⟦GAP: my⟧ ⟦GAP: lord⟧ y ie cumander da someter da ⟦GAP: lord⟧ de tiera.
 
-**40:67** ⟦GAP: it⟧ ël chi ⟦GAP: created⟧ se de ⟦GAP: dust⟧ donca de udëi donca de ⟦GAP: embryo⟧ donca ël ⟦GAP: brings⟧ se fòra ajache ⟦GAP: infant⟧ donca ël lascer se arjonjer ⟦GAP: your⟧ ⟦GAP: maturity⟧ donca se ⟦GAP: become⟧ ⟦GAP: elderly⟧ ⟦GAP: although⟧ cert de se morir tosc acioche che se arjonjer ⟦GAP: predetermined⟧ vedleza acioche che se capir.
+**40:67** ⟦GAP: it⟧ ël chi ⟦GAP: created⟧ se de ⟦GAP: dust⟧ donca de ⟦GAP: seed⟧ donca de ⟦GAP: embryo⟧ donca ël ⟦GAP: brings⟧ se fòra ajache ⟦GAP: infant⟧ donca ël lascer se arjonjer ⟦GAP: your⟧ ⟦GAP: maturity⟧ donca se ⟦GAP: become⟧ ⟦GAP: elderly⟧ ⟦GAP: although⟧ cert de se morir tosc acioche che se arjonjer ⟦GAP: predetermined⟧ vedleza acioche che se capir.
 
 **40:68** ⟦GAP: it⟧ ël chi dé vita y mort y canche ël ⟦GAP: decides⟧ sun cossa ël canche dì da ⟦GAP: it⟧ y ⟦GAP: it⟧ ⟦GAP: comes⟧ da.
 
@@ -8626,7 +8626,7 @@ held open with it.
 
 **40:77** acioche ⟦GAP: patient⟧ ⟦GAP: promise⟧ de Die ⟦GAP: true⟧ sce se manifester se cert de chel se ⟦GAP: promised⟧ ⟦GAP: them⟧ o tò se da ca da ca se ⟦GAP: returned⟧.
 
-**40:78** se ⟦GAP: sent⟧ ⟦GAP: messengers⟧ do se cert de ⟦GAP: them⟧ se ⟦GAP: told⟧ se ⟦GAP: about⟧ y cert se ne dì se ⟦GAP: about⟧ nia ⟦GAP: messenger⟧ ⟦GAP: bring⟧ ⟦GAP: miracle⟧ ora te partir de Die donca canche cumander de Die ⟦GAP: issued⟧ ⟦GAP: fair⟧ ⟦GAP: judgment⟧ dé y aló y donca ⟦GAP: seekers⟧ de ⟦GAP: vanity⟧ perder.
+**40:78** se ⟦GAP: sent⟧ ⟦GAP: messengers⟧ do se cert de ⟦GAP: them⟧ se ⟦GAP: told⟧ se ⟦GAP: about⟧ y cert se ne dì se ⟦GAP: about⟧ nia ⟦GAP: messenger⟧ ⟦GAP: bring⟧ ⟦GAP: miracle⟧ ora te ⟦GAP: leave⟧ de Die donca canche cumander de Die ⟦GAP: issued⟧ ⟦GAP: fair⟧ ⟦GAP: judgment⟧ dé y aló y donca ⟦GAP: seekers⟧ de ⟦GAP: vanity⟧ perder.
 
 **40:79** Die ël chi ⟦GAP: created⟧ ntern tier per se cert per se da ⟦GAP: ride⟧ y cert se ⟦GAP: eat⟧.
 
@@ -8719,7 +8719,7 @@ held open with it.
 
 **41:37** y de si ⟦GAP: signs⟧ ⟦GAP: night⟧ y dì y surëdl y ⟦GAP: moon⟧ ne ⟦GAP: bow⟧ ju da surëdl ⟦GAP: nor⟧ da ⟦GAP: moon⟧ enveze ⟦GAP: bow⟧ ju da Die chi ⟦GAP: created⟧ ⟦GAP: them⟧ sibe sce ⟦GAP: it⟧ ël che se ⟦GAP: serve⟧.
 
-**41:38** enveze sce se nce stolz ⟦GAP: those⟧ te ⟦GAP: presence⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: praise⟧ ël ⟦GAP: night⟧ y dì y zenza ⟦GAP: ever⟧ montl.
+**41:38** enveze sce se nce stolz ⟦GAP: those⟧ te ⟦GAP: presence⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: praise⟧ ël ⟦GAP: night⟧ y dì y zenza ⟦GAP: ever⟧ ⟦GAP: tiring⟧.
 
 **41:39** y de si ⟦GAP: signs⟧ che se udëi ⟦GAP: land⟧ purempò enveze canche se mander ju aga ⟦GAP: upon⟧ ⟦GAP: it⟧ ⟦GAP: it⟧ ⟦GAP: stirs⟧ y ⟦GAP: grows⟧ ⟦GAP: surely⟧ ël chi ⟦GAP: revived⟧ ⟦GAP: it⟧ ⟦GAP: revive⟧ ⟦GAP: dead⟧ ël bon da duc cossa.
 
@@ -8741,7 +8741,7 @@ held open with it.
 
 **41:48** chel se aussei da ⟦GAP: pray⟧ da do ⟦GAP: forsake⟧ ⟦GAP: them⟧ y se ⟦GAP: realize⟧ che se nia ⟦GAP: escape⟧.
 
-**41:49** uman ⟦GAP: never⟧ montl de ⟦GAP: praying⟧ per bon cossa enveze canche ⟦GAP: adversity⟧ ⟦GAP: afflicts⟧ ël ël ⟦GAP: despairs⟧ y perder ⟦GAP: hope⟧.
+**41:49** uman ⟦GAP: never⟧ ⟦GAP: tires⟧ de ⟦GAP: praying⟧ per bon cossa enveze canche ⟦GAP: adversity⟧ ⟦GAP: afflicts⟧ ël ël ⟦GAP: despairs⟧ y perder ⟦GAP: hope⟧.
 
 **41:50** y canche se lascer ël savei ⟦GAP: mercy⟧ de ca ⟦GAP: after⟧ ⟦GAP: adversity⟧ che ⟦GAP: afflicted⟧ ël ël dì chest ⟦GAP: mine⟧ y ie ne ⟦GAP: think⟧ che ëura ⟦GAP: coming⟧ y ⟦GAP: even⟧ sce ie ⟦GAP: returned⟧ da ⟦GAP: my⟧ ⟦GAP: lord⟧ ie ⟦GAP: very⟧ ⟦GAP: best⟧ con ël se nfurmer ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ de chel se y se fé ⟦GAP: them⟧ savei ⟦GAP: awful⟧ pena.
 
@@ -8770,7 +8770,7 @@ held open with it.
 
 **42:7** ⟦GAP: thus⟧ se ⟦GAP: inspired⟧ se con Arabic Quran che se ⟦GAP: warn⟧ zentrel zità y chi ⟦GAP: around⟧ ⟦GAP: it⟧ y da ⟦GAP: warn⟧ de dì de reunion de chel aló nia ⟦GAP: doubt⟧ grupa te ⟦GAP: garden⟧ y grupa te ⟦GAP: furnace⟧.
 
-**42:8** Die ⟦GAP: willed⟧ ël ⟦GAP: made⟧ ⟦GAP: them⟧ un comuniter enveze ël ⟦GAP: admits⟧ te si ⟦GAP: mercy⟧ ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ ajache per ⟦GAP: wrongdoers⟧ se nia ⟦GAP: protector⟧ y nia ⟦GAP: savior⟧.
+**42:8** Die ⟦GAP: willed⟧ ël ⟦GAP: made⟧ ⟦GAP: them⟧ un ⟦GAP: community⟧ enveze ël ⟦GAP: admits⟧ te si ⟦GAP: mercy⟧ ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ ajache per ⟦GAP: wrongdoers⟧ se nia ⟦GAP: protector⟧ y nia ⟦GAP: savior⟧.
 
 **42:9** o se adotè ⟦GAP: protectors⟧ nce ël enveze Die ⟦GAP: protector⟧ y ël dé vita da ⟦GAP: dead⟧ y ël facultà sön duc cossa.
 
@@ -8786,7 +8786,7 @@ held open with it.
 
 **42:15** da chest jì sun ⟦GAP: inviting⟧ y ⟦GAP: upright⟧ ajache se cumander y ne ⟦GAP: follow⟧ si ⟦GAP: inclinations⟧ y dì ie ⟦GAP: believe⟧ te cochemei ⟦GAP: book⟧ Die ⟦GAP: sent⟧ ju y ie cumander da ⟦GAP: judge⟧ danter se ⟦GAP: equitably⟧ Die ⟦GAP: our⟧ ⟦GAP: lord⟧ y ⟦GAP: your⟧ ⟦GAP: lord⟧ se ⟦GAP: our⟧ ⟦GAP: deeds⟧ y se ⟦GAP: your⟧ ⟦GAP: deeds⟧ lascer aló nia ⟦GAP: quarrel⟧ danter ca y se Die ⟦GAP: bring⟧ ca adum y da ël ⟦GAP: ultimate⟧ ⟦GAP: return⟧.
 
-**42:16** ajache per ⟦GAP: those⟧ chi cunflic ⟦GAP: about⟧ Die ⟦GAP: after⟧ respuender si cherder si ⟦GAP: argument⟧ ⟦GAP: invalid⟧ con si ⟦GAP: lord⟧ y ⟦GAP: upon⟧ ⟦GAP: them⟧ uton ⟦GAP: wrath⟧ y ⟦GAP: grievous⟧ ⟦GAP: torment⟧ ⟦GAP: awaits⟧ ⟦GAP: them⟧.
+**42:16** ajache per ⟦GAP: those⟧ chi cunflic ⟦GAP: about⟧ Die ⟦GAP: after⟧ respuender si cherder si ⟦GAP: argument⟧ ⟦GAP: invalid⟧ con si ⟦GAP: lord⟧ y ⟦GAP: upon⟧ ⟦GAP: them⟧ ⟦GAP: falls⟧ ⟦GAP: wrath⟧ y ⟦GAP: grievous⟧ ⟦GAP: torment⟧ ⟦GAP: awaits⟧ ⟦GAP: them⟧.
 
 **42:17** ⟦GAP: it⟧ Die chi ⟦GAP: revealed⟧ ⟦GAP: book⟧ con ⟦GAP: truth⟧ y bilanz y chel fé se ⟦GAP: realize⟧ che ⟦GAP: perhaps⟧ ëura vejin.
 
@@ -8929,7 +8929,7 @@ held open with it.
 
 **43:32** ⟦GAP: it⟧ se chi assenier ⟦GAP: mercy⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: it⟧ se chi assenier si ⟦GAP: livelihood⟧ te chest vita y se ⟦GAP: elevated⟧ cert de ⟦GAP: them⟧ te degré ⟦GAP: above⟧ auter che cert de ⟦GAP: them⟧ tò auter te servije enveze ⟦GAP: your⟧ Lord’s ⟦GAP: mercy⟧ ⟦GAP: better⟧ co chel se ⟦GAP: amass⟧.
 
-**43:33** ⟦GAP: it⟧ ne che umanità ⟦GAP: become⟧ unic comuniter se ⟦GAP: provided⟧ ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ te ⟦GAP: beneficent⟧ con ⟦GAP: roofs⟧ de ⟦GAP: silver⟧ da si cesa y ⟦GAP: stairways⟧ te chel se ⟦GAP: ascend⟧.
+**43:33** ⟦GAP: it⟧ ne che umanità ⟦GAP: become⟧ unic ⟦GAP: community⟧ se ⟦GAP: provided⟧ ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ te ⟦GAP: beneficent⟧ con ⟦GAP: roofs⟧ de ⟦GAP: silver⟧ da si cesa y ⟦GAP: stairways⟧ te chel se ⟦GAP: ascend⟧.
 
 **43:34** y usc da si cesa y ⟦GAP: furnishings⟧ sun chel se ⟦GAP: recline⟧.
 
@@ -9017,7 +9017,7 @@ held open with it.
 
 **43:76** se ⟦GAP: them⟧ nia ⟦GAP: injustice⟧ enveze ⟦GAP: it⟧ se chi ⟦GAP: unjust⟧.
 
-**43:77** y se ⟦GAP: cry⟧ O Malek lascer ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: finish⟧ ca emaner ël dì se rester.
+**43:77** y se ⟦GAP: cry⟧ O Malek lascer ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: finish⟧ ca ⟦GAP: off⟧ ël dì se rester.
 
 **43:78** se ⟦GAP: given⟧ se ⟦GAP: truth⟧ enveze ⟦GAP: most⟧ de se ⟦GAP: hate⟧ ⟦GAP: truth⟧.
 
@@ -9058,7 +9058,7 @@ held open with it.
 
 **44:6** ajache ⟦GAP: mercy⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ ël udir savei.
 
-**44:7** ⟦GAP: lord⟧ de ⟦GAP: heavens⟧ y tera y chel danter ⟦GAP: them⟧ sce se savei per cialé.
+**44:7** ⟦GAP: lord⟧ de ⟦GAP: heavens⟧ y tera y chel danter ⟦GAP: them⟧ sce se savei per ⟦GAP: sure⟧.
 
 **44:8** aló nia Die enveze ël ël dé vita y gaujer mort ⟦GAP: your⟧ ⟦GAP: lord⟧ y ⟦GAP: lord⟧ de ⟦GAP: your⟧ ⟦GAP: ancestors⟧ de vedleza.
 
@@ -9148,7 +9148,7 @@ held open with it.
 
 **44:51** ajache per ⟦GAP: righteous⟧ se te segurer luega.
 
-**44:52** ⟦GAP: amidst⟧ ⟦GAP: gardens⟧ y ansciuda.
+**44:52** ⟦GAP: amidst⟧ ⟦GAP: gardens⟧ y ⟦GAP: springs⟧.
 
 **44:53** guant te ⟦GAP: silk⟧ y ⟦GAP: brocade⟧ ⟦GAP: facing⟧ un autr.
 
@@ -9221,7 +9221,7 @@ held open with it.
 
 **45:27** da Die ⟦GAP: belongs⟧ ⟦GAP: kingship⟧ de ⟦GAP: heavens⟧ y tera sun dì canche ëura tò luega sun che dì ⟦GAP: falsifiers⟧ perder.
 
-**45:28** se udëi uni comuniter sun si ⟦GAP: knees⟧ uni comuniter cherder da si ⟦GAP: book⟧ anché se ⟦GAP: repaid⟧ per chel se aussei da.
+**45:28** se udëi uni ⟦GAP: community⟧ sun si ⟦GAP: knees⟧ uni ⟦GAP: community⟧ cherder da si ⟦GAP: book⟧ anché se ⟦GAP: repaid⟧ per chel se aussei da.
 
 **45:29** chest ⟦GAP: book⟧ de ⟦GAP: ours⟧ rujené ⟦GAP: about⟧ se te ⟦GAP: truth⟧ se ⟦GAP: transcribing⟧ chel se ⟦GAP: doing⟧.
 
@@ -9272,7 +9272,7 @@ held open with it.
 
 **46:14** chest abitant de ⟦GAP: paradise⟧ ulache se ⟦GAP: dwell⟧ ⟦GAP: forever⟧ ⟦GAP: reward⟧ per chel se aussei da.
 
-**46:15** se ⟦GAP: enjoined⟧ ⟦GAP: upon⟧ berba ⟦GAP: kindness⟧ da si genitor si oma ⟦GAP: carried⟧ ël con ⟦GAP: difficulty⟧ y ⟦GAP: delivered⟧ ël con ⟦GAP: difficulty⟧ si lors y ⟦GAP: weaning⟧ tò trenta mens nchin canche ël arjonjer si ⟦GAP: maturity⟧ y arjonjer caranta an ël dì ⟦GAP: lord⟧ ⟦GAP: enable⟧ ca da ⟦GAP: appreciate⟧ ⟦GAP: blessings⟧ se ⟦GAP: bestowed⟧ ⟦GAP: upon⟧ ca y ⟦GAP: upon⟧ ⟦GAP: my⟧ genitor y da at con ⟦GAP: righteousness⟧ ⟦GAP: pleasing⟧ se y ⟦GAP: improve⟧ ⟦GAP: my⟧ ⟦GAP: children⟧ per ca ie ⟦GAP: sincerely⟧ ⟦GAP: repented⟧ da se y ie de ⟦GAP: those⟧ chi seurander.
+**46:15** se ⟦GAP: enjoined⟧ ⟦GAP: upon⟧ berba ⟦GAP: kindness⟧ da si genitor si oma ⟦GAP: carried⟧ ël con ⟦GAP: difficulty⟧ y ⟦GAP: delivered⟧ ël con ⟦GAP: difficulty⟧ si ⟦GAP: bearing⟧ y ⟦GAP: weaning⟧ tò trenta mens nchin canche ël arjonjer si ⟦GAP: maturity⟧ y arjonjer caranta an ël dì ⟦GAP: lord⟧ ⟦GAP: enable⟧ ca da ⟦GAP: appreciate⟧ ⟦GAP: blessings⟧ se ⟦GAP: bestowed⟧ ⟦GAP: upon⟧ ca y ⟦GAP: upon⟧ ⟦GAP: my⟧ genitor y da at con ⟦GAP: righteousness⟧ ⟦GAP: pleasing⟧ se y ⟦GAP: improve⟧ ⟦GAP: my⟧ ⟦GAP: children⟧ per ca ie ⟦GAP: sincerely⟧ ⟦GAP: repented⟧ da se y ie de ⟦GAP: those⟧ chi seurander.
 
 **46:16** ⟦GAP: those⟧ se de ⟦GAP: whom⟧ se ⟦GAP: accept⟧ ⟦GAP: best⟧ de si ⟦GAP: deeds⟧ y se ⟦GAP: overlook⟧ si ⟦GAP: misdeeds⟧ danter ⟦GAP: dwellers⟧ de ⟦GAP: paradise⟧ ⟦GAP: promise⟧ de ⟦GAP: truth⟧ chel se ⟦GAP: promised⟧.
 
@@ -9308,7 +9308,7 @@ held open with it.
 
 **46:32** ël chi ne respuender cherder da Die ne ⟦GAP: escape⟧ sun tera y nia ⟦GAP: protectors⟧ nce ël ⟦GAP: those⟧ te ⟦GAP: obvious⟧ fal.
 
-**46:33** se ne ⟦GAP: realize⟧ che Die chi ⟦GAP: created⟧ ⟦GAP: heavens⟧ y tera y ⟦GAP: never⟧ montl te ⟦GAP: creating⟧ ⟦GAP: them⟧ bon da ⟦GAP: revive⟧ ⟦GAP: dead⟧ sci ⟦GAP: indeed⟧ ël ⟦GAP: capable⟧ de ⟦GAP: everything⟧.
+**46:33** se ne ⟦GAP: realize⟧ che Die chi ⟦GAP: created⟧ ⟦GAP: heavens⟧ y tera y ⟦GAP: never⟧ ⟦GAP: tired⟧ te ⟦GAP: creating⟧ ⟦GAP: them⟧ bon da ⟦GAP: revive⟧ ⟦GAP: dead⟧ sci ⟦GAP: indeed⟧ ël ⟦GAP: capable⟧ de ⟦GAP: everything⟧.
 
 **46:34** sun dì canche ⟦GAP: those⟧ chi ⟦GAP: disbelieved⟧ present da ⟦GAP: fire⟧ chest ne ⟦GAP: real⟧ se dì sci ⟦GAP: indeed⟧ te ⟦GAP: our⟧ ⟦GAP: lord⟧ ël dì donca savei ⟦GAP: suffering⟧ per ⟦GAP: disbelieved⟧.
 
@@ -9323,7 +9323,7 @@ held open with it.
 
 **47:3** che ajache ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ ⟦GAP: follow⟧ ⟦GAP: falsehoods⟧ entant ⟦GAP: those⟧ chi ⟦GAP: believe⟧ ⟦GAP: follow⟧ ⟦GAP: truth⟧ de si ⟦GAP: lord⟧ Die ⟦GAP: thus⟧ ⟦GAP: cites⟧ per popul si ⟦GAP: examples⟧.
 
-**47:4** canche se ⟦GAP: encounter⟧ ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ scioper te si ⟦GAP: necks⟧ donca canche se ⟦GAP: routed⟧ ⟦GAP: them⟧ chibl ⟦GAP: them⟧ ⟦GAP: firmly⟧ donca sibe ⟦GAP: release⟧ ⟦GAP: them⟧ te grazia o te ⟦GAP: ransom⟧ nchin vera ⟦GAP: lays⟧ ju si ⟦GAP: burdens⟧ Die ⟦GAP: willed⟧ ël ⟦GAP: defeated⟧ ⟦GAP: them⟧ se enveze ël ⟦GAP: thus⟧ proa cert de se te mesun de auter ajache per ⟦GAP: those⟧ chi ⟦GAP: killed⟧ te moda de Die ël ne lascer si ⟦GAP: deeds⟧ jì da ⟦GAP: waste⟧.
+**47:4** canche se ⟦GAP: encounter⟧ ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ ⟦GAP: strike⟧ te si ⟦GAP: necks⟧ donca canche se ⟦GAP: routed⟧ ⟦GAP: them⟧ ⟦GAP: bind⟧ ⟦GAP: them⟧ ⟦GAP: firmly⟧ donca sibe ⟦GAP: release⟧ ⟦GAP: them⟧ te grazia o te ⟦GAP: ransom⟧ nchin vera ⟦GAP: lays⟧ ju si ⟦GAP: burdens⟧ Die ⟦GAP: willed⟧ ël ⟦GAP: defeated⟧ ⟦GAP: them⟧ se enveze ël ⟦GAP: thus⟧ proa cert de se te mesun de auter ajache per ⟦GAP: those⟧ chi ⟦GAP: killed⟧ te moda de Die ël ne lascer si ⟦GAP: deeds⟧ jì da ⟦GAP: waste⟧.
 
 **47:5** ël ⟦GAP: guide⟧ ⟦GAP: them⟧ y ⟦GAP: improve⟧ si stat de ⟦GAP: mind⟧.
 
@@ -9410,7 +9410,7 @@ held open with it.
 
 **48:7** da Die ⟦GAP: belong⟧ ⟦GAP: troops⟧ de ⟦GAP: heavens⟧ y tera Die ⟦GAP: mighty⟧ y ⟦GAP: wise⟧.
 
-**48:8** se ⟦GAP: sent⟧ se ajache ⟦GAP: witness⟧ y lors de bon nuef y ⟦GAP: warner⟧.
+**48:8** se ⟦GAP: sent⟧ se ajache ⟦GAP: witness⟧ y ⟦GAP: bearer⟧ de bon nuef y ⟦GAP: warner⟧.
 
 **48:9** che se ⟦GAP: believe⟧ te Die y si ⟦GAP: messenger⟧ y sustenir ël y ⟦GAP: honor⟧ ël y ⟦GAP: praise⟧ ël ⟦GAP: morning⟧ y ⟦GAP: evening⟧.
 
@@ -9479,7 +9479,7 @@ held open with it.
 
 **49:11** O se chi ⟦GAP: believe⟧ nia popul ⟦GAP: ridicule⟧ auter popul per se ⟦GAP: better⟧ co se ⟦GAP: nor⟧ nia ⟦GAP: women⟧ ⟦GAP: ridicule⟧ auter ⟦GAP: women⟧ per se ⟦GAP: better⟧ co se ⟦GAP: nor⟧ se ⟦GAP: slander⟧ un autr ⟦GAP: nor⟧ se ⟦GAP: insult⟧ un autr con inom ⟦GAP: evil⟧ ⟦GAP: return⟧ da ⟦GAP: wickedness⟧ ⟦GAP: after⟧ arjonjer crëidum chi ne ⟦GAP: repent⟧ chest ⟦GAP: wrongdoers⟧.
 
-**49:12** O se chi ⟦GAP: believe⟧ schiver ⟦GAP: most⟧ ⟦GAP: suspicion⟧ cert ⟦GAP: suspicion⟧ ⟦GAP: sinful⟧ y ne ⟦GAP: spy⟧ sun un autr ⟦GAP: nor⟧ ⟦GAP: backbite⟧ un autr nia de se coche da ⟦GAP: eat⟧ ⟦GAP: flesh⟧ de si ⟦GAP: dead⟧ ⟦GAP: brother⟧ se ⟦GAP: detest⟧ ⟦GAP: it⟧ acioche rester ⟦GAP: mindful⟧ de Die Die ⟦GAP: most⟧ ⟦GAP: relenting⟧ ⟦GAP: most⟧ ⟦GAP: merciful⟧.
+**49:12** O se chi ⟦GAP: believe⟧ schiver ⟦GAP: most⟧ ⟦GAP: suspicion⟧ cert ⟦GAP: suspicion⟧ ⟦GAP: sinful⟧ y ne ⟦GAP: spy⟧ sun un autr ⟦GAP: nor⟧ ⟦GAP: backbite⟧ un autr nia de se ⟦GAP: like⟧ da ⟦GAP: eat⟧ ⟦GAP: flesh⟧ de si ⟦GAP: dead⟧ ⟦GAP: brother⟧ se ⟦GAP: detest⟧ ⟦GAP: it⟧ acioche rester ⟦GAP: mindful⟧ de Die Die ⟦GAP: most⟧ ⟦GAP: relenting⟧ ⟦GAP: most⟧ ⟦GAP: merciful⟧.
 
 **49:13** O popul se ⟦GAP: created⟧ se de ⟦GAP: male⟧ y ⟦GAP: female⟧ y ⟦GAP: made⟧ se raza y ⟦GAP: tribes⟧ che se savei un autr ⟦GAP: best⟧ danter se te ⟦GAP: sight⟧ de Die ⟦GAP: most⟧ ⟦GAP: righteous⟧ Die ⟦GAP: all-knowing⟧ Well-Experienced.
 
@@ -9514,7 +9514,7 @@ held open with it.
 
 **50:9** y se ⟦GAP: brought⟧ ju de ⟦GAP: sky⟧ ⟦GAP: blessed⟧ aga y produjer con ⟦GAP: it⟧ ⟦GAP: gardens⟧ y ⟦GAP: grain⟧ da ⟦GAP: harvest⟧.
 
-**50:10** y ⟦GAP: soaring⟧ ⟦GAP: palm⟧ lën con ⟦GAP: clustered⟧ data.
+**50:10** y ⟦GAP: soaring⟧ ⟦GAP: palm⟧ lën con ⟦GAP: clustered⟧ ⟦GAP: dates⟧.
 
 **50:11** ajache ⟦GAP: sustenance⟧ per ⟦GAP: servants⟧ y se ⟦GAP: revive⟧ ⟦GAP: thereby⟧ ⟦GAP: dead⟧ paesc ⟦GAP: likewise⟧ ⟦GAP: resurrection⟧.
 
@@ -9528,7 +9528,7 @@ held open with it.
 
 **50:16** se ⟦GAP: created⟧ uman y se savei chel si ⟦GAP: soul⟧ ⟦GAP: whispers⟧ da ël se vejin da ël co si ⟦GAP: jugular⟧ ⟦GAP: vein⟧.
 
-**50:17** ajache doi ⟦GAP: receivers⟧ rezever ⟦GAP: seated⟧ da dërt y da ciancané.
+**50:17** ajache doi ⟦GAP: receivers⟧ rezever ⟦GAP: seated⟧ da dërt y da ⟦GAP: left⟧.
 
 **50:18** ne parola ël ⟦GAP: utter⟧ enveze aló cialé te ël ⟦GAP: ready⟧.
 
@@ -9536,7 +9536,7 @@ held open with it.
 
 **50:20** y ⟦GAP: trumpet⟧ ⟦GAP: blown⟧ chest ⟦GAP: promised⟧ dì.
 
-**50:21** y uni ⟦GAP: soul⟧ ⟦GAP: come⟧ inant ⟦GAP: accompanied⟧ te avisé y ⟦GAP: witness⟧.
+**50:21** y uni ⟦GAP: soul⟧ ⟦GAP: come⟧ inant ⟦GAP: accompanied⟧ te ⟦GAP: driver⟧ y ⟦GAP: witness⟧.
 
 **50:22** se te ⟦GAP: neglect⟧ de chest acioche se ⟦GAP: lifted⟧ ⟦GAP: your⟧ ⟦GAP: screen⟧ de se y ⟦GAP: your⟧ ⟦GAP: vision⟧ anché ⟦GAP: keen⟧.
 
@@ -9556,7 +9556,7 @@ held open with it.
 
 **50:30** sun dì canche se dì da ⟦GAP: hell⟧ se pien y ⟦GAP: it⟧ dì aló nia plu.
 
-**50:31** y ⟦GAP: paradise⟧ ⟦GAP: brought⟧ śaré da ⟦GAP: pious⟧ ne ⟦GAP: far⟧ ⟦GAP: away⟧.
+**50:31** y ⟦GAP: paradise⟧ ⟦GAP: brought⟧ ⟦GAP: closer⟧ da ⟦GAP: pious⟧ ne ⟦GAP: far⟧ ⟦GAP: away⟧.
 
 **50:32** chest chel se ⟦GAP: promised⟧ per uni ⟦GAP: careful⟧ ⟦GAP: penitent⟧.
 
@@ -9591,7 +9591,7 @@ held open with it.
 
 **51:1** te ⟦GAP: spreaders⟧ defujion.
 
-**51:2** y ⟦GAP: those⟧ dejeujament cèria.
+**51:2** y ⟦GAP: those⟧ ⟦GAP: carrying⟧ cèria.
 
 **51:3** y ⟦GAP: those⟧ tramuder ⟦GAP: gently⟧.
 
@@ -9617,7 +9617,7 @@ held open with it.
 
 **51:14** savei ⟦GAP: your⟧ ⟦GAP: ordeal⟧ chest chel se aussei da ⟦GAP: challenge⟧.
 
-**51:15** enveze ⟦GAP: pious⟧ ⟦GAP: amidst⟧ ⟦GAP: gardens⟧ y ansciuda.
+**51:15** enveze ⟦GAP: pious⟧ ⟦GAP: amidst⟧ ⟦GAP: gardens⟧ y ⟦GAP: springs⟧.
 
 **51:16** rezever chel si ⟦GAP: lord⟧ ⟦GAP: given⟧ ⟦GAP: them⟧ se ⟦GAP: virtuous⟧ do che.
 
@@ -9629,7 +9629,7 @@ held open with it.
 
 **51:20** y sun tera ⟦GAP: signs⟧ per ⟦GAP: convinced⟧.
 
-**51:21** y dé ⟦GAP: yourselves⟧ se ne udëi.
+**51:21** y ⟦GAP: within⟧ ⟦GAP: yourselves⟧ se ne udëi.
 
 **51:22** y te ⟦GAP: heaven⟧ ⟦GAP: your⟧ ⟦GAP: livelihood⟧ y chel se ⟦GAP: promised⟧.
 
@@ -9661,7 +9661,7 @@ held open with it.
 
 **51:36** enveze ⟦GAP: found⟧ te ⟦GAP: it⟧ ⟦GAP: only⟧ un ⟦GAP: household⟧ de Muslims.
 
-**51:37** y se ciancané te ⟦GAP: it⟧ ⟦GAP: sign⟧ per ⟦GAP: those⟧ chi ⟦GAP: fear⟧ ⟦GAP: painful⟧ pena.
+**51:37** y se ⟦GAP: left⟧ te ⟦GAP: it⟧ ⟦GAP: sign⟧ per ⟦GAP: those⟧ chi ⟦GAP: fear⟧ ⟦GAP: painful⟧ pena.
 
 **51:38** y te Moses se ⟦GAP: sent⟧ ël da Pharaoh con ⟦GAP: clear⟧ autorità.
 
@@ -9671,7 +9671,7 @@ held open with it.
 
 **51:41** y te Aad se ⟦GAP: unleashed⟧ contra ⟦GAP: them⟧ ⟦GAP: devastating⟧ ⟦GAP: wind⟧.
 
-**51:42** ⟦GAP: it⟧ aurela nia ⟦GAP: it⟧ ⟦GAP: came⟧ ⟦GAP: upon⟧ enveze ⟦GAP: rendered⟧ ⟦GAP: it⟧ coche ⟦GAP: decayed⟧ danejer.
+**51:42** ⟦GAP: it⟧ ⟦GAP: spared⟧ nia ⟦GAP: it⟧ ⟦GAP: came⟧ ⟦GAP: upon⟧ enveze ⟦GAP: rendered⟧ ⟦GAP: it⟧ coche ⟦GAP: decayed⟧ danejer.
 
 **51:43** y te Thamood se ⟦GAP: told⟧ goder ⟦GAP: yourselves⟧ per entant.
 
@@ -9746,7 +9746,7 @@ held open with it.
 
 **52:17** enveze ⟦GAP: righteous⟧ ⟦GAP: amid⟧ ⟦GAP: gardens⟧ y ⟦GAP: bliss⟧.
 
-**52:18** goder chel si ⟦GAP: lord⟧ ⟦GAP: given⟧ ⟦GAP: them⟧ y si ⟦GAP: lord⟧ aurela ⟦GAP: them⟧ ⟦GAP: suffering⟧ de ⟦GAP: hell⟧.
+**52:18** goder chel si ⟦GAP: lord⟧ ⟦GAP: given⟧ ⟦GAP: them⟧ y si ⟦GAP: lord⟧ ⟦GAP: spared⟧ ⟦GAP: them⟧ ⟦GAP: suffering⟧ de ⟦GAP: hell⟧.
 
 **52:19** ⟦GAP: eat⟧ y ⟦GAP: drink⟧ ⟦GAP: happily⟧ per chel se aussei da.
 
@@ -9764,7 +9764,7 @@ held open with it.
 
 **52:26** se dì do chest se ⟦GAP: fearful⟧ per ⟦GAP: our⟧ ⟦GAP: families⟧.
 
-**52:27** enveze Die ⟦GAP: blessed⟧ ca y aurela ca ⟦GAP: agony⟧ de Fiery ⟦GAP: winds⟧.
+**52:27** enveze Die ⟦GAP: blessed⟧ ca y ⟦GAP: spared⟧ ca ⟦GAP: agony⟧ de Fiery ⟦GAP: winds⟧.
 
 **52:28** do chest se aussei da ⟦GAP: pray⟧ da ël ël bon ⟦GAP: compassionate⟧.
 
@@ -9798,7 +9798,7 @@ held open with it.
 
 **52:43** o se Die nce Die Die ⟦GAP: transcends⟧ chel se ⟦GAP: associate⟧.
 
-**52:44** ⟦GAP: even⟧ sce se da udëi ⟦GAP: lumps⟧ de ⟦GAP: sky⟧ uton ju se dì ⟦GAP: mass⟧ de ⟦GAP: clouds⟧.
+**52:44** ⟦GAP: even⟧ sce se da udëi ⟦GAP: lumps⟧ de ⟦GAP: sky⟧ ⟦GAP: falling⟧ ju se dì ⟦GAP: mass⟧ de ⟦GAP: clouds⟧.
 
 **52:45** acioche partir ⟦GAP: them⟧ nchin se ⟦GAP: meet⟧ si dì te chel se ⟦GAP: stunned⟧.
 
@@ -9829,7 +9829,7 @@ held open with it.
 
 **53:8** donca ël ⟦GAP: came⟧ vejin y ⟦GAP: hovered⟧ ⟦GAP: around⟧.
 
-**53:9** ël dé doi ⟦GAP: bows’⟧ ⟦GAP: length⟧ o śaré.
+**53:9** ël ⟦GAP: within⟧ doi ⟦GAP: bows’⟧ ⟦GAP: length⟧ o ⟦GAP: closer⟧.
 
 **53:10** donca ël ⟦GAP: revealed⟧ da si ⟦GAP: servant⟧ chel ël ⟦GAP: revealed⟧.
 
@@ -9887,7 +9887,7 @@ held open with it.
 
 **53:37** y de Abraham chi ⟦GAP: fulfilled⟧.
 
-**53:38** che nia ⟦GAP: soul⟧ lors ⟦GAP: burdens⟧ de autr ⟦GAP: soul⟧.
+**53:38** che nia ⟦GAP: soul⟧ ⟦GAP: bears⟧ ⟦GAP: burdens⟧ de autr ⟦GAP: soul⟧.
 
 **53:39** y che uman arjonjer ⟦GAP: only⟧ chel ël ⟦GAP: strives⟧ per.
 
@@ -9913,7 +9913,7 @@ held open with it.
 
 **53:50** y che ⟦GAP: it⟧ ël chi ⟦GAP: destroyed⟧ prim Aad.
 
-**53:51** y Thamood aurela nia un.
+**53:51** y Thamood ⟦GAP: sparing⟧ nia un.
 
 **53:52** y popul de Noah do che per se ⟦GAP: most⟧ ⟦GAP: unjust⟧ y ⟦GAP: most⟧ ⟦GAP: oppressive⟧.
 
@@ -9962,13 +9962,13 @@ held open with it.
 
 **54:11** acioche se daviert ⟦GAP: floodgates⟧ de ⟦GAP: heaven⟧ con aga ⟦GAP: pouring⟧ ju.
 
-**54:12** y se ⟦GAP: made⟧ tera ⟦GAP: burst⟧ con ansciuda y aga ⟦GAP: met⟧ per ⟦GAP: purpose⟧ ⟦GAP: already⟧ ⟦GAP: destined⟧.
+**54:12** y se ⟦GAP: made⟧ tera ⟦GAP: burst⟧ con ⟦GAP: springs⟧ y aga ⟦GAP: met⟧ per ⟦GAP: purpose⟧ ⟦GAP: already⟧ ⟦GAP: destined⟧.
 
 **54:13** y se ⟦GAP: carried⟧ ël sun artejanat de ⟦GAP: planks⟧ y ⟦GAP: nails⟧.
 
 **54:14** ⟦GAP: sailing⟧ do ⟦GAP: our⟧ ogle ⟦GAP: reward⟧ per ël chi ⟦GAP: rejected⟧.
 
-**54:15** y se ciancané ⟦GAP: it⟧ ajache ⟦GAP: sign⟧ aló zachei chi tò ⟦GAP: heed⟧.
+**54:15** y se ⟦GAP: left⟧ ⟦GAP: it⟧ ajache ⟦GAP: sign⟧ aló zachei chi tò ⟦GAP: heed⟧.
 
 **54:16** acioche co ⟦GAP: my⟧ pena y ⟦GAP: my⟧ ⟦GAP: warnings⟧.
 
@@ -10006,7 +10006,7 @@ held open with it.
 
 **54:33** popul de ⟦GAP: lot⟧ ⟦GAP: rejected⟧ ⟦GAP: warnings⟧.
 
-**54:34** se ⟦GAP: unleashed⟧ ⟦GAP: upon⟧ ⟦GAP: them⟧ manifester de ⟦GAP: stones⟧ ora per familia de ⟦GAP: lot⟧ se ⟦GAP: rescued⟧ ⟦GAP: them⟧ te ⟦GAP: dawn⟧.
+**54:34** se ⟦GAP: unleashed⟧ ⟦GAP: upon⟧ ⟦GAP: them⟧ ⟦GAP: shower⟧ de ⟦GAP: stones⟧ ora per familia de ⟦GAP: lot⟧ se ⟦GAP: rescued⟧ ⟦GAP: them⟧ te ⟦GAP: dawn⟧.
 
 **54:35** ⟦GAP: blessing⟧ de ca ⟦GAP: thus⟧ se ⟦GAP: reward⟧ ⟦GAP: thankful⟧.
 
@@ -10151,7 +10151,7 @@ held open with it.
 
 **55:49** acioche chel de ⟦GAP: your⟧ Lord’s ⟦GAP: marvels⟧ se ⟦GAP: deny⟧.
 
-**55:50** te ⟦GAP: them⟧ doi ⟦GAP: flowing⟧ ansciuda.
+**55:50** te ⟦GAP: them⟧ doi ⟦GAP: flowing⟧ ⟦GAP: springs⟧.
 
 **55:51** acioche chel de ⟦GAP: your⟧ Lord’s ⟦GAP: marvels⟧ se ⟦GAP: deny⟧.
 
@@ -10159,7 +10159,7 @@ held open with it.
 
 **55:53** acioche chel de ⟦GAP: your⟧ Lord’s ⟦GAP: marvels⟧ se ⟦GAP: deny⟧.
 
-**55:54** ⟦GAP: reclining⟧ sun ⟦GAP: furnishings⟧ cunsuntif con ⟦GAP: brocade⟧ y ⟦GAP: fruits⟧ de doi ⟦GAP: gardens⟧ vejin te man.
+**55:54** ⟦GAP: reclining⟧ sun ⟦GAP: furnishings⟧ ⟦GAP: lined⟧ con ⟦GAP: brocade⟧ y ⟦GAP: fruits⟧ de doi ⟦GAP: gardens⟧ vejin te man.
 
 **55:55** acioche chel de ⟦GAP: your⟧ Lord’s ⟦GAP: marvels⟧ se ⟦GAP: deny⟧.
 
@@ -10183,7 +10183,7 @@ held open with it.
 
 **55:65** acioche chel de ⟦GAP: your⟧ Lord’s ⟦GAP: marvels⟧ se ⟦GAP: deny⟧.
 
-**55:66** te ⟦GAP: them⟧ doi ⟦GAP: gushing⟧ ansciuda.
+**55:66** te ⟦GAP: them⟧ doi ⟦GAP: gushing⟧ ⟦GAP: springs⟧.
 
 **55:67** acioche chel de ⟦GAP: your⟧ Lord’s ⟦GAP: marvels⟧ se ⟦GAP: deny⟧.
 
@@ -10228,7 +10228,7 @@ held open with it.
 
 **56:8** ⟦GAP: those⟧ sun dërt chel de ⟦GAP: those⟧ sun dërt.
 
-**56:9** y ⟦GAP: those⟧ sun ciancané chel de ⟦GAP: those⟧ sun ciancané.
+**56:9** y ⟦GAP: those⟧ sun ⟦GAP: left⟧ chel de ⟦GAP: those⟧ sun ⟦GAP: left⟧.
 
 **56:10** y ⟦GAP: forerunners⟧ ⟦GAP: forerunners⟧.
 
@@ -10292,7 +10292,7 @@ held open with it.
 
 **56:40** y ⟦GAP: throng⟧ de ⟦GAP: latecomers⟧.
 
-**56:41** y ⟦GAP: those⟧ sun ciancané chel de ⟦GAP: those⟧ sun ciancané.
+**56:41** y ⟦GAP: those⟧ sun ⟦GAP: left⟧ chel de ⟦GAP: those⟧ sun ⟦GAP: left⟧.
 
 **56:42** ⟦GAP: amid⟧ ⟦GAP: searing⟧ ⟦GAP: wind⟧ y ⟦GAP: boiling⟧ aga.
 
@@ -10431,7 +10431,7 @@ held open with it.
 
 **57:12** sun dì canche se udëi ⟦GAP: believing⟧ ⟦GAP: men⟧ y ⟦GAP: believing⟧ ⟦GAP: women⟧ si lum emaner ⟦GAP: ahead⟧ de ⟦GAP: them⟧ y da si dërt bon nuef per se anché ⟦GAP: gardens⟧ sot chel ruf ⟦GAP: flow⟧ ⟦GAP: dwelling⟧ ⟦GAP: therein⟧ ⟦GAP: forever⟧ che gran ⟦GAP: triumph⟧.
 
-**57:13** sun dì canche ⟦GAP: hypocritical⟧ ⟦GAP: men⟧ y ⟦GAP: hypocritical⟧ ⟦GAP: women⟧ dì da ⟦GAP: those⟧ chi ⟦GAP: believed⟧ ⟦GAP: wait⟧ per ca lascer ca ⟦GAP: absorb⟧ cert de ⟦GAP: your⟧ lum ⟦GAP: it⟧ ⟦GAP: said⟧ jì insom do se y ⟦GAP: seek⟧ lum ⟦GAP: wall⟧ ⟦GAP: raised⟧ danter ⟦GAP: them⟧ te chel usc dé ⟦GAP: it⟧ ⟦GAP: mercy⟧ y fòra ⟦GAP: it⟧ ⟦GAP: agony⟧.
+**57:13** sun dì canche ⟦GAP: hypocritical⟧ ⟦GAP: men⟧ y ⟦GAP: hypocritical⟧ ⟦GAP: women⟧ dì da ⟦GAP: those⟧ chi ⟦GAP: believed⟧ ⟦GAP: wait⟧ per ca lascer ca ⟦GAP: absorb⟧ cert de ⟦GAP: your⟧ lum ⟦GAP: it⟧ ⟦GAP: said⟧ jì insom do se y ⟦GAP: seek⟧ lum ⟦GAP: wall⟧ ⟦GAP: raised⟧ danter ⟦GAP: them⟧ te chel usc ⟦GAP: within⟧ ⟦GAP: it⟧ ⟦GAP: mercy⟧ y fòra ⟦GAP: it⟧ ⟦GAP: agony⟧.
 
 **57:14** se cherder da ⟦GAP: them⟧ se ne con se se dì sci enveze se ⟦GAP: cheated⟧ ⟦GAP: your⟧ ⟦GAP: souls⟧ y ⟦GAP: waited⟧ y ⟦GAP: doubted⟧ y ⟦GAP: became⟧ ⟦GAP: deluded⟧ te ⟦GAP: wishful⟧ ⟦GAP: thinking⟧ nchin cumander de Die ⟦GAP: arrived⟧ y ⟦GAP: arrogance⟧ ⟦GAP: deceived⟧ se respet Die.
 
@@ -10447,7 +10447,7 @@ held open with it.
 
 **57:20** savei che ⟦GAP: worldly⟧ vita ⟦GAP: only⟧ jughé y ⟦GAP: distraction⟧ y ⟦GAP: glitter⟧ y ⟦GAP: boasting⟧ danter se y ⟦GAP: rivalry⟧ te ⟦GAP: wealth⟧ y ⟦GAP: children⟧ ⟦GAP: it⟧ coche ⟦GAP: rainfall⟧ che produjer ⟦GAP: plants⟧ y ⟦GAP: delights⟧ ⟦GAP: disbelievers⟧ enveze donca ⟦GAP: it⟧ ⟦GAP: withers⟧ y se udëi ⟦GAP: it⟧ ⟦GAP: yellowing⟧ y donca ⟦GAP: it⟧ ⟦GAP: becomes⟧ ⟦GAP: debris⟧ entant te ⟦GAP: hereafter⟧ aló ⟦GAP: severe⟧ ⟦GAP: agony⟧ y ⟦GAP: forgiveness⟧ de Die y azetazion vita de chest tiera nia enveze gudiment de ⟦GAP: vanity⟧.
 
-**57:21** raza encontra ⟦GAP: forgiveness⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ y ⟦GAP: garden⟧ ajache ⟦GAP: vast⟧ ajache ⟦GAP: heavens⟧ y tera precostitur per ⟦GAP: those⟧ chi ⟦GAP: believe⟧ te Die y si ⟦GAP: messengers⟧ che grazia de Die ël ⟦GAP: bestows⟧ ⟦GAP: it⟧ sun ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ Die ⟦GAP: possessor⟧ de ⟦GAP: immense⟧ grazia.
+**57:21** ⟦GAP: race⟧ encontra ⟦GAP: forgiveness⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ y ⟦GAP: garden⟧ ajache ⟦GAP: vast⟧ ajache ⟦GAP: heavens⟧ y tera precostitur per ⟦GAP: those⟧ chi ⟦GAP: believe⟧ te Die y si ⟦GAP: messengers⟧ che grazia de Die ël ⟦GAP: bestows⟧ ⟦GAP: it⟧ sun ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ Die ⟦GAP: possessor⟧ de ⟦GAP: immense⟧ grazia.
 
 **57:22** nia ⟦GAP: calamity⟧ ⟦GAP: occurs⟧ sun tera o te ⟦GAP: your⟧ ⟦GAP: souls⟧ enveze ⟦GAP: it⟧ te ⟦GAP: book⟧ ⟦GAP: even⟧ do se fé ⟦GAP: it⟧ ⟦GAP: happen⟧ che ⟦GAP: easy⟧ per Die.
 
@@ -10457,7 +10457,7 @@ held open with it.
 
 **57:25** se ⟦GAP: sent⟧ ⟦GAP: our⟧ ⟦GAP: messengers⟧ con ⟦GAP: clear⟧ proa y se ⟦GAP: sent⟧ ju con ⟦GAP: them⟧ ⟦GAP: book⟧ y bilanz che umanità ⟦GAP: uphold⟧ giustizia y se ⟦GAP: sent⟧ ju ⟦GAP: iron⟧ te chel ⟦GAP: violent⟧ forza y pro per umanità che Die savei chi sustenir ël y si ⟦GAP: messengers⟧ ⟦GAP: invisibly⟧ Die ⟦GAP: strong⟧ y ⟦GAP: powerful⟧.
 
-**57:26** se ⟦GAP: sent⟧ Noah y Abraham y funded te si cunsuntif ⟦GAP: prophethood⟧ y ⟦GAP: scripture⟧ cert de ⟦GAP: them⟧ ⟦GAP: guided⟧ enveze truep de ⟦GAP: them⟧ ⟦GAP: sinners⟧.
+**57:26** se ⟦GAP: sent⟧ Noah y Abraham y funded te si ⟦GAP: line⟧ ⟦GAP: prophethood⟧ y ⟦GAP: scripture⟧ cert de ⟦GAP: them⟧ ⟦GAP: guided⟧ enveze truep de ⟦GAP: them⟧ ⟦GAP: sinners⟧.
 
 **57:27** donca se ⟦GAP: sent⟧ te si ⟦GAP: wake⟧ ⟦GAP: our⟧ ⟦GAP: messengers⟧ y ⟦GAP: followed⟧ ⟦GAP: up⟧ con Jesus muton de Mary y se ⟦GAP: gave⟧ ël Gospel y ⟦GAP: instilled⟧ te ⟦GAP: hearts⟧ de ⟦GAP: those⟧ chi ⟦GAP: followed⟧ ël ⟦GAP: compassion⟧ y ⟦GAP: mercy⟧ enveze ajache per ⟦GAP: monasticism⟧ chel se ⟦GAP: invented⟧ se ne ⟦GAP: ordain⟧ ⟦GAP: it⟧ per ⟦GAP: them⟧ ⟦GAP: only⟧ da ⟦GAP: seek⟧ Die apurvazion enveze se ne usserver ⟦GAP: it⟧ con si spieter usservanza acioche se ⟦GAP: gave⟧ ⟦GAP: those⟧ de ⟦GAP: them⟧ chi ⟦GAP: believed⟧ si ⟦GAP: reward⟧ enveze truep de ⟦GAP: them⟧ ⟦GAP: sinful⟧.
 
@@ -10482,17 +10482,17 @@ held open with it.
 
 **58:7** se ne ⟦GAP: realize⟧ che Die savei ⟦GAP: everything⟧ te ⟦GAP: heavens⟧ y ⟦GAP: everything⟧ sun tera aló nia sucrët ⟦GAP: counsel⟧ danter trei enveze ël si ⟦GAP: fourth⟧ ⟦GAP: nor⟧ danter cinch enveze ël si ⟦GAP: sixth⟧ ⟦GAP: nor⟧ mendr co che ⟦GAP: nor⟧ plu enveze ël con ⟦GAP: them⟧ ⟦GAP: wherever⟧ se donca sun dì de ⟦GAP: resurrection⟧ ël nfurmer ⟦GAP: them⟧ de chel se Die ⟦GAP: knowledge⟧ de ⟦GAP: everything⟧.
 
-**58:8** se ne ⟦GAP: those⟧ chi pruibid de ⟦GAP: conspiring⟧ ⟦GAP: secretly⟧ enveze donca ⟦GAP: reverted⟧ da chel se pruibid de se ⟦GAP: conspire⟧ da ⟦GAP: commit⟧ ⟦GAP: sin⟧ y ⟦GAP: aggression⟧ y ⟦GAP: defiance⟧ de ⟦GAP: messenger⟧ y canche se ⟦GAP: come⟧ da se se ⟦GAP: greet⟧ se con ⟦GAP: greeting⟧ che Die ⟦GAP: never⟧ ⟦GAP: greeted⟧ se con y se dì dé se ciuldì Die ne ⟦GAP: punish⟧ ca per chel se dì ⟦GAP: hell⟧ ⟦GAP: enough⟧ per ⟦GAP: them⟧ se ⟦GAP: roast⟧ te ⟦GAP: it⟧ chel ⟦GAP: miserable⟧ ⟦GAP: destiny⟧.
+**58:8** se ⟦GAP: noted⟧ ⟦GAP: those⟧ chi pruibid de ⟦GAP: conspiring⟧ ⟦GAP: secretly⟧ enveze donca ⟦GAP: reverted⟧ da chel se pruibid de se ⟦GAP: conspire⟧ da ⟦GAP: commit⟧ ⟦GAP: sin⟧ y ⟦GAP: aggression⟧ y ⟦GAP: defiance⟧ de ⟦GAP: messenger⟧ y canche se ⟦GAP: come⟧ da se se ⟦GAP: greet⟧ se con ⟦GAP: greeting⟧ che Die ⟦GAP: never⟧ ⟦GAP: greeted⟧ se con y se dì ⟦GAP: within⟧ se ciuldì Die ne ⟦GAP: punish⟧ ca per chel se dì ⟦GAP: hell⟧ ⟦GAP: enough⟧ per ⟦GAP: them⟧ se ⟦GAP: roast⟧ te ⟦GAP: it⟧ chel ⟦GAP: miserable⟧ ⟦GAP: destiny⟧.
 
 **58:9** O se chi ⟦GAP: believe⟧ canche se ⟦GAP: converse⟧ ⟦GAP: secretly⟧ ne ⟦GAP: converse⟧ te ⟦GAP: sin⟧ y ⟦GAP: aggression⟧ y ⟦GAP: disobedience⟧ de ⟦GAP: messenger⟧ enveze ⟦GAP: converse⟧ te ⟦GAP: virtue⟧ y ⟦GAP: piety⟧ y ⟦GAP: fear⟧ Die da ⟦GAP: whom⟧ se ⟦GAP: gathered⟧.
 
-**58:10** ⟦GAP: conspiracies⟧ de ⟦GAP: satan⟧ che ël ⟦GAP: dishearten⟧ ⟦GAP: those⟧ chi ⟦GAP: believe⟧ enveze ël ne ⟦GAP: harm⟧ ⟦GAP: them⟧ te minim ora te partir de Die acioche lascer ⟦GAP: believers⟧ meter si ⟦GAP: trust⟧ te Die.
+**58:10** ⟦GAP: conspiracies⟧ de ⟦GAP: satan⟧ che ël ⟦GAP: dishearten⟧ ⟦GAP: those⟧ chi ⟦GAP: believe⟧ enveze ël ne ⟦GAP: harm⟧ ⟦GAP: them⟧ te minim ora te ⟦GAP: leave⟧ de Die acioche lascer ⟦GAP: believers⟧ meter si ⟦GAP: trust⟧ te Die.
 
 **58:11** O se chi ⟦GAP: believe⟧ canche se ⟦GAP: told⟧ da fé camera te ⟦GAP: your⟧ reunion fé camera Die fé camera per se y canche se ⟦GAP: told⟧ da ⟦GAP: disperse⟧ ⟦GAP: disperse⟧ Die ⟦GAP: elevates⟧ ⟦GAP: those⟧ danter se chi ⟦GAP: believe⟧ y ⟦GAP: those⟧ ⟦GAP: given⟧ ⟦GAP: knowledge⟧ truep pruvedimënt Die ⟦GAP: aware⟧ de chel se.
 
-**58:12** O se chi ⟦GAP: believe⟧ canche se ⟦GAP: converse⟧ ⟦GAP: privately⟧ con ⟦GAP: messenger⟧ emaner zeche te ⟦GAP: charity⟧ do ⟦GAP: your⟧ cunversazion che ⟦GAP: better⟧ per se y ⟦GAP: purer⟧ enveze sce se ne abiné mesun Die ⟦GAP: forgiving⟧ y ⟦GAP: merciful⟧.
+**58:12** O se chi ⟦GAP: believe⟧ canche se ⟦GAP: converse⟧ ⟦GAP: privately⟧ con ⟦GAP: messenger⟧ ⟦GAP: offer⟧ zeche te ⟦GAP: charity⟧ do ⟦GAP: your⟧ cunversazion che ⟦GAP: better⟧ per se y ⟦GAP: purer⟧ enveze sce se ne abiné mesun Die ⟦GAP: forgiving⟧ y ⟦GAP: merciful⟧.
 
-**58:13** se ⟦GAP: reluctant⟧ da emaner ⟦GAP: charity⟧ do ⟦GAP: your⟧ cunversazion sce se ne acioche y Die grazia se donca ⟦GAP: perform⟧ ⟦GAP: prayer⟧ y dé ⟦GAP: alms⟧ y ⟦GAP: obey⟧ Die y si ⟦GAP: messenger⟧ Die ⟦GAP: aware⟧ de chel se.
+**58:13** se ⟦GAP: reluctant⟧ da ⟦GAP: offer⟧ ⟦GAP: charity⟧ do ⟦GAP: your⟧ cunversazion sce se ne acioche y Die grazia se donca ⟦GAP: perform⟧ ⟦GAP: prayer⟧ y dé ⟦GAP: alms⟧ y ⟦GAP: obey⟧ Die y si ⟦GAP: messenger⟧ Die ⟦GAP: aware⟧ de chel se.
 
 **58:14** se ⟦GAP: considered⟧ ⟦GAP: those⟧ chi ⟦GAP: befriended⟧ popul con ⟦GAP: whom⟧ Die ⟦GAP: become⟧ ⟦GAP: angry⟧ se ne de se ⟦GAP: nor⟧ de ⟦GAP: them⟧ y se ⟦GAP: swear⟧ da ⟦GAP: lie⟧ entant se savei.
 
@@ -10510,7 +10510,7 @@ held open with it.
 
 **58:21** Die ⟦GAP: written⟧ ie ⟦GAP: certainly⟧ ⟦GAP: prevail⟧ ie y ⟦GAP: my⟧ ⟦GAP: messengers⟧ Die ⟦GAP: strong⟧ y ⟦GAP: mighty⟧.
 
-**58:22** se ne abiné popul chi ⟦GAP: believe⟧ te Die y ultim dì ⟦GAP: loving⟧ ⟦GAP: those⟧ chi ⟦GAP: oppose⟧ Die y si ⟦GAP: messenger⟧ ⟦GAP: even⟧ sce se si genitor o si ⟦GAP: children⟧ o si ⟦GAP: siblings⟧ o si śaré relatif chest ël ⟦GAP: inscribed⟧ crëidum te si ⟦GAP: hearts⟧ y sustenir ⟦GAP: them⟧ con spirt de ël y ël ⟦GAP: admit⟧ ⟦GAP: them⟧ te ⟦GAP: gardens⟧ sot chel ruf ⟦GAP: flow⟧ ⟦GAP: wherein⟧ se ⟦GAP: dwell⟧ ⟦GAP: forever⟧ Die ⟦GAP: pleased⟧ con ⟦GAP: them⟧ y se ⟦GAP: pleased⟧ con ël chest ⟦GAP: partisans⟧ de Die ⟦GAP: indeed⟧ ⟦GAP: it⟧ Die ⟦GAP: partisans⟧ chi ⟦GAP: successful⟧.
+**58:22** se ne abiné popul chi ⟦GAP: believe⟧ te Die y ultim dì ⟦GAP: loving⟧ ⟦GAP: those⟧ chi ⟦GAP: oppose⟧ Die y si ⟦GAP: messenger⟧ ⟦GAP: even⟧ sce se si genitor o si ⟦GAP: children⟧ o si ⟦GAP: siblings⟧ o si ⟦GAP: close⟧ relatif chest ël ⟦GAP: inscribed⟧ crëidum te si ⟦GAP: hearts⟧ y sustenir ⟦GAP: them⟧ con spirt de ël y ël ⟦GAP: admit⟧ ⟦GAP: them⟧ te ⟦GAP: gardens⟧ sot chel ruf ⟦GAP: flow⟧ ⟦GAP: wherein⟧ se ⟦GAP: dwell⟧ ⟦GAP: forever⟧ Die ⟦GAP: pleased⟧ con ⟦GAP: them⟧ y se ⟦GAP: pleased⟧ con ël chest ⟦GAP: partisans⟧ de Die ⟦GAP: indeed⟧ ⟦GAP: it⟧ Die ⟦GAP: partisans⟧ chi ⟦GAP: successful⟧.
 
 
 ## Surah 59
@@ -10535,7 +10535,7 @@ held open with it.
 
 **59:10** y ⟦GAP: those⟧ chi ⟦GAP: came⟧ ⟦GAP: after⟧ ⟦GAP: them⟧ dì ⟦GAP: our⟧ ⟦GAP: lord⟧ ⟦GAP: forgive⟧ ca y ⟦GAP: our⟧ ⟦GAP: brethren⟧ chi ⟦GAP: preceded⟧ ca te crëidum y partir nia ⟦GAP: malice⟧ te ⟦GAP: our⟧ ⟦GAP: hearts⟧ encontra ⟦GAP: those⟧ chi ⟦GAP: believe⟧ ⟦GAP: our⟧ ⟦GAP: lord⟧ se ⟦GAP: clement⟧ y ⟦GAP: merciful⟧.
 
-**59:11** se ne ⟦GAP: considered⟧ ⟦GAP: those⟧ chi at ⟦GAP: hypocritically⟧ se dì da si ⟦GAP: brethren⟧ chi ⟦GAP: disbelieved⟧ danter popul de ⟦GAP: book⟧ sce se ⟦GAP: evicted⟧ se partir con se y ne ⟦GAP: obey⟧ zachei contra se y zachei ⟦GAP: fight⟧ se se ⟦GAP: certainly⟧ sustenir se enveze Die lors ⟦GAP: witness⟧ che se ⟦GAP: liars⟧.
+**59:11** se ne ⟦GAP: considered⟧ ⟦GAP: those⟧ chi at ⟦GAP: hypocritically⟧ se dì da si ⟦GAP: brethren⟧ chi ⟦GAP: disbelieved⟧ danter popul de ⟦GAP: book⟧ sce se ⟦GAP: evicted⟧ se partir con se y ne ⟦GAP: obey⟧ zachei contra se y zachei ⟦GAP: fight⟧ se se ⟦GAP: certainly⟧ sustenir se enveze Die ⟦GAP: bears⟧ ⟦GAP: witness⟧ che se ⟦GAP: liars⟧.
 
 **59:12** sce se ⟦GAP: evicted⟧ se ne partir con ⟦GAP: them⟧ y sce zachei ⟦GAP: fights⟧ ⟦GAP: them⟧ se ne sustenir ⟦GAP: them⟧ y sce se jì da si ⟦GAP: aid⟧ se ⟦GAP: turn⟧ si insom y ⟦GAP: flee⟧ donca se rezever nia sustenir.
 
@@ -10613,7 +10613,7 @@ held open with it.
 
 **61:9** ⟦GAP: it⟧ ël chi ⟦GAP: sent⟧ si ⟦GAP: messenger⟧ con ⟦GAP: guidance⟧ y ⟦GAP: true⟧ religion da fé ⟦GAP: it⟧ ⟦GAP: prevail⟧ sön duc religion ⟦GAP: even⟧ ⟦GAP: though⟧ ⟦GAP: idolaters⟧ ⟦GAP: dislike⟧ ⟦GAP: it⟧.
 
-**61:10** O se chi ⟦GAP: believe⟧ ie nfurmer se de sindacat che ⟦GAP: save⟧ se de ⟦GAP: painful⟧ ⟦GAP: torment⟧.
+**61:10** O se chi ⟦GAP: believe⟧ ie nfurmer se de ⟦GAP: trade⟧ che ⟦GAP: save⟧ se de ⟦GAP: painful⟧ ⟦GAP: torment⟧.
 
 **61:11** che se ⟦GAP: believe⟧ te Die y si ⟦GAP: messenger⟧ y ⟦GAP: strive⟧ te gaujer de Die con ⟦GAP: your⟧ gudiment y ⟦GAP: yourselves⟧ che ⟦GAP: best⟧ per se sce se ⟦GAP: only⟧ ⟦GAP: knew⟧.
 
@@ -10634,7 +10634,7 @@ held open with it.
 
 **62:4** che Die grazia chel ël acurder da ⟦GAP: whomever⟧ ël ⟦GAP: wills⟧ Die ⟦GAP: possessor⟧ de ⟦GAP: limitless⟧ grazia.
 
-**62:5** ⟦GAP: example⟧ de ⟦GAP: those⟧ chi cruzier con Torah enveze donca ⟦GAP: failed⟧ da ⟦GAP: uphold⟧ ⟦GAP: it⟧ coche musciat dejeujament at de ⟦GAP: literature⟧ ⟦GAP: miserable⟧ ⟦GAP: example⟧ de popul chi ⟦GAP: denounce⟧ Die ⟦GAP: revelations⟧ Die ne ⟦GAP: guide⟧ ⟦GAP: wrongdoing⟧ popul.
+**62:5** ⟦GAP: example⟧ de ⟦GAP: those⟧ chi cruzier con Torah enveze donca ⟦GAP: failed⟧ da ⟦GAP: uphold⟧ ⟦GAP: it⟧ coche musciat ⟦GAP: carrying⟧ at de ⟦GAP: literature⟧ ⟦GAP: miserable⟧ ⟦GAP: example⟧ de popul chi ⟦GAP: denounce⟧ Die ⟦GAP: revelations⟧ Die ne ⟦GAP: guide⟧ ⟦GAP: wrongdoing⟧ popul.
 
 **62:6** dì O se chi ⟦GAP: follow⟧ Judaism sce se ⟦GAP: claim⟧ da ⟦GAP: chosen⟧ de Die da ⟦GAP: exclusion⟧ de rest de ⟦GAP: mankind⟧ donca ⟦GAP: wish⟧ per mort sce se ⟦GAP: sincere⟧.
 
@@ -10651,7 +10651,7 @@ held open with it.
 
 ## Surah 63
 
-**63:1** canche ⟦GAP: hypocrites⟧ ⟦GAP: come⟧ da se se dì se lors ⟦GAP: witness⟧ che se Die ⟦GAP: messenger⟧ Die savei che se si ⟦GAP: messenger⟧ y Die lors ⟦GAP: witness⟧ che ⟦GAP: hypocrites⟧ ⟦GAP: liars⟧.
+**63:1** canche ⟦GAP: hypocrites⟧ ⟦GAP: come⟧ da se se dì se ⟦GAP: bear⟧ ⟦GAP: witness⟧ che se Die ⟦GAP: messenger⟧ Die savei che se si ⟦GAP: messenger⟧ y Die ⟦GAP: bears⟧ ⟦GAP: witness⟧ che ⟦GAP: hypocrites⟧ ⟦GAP: liars⟧.
 
 **63:2** se trater si jurament ajache ⟦GAP: cover⟧ y acioche se ⟦GAP: repel⟧ auter de Die tru ⟦GAP: evil⟧ chel se.
 
@@ -10682,7 +10682,7 @@ held open with it.
 
 **64:3** ël ⟦GAP: created⟧ ⟦GAP: heavens⟧ y tera con ⟦GAP: truth⟧ y ël dessegn se y dessegn se ben y da ël final ⟦GAP: return⟧.
 
-**64:4** ël savei ⟦GAP: everything⟧ te ⟦GAP: heavens⟧ y tera y ël savei chel se ⟦GAP: conceal⟧ y chel se ⟦GAP: reveal⟧ y Die savei chel dé ⟦GAP: hearts⟧.
+**64:4** ël savei ⟦GAP: everything⟧ te ⟦GAP: heavens⟧ y tera y ël savei chel se ⟦GAP: conceal⟧ y chel se ⟦GAP: reveal⟧ y Die savei chel ⟦GAP: within⟧ ⟦GAP: hearts⟧.
 
 **64:5** nuef ne arjonjer se de ⟦GAP: those⟧ chi ⟦GAP: disbelieved⟧ do se savei ⟦GAP: ill⟧ ⟦GAP: consequences⟧ de si condujer y ⟦GAP: painful⟧ ⟦GAP: torment⟧ ⟦GAP: awaits⟧ ⟦GAP: them⟧.
 
@@ -10696,7 +10696,7 @@ held open with it.
 
 **64:10** enveze ajache per ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ y ⟦GAP: denounce⟧ ⟦GAP: our⟧ ⟦GAP: revelations⟧ chest ⟦GAP: inmates⟧ de ⟦GAP: fire⟧ ⟦GAP: dwelling⟧ ⟦GAP: therein⟧ ⟦GAP: forever⟧ y chel ⟦GAP: miserable⟧ cajo.
 
-**64:11** nia ⟦GAP: disaster⟧ ⟦GAP: occurs⟧ ora te Die partir chi ⟦GAP: believes⟧ te Die ël ⟦GAP: guides⟧ si ⟦GAP: heart⟧ Die ⟦GAP: aware⟧ de ⟦GAP: everything⟧.
+**64:11** nia ⟦GAP: disaster⟧ ⟦GAP: occurs⟧ ora te Die ⟦GAP: leave⟧ chi ⟦GAP: believes⟧ te Die ël ⟦GAP: guides⟧ si ⟦GAP: heart⟧ Die ⟦GAP: aware⟧ de ⟦GAP: everything⟧.
 
 **64:12** acioche ⟦GAP: obey⟧ Die y ⟦GAP: obey⟧ ⟦GAP: messenger⟧ enveze sce se ⟦GAP: turn⟧ ⟦GAP: away⟧ ⟦GAP: it⟧ ⟦GAP: only⟧ ⟦GAP: incumbent⟧ sun ⟦GAP: our⟧ ⟦GAP: messenger⟧ da ⟦GAP: deliver⟧ ⟦GAP: clear⟧ nutizia.
 
@@ -10848,7 +10848,7 @@ held open with it.
 
 **68:8** acioche ne ⟦GAP: obey⟧ ⟦GAP: deniers⟧.
 
-**68:9** se coche se da ⟦GAP: compromise⟧ acioche se ⟦GAP: compromise⟧.
+**68:9** se ⟦GAP: like⟧ se da ⟦GAP: compromise⟧ acioche se ⟦GAP: compromise⟧.
 
 **68:10** y ne ⟦GAP: obey⟧ nia ⟦GAP: vile⟧ ⟦GAP: swearer⟧.
 
@@ -10876,7 +10876,7 @@ held open with it.
 
 **68:22** jì abenëura da ⟦GAP: your⟧ ⟦GAP: plantation⟧ sce se jì da ⟦GAP: harvest⟧.
 
-**68:23** acioche emaner se ⟦GAP: went⟧ ⟦GAP: murmuring⟧ da un autr.
+**68:23** acioche ⟦GAP: off⟧ se ⟦GAP: went⟧ ⟦GAP: murmuring⟧ da un autr.
 
 **68:24** nia ⟦GAP: poor⟧ persona da ⟦GAP: enter⟧ ⟦GAP: it⟧ ⟦GAP: upon⟧ se anché.
 
@@ -10955,7 +10955,7 @@ held open with it.
 
 **69:8** se udëi nia ⟦GAP: remnant⟧ de ⟦GAP: them⟧.
 
-**69:9** donca Pharaoh ⟦GAP: came⟧ y ⟦GAP: those⟧ do ël y ⟦GAP: overturned⟧ ⟦GAP: cities⟧ grief te ⟦GAP: sin⟧.
+**69:9** donca Pharaoh ⟦GAP: came⟧ y ⟦GAP: those⟧ do ël y ⟦GAP: overturned⟧ ⟦GAP: cities⟧ ⟦GAP: steeped⟧ te ⟦GAP: sin⟧.
 
 **69:10** enveze se ⟦GAP: disobeyed⟧ ⟦GAP: messenger⟧ de si ⟦GAP: lord⟧ acioche ël ⟦GAP: seized⟧ ⟦GAP: them⟧ con ⟦GAP: overpowering⟧ ⟦GAP: grip⟧.
 
@@ -10971,7 +10971,7 @@ held open with it.
 
 **69:16** y ⟦GAP: heaven⟧ ⟦GAP: crack⟧ acioche sun che dì ⟦GAP: it⟧ ⟦GAP: frail⟧.
 
-**69:17** y ⟦GAP: angels⟧ ⟦GAP: ranged⟧ ⟦GAP: around⟧ si cunfin entant ot dejeujament ⟦GAP: throne⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: above⟧ ⟦GAP: them⟧ che dì.
+**69:17** y ⟦GAP: angels⟧ ⟦GAP: ranged⟧ ⟦GAP: around⟧ si cunfin entant ot ⟦GAP: carrying⟧ ⟦GAP: throne⟧ de ⟦GAP: your⟧ ⟦GAP: lord⟧ ⟦GAP: above⟧ ⟦GAP: them⟧ che dì.
 
 **69:18** sun che dì se purter y nia sucrët de ⟦GAP: yours⟧ rester ⟦GAP: hidden⟧.
 
@@ -10983,11 +10983,11 @@ held open with it.
 
 **69:22** te ⟦GAP: lofty⟧ ⟦GAP: garden⟧.
 
-**69:23** si ⟦GAP: pickings⟧ dé arjonjer.
+**69:23** si ⟦GAP: pickings⟧ ⟦GAP: within⟧ arjonjer.
 
 **69:24** ⟦GAP: eat⟧ y ⟦GAP: drink⟧ ⟦GAP: merrily⟧ per chel se te dì ⟦GAP: gone⟧ te.
 
-**69:25** enveze ajache per ël chi ⟦GAP: given⟧ si ⟦GAP: book⟧ te si ciancané man ël dì ie ⟦GAP: wish⟧ ie ⟦GAP: never⟧ ⟦GAP: given⟧ ⟦GAP: my⟧ ⟦GAP: book⟧.
+**69:25** enveze ajache per ël chi ⟦GAP: given⟧ si ⟦GAP: book⟧ te si ⟦GAP: left⟧ man ël dì ie ⟦GAP: wish⟧ ie ⟦GAP: never⟧ ⟦GAP: given⟧ ⟦GAP: my⟧ ⟦GAP: book⟧.
 
 **69:26** y ⟦GAP: never⟧ ⟦GAP: knew⟧ chel ⟦GAP: my⟧ raport.
 
@@ -11074,7 +11074,7 @@ held open with it.
 
 **70:14** y duc sun tera te orden da ⟦GAP: save⟧ ël.
 
-**70:15** te nia mesun ⟦GAP: it⟧ berdon ⟦GAP: fire⟧.
+**70:15** te nia mesun ⟦GAP: it⟧ ⟦GAP: raging⟧ ⟦GAP: fire⟧.
 
 **70:16** ⟦GAP: it⟧ pista ⟦GAP: away⟧ ⟦GAP: scalps⟧.
 
@@ -11118,7 +11118,7 @@ held open with it.
 
 **70:36** chel con ⟦GAP: those⟧ chi ⟦GAP: disbelieve⟧ toch si ⟦GAP: necks⟧ encontra se.
 
-**70:37** de dërt y de ciancané strisca adum.
+**70:37** de dërt y de ⟦GAP: left⟧ strisca adum.
 
 **70:38** uni un de ⟦GAP: them⟧ ⟦GAP: aspiring⟧ da ⟦GAP: admitted⟧ te ⟦GAP: garden⟧ de ⟦GAP: bliss⟧.
 
@@ -11352,7 +11352,7 @@ held open with it.
 
 **74:27** enveze chel ⟦GAP: explain⟧ da se chel Saqar.
 
-**74:28** ⟦GAP: it⟧ nience partir ⟦GAP: nor⟧ aurela.
+**74:28** ⟦GAP: it⟧ nience partir ⟦GAP: nor⟧ ⟦GAP: spares⟧.
 
 **74:29** ⟦GAP: it⟧ ⟦GAP: scorches⟧ ⟦GAP: flesh⟧.
 
@@ -11437,7 +11437,7 @@ held open with it.
 
 **75:12** da ⟦GAP: your⟧ ⟦GAP: lord⟧ sun che dì ⟦GAP: settlement⟧.
 
-**75:13** sun che dì berba nfurmer de ⟦GAP: everything⟧ ël meter inant y ⟦GAP: everything⟧ ël ciancané do.
+**75:13** sun che dì berba nfurmer de ⟦GAP: everything⟧ ël meter inant y ⟦GAP: everything⟧ ël ⟦GAP: left⟧ do.
 
 **75:14** y berba ⟦GAP: evidence⟧ contra se.
 
@@ -11471,7 +11471,7 @@ held open with it.
 
 **75:29** y ⟦GAP: leg⟧ ⟦GAP: entwined⟧ con ⟦GAP: leg⟧.
 
-**75:30** da ⟦GAP: your⟧ ⟦GAP: lord⟧ sun che dì avisé.
+**75:30** da ⟦GAP: your⟧ ⟦GAP: lord⟧ sun che dì ⟦GAP: drive⟧.
 
 **75:31** ël nience ⟦GAP: believed⟧ ⟦GAP: nor⟧ ⟦GAP: prayed⟧.
 
@@ -11483,7 +11483,7 @@ held open with it.
 
 **75:35** donca ⟦GAP: again⟧ ⟦GAP: woe⟧ da se y ⟦GAP: woe⟧.
 
-**75:36** berba ⟦GAP: think⟧ che ël ciancané zenza ⟦GAP: purpose⟧.
+**75:36** berba ⟦GAP: think⟧ che ël ⟦GAP: left⟧ zenza ⟦GAP: purpose⟧.
 
 **75:37** ël ne ⟦GAP: drop⟧ de ⟦GAP: ejaculated⟧ ⟦GAP: semen⟧.
 
@@ -11506,7 +11506,7 @@ held open with it.
 
 **76:5** enveze ⟦GAP: righteous⟧ ⟦GAP: drink⟧ de ⟦GAP: cup⟧ ⟦GAP: whose⟧ ⟦GAP: mixture⟧ ⟦GAP: aroma⟧.
 
-**76:6** ansciuda de chel ⟦GAP: servants⟧ de Die ⟦GAP: drink⟧ fé ⟦GAP: it⟧ ⟦GAP: gush⟧ ⟦GAP: abundantly⟧.
+**76:6** ⟦GAP: spring⟧ de chel ⟦GAP: servants⟧ de Die ⟦GAP: drink⟧ fé ⟦GAP: it⟧ ⟦GAP: gush⟧ ⟦GAP: abundantly⟧.
 
 **76:7** se ⟦GAP: fulfill⟧ si ⟦GAP: vows⟧ y ⟦GAP: dread⟧ dì ⟦GAP: whose⟧ ⟦GAP: ill⟧ ⟦GAP: widespread⟧.
 
@@ -11522,7 +11522,7 @@ held open with it.
 
 **76:13** ⟦GAP: reclining⟧ ⟦GAP: therein⟧ sun ⟦GAP: thrones⟧ ⟦GAP: experiencing⟧ ⟦GAP: therein⟧ nience surëdl ⟦GAP: nor⟧ ⟦GAP: frost⟧.
 
-**76:14** si ⟦GAP: shade⟧ ⟦GAP: hovering⟧ sön ⟦GAP: them⟧ y si ⟦GAP: fruit⟧ ⟦GAP: brought⟧ ⟦GAP: low⟧ dé arjonjer.
+**76:14** si ⟦GAP: shade⟧ ⟦GAP: hovering⟧ sön ⟦GAP: them⟧ y si ⟦GAP: fruit⟧ ⟦GAP: brought⟧ ⟦GAP: low⟧ ⟦GAP: within⟧ arjonjer.
 
 **76:15** dé ⟦GAP: around⟧ ⟦GAP: them⟧ ⟦GAP: vessels⟧ de ⟦GAP: silver⟧ y ⟦GAP: cups⟧ de ⟦GAP: crystal⟧.
 
@@ -11530,13 +11530,13 @@ held open with it.
 
 **76:17** se ⟦GAP: served⟧ ⟦GAP: therein⟧ con ⟦GAP: cup⟧ ⟦GAP: whose⟧ ⟦GAP: flavor⟧ Zanjabeel.
 
-**76:18** ansciuda ⟦GAP: therein⟧ inom Salsabeel.
+**76:18** ⟦GAP: spring⟧ ⟦GAP: therein⟧ inom Salsabeel.
 
 **76:19** dé danter ⟦GAP: them⟧ ⟦GAP: eternalized⟧ junëza sce se udëi ⟦GAP: them⟧ se ⟦GAP: think⟧ ⟦GAP: them⟧ ⟦GAP: sprinkled⟧ ⟦GAP: pearls⟧.
 
 **76:20** ⟦GAP: wherever⟧ se cialé se udëi ⟦GAP: bliss⟧ y ⟦GAP: vast⟧ ⟦GAP: kingdom⟧.
 
-**76:21** ⟦GAP: upon⟧ ⟦GAP: them⟧ ⟦GAP: garments⟧ de vërt ⟦GAP: silk⟧ y ⟦GAP: satin⟧ y se ⟦GAP: adorned⟧ con ⟦GAP: bracelets⟧ de ⟦GAP: silver⟧ y si ⟦GAP: lord⟧ emaner ⟦GAP: them⟧ ⟦GAP: pure⟧ ⟦GAP: drink⟧.
+**76:21** ⟦GAP: upon⟧ ⟦GAP: them⟧ ⟦GAP: garments⟧ de vërt ⟦GAP: silk⟧ y ⟦GAP: satin⟧ y se ⟦GAP: adorned⟧ con ⟦GAP: bracelets⟧ de ⟦GAP: silver⟧ y si ⟦GAP: lord⟧ ⟦GAP: offer⟧ ⟦GAP: them⟧ ⟦GAP: pure⟧ ⟦GAP: drink⟧.
 
 **76:22** chest ⟦GAP: reward⟧ per se ⟦GAP: your⟧ ⟦GAP: efforts⟧ ben ⟦GAP: appreciated⟧.
 
@@ -11728,7 +11728,7 @@ held open with it.
 
 **78:32** ⟦GAP: gardens⟧ y ⟦GAP: vineyards⟧.
 
-**78:33** y ⟦GAP: splendid⟧ ⟦GAP: spouses⟧ ben fulimant.
+**78:33** y ⟦GAP: splendid⟧ ⟦GAP: spouses⟧ ben ⟦GAP: matched⟧.
 
 **78:34** y ⟦GAP: delicious⟧ ⟦GAP: drinks⟧.
 
@@ -11753,7 +11753,7 @@ held open with it.
 
 **79:3** y ⟦GAP: those⟧ chi ⟦GAP: glide⟧ ⟦GAP: smoothly⟧.
 
-**79:4** y ⟦GAP: those⟧ chi raza ⟦GAP: swiftly⟧.
+**79:4** y ⟦GAP: those⟧ chi ⟦GAP: race⟧ ⟦GAP: swiftly⟧.
 
 **79:5** y ⟦GAP: those⟧ chi reguler ⟦GAP: events⟧.
 
@@ -11898,7 +11898,7 @@ held open with it.
 
 **80:28** y ⟦GAP: grapes⟧ y ⟦GAP: herbs⟧.
 
-**80:29** y ⟦GAP: olives⟧ y data.
+**80:29** y ⟦GAP: olives⟧ y ⟦GAP: dates⟧.
 
 **80:30** y ⟦GAP: luscious⟧ ⟦GAP: gardens⟧.
 
@@ -11929,7 +11929,7 @@ held open with it.
 
 ## Surah 81
 
-**81:1** canche surëdl śemel ⟦GAP: up⟧.
+**81:1** canche surëdl ⟦GAP: rolled⟧ ⟦GAP: up⟧.
 
 **81:2** canche ⟦GAP: stars⟧ ⟦GAP: dimmed⟧.
 
@@ -12085,7 +12085,7 @@ held open with it.
 
 **83:27** si ⟦GAP: mixture⟧ de Tasneem.
 
-**83:28** ansciuda de chel ⟦GAP: those⟧ ⟦GAP: brought⟧ vejin ⟦GAP: drink⟧.
+**83:28** ⟦GAP: spring⟧ de chel ⟦GAP: those⟧ ⟦GAP: brought⟧ vejin ⟦GAP: drink⟧.
 
 **83:29** ⟦GAP: those⟧ chi cumetù reat aussei da ⟦GAP: laugh⟧ te ⟦GAP: those⟧ chi ⟦GAP: believed⟧.
 
@@ -12224,7 +12224,7 @@ held open with it.
 
 **86:9** sun dì canche sucrët ⟦GAP: disclosed⟧.
 
-**86:10** ël nia tier y nia sustenir.
+**86:10** ël nia ⟦GAP: strength⟧ y nia sustenir.
 
 **86:11** te ⟦GAP: sky⟧ che ⟦GAP: returns⟧.
 
@@ -12277,7 +12277,7 @@ held open with it.
 
 **87:17** ⟦GAP: though⟧ ⟦GAP: hereafter⟧ ⟦GAP: better⟧ y plu ultim.
 
-**87:18** chest te forma ⟦GAP: scriptures⟧.
+**87:18** chest te ⟦GAP: former⟧ ⟦GAP: scriptures⟧.
 
 **87:19** ⟦GAP: scriptures⟧ de Abraham y Moses.
 
@@ -12292,7 +12292,7 @@ held open with it.
 
 **88:4** ⟦GAP: roasting⟧ te ⟦GAP: scorching⟧ ⟦GAP: fire⟧.
 
-**88:5** ⟦GAP: given⟧ da ⟦GAP: drink⟧ de ⟦GAP: flaming⟧ ansciuda.
+**88:5** ⟦GAP: given⟧ da ⟦GAP: drink⟧ de ⟦GAP: flaming⟧ ⟦GAP: spring⟧.
 
 **88:6** se nia spëisa ora ⟦GAP: thorns⟧.
 
@@ -12306,7 +12306,7 @@ held open with it.
 
 **88:11** te ⟦GAP: it⟧ se udir nia ⟦GAP: nonsense⟧.
 
-**88:12** te ⟦GAP: it⟧ ⟦GAP: flowing⟧ ansciuda.
+**88:12** te ⟦GAP: it⟧ ⟦GAP: flowing⟧ ⟦GAP: spring⟧.
 
 **88:13** te ⟦GAP: it⟧ ⟦GAP: raised⟧ ⟦GAP: beds⟧.
 
@@ -12633,7 +12633,7 @@ held open with it.
 
 **97:3** ⟦GAP: night⟧ de decret ⟦GAP: better⟧ co ⟦GAP: thousand⟧ mens.
 
-**97:4** te ⟦GAP: it⟧ ⟦GAP: descend⟧ ⟦GAP: angels⟧ y spirt te partir de si ⟦GAP: lord⟧ con uni cumander.
+**97:4** te ⟦GAP: it⟧ ⟦GAP: descend⟧ ⟦GAP: angels⟧ y spirt te ⟦GAP: leave⟧ de si ⟦GAP: lord⟧ con uni cumander.
 
 **97:5** pesc ⟦GAP: it⟧ nchin ⟦GAP: rise⟧ de ⟦GAP: dawn⟧.
 
@@ -12690,7 +12690,7 @@ held open with it.
 
 **100:6** ⟦GAP: indeed⟧ uman ⟦GAP: ungrateful⟧ da si ⟦GAP: lord⟧.
 
-**100:7** y ël lors ⟦GAP: witness⟧ da che.
+**100:7** y ël ⟦GAP: bears⟧ ⟦GAP: witness⟧ da che.
 
 **100:8** y ël ⟦GAP: fierce⟧ te si ⟦GAP: love⟧ de ⟦GAP: wealth⟧.
 
@@ -12723,7 +12723,7 @@ held open with it.
 
 **101:10** se savei chel ⟦GAP: it⟧.
 
-**101:11** berdon ⟦GAP: fire⟧.
+**101:11** ⟦GAP: raging⟧ ⟦GAP: fire⟧.
 
 
 ## Surah 102
@@ -12785,7 +12785,7 @@ held open with it.
 
 **105:4** ⟦GAP: throwing⟧ te ⟦GAP: them⟧ crep de ⟦GAP: baked⟧ ⟦GAP: clay⟧.
 
-**105:5** partir ⟦GAP: them⟧ coche ⟦GAP: chewed-up⟧ partir.
+**105:5** partir ⟦GAP: them⟧ coche ⟦GAP: chewed-up⟧ ⟦GAP: leaves⟧.
 
 
 ## Surah 106
