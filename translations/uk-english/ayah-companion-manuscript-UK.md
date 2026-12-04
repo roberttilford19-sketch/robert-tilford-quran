@@ -1384,6 +1384,10 @@ Translated by Robert Tilford
 
 **5:6**  O you who believe! When you rise to pray, wash your faces and your hands and arms to the elbows, and wipe your heads, and wash your feet to the ankles.
 
+*[Some readings continue the wiping to the feet; the reading printed here says wash.]*
+
+If you are in a state of impurity, purify yourselves. If you are ill, or travelling, or one of you returns from the toilet, or you had contact with women, and could not find water, then use some clean earth and wipe your faces and hands with it. God does not intend to burden you, but He intends to purify you, and to complete His blessing upon you, that you may be thankful.
+
 **5:7**  And Remember God’s blessings upon you, and His covenant which He covenanted with you; when you said, “We hear and we obey.” And remain conscious of God, for God knows what the hearts contain.
 
 **5:8**  O you who believe! Be upright to God, witnessing with justice; and let not the hatred of a certain people prevent you from acting justly. Adhere to justice, for that is nearer to piety; and fear God. God is informed of what you do.
@@ -10826,11 +10830,11 @@ Translated by Robert Tilford
 
 **67:19**  Have they not seen the birds above them, spreading their wings, and folding them? None holds them except the Compassionate. He is Perceiver of everything.
 
-**67:20**  Or who is this who is a force for you to protect you against the Compassionate? The disbelievers are in nothing but delusion.
+**67:20**  Or who is this who is a force for you to protect you apart from the Compassionate? The disbelievers are in nothing but delusion.
 
 **67:21**  Or who is this that will provide for you, if He withholds His provision? Yet they persist in defiance and aversion.
 
-**67:22**  Is he who walks bent on his own design better guided, or he who walks upright on a straight path?
+**67:22**  Is he who walks fallen on his face better guided, or he who walks upright on a straight path?
 
 **67:23**  Say, “It is He who produced you; and made for you the hearing, and the vision, and the organs. But rarely do you give thanks.”
 
@@ -11312,7 +11316,7 @@ Translated by Robert Tilford
 
 **73:16**  But Pharaoh defied the Messenger, so We seized him with a terrible seizing.
 
-**73:17**  So how will you, if you persist in unbelief, save yourself from a Day which will turn the children gray-haired?
+**73:17**  So how will you, if you persist in unbelief, save yourself from a Day which will turn the children grey-haired?
 
 **73:18**  The heaven will shatter thereby. His promise is always fulfilled.
 
