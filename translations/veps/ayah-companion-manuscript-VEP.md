@@ -3,7 +3,7 @@ language: Veps (vep)
 title: The Quran — Veps Translation
 translator: Robert Tilford
 copyright: © 2026 Robert Tilford
-status: DRAFT — NOT PUBLISHED
+status: PUBLISHED — first published 2026-12-04
 source_text: Locked English Master — Ayah Companion manuscript (~/workspace/ayah-audit/corrected/ayah-companion-manuscript.md), MD5 ecc5b8e2848e5044186b7ad82bed9f4e
 grid: Standard 6,236-verse grid
 verses_total: 6236
@@ -12,7 +12,7 @@ gap_seats: 558 seats carry 768 visible ⟦GAP: …⟧ markers where no attested 
 base: Modern literary Veps, Latin script (official since 2007), Central-based, post-revival norm of Kodima and the Zaitseva dictionaries; palatalisation apostrophe fixed as U+02B9 (ʹ). Every seated form is attested in the sources named in GLOSSARY-VEP.md; constructions are flagged there.
 base_dissent: The literary standard this book is written in is substantially a post-1980s codification over a moribund dialect continuum, and the print register (Kodima) is in part a learner register as much as a community one. That dissent, recorded in the lane's candidate brief (§2), stands on the face of this book: the base is named honestly as the modern literary standard, not as the speech of any single village or generation.
 bible_control: The Veps New Testament and Psalms (Uz' Zavet, 2006) were used as fact and citation only; the Bible text is in copyright and none of its wording is copied. Qur'anic terms without biblical attestation stand on the dictionaries and corpora named in the glossary, or as visible gaps.
-checker_disclosure: The independent checker pass was made against the same public sources that supply the literary norm (the Zaitseva dictionary line as pointed to by Wiktionary, GiellaLT, the Language Bank of Finland resources). Checker and norm-makers therefore overlap: the checker is independent of the builders, not of the norm's sources. No native-speaker check was made or required before shelving (the lane's condition C5); the book is labelled DRAFT — NOT PUBLISHED.
+checker_disclosure: The independent checker pass was made against the same public sources that supply the literary norm (the Zaitseva dictionary line as pointed to by Wiktionary, GiellaLT, the Language Bank of Finland resources). Checker and norm-makers therefore overlap: the checker is independent of the builders, not of the norm's sources. No native-speaker check was made or required before shelving (the lane's condition C5); the book is labelled PUBLISHED — first published 2026-12-04.
 names_policy: Personal names and scripture titles are carried in the English Master's forms (Moses, Jesus, Mary, the Torah, the Gospel, the Psalms), unaltered and disclosed here.
 method: Attestation-led: every word form seated from the attested base recorded in the lane attestation audit; flagged constructions in the glossary (§H, §J); gaps marked in the text, never invented and never silently borrowed from Finnish, Karelian, or Russian. Rule A applied. Zakat carries no percentage.
 basmalah_note: Surah 1:1 is the Basmalah itself. For other surahs except Surah 9 the Basmalah stands as an unnumbered opening line, as in the Master. Its seated form, "Jumalan nimel, Armahtajan, Armahtajan.", rests both of the Master's mercy names on the one attested Veps mercy stem (armahtada); the duplication is disclosed in the glossary.
@@ -22,7 +22,7 @@ no_first_claim: No claim is made that this is the first Quran translation into V
 The Quran in Veps
 Translated by Robert Tilford
 © 2026 Robert Tilford
-DRAFT — NOT PUBLISHED
+PUBLISHED — first published 2026-12-04
 
 ## 1. The Opening — 7 verses
 
@@ -1426,7 +1426,7 @@ DRAFT — NOT PUBLISHED
 
 **5:23**  Kaksʹ mehed ni išpäi, kudamad varaidiba, ka kudamid Jumal lahjoič i, sanoiba: “Mängat heiden päle veraišpäi; i konz tö mänit sihe, tö vägestat. I pangat teiden usk Jumalaha, ku tö olet uskujad.”
 
-**5:24**  Hö sanoiba: “Oi Moses, mö em mäne sihe konz-ik, kuni hö oma siš. Ka mäne, sinä i sinun Ižand, i torakat. Mö jä m täš.”
+**5:24**  Hö sanoiba: “Oi Moses, mö em mäne sihe konz-ik, kuni hö oma siš. Ka mäne, sinä i sinun Ižand, i torakat. Mö jäm täš.”
 
 **5:25**  Hän sanoi: “Minun Ižand! Minä pidan vaiše ičtaze i minun velʹlʹed, ka erigoita meiden i pahan rahvahan keskes.”
 
@@ -1914,7 +1914,7 @@ DRAFT — NOT PUBLISHED
 
 **6:145**  Sano: Siš, mi ozutadihe minule, en löuda nimidä kelʹtud söjale, kudamb söb sidä, vai kolnu, vai valanu veri, vai sigan liha — sikš miše se om paha — vai grähkine lahj toinele, mi Jumalale. No ku ken om tarbhižuden täht, tahtota i pahudeta — sinun ižand om Andaks Antai, Armahtai.
 
-**6:146**  Judalaižile mö kielim kaiken ⟦GAP: claws⟧ke. Lehmispäi i lambhišpäi: mö kielim heile heiden razvan, vai se, mi om heiden selʹgil, vai südäimed, vai se, mi om segoitnu lunke. Muga mö mokitim heid heiden väruden täht. Mö olem todeks sanujad.
+**6:146**  Judalaižile mö kelʹzim kaiken ⟦GAP: claws⟧ke. Lehmispäi i lambhišpäi: mö kelʹzim heile heiden razvan, vai se, mi om heiden selʹgil, vai südäimed, vai se, mi om segoitnu lunke. Muga mö mokitim heid heiden väruden täht. Mö olem todeks sanujad.
 
 **6:147**  Ku hö sanudas sinud valehtelijaks, sano: Teiden ižand om lopmätoman armahtusen Pidäi, no Hänen vägi ei käroutas väriden rahvhaspäi.
 
@@ -1926,7 +1926,7 @@ DRAFT — NOT PUBLISHED
 
 **6:151**  Sano: Tulkat, minä sanun teile, mi teiden ižand om kelʹtanud teile: miše tö et panda nimidä Hänen rindale; miše tö arvostat teiden tatoid i mamoid; miše tö et rikoi teiden lapsid golličuden täht — mö andam teile i heile; miše tö et tulgei läz pahile azjoile, ozutetud vai peitetud; i miše tö et rikoi henged, kudamban Jumal om tehnu pühäks — vai oigeduses. Kaik nece Hän om kästtänu teile, miše tö elʹgetaštat.
 
-**6:152**  I ala tulgei läz armotoman lapsen azjoid, vai parahimil tahtoil, kuni hän tuleb sureks. I andkat täuzʹ paino i täuzʹ mör, oigeduses. Mö em pane ni ühtel hengel enamba, mi hän voib. I konz tö pagiškat, olgat oigedad, ku se om-ki läheližen täht. I tehtkat Jumalan toivotuz. Kaik nece Hän om kästtänu teile, miše tö muštat.
+**6:152**  I ala tulgei läz armotoman lapsen azjoid, vai parahimil tahtoil, kuni hän tuleb sureks. I andkat täuzʹ paino i täuzʹ märo, oigeduses. Mö em pane ni ühtel hengel enamba, mi hän voib. I konz tö pagiškat, olgat oigedad, ku se om-ki läheližen täht. I tehtkat Jumalan toivotuz. Kaik nece Hän om kästtänu teile, miše tö muštat.
 
 **6:153**  Nece om Minun te, oiged, sidʹ mängat sidäme. I ala mängat toižid teidme, miše hö ei veigoi teid Hänen telpäi. Kaik nece Hän om kästtänu teile, miše tö varaitas värud.
 
@@ -2126,7 +2126,7 @@ DRAFT — NOT PUBLISHED
 
 **7:84**  I mö oigenzim heiden päle vihman; kace lopud grähkan tegijoile.
 
-**7:85**  I Medianale, heiden velʹlʹ Shuaib. Hän sanoi: O minun rahvaz, loičekat Jumalad; teil ei ole jumalad tošt, mi Händast. Selʹged tozi tuli teile teiden ižandaspäi. Andkat täuzʹ mör i paino, i ala otta rahvhaspäi heiden oigedusid poiš, i ala tehkat pahad maha, konz se om tehtud oigedaks. Se om parembi teile, ku tö olet uskijad.
+**7:85**  I Medianale, heiden velʹlʹ Shuaib. Hän sanoi: O minun rahvaz, loičekat Jumalad; teil ei ole jumalad tošt, mi Händast. Selʹged tozi tuli teile teiden ižandaspäi. Andkat täuzʹ märo i paino, i ala otta rahvhaspäi heiden oigedusid poiš, i ala tehkat pahad maha, konz se om tehtud oigedaks. Se om parembi teile, ku tö olet uskijad.
 
 **7:86**  I ala ištu jogahižen ten päle, varoitades i käroites Jumalan telpäi niihe, kudambad usktas Hänehe, ecien tehtä sidä värad. I muštat, kut tö olit vähä, i kut Hän tegi teid äjakš. Sidʹ kacelkat lopud pahiden tegijoile.
 
@@ -3178,7 +3178,7 @@ DRAFT — NOT PUBLISHED
 
 **11:84**  I Medianale, heiden velʹlʹ Shuaib. Hän sanoi: O minun rahvaz, loičekat Jumalad; teil ei ole toižed jumalad, mi Händast. I ala tehkat vähembad mörad vai painod. Minä nägen teid hüviš azjoiš, no minä varaidan teiden täht ümbri ottajan Päivän tuskad.
 
-**11:85**  O minun rahvaz! Andkat täuzʹ mör i täuzʹ paino, oigeduses, i ala otta rahvhaspäi heiden oigedusid poiš, i ala tehkat pahad maha.
+**11:85**  O minun rahvaz! Andkat täuzʹ märo i täuzʹ paino, oigeduses, i ala otta rahvhaspäi heiden oigedusid poiš, i ala tehkat pahad maha.
 
 **11:86**  Se, mi jääb Jumalaspäi, om parembi teile, ku tö olet uskijad. I minä en ole kaitšii teiden päle.
 
