@@ -21,6 +21,7 @@ The Ayah Companion in Angguruk Yali. Translated by Robert Tilford. © 2026 Rober
 - **Origin / Tam**: Wene aru Robert Tilford corrected English master (Locked English Master; 114 surah / 6,236 ayat) fam wal-tibag; Arabic wene ayat fam wereg. / Built from Robert Tilford's corrected English master (the Locked English Master; 114 surahs / 6,236 verses); the Arabic source text stands alongside it, verse by verse.
 - **Method / Ane**: Quran eneg — Quran eneg hol; zakat percent eleg, Quran percent og eleg; hadith men commentary eleg. / Quran-alone method. Zakat is never given a percentage, because the Quran gives none; no hadith or commentary has been added.
 - **Status**: FINISHED WORK. Translated by Robert Tilford. © 2026 Robert Tilford.
+- **Edition tier**: Phase-1 edition. Lexical base: 325 of 1,887 template keys grounded in Zöllner & Zöllner's Yali (Angguruk) dictionary and the Angguruk Yali Gospel of John; the remaining wording follows this lane's build rules, with adapted forms where Yali has no attested term — disclosed here plainly, on the face of the work. Passed its independent check as a Phase-1 edition by the author's ruling, 2026-12-02.
 - **AI assistance / AI og**: Wene aru AI og fam, English master fam, wal-tibag, aru fam hiyag isaruk. / Prepared with AI assistance from the corrected English master, and labelled as such here, plainly.
 - **Given freely / Og-isaruk**: Wene aru og-isaruk, davana eleg; copy men fano wene welaruhu. / Freely given; copies and better versions are welcomed.
 - **Language / Wene**: Wene aru Angguruk Yali (yli) wene — Yali kinang, Wamena yatma, Papua, Indonesia fam; Zollner dictionary Angguruk variety eneg. / This work is in Angguruk Yali (yli), the Angguruk variety of Yali, of the highlands east of Wamena, Papua, Indonesia; the dictionary base documents the Angguruk variety exactly, and no sister Yali variety's materials are used as Angguruk's.
@@ -163,7 +164,7 @@ The Ayah Companion in Angguruk Yali. Translated by Robert Tilford. © 2026 Rober
 
 ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ
 
-**1:3** Indi fano, mersiful.
+**1:3** Indi Fano, Indi Wiyig.
 
 ٱلرَّحْمَٰنِ ٱلرَّحِيمِ
 
