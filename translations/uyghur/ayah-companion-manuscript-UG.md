@@ -4,14 +4,14 @@
 
 Rendered from Robert Tilford's corrected English master (the Locked English Master). Translated by Robert Tilford. © 2026 Robert Tilford.
 
-**بۇ نەشر ھەققىدە / About this edition:**
-- **تېكىست ئاساسى**: روبېرت تىلفوردنىڭ تۈزىتىلگەن ئىنگلىزچە قول يازمىسى (114 سۈرە / 6 236 ئايەت); ئەرەبچە تېكىست شۇ قول يازمىدىن ئايەتمۇ ئايەت قوشۇپ ساقلانغان.
-- **خىزمەت ئۇسۇلى**: پەقەت قۇرئان. مەجبۇرىي خەير-ساخاۋەت (زاكات) ھېچقانداق پىرسەنت ئالمايدۇ, چۈنكى قۇرئان ھېچقانداق نىسبەت بەرمەيدۇ; ھېچقانداق ھەدىس ياكى تەپسىر ماتېرىيالى قوشۇلمىغان.
-- **تىل**: ئاددىي, ئېنىق, ھازىرقى ئۆلچەملىك ئۇيغۇر تىلى — ئاددىي ئوقۇرمەن چۈشىنەلەيدىغان ئەڭ ئاددىي شەكىل.
-- **ھالىتى**: Translated by Robert Tilford. © 2026 Robert Tilford.
-- **سۈنئىي ئەقىل ياردىمى**: Prepared with AI assistance from the corrected English master.
-- **تۇنجى تەرجىمە دېگەن تەلەپ يوق**: ئۇيغۇر تىلىدا قۇرئان تەرجىمىلىرى بار (بىر قانچە مۇستەقىل تەرجىمە). بۇ تۇنجى تەرجىمە ئەمەس; ئاددىي ئۇيغۇر تىلىدىكى پەقەت-قۇرئان ئۇسۇلىدىكى دەسلەپكى نۇسخا. / Uyghur Qurans already exist; this is a Quran-alone plain-language draft, not a first translation.
-- **ھەقسىز بېرىلىدۇ**: بۇ دەسلەپكى نۇسخا ھەقسىز بېرىلىدۇ; كۆچۈرمىلەر, تۈزىتىشلەر ۋە تېخىمۇ ياخشى نۇسخىلار خۇشاللىق بىلەن قوبۇل قىلىنىدۇ. / Freely given; copies, corrections, and better versions are welcomed.
+بۇ نەشر ھەققىدە / About this edition:
+- تېكىست ئاساسى: روبېرت تىلفوردنىڭ تۈزىتىلگەن ئىنگلىزچە قول يازمىسى (114 سۈرە / 6 236 ئايەت); ئەرەبچە تېكىست شۇ قول يازمىدىن ئايەتمۇ ئايەت قوشۇپ ساقلانغان.
+- خىزمەت ئۇسۇلى: پەقەت قۇرئان. مەجبۇرىي خەير-ساخاۋەت (زاكات) ھېچقانداق پىرسەنت ئالمايدۇ, چۈنكى قۇرئان ھېچقانداق نىسبەت بەرمەيدۇ; ھېچقانداق ھەدىس ياكى تەپسىر ماتېرىيالى قوشۇلمىغان.
+- تىل: ئاددىي, ئېنىق, ھازىرقى ئۆلچەملىك ئۇيغۇر تىلى — ئاددىي ئوقۇرمەن چۈشىنەلەيدىغان ئەڭ ئاددىي شەكىل.
+- ھالىتى: Translated by Robert Tilford. © 2026 Robert Tilford.
+- سۈنئىي ئەقىل ياردىمى: Prepared with AI assistance from the corrected English master.
+- تۇنجى تەرجىمە دېگەن تەلەپ يوق: ئۇيغۇر تىلىدا قۇرئان تەرجىمىلىرى بار (بىر قانچە مۇستەقىل تەرجىمە). بۇ تۇنجى تەرجىمە ئەمەس; ئاددىي ئۇيغۇر تىلىدىكى پەقەت-قۇرئان ئۇسۇلىدىكى دەسلەپكى نۇسخا. / Uyghur Qurans already exist; this is a Quran-alone plain-language draft, not a first translation.
+- ھەقسىز بېرىلىدۇ: بۇ دەسلەپكى نۇسخا ھەقسىز بېرىلىدۇ; كۆچۈرمىلەر, تۈزىتىشلەر ۋە تېخىمۇ ياخشى نۇسخىلار خۇشاللىق بىلەن قوبۇل قىلىنىدۇ. / Freely given; copies, corrections, and better versions are welcomed.
 
 # مەزمۇنلار
 
@@ -138,7 +138,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 1. پاتىھە
 
-**ٱلْفَاتِحَة** · Al-Fatihah · مەككىي · 7 ئايەت
+ٱلْفَاتِحَة · Al-Fatihah · مەككىي · 7 ئايەت
 
 *ھەر نامازدا ئېچىلىدىغان يەتتە تەكرارلىنىدىغان ئايەت — مەدھىيە، ھىدايەت ۋە ئالەملەرنىڭ پەرۋەردىگارى بىلەن بولغان ئەھدە.*
 
@@ -174,7 +174,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 2. بەقەرە
 
-**ٱلْبَقَرَة** · Al-Baqarah · مەدەنىي · 286 ئايەت
+ٱلْبَقَرَة · Al-Baqarah · مەدەنىي · 286 ئايەت
 
 *ئەڭ ئۇزۇن سۈرە: قانۇن، قىسسە ۋە ئەرش ئايىتى — ئىمانغا ئۆگىنىۋاتقان بىر جامائەت ئۈچۈن بىر ئاساسىي قانۇن.*
 
@@ -1330,7 +1330,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 3. ئال ئىمران
 
-**آلِ عِمْرَان** · Aal-Imran · مەدەنىي · 200 ئايەت
+آلِ عِمْرَان · Aal-Imran · مەدەنىي · 200 ئايەت
 
 *ئىمراننىڭ ئائىلىسى، مەريەمنىڭ تۇغۇلۇشى ۋە ئاللاھنىڭ ئارغامچىسىغا بىرلىكتە چىڭ ئېسىلىشقا چاقىرىق.*
 
@@ -2142,7 +2142,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 4. نىسا
 
-**ٱلنِّسَاء** · An-Nisa · مەدەنىي · 176 ئايەت
+ٱلنِّسَاء · An-Nisa · مەدەنىي · 176 ئايەت
 
 *ھوقۇق، ئادالەت ۋە ئاياللارنىڭ ئىززىتى — ئاجىزلار ۋە يېتىمگە كۆڭۈل بۆلىدىغان سۈرە.*
 
@@ -2858,7 +2858,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 5. مائىدە
 
-**ٱلْمَائِدَة** · Al-Ma'idah · مەدەنىي · 120 ئايەت
+ٱلْمَائِدَة · Al-Ma'idah · مەدەنىي · 120 ئايەت
 
 *داستىخان: ھالال يېمەكلىك، قەسەمگە ۋاپا قىلىش ۋە ئىلگىرىكى ۋەھىيلەر باشلىغاننى تاماملاش.*
 
@@ -3354,7 +3354,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 6. ئەنئام
 
-**ٱلْأَنْعَام** · Al-An'am · مەككىي · 165 ئايەت
+ٱلْأَنْعَام · Al-An'am · مەككىي · 165 ئايەت
 
 *ئاللاھنىڭ يەككە-يېگانىلىكى ئاسمانلار، چارۋىلار ۋە ئىبراھىمنىڭ ھەقىقەتنى ئىزدىشى ئارقىلىق دەلىللىنىدۇ.*
 
@@ -4026,7 +4026,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 7. ئەئراپ
 
-**ٱلْأَعْرَاف** · Al-A'raf · مەككىي · 206 ئايەت
+ٱلْأَعْرَاف · Al-A'raf · مەككىي · 206 ئايەت
 
 *جەننەت بىلەن ئوت ئارىسىدىكى ئېگىزلىكلەر — ۋە ئادەمدىن مۇساغىچە بولغان پەيغەمبەرلەرنىڭ ئۇزۇن يولى.*
 
@@ -4864,7 +4864,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 8. ئەنپال
 
-**ٱلْأَنْفَال** · Al-Anfal · مەدەنىي · 75 ئايەت
+ٱلْأَنْفَال · Al-Anfal · مەدەنىي · 75 ئايەت
 
 *غەنىمەت، ئىنتىزام، ۋە تۇنجى ئۇلۇغ جەڭدىن كېيىنكى توقۇنۇشنىڭ ئەخلاقى.*
 
@@ -5176,7 +5176,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 9. تەۋبە
 
-**ٱلتَّوْبَة** · At-Tawbah · مەدەنىي · 129 ئايەت
+ٱلتَّوْبَة · At-Tawbah · مەدەنىي · 129 ئايەت
 
 *باسمەلەسىز تەۋبە — مۇناپىقلىق، ئەھدىلەر ۋە قايتىش ھەققىدە قاتتىق بىر سۈرە.*
 
@@ -5700,7 +5700,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 10. يۇنۇس
 
-**يُونُس** · Yunus · مەككىي · 109 ئايەت
+يُونُس · Yunus · مەككىي · 109 ئايەت
 
 *يۇنۇس ۋە جازا چۈشۈشتىن بۇرۇن ئىمان كەلتۈرگەن خەلق — دەل ۋاقتىدا يېتىپ كېلىدىغان رەھمەت.*
 
@@ -6148,7 +6148,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 11. ھۇد
 
-**هُود** · Hud · مەككىي · 123 ئايەت
+هُود · Hud · مەككىي · 123 ئايەت
 
 *ھۇد ۋە ۋەيران بولغان مىللەتلەر: تەكەببۇرلۇقنىڭ شامالدىن ئۇزۇن ياشىمايدىغانلىقى ھەققىدە ئاگاھلاندۇرۇش.*
 
@@ -6652,7 +6652,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 12. يۈسۈپ
 
-**يُوسُف** · Yusuf · مەككىي · 111 ئايەت
+يُوسُف · Yusuf · مەككىي · 111 ئايەت
 
 *يۈسۈپ: ئەڭ گۈزەل ھېكايە — سۈرگۈن، سەۋر ۋە ئالدىن يېزىلغان قايتا ئۇچرىشىش.*
 
@@ -7108,7 +7108,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 13. رەئد
 
-**ٱلرَّعْد** · Ar-Ra'd · مەدەنىي · 43 ئايەت
+ٱلرَّعْد · Ar-Ra'd · مەدەنىي · 43 ئايەت
 
 *ئاللاھنى مەدھىيىلەيدىغان گۈلدۈرما: ۋەھىي يامغۇردەك، ۋە ئەسلىتىشتە راھەت تاپىدىغان قەلبلەر.*
 
@@ -7294,7 +7294,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 14. ئىبراھىم
 
-**إِبْرَاهِيم** · Ibrahim · مەككىي · 52 ئايەت
+إِبْرَاهِيم · Ibrahim · مەككىي · 52 ئايەت
 
 *ئىبراھىمنىڭ بالىلىرى ئۈچۈن دۇئاسى، ۋە شۈكۈرنىڭ سوۋغىنى كۆپەيتىدىغانلىقى ھەققىدە ئەسلىتىش.*
 
@@ -7514,7 +7514,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 15. ھىجر
 
-**ٱلْحِجْر** · Al-Hijr · مەككىي · 99 ئايەت
+ٱلْحِجْر · Al-Hijr · مەككىي · 99 ئايەت
 
 *ھىجرنىڭ تاش شەھىرى: تاش تۇرالغۇچىلارنىڭ ھېكايىسىگە ئورالغان ئىخچام مەككىي ئاگاھلاندۇرۇش.*
 
@@ -7922,7 +7922,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 16. نەھل
 
-**ٱلنَّحْل** · An-Nahl · مەككىي · 128 ئايەت
+ٱلنَّحْل · An-Nahl · مەككىي · 128 ئايەت
 
 *ھەسەل ھەرىسى، ھەسەل كەڭگىسى ۋە كۈندىلىك دۇنيادىكى بەلگىلەر ھەققىدىكى بىر سۈرە.*
 
@@ -8448,7 +8448,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 17. ئىسرا
 
-**ٱلْإِسْرَاء** · Al-Isra · مەككىي · 111 ئايەت
+ٱلْإِسْرَاء · Al-Isra · مەككىي · 111 ئايەت
 
 *مۇقەددەس مەسچىتتىن كېچىلىك سەپەر — ۋە يوشۇرۇن توساق ھەققىدىكى ئايەت.*
 
@@ -8906,7 +8906,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 18. كەھپ
 
-**ٱلْكَهْف** · Al-Kahf · مەككىي · 110 ئايەت
+ٱلْكَهْف · Al-Kahf · مەككىي · 110 ئايەت
 
 *غارنىڭ ھەمراھلىرى، مۇسا ۋە خىزىر، زۇلقەرنەيىن — ئۈمىدسىزلىككە قارشى ئۈچ ھېكايە.*
 
@@ -9358,7 +9358,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 19. مەريەم
 
-**مَرْيَم** · Maryam · مەككىي · 98 ئايەت
+مَرْيَم · Maryam · مەككىي · 98 ئايەت
 
 *مەريەم: مېھرىبانلىق سۈرىسى، خورما دەرىخى ۋە بۆشۈكتە سۆزلەيدىغان بالا.*
 
@@ -9764,7 +9764,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 20. تاھا
 
-**طه** · Ta-Ha · مەككىي · 135 ئايەت
+طه · Ta-Ha · مەككىي · 135 ئايەت
 
 *تاھا: مۇسا ئوتنىڭ يېنىدا، يىلانغا ئايلىنىدىغان ھاسا، ۋە ھەممىنى ئاڭلايدىغان ئاللاھ.*
 
@@ -10316,7 +10316,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 21. ئەنبىيا
 
-**ٱلْأَنْبِيَاء** · Al-Anbiya · مەككىي · 112 ئايەت
+ٱلْأَنْبِيَاء · Al-Anbiya · مەككىي · 112 ئايەت
 
 *پەيغەمبەرلەر بىر ئۈممەت سۈپىتىدە — ھەر بىر مىللەتكە بىر ئاگاھلاندۇرغۇچى ئەۋەتىلدى، ھەر بىر ھېكايە بىر رەھمەت.*
 
@@ -10776,7 +10776,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 22. ھەج
 
-**ٱلْحَجّ** · Al-Hajj · مەدەنىي · 78 ئايەت
+ٱلْحَجّ · Al-Hajj · مەدەنىي · 78 ئايەت
 
 *ھەج: مۇراسىم، قۇربانلىق، ۋە بارلىق تەن قايتا تىرىلىدىغانلىقى ھەققىدىكى ۋەز.*
 
@@ -11104,7 +11104,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 23. مۆمىنۇن
 
-**ٱلْمُؤْمِنُون** · Al-Mu'minun · مەككىي · 118 ئايەت
+ٱلْمُؤْمِنُون · Al-Mu'minun · مەككىي · 118 ئايەت
 
 *كەمتەرلىك بىلەن ماڭىدىغان، ئامانەتلىرىنى ساقلايدىغان ۋە جەننەتكە ۋارىسلىق قىلىدىغان مۇئمىنلەر.*
 
@@ -11588,7 +11588,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 24. نۇر
 
-**ٱلنُّور** · An-Nur · مەدەنىي · 64 ئايەت
+ٱلنُّور · An-Nur · مەدەنىي · 64 ئايەت
 
 *نۇر: ئاللاھ ئاسمانلارنىڭ ۋە يەرنىڭ نۇرىدۇر — تەكچىدىكى بىر چىراغ.*
 
@@ -11856,7 +11856,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 25. پۇرقان
 
-**ٱلْفُرْقَان** · Al-Furqan · مەككىي · 77 ئايەت
+ٱلْفُرْقَان · Al-Furqan · مەككىي · 77 ئايەت
 
 *ھەقىقەت بىلەن يالغاننى ئايرىيدىغان پۇرقان ۋە كېچىدە ناماز ئوقۇغان بەندە.*
 
@@ -12178,7 +12178,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 26. شۇئەرا
 
-**ٱلشُّعَرَاء** · Ash-Shu'ara · مەككىي · 227 ئايەت
+ٱلشُّعَرَاء · Ash-Shu'ara · مەككىي · 227 ئايەت
 
 *شائىرلار ۋە پىرئەۋننىڭ غەرق بولۇشى — مۇسانىڭ ھېكايىسى ئۇزۇن بايان قىلىنىدۇ.*
 
@@ -13098,7 +13098,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 27. نەمل
 
-**ٱلنَّمْل** · An-Naml · مەككىي · 93 ئايەت
+ٱلنَّمْل · An-Naml · مەككىي · 93 ئايەت
 
 *چۈمۈلىلەر، سۇلايماننىڭ پادىشاھلىقى ۋە قۇياشقا ئىبادەت قىلغان مەلىكىنى تاپقان ھۆپۈپ.*
 
@@ -13484,7 +13484,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 28. قەسەس
 
-**ٱلْقَصَص** · Al-Qasas · مەككىي · 88 ئايەت
+ٱلْقَصَص · Al-Qasas · مەككىي · 88 ئايەت
 
 *مۇسانىڭ مىسىردىكى بايانلىرى — بىر ھاسا، بىر ئانا ۋە كۆرۈشنى خالىمىغان بىر زالىم.*
 
@@ -13848,7 +13848,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 29. ئەنكەبۇت
 
-**ٱلْعَنْكَبُوت** · Al-Ankabut · مەككىي · 69 ئايەت
+ٱلْعَنْكَبُوت · Al-Ankabut · مەككىي · 69 ئايەت
 
 *ئۆمۈچۈكنىڭ ئۆيى: تۇرالغۇلارنىڭ ئەڭ ئاجىزى، ۋە سىناققا ئۇچرىغانلارنىڭ سەۋرى.*
 
@@ -14136,7 +14136,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 30. رۇم
 
-**ٱلرُّوم** · Ar-Rum · مەككىي · 60 ئايەت
+ٱلرُّوم · Ar-Rum · مەككىي · 60 ئايەت
 
 *رىملىقلار مەغلۇب بولدى — ۋە ئۇلارنىڭ پات يېقىندا غەلىبە قىلىدىغانلىقى توغرىسىدا بىر ۋەدە. تارىختىكى بىر ئايەت.*
 
@@ -14388,7 +14388,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 31. لوقمان
 
-**لُقْمَان** · Luqman · مەككىي · 34 ئايەت
+لُقْمَان · Luqman · مەككىي · 34 ئايەت
 
 *لۇقماننىڭ ئوغلىغا نەسىھىتى: ئاللاھقا شېرىك كەلتۈرمە، ۋە كەمتەرلىك بىلەن ماڭ.*
 
@@ -14536,7 +14536,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 32. سەجدە
 
-**ٱلسَّجْدَة** · As-Sajdah · مەككىي · 30 ئايەت
+ٱلسَّجْدَة · As-Sajdah · مەككىي · 30 ئايەت
 
 *سەجدە: باسقۇچلۇق يارىتىش، ۋە مۇئمىن ئۇنىڭ ئالدىدا سەجدىگە چۈشىدىغان بىر ئايەت.*
 
@@ -14670,7 +14670,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 33. ئەھزاب
 
-**ٱلْأَحْزَاب** · Al-Ahzab · مەدەنىي · 73 ئايەت
+ٱلْأَحْزَاب · Al-Ahzab · مەدەنىي · 73 ئايەت
 
 *خەندەكتىكى ئىتتىپاقداشلار — جاسارەت، پەيغەمبەرنىڭ ئائىلىسى، ۋە تىرىك بىر مىسال.*
 
@@ -14974,7 +14974,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 34. سەبەئ
 
-**سَبَأ** · Saba · مەككىي · 54 ئايەت
+سَبَأ · Saba · مەككىي · 54 ئايەت
 
 *سەبەنىڭ باغچىسى، ھۆپۈپنىڭ خەۋىرى بىكار قىلىندى، ۋە نېمەتنىڭ يوقىلىشىدىن ساقلايدىغان شۈكۈر.*
 
@@ -15202,7 +15202,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 35. پاتىر
 
-**فَاطِر** · Fatir · مەككىي · 45 ئايەت
+فَاطِر · Fatir · مەككىي · 45 ئايەت
 
 *ئاسمانلارنىڭ ياراتقۇچىسى — قاناتلىق پەرىشتىلەر، ۋە ھېچقانداق يۈك كۆتۈرگۈچى يەنە بىرىنىڭ يۈكىنى كۆتۈرمەيدۇ.*
 
@@ -15394,7 +15394,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 36. ياسىن
 
-**يس** · Ya-Sin · مەككىي · 83 ئايەت
+يس · Ya-Sin · مەككىي · 83 ئايەت
 
 *يا سىن: قۇرئاننىڭ قەلبى — بىر شەھەر، ئىككى ئەلچى، ۋە پەرۋەردىگارنىڭ سۆزى سۈپىتىدە تىنچلىق.*
 
@@ -15738,7 +15738,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 37. ساپپات
 
-**ٱلصَّافَّات** · As-Saffat · مەككىي · 182 ئايەت
+ٱلصَّافَّات · As-Saffat · مەككىي · 182 ئايەت
 
 *رەت-رەت تىزىلغانلار: ئاسماندىكى بىر مەراسىم يۈرۈشى، ۋە ئىبراھىم بىلەن قۇربانلىقنىڭ ھېكايىسى.*
 
@@ -16478,7 +16478,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 38. ساد
 
-**ص** · Sad · مەككىي · 88 ئايەت
+ص · Sad · مەككىي · 88 ئايەت
 
 *ساد: ھۆكۈم قىلغۇچى داۋۇت، شۈكۈر قىلغۇچى سۇلايمان، ۋە ئازغانلارغا ئەگەشمەسلىك ئەسلىتىشى.*
 
@@ -16844,7 +16844,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 39. زۇمەر
 
-**ٱلزُّمَر** · Az-Zumar · مەككىي · 75 ئايەت
+ٱلزُّمَر · Az-Zumar · مەككىي · 75 ئايەت
 
 *توپلار جەننەتكە گۇرۇھ-گۇرۇھ بولۇپ كىرىدۇ — ۋە خاتالىق قىلغانلار ئۈچۈن ئۈمىد ئايىتى.*
 
@@ -17156,7 +17156,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 40. غاپىر
 
-**غَافِر** · Ghafir · مەككىي · 85 ئايەت
+غَافِر · Ghafir · مەككىي · 85 ئايەت
 
 *كەچۈرگۈچى: جىمجىتلىق تېخىمۇ بىخەتەر بولغاندا سۆزلىگەن، پىرئەۋن ئۆيىدىكى بىر ئىمان ئېيتقۇچى.*
 
@@ -17508,7 +17508,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 41. پۇسسىلەت
 
-**فُصِّلَت** · Fussilat · مەككىي · 54 ئايەت
+فُصِّلَت · Fussilat · مەككىي · 54 ئايەت
 
 *تەپسىلىي: ئايەتلەر چۈشەندۈرۈلدى، ۋە يۈرەكلىرىمىز پەردە ئاستىدا دېگەن بىر خەلق.*
 
@@ -17738,7 +17738,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 42. شۇرا
 
-**ٱلشُّورَىٰ** · Ash-Shura · مەككىي · 53 ئايەت
+ٱلشُّورَىٰ · Ash-Shura · مەككىي · 53 ئايەت
 
 *مەسلىھەتلىشىش: ئىمان ئېيتقۇچىلارنىڭ ئىشى ئۆز-ئارا مەسلىھەت بىلەن ھەل قىلىنىدۇ.*
 
@@ -17962,7 +17962,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 43. زۇخرۇپ
 
-**ٱلزُّخْرُف** · Az-Zukhruf · مەككىي · 89 ئايەت
+ٱلزُّخْرُف · Az-Zukhruf · مەككىي · 89 ئايەت
 
 *داۋام قىلمايدىغان ئالتۇن زىننەتلەر — ۋە ئېنىق ئەرەب تىلىدا ئاسان قىلىنغان قۇرئان.*
 
@@ -18330,7 +18330,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 44. دۇخان
 
-**ٱلدُّخَان** · Ad-Dukhan · مەككىي · 59 ئايەت
+ٱلدُّخَان · Ad-Dukhan · مەككىي · 59 ئايەت
 
 *كىشىلەرنى قاپلايدىغان تۈتۈن — بىر ئاگاھلاندۇرۇش، ۋە بىر زالىمغا ئەۋەتىلگەن مۇسا.*
 
@@ -18578,7 +18578,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 45. جاسىيە
 
-**ٱلْجَاثِيَة** · Al-Jathiyah · مەككىي · 37 ئايەت
+ٱلْجَاثِيَة · Al-Jathiyah · مەككىي · 37 ئايەت
 
 *تىزلىنىدىغان مىللەتلەر، ھەر بىر ئۈممەت ئۆز خاتىرىسىگە چاقىرىلىدۇ.*
 
@@ -18738,7 +18738,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 46. ئەھقاپ
 
-**ٱلْأَحْقَاف** · Al-Ahqaf · مەككىي · 35 ئايەت
+ٱلْأَحْقَاف · Al-Ahqaf · مەككىي · 35 ئايەت
 
 *ئەھقافنىڭ قۇم دۆۋىلىرى، ۋە: «ماڭا قايتا تىرىلىش ھەققىدە ۋەز ئېيتما» دېگەن بىر ئوغۇل.*
 
@@ -18890,7 +18890,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 47. مۇھەممەد
 
-**مُحَمَّد** · Muhammad · مەدەنىي · 38 ئايەت
+مُحَمَّد · Muhammad · مەدەنىي · 38 ئايەت
 
 *مۇھەممەد: ئىمان ئېيتىدىغان ۋە توغرا ئىش قىلىدىغانلار، ۋە جەننەتتە ۋەدە قىلىنغان بىر ئۆستەڭ.*
 
@@ -19054,7 +19054,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 48. پەتىھ
 
-**ٱلْفَتْح** · Al-Fath · مەدەنىي · 29 ئايەت
+ٱلْفَتْح · Al-Fath · مەدەنىي · 29 ئايەت
 
 *بېرىلگەن ئېنىق بىر غەلىبە، ۋە ئاللاھنى رازى قىلغان دەرەخ ئاستىدىكى ۋەدە.*
 
@@ -19182,7 +19182,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 49. ھۇجۇرات
 
-**ٱلْحُجُرَات** · Al-Hujurat · مەدەنىي · 18 ئايەت
+ٱلْحُجُرَات · Al-Hujurat · مەدەنىي · 18 ئايەت
 
 *ئىچكى ھۇجرىلار: ئاۋازىڭنى پەسلەت، ۋە سەندىن ياخشى بولۇشى مۇمكىن بولغان بىر خەلقنى مەسخىرە قىلما.*
 
@@ -19266,7 +19266,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 50. قاپ
 
-**ق** · Qaf · مەككىي · 45 ئايەت
+ق · Qaf · مەككىي · 45 ئايەت
 
 *قاف: قۇرئان بىر ئەسلىتىشتۇر، ۋە بىز ئىنسانغا ئۇنىڭ بوينى تومۇرىدىنمۇ يېقىنمىز.*
 
@@ -19458,7 +19458,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 51. زارىيات
 
-**ٱلذَّارِيَات** · Adh-Dhariyat · مەككىي · 60 ئايەت
+ٱلذَّارِيَات · Adh-Dhariyat · مەككىي · 60 ئايەت
 
 *تارقىتىدىغان شاماللار — تارقاتقۇچىلار بىلەن قەسەم، ۋەدە قىلىنغاننىڭ ھەق ئىكەنلىكىگە بىر قەسەم.*
 
@@ -19710,7 +19710,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 52. تۇر
 
-**ٱلطُّور** · At-Tur · مەككىي · 49 ئايەت
+ٱلطُّور · At-Tur · مەككىي · 49 ئايەت
 
 *تاغ: بىر تاغ، يېزىلغان بىر كىتاب، ۋە زىيارەت قىلىنىدىغان ئۆي.*
 
@@ -19918,7 +19918,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 53. نەجم
 
-**ٱلنَّجْم** · An-Najm · مەككىي · 62 ئايەت
+ٱلنَّجْم · An-Najm · مەككىي · 62 ئايەت
 
 *يۇلتۇز چۆككەندە — يالغان دېمىگەن بىر كۆرۈش، ۋە ئاخىرقى بىر سەجدە.*
 
@@ -20180,7 +20180,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 54. قەمەر
 
-**ٱلْقَمَر** · Al-Qamar · مەككىي · 55 ئايەت
+ٱلْقَمَر · Al-Qamar · مەككىي · 55 ئايەت
 
 *ئاي بىر ئالامەت سۈپىتىدە يېرىلدى، ۋە تەكرارلىنىدىغان سۆز: مېنىڭ ئاگاھلاندۇرۇشلىرىم قانداق ئىدى؟*
 
@@ -20412,7 +20412,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 55. رەھمان
 
-**ٱلرَّحْمَٰن** · Ar-Rahman · مەدەنىي · 78 ئايەت
+ٱلرَّحْمَٰن · Ar-Rahman · مەدەنىي · 78 ئايەت
 
 *شەپقەتلىك ئاللاھ قۇرئاننى ئۆگەتتى — سىلەر پەرۋەردىگارىڭلارنىڭ قايسى نېمەتلىرىنى ئىنكار قىلىسىلەر؟*
 
@@ -20736,7 +20736,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 56. ۋاقىئە
 
-**ٱلْوَاقِعَة** · Al-Waqi'ah · مەككىي · 96 ئايەت
+ٱلْوَاقِعَة · Al-Waqi'ah · مەككىي · 96 ئايەت
 
 *ھېچكىم ئىنكار قىلالمايدىغان مۇقەررەر ۋاقىئە: ئۈچ توپ، ۋە سىدرە دەرەخلىرى ئارىسىدىكى ئارام.*
 
@@ -21132,7 +21132,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 57. ھەدىد
 
-**ٱلْحَدِيد** · Al-Hadid · مەدەنىي · 29 ئايەت
+ٱلْحَدِيد · Al-Hadid · مەدەنىي · 29 ئايەت
 
 *تۆمۈر، قۇدرەت بىلەن چۈشۈرۈلدى — ۋە ئاللاھ خالىغان كىشىگە بېرىدىغان بىر نۇر.*
 
@@ -21260,7 +21260,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 58. مۇجادەلە
 
-**ٱلْمُجَادِلَة** · Al-Mujadila · مەدەنىي · 22 ئايەت
+ٱلْمُجَادِلَة · Al-Mujadila · مەدەنىي · 22 ئايەت
 
 *دەۋا قىلغان ئايال: ئاللاھ سەن بىلەن تالىشىدىغان ئايالنىڭ سۆزلىرىنى ئاڭلىدى.*
 
@@ -21360,7 +21360,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 59. ھەشر
 
-**ٱلْحَشْر** · Al-Hashr · مەدەنىي · 24 ئايەت
+ٱلْحَشْر · Al-Hashr · مەدەنىي · 24 ئايەت
 
 *سۈرگۈنلەرنىڭ يىغىلىشى — ۋە بۇزۇلغان بىر ئەھدىنىڭ مۇناسىۋىتىنى ئۈزگەن بىر سۈرە.*
 
@@ -21468,7 +21468,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 60. مۇمتەھىنە
 
-**ٱلْمُمْتَحَنَة** · Al-Mumtahanah · مەدەنىي · 13 ئايەت
+ٱلْمُمْتَحَنَة · Al-Mumtahanah · مەدەنىي · 13 ئايەت
 
 *سىنالغان ئايال: ئىمان ئېيتقان ئاياللار مۇھاجىر بولۇپ كەلگەندە، ئۇلارنىڭ ئىمانىنى سىناڭلار.*
 
@@ -21532,7 +21532,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 61. سەپ
 
-**ٱلصَّفّ** · As-Saff · مەدەنىي · 14 ئايەت
+ٱلصَّفّ · As-Saff · مەدەنىي · 14 ئايەت
 
 *زىچ تامدەك بىر سەپ — نېمە ئۈچۈن سىلەر قىلمايدىغان نەرسىنى ئېيتىسىلەر؟*
 
@@ -21600,7 +21600,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 62. جۇمۇئە
 
-**ٱلْجُمُعَة** · Al-Jumu'ah · مەدەنىي · 11 ئايەت
+ٱلْجُمُعَة · Al-Jumu'ah · مەدەنىي · 11 ئايەت
 
 *جۈمە: چاقىرىق قىلىنغاندا سودىنى تاشلاڭلار، ۋە ئاللاھنى كۆپ ئەسلەڭلار.*
 
@@ -21656,7 +21656,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 63. مۇناپىقۇن
 
-**ٱلْمُنَافِقُون** · Al-Munafiqun · مەدەنىي · 11 ئايەت
+ٱلْمُنَافِقُون · Al-Munafiqun · مەدەنىي · 11 ئايەت
 
 *«ئەلچى بىلەن بىللە بولغانلارغا سەرپ قىلماڭلار» دېگەن مۇناپىقلار.*
 
@@ -21712,7 +21712,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 64. تەغابۇن
 
-**ٱلتَّغَابُن** · At-Taghabun · مەدەنىي · 18 ئايەت
+ٱلتَّغَابُن · At-Taghabun · مەدەنىي · 18 ئايەت
 
 *قەلبلەر ئاشكارا قىلىنىدىغان كۈندىكى ئۆزئارا زىيان ۋە پايدا.*
 
@@ -21796,7 +21796,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 65. تەلاق
 
-**ٱلطَّلَاق** · At-Talaq · مەدەنىي · 12 ئايەت
+ٱلطَّلَاق · At-Talaq · مەدەنىي · 12 ئايەت
 
 *ھۆرمەت بىلەن تالاق: كۈتۈڭلار، گۇۋاھ بولۇڭلار، ۋە ئاللاھنىڭ يولىنى قىيىنچىلىق قىلماڭلار.*
 
@@ -21856,7 +21856,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 66. تەھرىم
 
-**ٱلتَّحْرِيم** · At-Tahrim · مەدەنىي · 12 ئايەت
+ٱلتَّحْرِيم · At-Tahrim · مەدەنىي · 12 ئايەت
 
 *مەنئى قىلىش: نېمە ئۈچۈن سەن ئاللاھ ھالال قىلغان نەرسىنى مەنئى قىلىسەن، رازى قىلىشنى ئىزدەپ؟*
 
@@ -21916,7 +21916,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 67. مۈلك
 
-**ٱلْمُلْك** · Al-Mulk · مەككىي · 30 ئايەت
+ٱلْمُلْك · Al-Mulk · مەككىي · 30 ئايەت
 
 *قولىدا ھۆكۈمرانلىق بولغان زات مۇبارەكتۇر — ئۇ سىلەرنى سىناش ئۈچۈن ئۆلۈم ۋە ھاياتنى ياراتتى.*
 
@@ -22048,7 +22048,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 68. قەلەم
 
-**ٱلْقَلَم** · Al-Qalam · مەككىي · 52 ئايەت
+ٱلْقَلَم · Al-Qalam · مەككىي · 52 ئايەت
 
 *نۇن. قەلەم ۋە ئۇلار يازغان نەرسە بىلەن قەسەم — ئۇلۇغ ئەخلاق ئىگىسى.*
 
@@ -22268,7 +22268,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 69. ھاققە
 
-**ٱلْحَاقَّة** · Al-Haqqah · مەككىي · 52 ئايەت
+ٱلْحَاقَّة · Al-Haqqah · مەككىي · 52 ئايەت
 
 *مۇقەررەر ھەقىقەت: يەر ۋە تاغلار كۆتۈرۈلۈپ ئېزىلىدىغان بىر كۈن.*
 
@@ -22488,7 +22488,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 70. مائارىج
 
-**ٱلْمَعَارِج** · Al-Ma'arij · مەككىي · 44 ئايەت
+ٱلْمَعَارِج · Al-Ma'arij · مەككىي · 44 ئايەت
 
 *پەرىشتىلەر ئەللىك مىڭ يىللىق بىر كۈندە ئۆرلەيدىغان بىر پەلەمپەي.*
 
@@ -22676,7 +22676,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 71. نۇھ
 
-**نُوح** · Nuh · مەككىي · 28 ئايەت
+نُوح · Nuh · مەككىي · 28 ئايەت
 
 *نۇھ كېچە-كۈندۈز چاقىردى، ۋە بارماقلىرىنى قۇلاقلىرىغا تىققان بىر خەلق.*
 
@@ -22800,7 +22800,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 72. جىن
 
-**ٱلْجِنّ** · Al-Jinn · مەككىي · 28 ئايەت
+ٱلْجِنّ · Al-Jinn · مەككىي · 28 ئايەت
 
 *قۇرئاننى ئاڭلىغان ۋە ئۆز خەلقىگە ئاگاھلاندۇرغۇچى بولۇپ قايتقان بىر توپ جىن.*
 
@@ -22924,7 +22924,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 73. مۇزەممىل
 
-**ٱلْمُزَّمِّل** · Al-Muzzammil · مەككىي · 20 ئايەت
+ٱلْمُزَّمِّل · Al-Muzzammil · مەككىي · 20 ئايەت
 
 *ئى ياپىنچىسىغا ئۆرۈنگەن كىشى: كېچىدە نامازغا تۇر، يېرىمىدىن ئازراق كەم.*
 
@@ -23016,7 +23016,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 74. مۇدەسسىر
 
-**ٱلْمُدَّثِّر** · Al-Muddaththir · مەككىي · 56 ئايەت
+ٱلْمُدَّثِّر · Al-Muddaththir · مەككىي · 56 ئايەت
 
 *ئى كىيىمگە ئۆرۈنگەن كىشى: ئورنۇڭدىن تۇر ۋە ئاگاھلاندۇر. پەرۋەردىگارىڭنى ئۇلۇغلا، ۋە بارلىق نىجاسەتتىن قاچ.*
 
@@ -23252,7 +23252,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 75. قىيامەت
 
-**ٱلْقِيَامَة** · Al-Qiyamah · مەككىي · 40 ئايەت
+ٱلْقِيَامَة · Al-Qiyamah · مەككىي · 40 ئايەت
 
 *ئىنسان ئۆزىگە قارشى گۇۋاھ بولىدىغان كۈن، گەرچە ئۇ ئۆز ئۆزرىلىرىنى سۇنسىمۇ.*
 
@@ -23424,7 +23424,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 76. ئىنسان
 
-**ٱلْإِنْسَان** · Al-Insan · مەدەنىي · 31 ئايەت
+ٱلْإِنْسَان · Al-Insan · مەدەنىي · 31 ئايەت
 
 *ئىنسان ئالدىراڭغۇلۇقتا يارىتىلدى — ئاندىن ھىدايەت قىلىندى، ئاندىن تىك يولنى تاللاشقا قالدۇرۇلدى.*
 
@@ -23560,7 +23560,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 77. مۇرسەلات
 
-**ٱلْمُرْسَلَات** · Al-Mursalat · مەككىي · 50 ئايەت
+ٱلْمُرْسَلَات · Al-Mursalat · مەككىي · 50 ئايەت
 
 *ئارقا-ئارقىدىن ئەۋەتىلگەنلەر بىلەن قەسەم — ئۇلارغا سۆزلەشكە رۇخسەت قىلىنمايدىغان بىر كۈن.*
 
@@ -23772,7 +23772,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 78. نەبەئ
 
-**ٱلنَّبَأ** · An-Naba · مەككىي · 40 ئايەت
+ٱلنَّبَأ · An-Naba · مەككىي · 40 ئايەت
 
 *ئۇلار نېمە توغرىسىدا سوراۋاتىدۇ؟ ئۇلار ئىختىلاپ قىلىشىۋاتقان چوڭ خەۋەر توغرىسىدا.*
 
@@ -23944,7 +23944,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 79. نازىئات
 
-**ٱلنَّازِعَات** · An-Nazi'at · مەككىي · 46 ئايەت
+ٱلنَّازِعَات · An-Nazi'at · مەككىي · 46 ئايەت
 
 *شىددەت بىلەن تارتىپ چىقارغۇچىلار ۋە مۇلايىم تارتىپ چىقارغۇچىلار بىلەن قەسەم.*
 
@@ -24140,7 +24140,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 80. ئەبەسە
 
-**عَبَسَ** · Abasa · مەككىي · 42 ئايەت
+عَبَسَ · Abasa · مەككىي · 42 ئايەت
 
 *ئەما كەلگەندە ئۇ قوشۇمىسىنى تۈردى ۋە يۈز ئۆرىدى — كىمنىڭ دىققەتكە ئەرزىيدىغانلىقى توغرىسىدىكى دەرس.*
 
@@ -24320,7 +24320,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 81. تەكۋىر
 
-**ٱلتَّكْوِير** · At-Takwir · مەككىي · 29 ئايەت
+ٱلتَّكْوِير · At-Takwir · مەككىي · 29 ئايەت
 
 *قۇياش ئۆرۈلۈپ، يۇلتۇزلار چۈشكەندە، ھەر بىر جان ئۆزى تەييارلىغان نەرسىنى بىلىدۇ.*
 
@@ -24448,7 +24448,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 82. ئىنپىتار
 
-**ٱلْإِنْفِطَار** · Al-Infitar · مەككىي · 19 ئايەت
+ٱلْإِنْفِطَار · Al-Infitar · مەككىي · 19 ئايەت
 
 *ئاسمان يېرىلىپ، يۇلتۇزلار چېچىلغاندا، بىر جان ئۆزى ئالدىن ئەۋەتكەن نەرسىنى بىلىدۇ.*
 
@@ -24536,7 +24536,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 83. مۇتەپپىپىن
 
-**ٱلْمُطَفِّفِين** · Al-Mutaffifin · مەككىي · 36 ئايەت
+ٱلْمُطَفِّفِين · Al-Mutaffifin · مەككىي · 36 ئايەت
 
 *تولۇق ئۆلچەپ ئالىدىغان ۋە باشقىلارغا ئۆلچەپ بەرگەندە كەم بېرىدىغان ئالدامچىلارغا ۋاي.*
 
@@ -24692,7 +24692,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 84. ئىنشىقاق
 
-**ٱلْإِنْشِقَاق** · Al-Inshiqaq · مەككىي · 25 ئايەت
+ٱلْإِنْشِقَاق · Al-Inshiqaq · مەككىي · 25 ئايەت
 
 *ئاسمان يېرىلىپ، پەرۋەردىگارىغا قۇلاق سالغاندا — شۇنداق قىلىشى كېرەك بولغاندەك.*
 
@@ -24806,7 +24806,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 85. بۇرۇج
 
-**ٱلْبُرُوج** · Al-Buruj · مەككىي · 22 ئايەت
+ٱلْبُرُوج · Al-Buruj · مەككىي · 22 ئايەت
 
 *يۇلتۇزلار توپلىرى بىلەن تولغان ئاسمان بىلەن ۋە ۋەدە قىلىنغان كۈن بىلەن قەسەم — خەندەك ئىگىلىرى.*
 
@@ -24906,7 +24906,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 86. تارىق
 
-**ٱلطَّارِق** · At-Tariq · مەككىي · 17 ئايەت
+ٱلطَّارِق · At-Tariq · مەككىي · 17 ئايەت
 
 *ئاسمان ۋە كېچىدە كەلگۈچى بىلەن قەسەم: تېشىپ ئۆتىدىغان بىر يۇلتۇز، ۋە قوغدىغۇچىسى بار بىر جان.*
 
@@ -24986,7 +24986,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 87. ئەئلا
 
-**ٱلْأَعْلَىٰ** · Al-A'la · مەككىي · 19 ئايەت
+ٱلْأَعْلَىٰ · Al-A'la · مەككىي · 19 ئايەت
 
 *ئەڭ يۇقىرى پەرۋەردىگارىڭنىڭ ئىسمىنى تەسبىھ ئېيتقىن — ئۇ ياراتتى ۋە تەڭشىدى.*
 
@@ -25074,7 +25074,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 88. غاشىيە
 
-**ٱلْغَاشِيَة** · Al-Ghashiyah · مەككىي · 26 ئايەت
+ٱلْغَاشِيَة · Al-Ghashiyah · مەككىي · 26 ئايەت
 
 *بېسىپ ئۆتىدىغان ۋەقە ساڭا يەتتىمۇ؟ شۇ كۈنى يۈزلەر تۆۋەنگە قارىغان ياكى پارقىراق بولىدۇ.*
 
@@ -25190,7 +25190,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 89. پەجر
 
-**ٱلْفَجْر** · Al-Fajr · مەككىي · 30 ئايەت
+ٱلْفَجْر · Al-Fajr · مەككىي · 30 ئايەت
 
 *تاڭ بىلەن، ئون كېچە بىلەن، جۈپ ۋە تاق بىلەن قەسەم.*
 
@@ -25322,7 +25322,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 90. بەلەد
 
-**ٱلْبَلَد** · Al-Balad · مەككىي · 20 ئايەت
+ٱلْبَلَد · Al-Balad · مەككىي · 20 ئايەت
 
 *مەن بۇ شەھەر بىلەن قەسەم قىلىمەن — ئىنسان قىيىنچىلىقتا يارىتىلدى.*
 
@@ -25414,7 +25414,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 91. شەمس
 
-**ٱلشَّمْس** · Ash-Shams · مەككىي · 15 ئايەت
+ٱلشَّمْس · Ash-Shams · مەككىي · 15 ئايەت
 
 *قۇياش ۋە ئۇنىڭ ئەتىگەن پارقىراقلىقى بىلەن، ۋە بىر جان ۋە ئۇنى تەڭشىگەن نەرسە بىلەن قەسەم.*
 
@@ -25486,7 +25486,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 92. لەيل
 
-**ٱللَّيْل** · Al-Layl · مەككىي · 21 ئايەت
+ٱللَّيْل · Al-Layl · مەككىي · 21 ئايەت
 
 *كېچە ياپقاندا ۋە كۈن پارقىرىغاندا ئۇ بىلەن قەسەم — بېرىش ۋە تەقۋادارلىق.*
 
@@ -25582,7 +25582,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 93. زۇھا
 
-**ٱلضُّحَىٰ** · Ad-Duha · مەككىي · 11 ئايەت
+ٱلضُّحَىٰ · Ad-Duha · مەككىي · 11 ئايەت
 
 *ئەتىگەن نۇرى بىلەن قەسەم: پەرۋەردىگارىڭ سېنى تاشلىمىدى، ئۇ نارازىمۇ ئەمەس.*
 
@@ -25638,7 +25638,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 94. شەرھ
 
-**ٱلشَّرْح** · Ash-Sharh · مەككىي · 8 ئايەت
+ٱلشَّرْح · Ash-Sharh · مەككىي · 8 ئايەت
 
 *بىز سېنىڭ كۆكرىكىڭنى كېڭەيتمىدۇقمۇ، ۋە سېنىڭ ئارقاڭنى سۇندۇرۇۋاتقان يۈكنى كۆتۈرمىدۇقمۇ؟*
 
@@ -25682,7 +25682,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 95. تىن
 
-**ٱلتِّين** · At-Tin · مەككىي · 8 ئايەت
+ٱلتِّين · At-Tin · مەككىي · 8 ئايەت
 
 *ئەنجۈر ۋە زەيتۇن بىلەن، سىنا تېغى بىلەن، ۋە بۇ بىخەتەر شەھەر بىلەن قەسەم.*
 
@@ -25726,7 +25726,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 96. ئەلەق
 
-**ٱلْعَلَق** · Al-Alaq · مەككىي · 19 ئايەت
+ٱلْعَلَق · Al-Alaq · مەككىي · 19 ئايەت
 
 *ئوقۇغىن، ياراتقان پەرۋەردىگارىڭنىڭ ئىسمى بىلەن — ئۇ ئىنساننى بىر لەختە قاندىن ياراتتى.*
 
@@ -25816,7 +25816,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 97. قەدر
 
-**ٱلْقَدْر** · Al-Qadr · مەككىي · 5 ئايەت
+ٱلْقَدْر · Al-Qadr · مەككىي · 5 ئايەت
 
 *بىز ئۇنى قەدىر كېچىسىدە چۈشۈردۇق — ئۇ تاڭ ئاتقۇچە تىنچلىقتۇر.*
 
@@ -25848,7 +25848,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 98. بەييىنە
 
-**ٱلْبَيِّنَة** · Al-Bayyinah · مەدەنىي · 8 ئايەت
+ٱلْبَيِّنَة · Al-Bayyinah · مەدەنىي · 8 ئايەت
 
 *كىتاب ئەھلى ۋە مۇشرىكلار ئارىسىدىكى كاپىرلار توختىماقچى ئەمەس ئىدى.*
 
@@ -25892,7 +25892,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 99. زەلزەلە
 
-**ٱلزَّلْزَلَة** · Az-Zalzalah · مەدەنىي · 8 ئايەت
+ٱلزَّلْزَلَة · Az-Zalzalah · مەدەنىي · 8 ئايەت
 
 *زېمىن ئۆز تەۋرىنىشى بىلەن تەۋرىگەندە، ۋە ئۇ ئۆز يۈكلىرىنى چىقارغاندا.*
 
@@ -25936,7 +25936,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 100. ئادىيات
 
-**ٱلْعَادِيَات** · Al-Adiyat · مەككىي · 11 ئايەت
+ٱلْعَادِيَات · Al-Adiyat · مەككىي · 11 ئايەت
 
 *نەپەس ئېلىپ چاپىدىغان، ئۇچقۇن چېقىدىغان، سەھەردە ھۇجۇم قىلىدىغان چاپقۇچىلار بىلەن قەسەم.*
 
@@ -25992,7 +25992,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 101. قارىئە
 
-**ٱلْقَارِعَة** · Al-Qari'ah · مەككىي · 11 ئايەت
+ٱلْقَارِعَة · Al-Qari'ah · مەككىي · 11 ئايەت
 
 *زەربە بەرگۈچى ئاپەت: ئىنسانلار تارقاق پەرۋانىلەردەك، تاغلار تىتىلغان يۇڭدەك بولىدىغان بىر كۈن.*
 
@@ -26048,7 +26048,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 102. تەكاسۇر
 
-**ٱلتَّكَاثُر** · At-Takathur · مەككىي · 8 ئايەت
+ٱلتَّكَاثُر · At-Takathur · مەككىي · 8 ئايەت
 
 *دۇنيالىق كۆپىيىش بويىچە رىقابەت سىلەرنى ئالدايدۇ، تاكى سىلەر قەبرىلەرنى زىيارەت قىلغۇچە.*
 
@@ -26092,7 +26092,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 103. ئەسر
 
-**ٱلْعَصْر** · Al-Asr · مەككىي · 3 ئايەت
+ٱلْعَصْر · Al-Asr · مەككىي · 3 ئايەت
 
 *ۋاقىت بىلەن قەسەم، ئىنسان زىيان ئىچىدىدۇر — پەقەت ئىمان ئېيتقان، توغرا ئىش قىلغان، ھەقىقەت ۋە سەۋرنى تەۋسىيە قىلغانلار مۇستەسنا.*
 
@@ -26116,7 +26116,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 104. ھۈمەزە
 
-**ٱلْهُمَزَة** · Al-Humazah · مەككىي · 9 ئايەت
+ٱلْهُمَزَة · Al-Humazah · مەككىي · 9 ئايەت
 
 *ھەر بىر غەيۋەتچىگە، تۆھمەتچىگە ۋاي — مال توپلايدىغان ۋە ئۇنى سانايدىغان كىشىگە.*
 
@@ -26164,7 +26164,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 105. پىل
 
-**ٱلْفِيل** · Al-Fil · مەككىي · 5 ئايەت
+ٱلْفِيل · Al-Fil · مەككىي · 5 ئايەت
 
 *پەرۋەردىگارىڭنىڭ پىلنىڭ ھەمراھلىرىغا قانداق مۇئامىلە قىلغانلىقىنى كۆرمىدىڭمۇ؟*
 
@@ -26196,7 +26196,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 106. قۇرەيش
 
-**قُرَيْش** · Quraysh · مەككىي · 4 ئايەت
+قُرَيْش · Quraysh · مەككىي · 4 ئايەت
 
 *قۇرەيشنىڭ بىخەتەرلىكى ئۈچۈن — ئۇلارنىڭ قىش ۋە يازدىكى سەپەرلىرى.*
 
@@ -26224,7 +26224,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 107. مائۇن
 
-**ٱلْمَاعُون** · Al-Ma'un · مەككىي · 7 ئايەت
+ٱلْمَاعُون · Al-Ma'un · مەككىي · 7 ئايەت
 
 *ھۆكۈمنى ئىنكار قىلغان كىشىنى كۆردۈڭمۇ؟ ئۇ يېتىمنى ئىتتىرىۋېتىدىغان كىشىدۇر.*
 
@@ -26264,7 +26264,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 108. كەۋسەر
 
-**ٱلْكَوْثَر** · Al-Kawthar · مەككىي · 3 ئايەت
+ٱلْكَوْثَر · Al-Kawthar · مەككىي · 3 ئايەت
 
 *بىز ساڭا موللۇق بەردۇق — شۇڭا پەرۋەردىگارىڭغا ناماز ئوقۇغىن ۋە قۇربانلىق قىلغىن.*
 
@@ -26288,7 +26288,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 109. كاپىرۇن
 
-**ٱلْكَافِرُون** · Al-Kafirun · مەككىي · 6 ئايەت
+ٱلْكَافِرُون · Al-Kafirun · مەككىي · 6 ئايەت
 
 *دېگىن: ئى كاپىرلار، مەن سىلەر ئىبادەت قىلىدىغان نەرسىگە ئىبادەت قىلمايمەن.*
 
@@ -26324,7 +26324,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 110. نەسر
 
-**ٱلنَّصْر** · An-Nasr · مەدەنىي · 3 ئايەت
+ٱلنَّصْر · An-Nasr · مەدەنىي · 3 ئايەت
 
 *ئاللاھنىڭ ياردىمى ۋە غەلىبە كەلگەندە، ۋە سەن ئىنسانلارنىڭ توپ-توپ بولۇپ دىنغا كىرگەنلىكىنى كۆرگەندە.*
 
@@ -26348,7 +26348,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 111. مەسەد
 
-**ٱلْمَسَد** · Al-Masad · مەككىي · 5 ئايەت
+ٱلْمَسَد · Al-Masad · مەككىي · 5 ئايەت
 
 *يالقۇننىڭ ئاتىسىنىڭ قوللىرى ھالاك بولسۇن — ماللىق بىر ئەر، ئوتۇن كۆتۈرگەن بىر ئايال.*
 
@@ -26380,7 +26380,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 112. ئىخلاس
 
-**ٱلْإِخْلَاص** · Al-Ikhlas · مەككىي · 4 ئايەت
+ٱلْإِخْلَاص · Al-Ikhlas · مەككىي · 4 ئايەت
 
 *دېگىن: ئۇ ئاللاھتۇر، بىردۇر. ئاللاھ مۇتلەقتۇر. ئۇ تۇغمايدۇ، ئۇ تۇغۇلمىغانمۇ.*
 
@@ -26408,7 +26408,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 113. پەلەق
 
-**ٱلْفَلَق** · Al-Falaq · مەككىي · 5 ئايەت
+ٱلْفَلَق · Al-Falaq · مەككىي · 5 ئايەت
 
 *دېگىن: مەن تاڭنىڭ پەرۋەردىگارىغا سىغىنىمەن، ئۇ ياراتقان نەرسىنىڭ شەررىدىن.*
 
@@ -26440,7 +26440,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 114. ناس
 
-**ٱلنَّاس** · An-Nas · مەككىي · 6 ئايەت
+ٱلنَّاس · An-Nas · مەككىي · 6 ئايەت
 
 *دېگىن: مەن ئىنسانلارنىڭ پەرۋەردىگارىغا، ئىنسانلارنىڭ پادىشاھىغا، ئىنسانلارنىڭ ئىلاھىغا سىغىنىمەن.*
 
