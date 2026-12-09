@@ -1,6 +1,6 @@
 # Aghu (ahh) — Quran Companion Draft
 
-**Status: DRAFT — NOT PUBLISHED.**
+**Status: PUBLISHED — first published 2026-12-04.**
 
 A word-seated draft of the Quran in Aghu (also called Central
 Awyu), built 2026-12-03 under the Front-Door Loop from the

@@ -1,6 +1,6 @@
 # THE QURAN — A COMPANION READING IN AGHU (ahh)
 
-**Status: DRAFT — NOT PUBLISHED.** A word-seated draft in Aghu
+Status: PUBLISHED — first published 2026-12-04. A word-seated draft in Aghu
 (also called Central Awyu), built 2026-12-03 under the Front-Door
 Loop from the Locked English Master (md5
 5924f3665f432749cd9f4eda7caf83e7; manuscript SHA-256
@@ -10,9 +10,9 @@ not been reviewed by a native speaker. It is a study companion to
 the English text, not a replacement for it, and not a liturgical
 text.
 
-**The norm is Aghu proper — the variety Petrus Drabbe documented
+The norm is Aghu proper — the variety Petrus Drabbe documented
 along the upper Digul River (Mappi River Awyu) — in the
-orthography of van den Heuvel (2016)** (where its signs differ
+orthography of van den Heuvel (2016) (where its signs differ
 from IPA: /y/ is written <ü>, /ɛ/ <e>, /ɔ/ <o>), as settled in the
 source gate (AGHU-SOURCE-GATE-2026-12-03.md: PASS WITH
 RESERVATIONS — everyday set 19 of 20 fully attested, 1 partial,
@@ -26,7 +26,7 @@ source edition itself carries a small set of unresolved
 consonant fluctuations (e.g. *xabü ~ gabü*); they are disclosed,
 not silently normalised.
 
-**No Aghu Qur'an was found.** The searches run at the source
+No Aghu Qur'an was found. The searches run at the source
 gate on 3 December 2026 returned no Aghu Qur'an translation,
 partial Qur'an or single-surah rendering (tier: NOT FOUND in the
 catalogues and searches named, not proof of non-existence). No
@@ -36,8 +36,8 @@ this lane. No Bible or portion in Aghu was found either (gate
 religious register in Aghu on this record to check faith
 vocabulary against.
 
-**There is no God seat in this draft, and no faith seat at
-all.** Of the gate's 17-term faith set, **none** was attested in
+There is no God seat in this draft, and no faith seat at
+all. Of the gate's 17-term faith set, none was attested in
 any degree in the sources opened: god, prophet, messenger,
 revelation, mercy, judgment, paradise, hell, angel, Satan,
 ritual prayer, fasting, alms, pilgrimage, resurrection, covenant
@@ -49,9 +49,9 @@ form, and neither was allowed to close a faith seat. The
 Allah/God distinction stands as a GAP *as a distinction* and is
 never coined at this desk.
 
-**What a reader must know.**
+What a reader must know.
 
-1. **Word-seated, not translated.** Each English word of the master
+1. Word-seated, not translated. Each English word of the master
    was given its Aghu seat — from the gate's fixed seats or from
    the lane's lexicon (extracted this run from van den Heuvel
    2016, CC BY 4.0: Drabbe's 408-item thematic wordlist and the
@@ -62,30 +62,30 @@ never coined at this desk.
    reads as seated words, not as finished Aghu sentences.
    Grammar, agreement and idiom are the work of a future reviewed
    edition, not of this draft.
-2. **GAP means the record gave out, honestly.** Where no Aghu
+2. GAP means the record gave out, honestly. Where no Aghu
    seat is attested, the verse carries a marker ⟦GAP: word⟧ with
    the English word inside. Nothing was invented to fill a gap:
    81,683 GAP markers stand in 6,218 of the 6,236
    verses, over 5,496 distinct English words. The largest
    single GAP is *of* — no attested genitive seat was taken on
    this record.
-3. **The gate's one partial is held open.** *not* was the
+3. The gate's one partial is held open. *not* was the
    everyday set's single partial: the negation particle *de* is
    entered in the wordlist as "de ? NEG", homophonous with the
    copula and locative *de*, and the gate did not promote it.
    It GAPs in full in this draft, exactly as the gate left it.
-4. **Numbers are held to the attested record.** On the Drabbe
+4. Numbers are held to the attested record. On the Drabbe
    record the Aghu numeral system is a body-part tally mixture
    whose highest number is 30, with numeral verbs exemplified
    only for 1–5. *one* (fasike) and *two* (okuomu) seat on the
    grammar's Table 52; every larger count in the master GAPs
    rather than being coined, extended or borrowed.
-5. **Placeholder forms are never seated.** The Aghu–English
+5. Placeholder forms are never seated. The Aghu–English
    wordlist writes some verb stems with a harmonising-vowel
    placeholder (e.g. *kusumV* "burp"). Those headwords stand in
    the lane's lexicon, flagged, but a placeholder is not a
    citation form and none is seated in this text.
-6. **One seat carries a stated caution.** *name* seats *fi*,
+6. One seat carries a stated caution. *name* seats *fi*,
    attested for "name" at thematic item 138 and in the
    Trans-New Guinea lexicon; the same form is attested for
    "taro" at item 212. The homonymy is disclosed here and in
