@@ -4,14 +4,14 @@
 
 Rendered from Robert Tilford's corrected English master (the Locked English Master). Translated by Robert Tilford. © 2026 Robert Tilford.
 
-**دربارهٔ این نسخه / About this edition:**
-- **اساس متن**: متن انگلیسی تصحیح‌شده و مهرشدهٔ رابرت تیلفورد (متن اصلی مقفل انگلیسی؛ 114 سوره / 6,236 آیه)؛ متن عربی آیه‌به‌آیه در کنار آن حفظ شده است.
-- **روش کار**: قرآن تنها. زکات (صدقهٔ واجب) هیچ درصدی نمی‌گیرد، زیرا قرآن هیچ نسبتی نداده است؛ هیچ حدیث یا مادهٔ تفسیری افزوده نشده است.
-- **زبان**: دری ساده و روشنِ معیار امروزی — ساده‌ترین شکلی که خوانندهٔ عادی دری‌زبان بفهمد.
-- **وضعیت**: Translated by Robert Tilford. © 2026 Robert Tilford.
-- **کمک هوش مصنوعی**: Prepared with AI assistance from the corrected English master.
-- **ادعای نخستین ترجمه نیست**: ترجمه‌های قرآن به دری وجود دارد (چندین ترجمهٔ مستقل). این نخستین ترجمه نیست؛ پیش‌نویسی ساده‌زبان با روش قرآن تنها است. / Dari Qurans already exist; this is a Quran-alone plain-language draft, not a first translation.
-- **رایگان داده می‌شود**: این پیش‌نویس رایگان است؛ نسخه‌ها، تصحیح‌ها و نسخه‌های بهتر با خوشی پذیرفته می‌شود. / Freely given; copies, corrections, and better versions are welcomed.
+دربارهٔ این نسخه / About this edition:
+- اساس متن: متن انگلیسی تصحیح‌شده و مهرشدهٔ رابرت تیلفورد (متن اصلی مقفل انگلیسی؛ 114 سوره / 6,236 آیه)؛ متن عربی آیه‌به‌آیه در کنار آن حفظ شده است.
+- روش کار: قرآن تنها. زکات (صدقهٔ واجب) هیچ درصدی نمی‌گیرد، زیرا قرآن هیچ نسبتی نداده است؛ هیچ حدیث یا مادهٔ تفسیری افزوده نشده است.
+- زبان: دری ساده و روشنِ معیار امروزی — ساده‌ترین شکلی که خوانندهٔ عادی دری‌زبان بفهمد.
+- وضعیت: Translated by Robert Tilford. © 2026 Robert Tilford.
+- کمک هوش مصنوعی: Prepared with AI assistance from the corrected English master.
+- ادعای نخستین ترجمه نیست: ترجمه‌های قرآن به دری وجود دارد (چندین ترجمهٔ مستقل). این نخستین ترجمه نیست؛ پیش‌نویسی ساده‌زبان با روش قرآن تنها است. / Dari Qurans already exist; this is a Quran-alone plain-language draft, not a first translation.
+- رایگان داده می‌شود: این پیش‌نویس رایگان است؛ نسخه‌ها، تصحیح‌ها و نسخه‌های بهتر با خوشی پذیرفته می‌شود. / Freely given; copies, corrections, and better versions are welcomed.
 
 # فهرست مطالب
 
@@ -138,7 +138,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 1. فاتحه
 
-**ٱلْفَاتِحَة** · Al-Fatihah · مکی · 7 آیه
+ٱلْفَاتِحَة · Al-Fatihah · مکی · 7 آیه
 
 *هفت آیهٔ بارها تکرارشونده که هر نماز را می‌گشایند — ستایش، راهنمایی و پیمانی با پروردگار جهانیان.*
 
@@ -174,7 +174,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 2. بقره
 
-**ٱلْبَقَرَة** · Al-Baqarah · مدنی · 286 آیه
+ٱلْبَقَرَة · Al-Baqarah · مدنی · 286 آیه
 
 *درازترین سوره: قانون، داستان و آیهٔ کرسی — قانونی اساسی برای جامعه‌ای که ایمان آوردن را می‌آموزد.*
 
@@ -1330,7 +1330,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 3. آل‌عمران
 
-**آلِ عِمْرَان** · Aal-Imran · مدنی · 200 آیه
+آلِ عِمْرَان · Aal-Imran · مدنی · 200 آیه
 
 *خانوادهٔ عمران، زادن مریم و فراخوانی برای چنگ زدن همگی با هم به ریسمان الله.*
 
@@ -2142,7 +2142,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 4. نساء
 
-**ٱلنِّسَاء** · An-Nisa · مدنی · 176 آیه
+ٱلنِّسَاء · An-Nisa · مدنی · 176 آیه
 
 *حقوق، عدالت و کرامت زنان — فصلی دربارهٔ آسیب‌پذیران و یتیمان.*
 
@@ -2858,7 +2858,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 5. مائده
 
-**ٱلْمَائِدَة** · Al-Ma'idah · مدنی · 120 آیه
+ٱلْمَائِدَة · Al-Ma'idah · مدنی · 120 آیه
 
 *سفرهٔ گسترده: خوراک حلال، نگه داشتن سوگندها و به پایان رساندن آنچه وحی‌های پیشین آغاز کرده بودند.*
 
@@ -3354,7 +3354,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 6. انعام
 
-**ٱلْأَنْعَام** · Al-An'am · مکی · 165 آیه
+ٱلْأَنْعَام · Al-An'am · مکی · 165 آیه
 
 *یگانگی الله که از راه آسمان‌ها، چهارپایان و جستجوی ابراهیم برای حقیقت استدلال می‌شود.*
 
@@ -4026,7 +4026,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 7. اعراف
 
-**ٱلْأَعْرَاف** · Al-A'raf · مکی · 206 آیه
+ٱلْأَعْرَاف · Al-A'raf · مکی · 206 آیه
 
 *ارتفاعات میان بهشت و آتش — و قوس بلند پیامبران از آدم تا موسی.*
 
@@ -4864,7 +4864,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 8. انفال
 
-**ٱلْأَنْفَال** · Al-Anfal · مدنی · 75 آیه
+ٱلْأَنْفَال · Al-Anfal · مدنی · 75 آیه
 
 *غنیمت‌ها، انضباط و اخلاق درگیری پس از نخستین نبرد بزرگ.*
 
@@ -5176,7 +5176,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 9. توبه
 
-**ٱلتَّوْبَة** · At-Tawbah · مدنی · 129 آیه
+ٱلتَّوْبَة · At-Tawbah · مدنی · 129 آیه
 
 *توبه بدون بسمله — فصلی سخت دربارهٔ نفاق، پیمان‌ها و بازگشتن.*
 
@@ -5700,7 +5700,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 10. یونس
 
-**يُونُس** · Yunus · مکی · 109 آیه
+يُونُس · Yunus · مکی · 109 آیه
 
 *یونس و مردمی که پیش از افتادن کیفر ایمان آوردند — رحمتی که درست به موقع می‌رسد.*
 
@@ -6148,7 +6148,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 11. هود
 
-**هُود** · Hud · مکی · 123 آیه
+هُود · Hud · مکی · 123 آیه
 
 *هود و ملت‌های ویران‌شده: هشداری که تکبر از باد دوام نمی‌آورد.*
 
@@ -6652,7 +6652,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 12. یوسف
 
-**يُوسُف** · Yusuf · مکی · 111 آیه
+يُوسُف · Yusuf · مکی · 111 آیه
 
 *یوسف: زیباترین داستان‌ها — تبعید، شکیبایی و دیداری دوباره که از پیش نوشته شده بود.*
 
@@ -7108,7 +7108,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 13. رعد
 
-**ٱلرَّعْد** · Ar-Ra'd · مدنی · 43 آیه
+ٱلرَّعْد · Ar-Ra'd · مدنی · 43 آیه
 
 *تندری که الله را ستایش می‌کند — وحی چون باران، و دل‌هایی که در یاد او آرامش می‌یابند.*
 
@@ -7294,7 +7294,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 14. ابراهیم
 
-**إِبْرَاهِيم** · Ibrahim · مکی · 52 آیه
+إِبْرَاهِيم · Ibrahim · مکی · 52 آیه
 
 *دعای ابراهیم برای فرزندانش، و یادآوری که سپاسگزاری موهبت را می‌افزاید.*
 
@@ -7514,7 +7514,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 15. حجر
 
-**ٱلْحِجْر** · Al-Hijr · مکی · 99 آیه
+ٱلْحِجْر · Al-Hijr · مکی · 99 آیه
 
 *شهر سنگی حجر: هشداری فشرده و مکی که در داستان سنگ‌نشینان پیچیده شده است.*
 
@@ -7922,7 +7922,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 16. نحل
 
-**ٱلنَّحْل** · An-Nahl · مکی · 128 آیه
+ٱلنَّحْل · An-Nahl · مکی · 128 آیه
 
 *زنبور، کندو و سوره‌ای از نشانه‌ها در جهان معمولی.*
 
@@ -8448,7 +8448,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 17. اسراء
 
-**ٱلْإِسْرَاء** · Al-Isra · مکی · 111 آیه
+ٱلْإِسْرَاء · Al-Isra · مکی · 111 آیه
 
 *سفر شبانه از مسجدالحرام — و آیهٔ پردهٔ پنهان.*
 
@@ -8906,7 +8906,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 18. کهف
 
-**ٱلْكَهْف** · Al-Kahf · مکی · 110 آیه
+ٱلْكَهْف · Al-Kahf · مکی · 110 آیه
 
 *یاران غار، موسی و خضر، ذوالقرنین — سه داستان در برابر نومیدی.*
 
@@ -9358,7 +9358,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 19. مریم
 
-**مَرْيَم** · Maryam · مکی · 98 آیه
+مَرْيَم · Maryam · مکی · 98 آیه
 
 *مریم: سوره‌ای از مهربانی، درخت نخل و کودکی که در گهواره سخن می‌گوید.*
 
@@ -9764,7 +9764,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 20. طه
 
-**طه** · Ta-Ha · مکی · 135 آیه
+طه · Ta-Ha · مکی · 135 آیه
 
 *طه: موسی نزد آتش، عصایی که مار می‌شود، و اللهی که همه‌شنواست.*
 
@@ -10316,7 +10316,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 21. انبیاء
 
-**ٱلْأَنْبِيَاء** · Al-Anbiya · مکی · 112 آیه
+ٱلْأَنْبِيَاء · Al-Anbiya · مکی · 112 آیه
 
 *پیامبران به‌صورت یک جامعه — هر ملتی هشداردهنده‌ای فرستاده شد، هر داستانی رحمتی.*
 
@@ -10776,7 +10776,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 22. حج
 
-**ٱلْحَجّ** · Al-Hajj · مدنی · 78 آیه
+ٱلْحَجّ · Al-Hajj · مدنی · 78 آیه
 
 *حج: آیین، قربانی، و موعظه‌ای که همهٔ گوشت برانگیخته خواهد شد.*
 
@@ -11104,7 +11104,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 23. مؤمنون
 
-**ٱلْمُؤْمِنُون** · Al-Mu'minun · مکی · 118 آیه
+ٱلْمُؤْمِنُون · Al-Mu'minun · مکی · 118 آیه
 
 *مؤمنانی که فروتنانه راه می‌روند، امانت‌هایشان را نگه می‌دارند و بهشت را به ارث می‌برند.*
 
@@ -11588,7 +11588,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 24. نور
 
-**ٱلنُّور** · An-Nur · مدنی · 64 آیه
+ٱلنُّور · An-Nur · مدنی · 64 آیه
 
 *نور: الله نور آسمان‌ها و زمین است — چراغی در طاقچه‌ای.*
 
@@ -11856,7 +11856,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 25. فرقان
 
-**ٱلْفُرْقَان** · Al-Furqan · مکی · 77 آیه
+ٱلْفُرْقَان · Al-Furqan · مکی · 77 آیه
 
 *فرقان که حق را از باطل جدا می‌کند، و بنده‌ای که شب‌ها نماز می‌خواند.*
 
@@ -12178,7 +12178,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 26. شعراء
 
-**ٱلشُّعَرَاء** · Ash-Shu'ara · مکی · 227 آیه
+ٱلشُّعَرَاء · Ash-Shu'ara · مکی · 227 آیه
 
 *شاعران و غرق شدن فرعون — داستان موسی به درازا گفته شده است.*
 
@@ -13098,7 +13098,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 27. نمل
 
-**ٱلنَّمْل** · An-Naml · مکی · 93 آیه
+ٱلنَّمْل · An-Naml · مکی · 93 آیه
 
 *مورچه‌ها، پادشاهی سلیمان، و هدهدی که ملکه‌ای را یافت که خورشید را می‌پرستید.*
 
@@ -13484,7 +13484,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 28. قصص
 
-**ٱلْقَصَص** · Al-Qasas · مکی · 88 آیه
+ٱلْقَصَص · Al-Qasas · مکی · 88 آیه
 
 *روایت‌های موسی در مصر — عصایی، مادری، و ستمگری که نمی‌خواست ببیند.*
 
@@ -13848,7 +13848,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 29. عنکبوت
 
-**ٱلْعَنْكَبُوت** · Al-Ankabut · مکی · 69 آیه
+ٱلْعَنْكَبُوت · Al-Ankabut · مکی · 69 آیه
 
 *خانهٔ عنکبوت: سست‌ترین خانه‌ها، و شکیبایی کسانی که آزموده می‌شوند.*
 
@@ -14136,7 +14136,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 30. روم
 
-**ٱلرُّوم** · Ar-Rum · مکی · 60 آیه
+ٱلرُّوم · Ar-Rum · مکی · 60 آیه
 
 *رومیان شکست خوردند — و وعده‌ای که به زودی پیروز خواهند شد. نشانه‌ای در تاریخ.*
 
@@ -14388,7 +14388,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 31. لقمان
 
-**لُقْمَان** · Luqman · مکی · 34 آیه
+لُقْمَان · Luqman · مکی · 34 آیه
 
 *پند لقمان به پسرش: برای الله شریک قرار مده، و فروتنانه راه برو.*
 
@@ -14536,7 +14536,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 32. سجده
 
-**ٱلسَّجْدَة** · As-Sajdah · مکی · 30 آیه
+ٱلسَّجْدَة · As-Sajdah · مکی · 30 آیه
 
 *سجده: آفرینش در مرحله‌ها، و آیه‌ای که مؤمن پیش آن به سجده می‌افتد.*
 
@@ -14670,7 +14670,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 33. احزاب
 
-**ٱلْأَحْزَاب** · Al-Ahzab · مدنی · 73 آیه
+ٱلْأَحْزَاب · Al-Ahzab · مدنی · 73 آیه
 
 *هم‌پیمانان در خندق — دلیری، خانوادهٔ پیامبر، و نمونه‌ای زنده.*
 
@@ -14974,7 +14974,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 34. سبأ
 
-**سَبَأ** · Saba · مکی · 54 آیه
+سَبَأ · Saba · مکی · 54 آیه
 
 *باغ سبا، خبر هدهد بی‌اثر شده، و سپاسی که نعمت را از ناپدید شدن نگه می‌دارد.*
 
@@ -15202,7 +15202,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 35. فاطر
 
-**فَاطِر** · Fatir · مکی · 45 آیه
+فَاطِر · Fatir · مکی · 45 آیه
 
 *پدیدآورندهٔ آسمان‌ها — فرشتگان با بال‌ها، و هیچ باربرداری بار دیگری را نمی‌برد.*
 
@@ -15394,7 +15394,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 36. یس
 
-**يس** · Ya-Sin · مکی · 83 آیه
+يس · Ya-Sin · مکی · 83 آیه
 
 *یس: قلب قرآن — شهری، دو پیامبر، و سلام به عنوان سخن پروردگار.*
 
@@ -15738,7 +15738,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 37. صافات
 
-**ٱلصَّافَّات** · As-Saffat · مکی · 182 آیه
+ٱلصَّافَّات · As-Saffat · مکی · 182 آیه
 
 *آنان که در ستون‌ها صف بسته‌اند: دسته‌ای آسمانی، و داستان ابراهیم و قربانی.*
 
@@ -16478,7 +16478,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 38. ص
 
-**ص** · Sad · مکی · 88 آیه
+ص · Sad · مکی · 88 آیه
 
 *صاد: داوود داور، سلیمان سپاسگزار، و پندی که از گمراهان پیروی نکنی.*
 
@@ -16844,7 +16844,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 39. زمر
 
-**ٱلزُّمَر** · Az-Zumar · مکی · 75 آیه
+ٱلزُّمَر · Az-Zumar · مکی · 75 آیه
 
 *گروه‌هایی که گروه‌گروه وارد بهشت می‌شوند — و آیه‌ای از امید برای کسانی که بد کرده‌اند.*
 
@@ -17156,7 +17156,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 40. غافر
 
-**غَافِر** · Ghafir · مکی · 85 آیه
+غَافِر · Ghafir · مکی · 85 آیه
 
 *آمرزنده: مؤمنی در خانهٔ فرعون که سخن گفت چون سکوت امن‌تر بود.*
 
@@ -17508,7 +17508,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 41. فصلت
 
-**فُصِّلَت** · Fussilat · مکی · 54 آیه
+فُصِّلَت · Fussilat · مکی · 54 آیه
 
 *تفصیل‌یافته: نشانه‌ها شرح داده شد، و قومی که گفت دل‌های ما زیر پوشش‌هاست.*
 
@@ -17738,7 +17738,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 42. شوری
 
-**ٱلشُّورَىٰ** · Ash-Shura · مکی · 53 آیه
+ٱلشُّورَىٰ · Ash-Shura · مکی · 53 آیه
 
 *مشورت: کار مؤمنان میان خودشان با مشورت تصمیم گرفته می‌شود.*
 
@@ -17962,7 +17962,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 43. زخرف
 
-**ٱلزُّخْرُف** · Az-Zukhruf · مکی · 89 آیه
+ٱلزُّخْرُف · Az-Zukhruf · مکی · 89 آیه
 
 *زیورهای زرینی که نمی‌مانند — و قرآن به عربی روشن آسان ساخته شده است.*
 
@@ -18330,7 +18330,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 44. دخان
 
-**ٱلدُّخَان** · Ad-Dukhan · مکی · 59 آیه
+ٱلدُّخَان · Ad-Dukhan · مکی · 59 آیه
 
 *دودی که مردم را خواهد پوشاند — هشداری، و موسی نزد ستمگری فرستاده شد.*
 
@@ -18578,7 +18578,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 45. جاثیه
 
-**ٱلْجَاثِيَة** · Al-Jathiyah · مکی · 37 آیه
+ٱلْجَاثِيَة · Al-Jathiyah · مکی · 37 آیه
 
 *ملت‌های زانوزده، هر جامعه به سوی کارنامهٔ خود خوانده می‌شود.*
 
@@ -18738,7 +18738,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 46. احقاف
 
-**ٱلْأَحْقَاف** · Al-Ahqaf · مکی · 35 آیه
+ٱلْأَحْقَاف · Al-Ahqaf · مکی · 35 آیه
 
 *تپه‌های شنی احقاف، و پسری که گفت: «دربارهٔ رستاخیز به من موعظه مکن.»*
 
@@ -18890,7 +18890,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 47. محمد
 
-**مُحَمَّد** · Muhammad · مدنی · 38 آیه
+مُحَمَّد · Muhammad · مدنی · 38 آیه
 
 *محمد: کسانی که ایمان می‌آورند و کار نیک می‌کنند، و رودی که در بهشت وعده داده شده است.*
 
@@ -19054,7 +19054,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 48. فتح
 
-**ٱلْفَتْح** · Al-Fath · مدنی · 29 آیه
+ٱلْفَتْح · Al-Fath · مدنی · 29 آیه
 
 *پیروزی‌ای آشکار ارزانی شد، و پیمانی زیر درخت که الله را خشنود کرد.*
 
@@ -19182,7 +19182,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 49. حجرات
 
-**ٱلْحُجُرَات** · Al-Hujurat · مدنی · 18 آیه
+ٱلْحُجُرَات · Al-Hujurat · مدنی · 18 آیه
 
 *اتاق‌های درونی: صدایت را پایین بیاور، و مردمی را که شاید از تو بهتر باشند ریشخند مکن.*
 
@@ -19266,7 +19266,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 50. ق
 
-**ق** · Qaf · مکی · 45 آیه
+ق · Qaf · مکی · 45 آیه
 
 *قاف: قرآن پندی است، و ما به انسان از رگ گردن او نزدیک‌تریم.*
 
@@ -19458,7 +19458,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 51. ذاریات
 
-**ٱلذَّارِيَات** · Adh-Dhariyat · مکی · 60 آیه
+ٱلذَّارِيَات · Adh-Dhariyat · مکی · 60 آیه
 
 *بادهای پراکنده — سوگند به پراکندگان، پیمانی که وعده حق است.*
 
@@ -19710,7 +19710,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 52. طور
 
-**ٱلطُّور** · At-Tur · مکی · 49 آیه
+ٱلطُّور · At-Tur · مکی · 49 آیه
 
 *طور: کوهی، کتابی نوشته‌شده، و خانه‌ای که زیارت می‌شود.*
 
@@ -19918,7 +19918,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 53. نجم
 
-**ٱلنَّجْم** · An-Najm · مکی · 62 آیه
+ٱلنَّجْم · An-Najm · مکی · 62 آیه
 
 *ستاره چون فرو رود — بینشی که دروغ نگفت، و سجده‌ای پایانی.*
 
@@ -20180,7 +20180,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 54. قمر
 
-**ٱلْقَمَر** · Al-Qamar · مکی · 55 آیه
+ٱلْقَمَر · Al-Qamar · مکی · 55 آیه
 
 *مهتاب همچون نشانه‌ای دوپاره شد، و این بازگشت: پس کیفر من و هشدارهای من چگونه بود؟*
 
@@ -20412,7 +20412,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 55. الرحمن
 
-**ٱلرَّحْمَٰن** · Ar-Rahman · مدنی · 78 آیه
+ٱلرَّحْمَٰن · Ar-Rahman · مدنی · 78 آیه
 
 *بخشنده قرآن را آموخت — پس کدام یک از نعمت‌های پروردگارتان را انکار می‌کنید؟*
 
@@ -20736,7 +20736,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 56. واقعه
 
-**ٱلْوَاقِعَة** · Al-Waqi'ah · مکی · 96 آیه
+ٱلْوَاقِعَة · Al-Waqi'ah · مکی · 96 آیه
 
 *ناگزیر که هیچ‌کس نمی‌تواند انکار کند: سه گروه، و آسایشی در میان درختان سدر.*
 
@@ -21132,7 +21132,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 57. حدید
 
-**ٱلْحَدِيد** · Al-Hadid · مدنی · 29 آیه
+ٱلْحَدِيد · Al-Hadid · مدنی · 29 آیه
 
 *آهن، فرو فرستاده شده با نیرو — و نوری که الله به هر که بخواهد می‌دهد.*
 
@@ -21260,7 +21260,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 58. مجادله
 
-**ٱلْمُجَادِلَة** · Al-Mujadila · مدنی · 22 آیه
+ٱلْمُجَادِلَة · Al-Mujadila · مدنی · 22 آیه
 
 *زنی که التماس کرد: الله سخنان او را که با تو مجادله می‌کند شنیده است.*
 
@@ -21360,7 +21360,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 59. حشر
 
-**ٱلْحَشْر** · Al-Hashr · مدنی · 24 آیه
+ٱلْحَشْر · Al-Hashr · مدنی · 24 آیه
 
 *گردآوری تبعیدیان — و سوره‌ای که پیوندهای پیمانی شکسته را برید.*
 
@@ -21468,7 +21468,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 60. ممتحنه
 
-**ٱلْمُمْتَحَنَة** · Al-Mumtahanah · مدنی · 13 آیه
+ٱلْمُمْتَحَنَة · Al-Mumtahanah · مدنی · 13 آیه
 
 *زن آزموده‌شده: هنگامی که زنان مؤمن همچون مهاجران می‌آیند، ایمان آنان را بیازمایید.*
 
@@ -21532,7 +21532,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 61. صف
 
-**ٱلصَّفّ** · As-Saff · مدنی · 14 آیه
+ٱلصَّفّ · As-Saff · مدنی · 14 آیه
 
 *صفی مانند دیواری فشرده — چرا آنچه را انجام نمی‌دهید می‌گویید؟*
 
@@ -21600,7 +21600,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 62. جمعه
 
-**ٱلْجُمُعَة** · Al-Jumu'ah · مدنی · 11 آیه
+ٱلْجُمُعَة · Al-Jumu'ah · مدنی · 11 آیه
 
 *جمعه: هنگامی که فراخوان داده شد تجارت را رها کنید و الله را بسیار یاد کنید.*
 
@@ -21656,7 +21656,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 63. منافقون
 
-**ٱلْمُنَافِقُون** · Al-Munafiqun · مدنی · 11 آیه
+ٱلْمُنَافِقُون · Al-Munafiqun · مدنی · 11 آیه
 
 *منافقانی که گفتند: «بر کسانی که با فرستاده هستند خرج نکنید.»*
 
@@ -21712,7 +21712,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 64. تغابن
 
-**ٱلتَّغَابُن** · At-Taghabun · مدنی · 18 آیه
+ٱلتَّغَابُن · At-Taghabun · مدنی · 18 آیه
 
 *زیان و سود متقابل در روزی که دل‌ها آشکار می‌شوند.*
 
@@ -21796,7 +21796,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 65. طلاق
 
-**ٱلطَّلَاق** · At-Talaq · مدنی · 12 آیه
+ٱلطَّلَاق · At-Talaq · مدنی · 12 آیه
 
 *طلاق با وقار: صبر کنید، گواه بگیرید و راه الله را دشواری مسازید.*
 
@@ -21856,7 +21856,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 66. تحریم
 
-**ٱلتَّحْرِيم** · At-Tahrim · مدنی · 12 آیه
+ٱلتَّحْرِيم · At-Tahrim · مدنی · 12 آیه
 
 *منع: چرا آنچه را الله حلال کرده است حرام می‌کنی، در جستجوی خشنودی؟*
 
@@ -21916,7 +21916,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 67. ملک
 
-**ٱلْمُلْك** · Al-Mulk · مکی · 30 آیه
+ٱلْمُلْك · Al-Mulk · مکی · 30 آیه
 
 *مبارک است او که فرمانروایی در دست اوست — که مرگ و زندگی را آفرید تا شما را بیازماید.*
 
@@ -22048,7 +22048,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 68. قلم
 
-**ٱلْقَلَم** · Al-Qalam · مکی · 52 آیه
+ٱلْقَلَم · Al-Qalam · مکی · 52 آیه
 
 *نون. سوگند به قلم و آنچه می‌نویسند — شخصیتی با برداشتی باشکوه.*
 
@@ -22268,7 +22268,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 69. حاقه
 
-**ٱلْحَاقَّة** · Al-Haqqah · مکی · 52 آیه
+ٱلْحَاقَّة · Al-Haqqah · مکی · 52 آیه
 
 *واقعیت ناگزیر: روزی که زمین و کوه‌ها برداشته و خرد می‌شوند.*
 
@@ -22488,7 +22488,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 70. معارج
 
-**ٱلْمَعَارِج** · Al-Ma'arij · مکی · 44 آیه
+ٱلْمَعَارِج · Al-Ma'arij · مکی · 44 آیه
 
 *راه پلکانی که فرشتگان در روزی پنجاه هزار ساله بر آن بالا می‌روند.*
 
@@ -22676,7 +22676,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 71. نوح
 
-**نُوح** · Nuh · مکی · 28 آیه
+نُوح · Nuh · مکی · 28 آیه
 
 *نوح که شب و روز فراخواند، و مردمی که انگشت‌های خود را در گوش‌های خود نهادند.*
 
@@ -22800,7 +22800,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 72. جن
 
-**ٱلْجِنّ** · Al-Jinn · مکی · 28 آیه
+ٱلْجِنّ · Al-Jinn · مکی · 28 آیه
 
 *گروهی از جن که به قرآن گوش دادند و بیم‌دهنده به سوی قوم خود بازگشتند.*
 
@@ -22924,7 +22924,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 73. مزمل
 
-**ٱلْمُزَّمِّل** · Al-Muzzammil · مکی · 20 آیه
+ٱلْمُزَّمِّل · Al-Muzzammil · مکی · 20 آیه
 
 *ای در جامه پیچیده: شب در نماز بایست، اندکی کمتر از نیمه.*
 
@@ -23016,7 +23016,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 74. مدثر
 
-**ٱلْمُدَّثِّر** · Al-Muddaththir · مکی · 56 آیه
+ٱلْمُدَّثِّر · Al-Muddaththir · مکی · 56 آیه
 
 *ای جامه‌پوشیده: برخیز و بیم ده. پروردگار خود را بزرگ دار، و از هر پلیدی دوری کن.*
 
@@ -23252,7 +23252,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 75. قیامت
 
-**ٱلْقِيَامَة** · Al-Qiyamah · مکی · 40 آیه
+ٱلْقِيَامَة · Al-Qiyamah · مکی · 40 آیه
 
 *روزی که انسان گواه بر ضد خود خواهد بود، هرچند عذرهای خود را پیش آورد.*
 
@@ -23424,7 +23424,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 76. انسان
 
-**ٱلْإِنْسَان** · Al-Insan · مدنی · 31 آیه
+ٱلْإِنْسَان · Al-Insan · مدنی · 31 آیه
 
 *انسان شتابان آفریده شد — سپس راهنمایی شد، سپس گذاشته شد تا راه دشوار را برگزیند.*
 
@@ -23560,7 +23560,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 77. مرسلات
 
-**ٱلْمُرْسَلَات** · Al-Mursalat · مکی · 50 آیه
+ٱلْمُرْسَلَات · Al-Mursalat · مکی · 50 آیه
 
 *سوگند به آنان که پی‌درپی فرستاده شدند — روزی که به آنان اجازهٔ سخن گفتن داده نمی‌شود.*
 
@@ -23772,7 +23772,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 78. نبأ
 
-**ٱلنَّبَأ** · An-Naba · مکی · 40 آیه
+ٱلنَّبَأ · An-Naba · مکی · 40 آیه
 
 *دربارهٔ چه از یکدیگر می‌پرسند؟ از خبر بزرگ، که دربارهٔ آن اختلاف دارند.*
 
@@ -23944,7 +23944,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 79. نازعات
 
-**ٱلنَّازِعَات** · An-Nazi'at · مکی · 46 آیه
+ٱلنَّازِعَات · An-Nazi'at · مکی · 46 آیه
 
 *سوگند به آنان که با خشونت می‌کشند، و آنان که به نرمی بیرون می‌کشند.*
 
@@ -24140,7 +24140,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 80. عبس
 
-**عَبَسَ** · Abasa · مکی · 42 آیه
+عَبَسَ · Abasa · مکی · 42 آیه
 
 *او ترشرویی کرد و روی گرداند چون مرد نابینا آمد — درسی در اینکه چه کسی سزاوار توجه است.*
 
@@ -24320,7 +24320,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 81. تکویر
 
-**ٱلتَّكْوِير** · At-Takwir · مکی · 29 آیه
+ٱلتَّكْوِير · At-Takwir · مکی · 29 آیه
 
 *چون خورشید درهم پیچیده شود و ستارگان فروافتند، هر نفسی خواهد دانست که چه آماده کرد.*
 
@@ -24448,7 +24448,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 82. انفطار
 
-**ٱلْإِنْفِطَار** · Al-Infitar · مکی · 19 آیه
+ٱلْإِنْفِطَار · Al-Infitar · مکی · 19 آیه
 
 *چون آسمان شکافته شود، و ستارگان پراکنده شوند، نفسی خواهد دانست که چه پیش فرستاد.*
 
@@ -24536,7 +24536,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 83. مطففین
 
-**ٱلْمُطَفِّفِين** · Al-Mutaffifin · مکی · 36 آیه
+ٱلْمُطَفِّفِين · Al-Mutaffifin · مکی · 36 آیه
 
 *وای بر کم‌فروشان که پیمانه را کامل می‌گیرند و چون برای دیگران می‌سنجند کم می‌دهند.*
 
@@ -24692,7 +24692,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 84. انشقاق
 
-**ٱلْإِنْشِقَاق** · Al-Inshiqaq · مکی · 25 آیه
+ٱلْإِنْشِقَاق · Al-Inshiqaq · مکی · 25 آیه
 
 *چون آسمان شکافته شود و به پروردگار خود گوش دهد — چنان‌که باید.*
 
@@ -24806,7 +24806,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 85. بروج
 
-**ٱلْبُرُوج** · Al-Buruj · مکی · 22 آیه
+ٱلْبُرُوج · Al-Buruj · مکی · 22 آیه
 
 *سوگند به آسمان پر از صورت‌های فلکی، و روزی وعده‌داده‌شده — مردم گودال.*
 
@@ -24906,7 +24906,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 86. طارق
 
-**ٱلطَّارِق** · At-Tariq · مکی · 17 آیه
+ٱلطَّارِق · At-Tariq · مکی · 17 آیه
 
 *سوگند به آسمان و به شب‌آینده: ستاره‌ای نفوذکننده، و جانی که نگهبانی دارد.*
 
@@ -24986,7 +24986,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 87. اعلی
 
-**ٱلْأَعْلَىٰ** · Al-A'la · مکی · 19 آیه
+ٱلْأَعْلَىٰ · Al-A'la · مکی · 19 آیه
 
 *نام پروردگار خود، بلندمرتبه‌ترین، را ستایش کن، همان که آفرید و متناسب ساخت.*
 
@@ -25074,7 +25074,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 88. غاشیه
 
-**ٱلْغَاشِيَة** · Al-Ghashiyah · مکی · 26 آیه
+ٱلْغَاشِيَة · Al-Ghashiyah · مکی · 26 آیه
 
 *آیا رویداد فراگیر به تو رسیده است؟ چهره‌ها در آن روز خوار خواهند بود یا شادمان.*
 
@@ -25190,7 +25190,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 89. فجر
 
-**ٱلْفَجْر** · Al-Fajr · مکی · 30 آیه
+ٱلْفَجْر · Al-Fajr · مکی · 30 آیه
 
 *سوگند به سپیده‌دم، و ده شب، و جفت و تاق.*
 
@@ -25322,7 +25322,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 90. بلد
 
-**ٱلْبَلَد** · Al-Balad · مکی · 20 آیه
+ٱلْبَلَد · Al-Balad · مکی · 20 آیه
 
 *به این شهر سوگند می‌خورم — انسانی که در سختی آفریده شد.*
 
@@ -25414,7 +25414,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 91. شمس
 
-**ٱلشَّمْس** · Ash-Shams · مکی · 15 آیه
+ٱلشَّمْس · Ash-Shams · مکی · 15 آیه
 
 *سوگند به خورشید و روشنایی بامدادی آن، و جانی و آنچه آن را متناسب ساخت.*
 
@@ -25486,7 +25486,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 92. لیل
 
-**ٱللَّيْل** · Al-Layl · مکی · 21 آیه
+ٱللَّيْل · Al-Layl · مکی · 21 آیه
 
 *سوگند به شب چون می‌پوشاند، و روز چون می‌درخشد — بخشش و پرهیزگاری از الله.*
 
@@ -25582,7 +25582,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 93. ضحی
 
-**ٱلضُّحَىٰ** · Ad-Duha · مکی · 11 آیه
+ٱلضُّحَىٰ · Ad-Duha · مکی · 11 آیه
 
 *سوگند به روشنایی بامداد: پروردگار تو تو را ترک نکرده است و ناخشنود نیست.*
 
@@ -25638,7 +25638,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 94. شرح
 
-**ٱلشَّرْح** · Ash-Sharh · مکی · 8 آیه
+ٱلشَّرْح · Ash-Sharh · مکی · 8 آیه
 
 *آیا ما سینهٔ تو را نگشودیم و باری را که پشت تو را می‌شکست برنداشتیم؟*
 
@@ -25682,7 +25682,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 95. تین
 
-**ٱلتِّين** · At-Tin · مکی · 8 آیه
+ٱلتِّين · At-Tin · مکی · 8 آیه
 
 *سوگند به انجیر و زیتون، و کوه سینا، و این شهر امن.*
 
@@ -25726,7 +25726,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 96. علق
 
-**ٱلْعَلَق** · Al-Alaq · مکی · 19 آیه
+ٱلْعَلَق · Al-Alaq · مکی · 19 آیه
 
 *بخوان، به نام پروردگار خود که آفرید — انسان را از لخته‌ای آفرید.*
 
@@ -25816,7 +25816,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 97. قدر
 
-**ٱلْقَدْر** · Al-Qadr · مکی · 5 آیه
+ٱلْقَدْر · Al-Qadr · مکی · 5 آیه
 
 *ما آن را در شب قدر فرو فرستادیم — سلامتی است آن، تا برآمدن سپیده‌دم.*
 
@@ -25848,7 +25848,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 98. بینه
 
-**ٱلْبَيِّنَة** · Al-Bayyinah · مدنی · 8 آیه
+ٱلْبَيِّنَة · Al-Bayyinah · مدنی · 8 آیه
 
 *آنان که از میان اهل کتاب و بت‌پرستان کفر ورزیدند، دست برنمی‌داشتند.*
 
@@ -25892,7 +25892,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 99. زلزله
 
-**ٱلزَّلْزَلَة** · Az-Zalzalah · مدنی · 8 آیه
+ٱلزَّلْزَلَة · Az-Zalzalah · مدنی · 8 آیه
 
 *چون زمین با لرزش خود لرزانده شود و بارهای خود را بیرون آورد.*
 
@@ -25936,7 +25936,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 100. عادیات
 
-**ٱلْعَادِيَات** · Al-Adiyat · مکی · 11 آیه
+ٱلْعَادِيَات · Al-Adiyat · مکی · 11 آیه
 
 *سوگند به تازندگان نفس‌زن، که جرقه می‌زنند، که بامدادان حمله می‌کنند.*
 
@@ -25992,7 +25992,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 101. قارعه
 
-**ٱلْقَارِعَة** · Al-Qari'ah · مکی · 11 آیه
+ٱلْقَارِعَة · Al-Qari'ah · مکی · 11 آیه
 
 *فاجعهٔ کوبنده: روزی که مردم چون پروانه‌های پراکنده‌اند و کوه‌ها چون پشم حلاجی‌شده.*
 
@@ -26048,7 +26048,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 102. تکاثر
 
-**ٱلتَّكَاثُر** · At-Takathur · مکی · 8 آیه
+ٱلتَّكَاثُر · At-Takathur · مکی · 8 آیه
 
 *افزون‌طلبی دنیوی شما را سرگرم می‌کند، تا آنکه به گورها برسید.*
 
@@ -26092,7 +26092,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 103. عصر
 
-**ٱلْعَصْر** · Al-Asr · مکی · 3 آیه
+ٱلْعَصْر · Al-Asr · مکی · 3 آیه
 
 *سوگند به زمان، انسان در زیان است — مگر آنان که ایمان آوردند و نیکی کردند و به حق و شکیبایی سفارش کردند.*
 
@@ -26116,7 +26116,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 104. همزه
 
-**ٱلْهُمَزَة** · Al-Humazah · مکی · 9 آیه
+ٱلْهُمَزَة · Al-Humazah · مکی · 9 آیه
 
 *وای بر هر عیب‌جو و بدگو، که مال گرد می‌آورد و آن را می‌شمارد.*
 
@@ -26164,7 +26164,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 105. فیل
 
-**ٱلْفِيل** · Al-Fil · مکی · 5 آیه
+ٱلْفِيل · Al-Fil · مکی · 5 آیه
 
 *آیا ندیدی که پروردگار تو با یاران فیل چه کرد؟*
 
@@ -26196,7 +26196,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 106. قریش
 
-**قُرَيْش** · Quraysh · مکی · 4 آیه
+قُرَيْش · Quraysh · مکی · 4 آیه
 
 *برای امنیت قریش — سفرهای آنان در زمستان و تابستان.*
 
@@ -26224,7 +26224,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 107. ماعون
 
-**ٱلْمَاعُون** · Al-Ma'un · مکی · 7 آیه
+ٱلْمَاعُون · Al-Ma'un · مکی · 7 آیه
 
 *آیا آن را دیدی که داوری را انکار می‌کند؟ اوست که یتیم را می‌راند.*
 
@@ -26264,7 +26264,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 108. کوثر
 
-**ٱلْكَوْثَر** · Al-Kawthar · مکی · 3 آیه
+ٱلْكَوْثَر · Al-Kawthar · مکی · 3 آیه
 
 *ما به تو فراوانی دادیم — پس به سوی پروردگار خود نماز بخوان و قربانی کن.*
 
@@ -26288,7 +26288,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 109. کافرون
 
-**ٱلْكَافِرُون** · Al-Kafirun · مکی · 6 آیه
+ٱلْكَافِرُون · Al-Kafirun · مکی · 6 آیه
 
 *بگو: ای کافران، آنچه را شما می‌پرستید نمی‌پرستم.*
 
@@ -26324,7 +26324,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 110. نصر
 
-**ٱلنَّصْر** · An-Nasr · مدنی · 3 آیه
+ٱلنَّصْر · An-Nasr · مدنی · 3 آیه
 
 *چون یاری الله و پیروزی بیاید و ببینی مردم گروه‌گروه به دین درمی‌آیند.*
 
@@ -26348,7 +26348,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 111. مسد
 
-**ٱلْمَسَد** · Al-Masad · مکی · 5 آیه
+ٱلْمَسَد · Al-Masad · مکی · 5 آیه
 
 *دست‌های پدر شعله هلاک باد — مردی مال‌دار، همسری که هیزم می‌برد.*
 
@@ -26380,7 +26380,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 112. اخلاص
 
-**ٱلْإِخْلَاص** · Al-Ikhlas · مکی · 4 آیه
+ٱلْإِخْلَاص · Al-Ikhlas · مکی · 4 آیه
 
 *بگو: او الله است، یگانه. الله، بی‌نیاز مطلق. نه می‌زاید و نه زاده شده است.*
 
@@ -26408,7 +26408,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 113. فلق
 
-**ٱلْفَلَق** · Al-Falaq · مکی · 5 آیه
+ٱلْفَلَق · Al-Falaq · مکی · 5 آیه
 
 *بگو: به پروردگار سپیده‌دم پناه می‌برم، از بدی آنچه او آفرید.*
 
@@ -26440,7 +26440,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 114. ناس
 
-**ٱلنَّاس** · An-Nas · مکی · 6 آیه
+ٱلنَّاس · An-Nas · مکی · 6 آیه
 
 *بگو: به پروردگار مردم پناه می‌برم، پادشاه مردم، معبود مردم.*
 
