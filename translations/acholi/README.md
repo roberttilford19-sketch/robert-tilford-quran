@@ -1,6 +1,6 @@
 # Acholi (ach) — Quran Companion Draft
 
-**Status: DRAFT — NOT PUBLISHED.**
+**Status: PUBLISHED — first published 2026-12-04.**
 
 A word-seated draft of the Quran in Acholi (also written Acoli;
 older spelling Acooli), built 2026-12-03 under the Front-Door

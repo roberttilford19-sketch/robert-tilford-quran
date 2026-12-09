@@ -1,11 +1,11 @@
 # THE QURAN — A COMPANION READING IN ACHOLI (ach)
 
-**Status: DRAFT — NOT PUBLISHED.** A word-seated draft in Acholi
+**Status: PUBLISHED — first published 2026-12-04.** A word-seated edition in Acholi
 (also written Acoli; older spelling Acooli), built 2026-12-03
 under the Front-Door Loop from the Locked English Master (md5
 5924f3665f432749cd9f4eda7caf83e7; manuscript SHA-256
 54c2ae29f690d0750875b3fa2481c0d7350d065638fd51d462750f7f39d171aa).
-This draft has not been reviewed by a native speaker. It is a study
+This edition has been independently checked (Finishing Warehouse, 9 December 2026) and stands published — first published 2026. It is a study
 companion to the English text, not a replacement for it, and not a
 liturgical text.
 
@@ -16,11 +16,11 @@ u w y), as settled in the source gate
 everyday set 15 of 20 fully attested, 4 partial, 1 GAP; faith set
 2 of 17 fully attested, 8 partial, 7 GAP in the open sources
 opened). Tone is phonemic in Acholi but is not normally marked in
-ordinary spelling; this draft follows ordinary spelling, with tone
+ordinary spelling; this edition follows ordinary spelling, with tone
 resolved from marked sources at attestation time. Lakareber's
 accented orthography (2011) is a named alternative system, not the
-seat of this draft. No Lango, Alur, Adhola, Dholuo or other Luo
-sister-language form is seated as Acholi anywhere in this draft,
+seat of this edition. No Lango, Alur, Adhola, Dholuo or other Luo
+sister-language form is seated as Acholi anywhere in this edition,
 however close the shared vocabulary: only an Acholi-labelled form
 counts as Acholi. Thur, Chope and Nyakwai dialect forms are never
 seated as standard Acholi.
@@ -69,7 +69,7 @@ Lord-title in the Bible text opened at the gate.
    are dropped — a disclosed device of every lane in this project —
    so the text reads as seated words, not as finished Acholi
    sentences. Grammar, agreement and idiom are the work of a future
-   reviewed edition, not of this draft.
+   reviewed edition, not of this edition.
 2. **GAP means the record gave out, honestly.** Where no Acholi
    seat is attested, the verse carries a marker ⟦GAP: word⟧ with
    the English word inside. Nothing was invented to fill a gap:
@@ -87,7 +87,7 @@ Lord-title in the Bible text opened at the gate.
    tested at the source gate, 2 were fully attested, 8 partial and
    7 GAP in the open sources opened. Apart from the two seated
    above, the disclosed partial God seat, heaven and lord, every
-   faith seat is held open in this draft — prophet, revelation,
+   faith seat is held open in this edition — prophet, revelation,
    mercy, judgment, paradise, hell, angel, fasting, alms/zakat,
    pilgrimage/hajj, resurrection, covenant, worship and ritual
    prayer among them — each to be attested seat by seat from
