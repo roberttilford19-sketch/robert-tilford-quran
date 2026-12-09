@@ -4,14 +4,14 @@
 
 Rendered from Robert Tilford's corrected English master (the Locked English Master). Translated by Robert Tilford. © 2026 Robert Tilford.
 
-**اے ایڈیشن ءِ بارہ ءَ / About this edition:**
-- **بنیاد**: چہ رابرٹ ٹلفورڈ ءِ درست کتگیں انگریزی اصل (Locked English Master؛ 114 سورت / 6,236 آیت)؛ عربی اصل ھم آیت پہ آیت گون اِنت۔ / From Robert Tilford's corrected English master; the Arabic source stands alongside it, verse by verse.
-- **طریقہ**: صِرف قرآن۔ زکات ءَ ھچ فیصد نہ دَیگ بیت، چیا کہ قرآن ءَ ھچ فیصد نہ داتگ؛ ھچ حدیث یا تفسیر ھوار نہ کتگ۔ / Quran-alone method. Zakat receives no percentage, because the Quran gives none; no hadith or commentary has been added.
-- **زبان**: معیاری بلوچی، بلوچی عربی رسم الخط (بلورابی) ءَ، سادہ ءُ صاف زبان ءَ کہ یک عام وانندھے آسانى ءَ گوں سرپد بہ بیت۔ / Standard Balochi in the Balochi Arabic-based script (Balorabi), in plain wording a humble reader can follow.
-- **حالت**: Translated by Robert Tilford. © 2026 Robert Tilford.
-- **AI ءِ کمک**: Prepared with AI assistance from the corrected English master.
-- **اولی ترجمہ نہ اِنت**: بلوچی قرآن ءِ ترجمہ پیسرا ھم ھست اَنت (مولانا حضور بخش ءُ دگہ عالمانی کار، ءُ کمپین بریف ءِ مطابق کنگ فہد کمپلیکس ءِ بلوچی ایڈیشن)۔ اے اولی ترجمہ نہ اِنت؛ اے صِرف قرآن ءِ طریقہ ءَ سادہ زبان ءِ مسودہ اِنت۔ / Balochi Qurans already exist (the translations of Moulana Huzoor Bakhsh and other scholars, and per the campaign brief the King Fahd Complex's Balochi edition); this is NOT a first translation — it is a Quran-alone plain-language draft.
-- **مفت دَیگ بیت**: اے مسودہ مفت دَیگ بیت؛ نقل، درستگی ءُ شرتریں صورت وش آتک گشگ بنت۔ / Freely given; copies, corrections, and better versions are welcomed.
+اے ایڈیشن ءِ بارہ ءَ / About this edition:
+- بنیاد: چہ رابرٹ ٹلفورڈ ءِ درست کتگیں انگریزی اصل (Locked English Master؛ 114 سورت / 6,236 آیت)؛ عربی اصل ھم آیت پہ آیت گون اِنت۔ / From Robert Tilford's corrected English master; the Arabic source stands alongside it, verse by verse.
+- طریقہ: صِرف قرآن۔ زکات ءَ ھچ فیصد نہ دَیگ بیت، چیا کہ قرآن ءَ ھچ فیصد نہ داتگ؛ ھچ حدیث یا تفسیر ھوار نہ کتگ۔ / Quran-alone method. Zakat receives no percentage, because the Quran gives none; no hadith or commentary has been added.
+- زبان: معیاری بلوچی، بلوچی عربی رسم الخط (بلورابی) ءَ، سادہ ءُ صاف زبان ءَ کہ یک عام وانندھے آسانى ءَ گوں سرپد بہ بیت۔ / Standard Balochi in the Balochi Arabic-based script (Balorabi), in plain wording a humble reader can follow.
+- حالت: Translated by Robert Tilford. © 2026 Robert Tilford.
+- AI ءِ کمک: Prepared with AI assistance from the corrected English master.
+- اولی ترجمہ نہ اِنت: بلوچی قرآن ءِ ترجمہ پیسرا ھم ھست اَنت (مولانا حضور بخش ءُ دگہ عالمانی کار، ءُ کمپین بریف ءِ مطابق کنگ فہد کمپلیکس ءِ بلوچی ایڈیشن)۔ اے اولی ترجمہ نہ اِنت؛ اے صِرف قرآن ءِ طریقہ ءَ سادہ زبان ءِ مسودہ اِنت۔ / Balochi Qurans already exist (the translations of Moulana Huzoor Bakhsh and other scholars, and per the campaign brief the King Fahd Complex's Balochi edition); this is NOT a first translation — it is a Quran-alone plain-language draft.
+- مفت دَیگ بیت: اے مسودہ مفت دَیگ بیت؛ نقل، درستگی ءُ شرتریں صورت وش آتک گشگ بنت۔ / Freely given; copies, corrections, and better versions are welcomed.
 
 # فہرست
 
@@ -138,7 +138,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 1. الفاتحہ
 
-**ٱلْفَاتِحَة** · Al-Fatihah · مکی · 7 آیت
+ٱلْفَاتِحَة · Al-Fatihah · مکی · 7 آیت
 
 *ھپت تھراریں آیت کہ ھر نماز ءَ وڑ کننت — ستا، ھدایت، ءُ جھانانی پروردگار ءَ گوں عہد۔*
 
@@ -174,7 +174,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 2. البقرہ
 
-**ٱلْبَقَرَة** · Al-Baqarah · مدنی · 286 آیت
+ٱلْبَقَرَة · Al-Baqarah · مدنی · 286 آیت
 
 *دراجتریں سورت: قانون، کسہ، ءُ تخت ءِ آیت — یک جماعت ءِ واست ءَ بنھاد کہ یکجاہ زندگ بوگ ءَ سرپد بیت۔*
 
@@ -1330,7 +1330,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 3. آل عمران
 
-**آلِ عِمْرَان** · Aal-Imran · مدنی · 200 آیت
+آلِ عِمْرَان · Aal-Imran · مدنی · 200 آیت
 
 *عمران ءِ خاندان، مریم ءِ پیدائش، ءُ یک توار کہ یکجاہ اللہ ءِ رسّی ءَ مَزّ بہ گریت۔*
 
@@ -2142,7 +2142,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 4. النساء
 
-**ٱلنِّسَاء** · An-Nisa · مدنی · 176 آیت
+ٱلنِّسَاء · An-Nisa · مدنی · 176 آیت
 
 *حق، انصاف ءُ جنینانی عزت — یک باب کہ بے وس ءُ یتیمانی بارہ ءَ دلگوش اِنت۔*
 
@@ -2858,7 +2858,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 5. المائدہ
 
-**ٱلْمَائِدَة** · Al-Ma'idah · مدنی · 120 آیت
+ٱلْمَائِدَة · Al-Ma'idah · مدنی · 120 آیت
 
 *دسترخوان: حلالیں ورگ، سوگندانی دارگ، ءُ آ چیز ءِ پورا کنگ کہ پیسرائیں وحیاں شروع کتگ ات۔*
 
@@ -3354,7 +3354,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 6. الأنعام
 
-**ٱلْأَنْعَام** · Al-An'am · مکی · 165 آیت
+ٱلْأَنْعَام · Al-An'am · مکی · 165 آیت
 
 *اللہ ءِ یکتائی آسمان، چارپاد ءُ ابراھیم ءِ حق ءِ جستجو ءِ وسیلہ ءَ گوں ثابت کنگ بیت۔*
 
@@ -4026,7 +4026,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 7. الأعراف
 
-**ٱلْأَعْرَاف** · Al-A'raf · مکی · 206 آیت
+ٱلْأَعْرَاف · Al-A'raf · مکی · 206 آیت
 
 *جنت ءُ آس ءِ میان ءَ بُرز جاہ — ءُ آدم ءَ چہ موسیٰ ءَ داں پیغمبرانی دراجیں کسہ۔*
 
@@ -4864,7 +4864,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 8. الأنفال
 
-**ٱلْأَنْفَال** · Al-Anfal · مدنی · 75 آیت
+ٱلْأَنْفَال · Al-Anfal · مدنی · 75 آیت
 
 *غنیمت، نظم، ءُ اولی مزنیں جنگ ءَ پد جھگڑا ءِ اخلاق۔*
 
@@ -5176,7 +5176,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 9. التوبہ
 
-**ٱلتَّوْبَة** · At-Tawbah · مدنی · 129 آیت
+ٱلتَّوْبَة · At-Tawbah · مدنی · 129 آیت
 
 *بید بسم اللہ ءَ توبہ — منافقت، عہد ءُ واتر آیگ ءِ بارہ ءَ سخت باب۔*
 
@@ -5700,7 +5700,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 10. يونس
 
-**يُونُس** · Yunus · مکی · 109 آیت
+يُونُس · Yunus · مکی · 109 آیت
 
 *یونس ءُ ھما مردم کہ سزا ءِ کپگ ءَ پیسرا ایمان آرتگ ات — رحمت کہ ٹیک وھد ءَ رسنت۔*
 
@@ -6148,7 +6148,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 11. هود
 
-**هُود** · Hud · مکی · 123 آیت
+هُود · Hud · مکی · 123 آیت
 
 *ھود ءُ ھلاک بوتگیں قوم: یک ھشدار کہ تکبر باد ءَ چہ گیش نہ مانیت۔*
 
@@ -6652,7 +6652,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 12. يوسف
 
-**يُوسُف** · Yusuf · مکی · 111 آیت
+يُوسُف · Yusuf · مکی · 111 آیت
 
 *یوسف: کسھانی تہا شرتریں کسہ — جلاوطنی، صبر، ءُ پیسرا نبشتہ کتگیں یک وشتی۔*
 
@@ -7108,7 +7108,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 13. الرعد
 
-**ٱلرَّعْد** · Ar-Ra'd · مدنی · 43 آیت
+ٱلرَّعْد · Ar-Ra'd · مدنی · 43 آیت
 
 *گرند کہ اللہ ءِ ستا کنت — وحی اور ءِ وڑ، ءُ دل کہ ذکر ءَ آرام گریت۔*
 
@@ -7294,7 +7294,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 14. إبراهيم
 
-**إِبْرَاهِيم** · Ibrahim · مکی · 52 آیت
+إِبْرَاهِيم · Ibrahim · مکی · 52 آیت
 
 *ابراھیم ءِ دعا وتی زھگانی واست ءَ، ءُ یاد دئیوک کہ شکر تحفہ ءَ گیش کنت۔*
 
@@ -7514,7 +7514,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 15. الحجر
 
-**ٱلْحِجْر** · Al-Hijr · مکی · 99 آیت
+ٱلْحِجْر · Al-Hijr · مکی · 99 آیت
 
 *حجر ءِ سنگی شھر: یک مختصریں مکّی ھشدار کہ سنگ نشینانی کسہ ءِ تہا پلٹیگ بوتگ۔*
 
@@ -7922,7 +7922,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 16. النحل
 
-**ٱلنَّحْل** · An-Nahl · مکی · 128 آیت
+ٱلنَّحْل · An-Nahl · مکی · 128 آیت
 
 *زنبور، زنبور گِس، ءُ عام دنیا ءِ تہا نشانیانی یک باب۔*
 
@@ -8448,7 +8448,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 17. الإسراء
 
-**ٱلْإِسْرَاء** · Al-Isra · مکی · 111 آیت
+ٱلْإِسْرَاء · Al-Isra · مکی · 111 آیت
 
 *روڈیں سفر مقدس مسجد ءَ چہ — ءُ پُشینتگیں رکاوٹ ءِ آیت۔*
 
@@ -8906,7 +8906,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 18. الكهف
 
-**ٱلْكَهْف** · Al-Kahf · مکی · 110 آیت
+ٱلْكَهْف · Al-Kahf · مکی · 110 آیت
 
 *غار ءِ ھمراہ، موسیٰ ءُ خضر، ذوالقرنین — مایوسی ءِ خلاف سے کسہ۔*
 
@@ -9358,7 +9358,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 19. مريم
 
-**مَرْيَم** · Maryam · مکی · 98 آیت
+مَرْيَم · Maryam · مکی · 98 آیت
 
 *مریم: نرمی ءِ یک باب، خرما درخت، ءُ یک بچ کہ آ گاھوارہ ءَ گپ کنت۔*
 
@@ -9764,7 +9764,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 20. طه
 
-**طه** · Ta-Ha · مکی · 135 آیت
+طه · Ta-Ha · مکی · 135 آیت
 
 *چیز-چیز: موسیٰ ءَ آس، یک عصا کہ بیت یک چیز، ءُ اللہ کہ اِنت درست-اشکنگ.*
 
@@ -10316,7 +10316,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 21. الأنبياء
 
-**ٱلْأَنْبِيَاء** · Al-Anbiya · مکی · 112 آیت
+ٱلْأَنْبِيَاء · Al-Anbiya · مکی · 112 آیت
 
 *نبی چون یک قوم — ھر قوم دات یک ھشدار دیوک، ھر کسہ یک رحمت.*
 
@@ -10776,7 +10776,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 22. الحج
 
-**ٱلْحَجّ** · Al-Hajj · مدنی · 78 آیت
+ٱلْحَجّ · Al-Hajj · مدنی · 78 آیت
 
 *چیز: چیز، چیز، ءُ یک چیز کہ درست گوشت بہ بیت بُرز کت.*
 
@@ -11104,7 +11104,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 23. المؤمنون
 
-**ٱلْمُؤْمِنُون** · Al-Mu'minun · مکی · 118 آیت
+ٱلْمُؤْمِنُون · Al-Mu'minun · مکی · 118 آیت
 
 *ایمان داروک کہ بگرد چیز، بدار آوانی بھروسہ، ءُ وارث بہ بیت بھشت.*
 
@@ -11588,7 +11588,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 24. النور
 
-**ٱلنُّور** · An-Nur · مدنی · 64 آیت
+ٱلنُّور · An-Nur · مدنی · 64 آیت
 
 *ھلک: اللہ اِنت ھلک ءِ آسمان ءُ زمین — یک چیز ءِ تہا یک چیز.*
 
@@ -11856,7 +11856,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 25. الفرقان
 
-**ٱلْفُرْقَان** · Al-Furqan · مکی · 77 آیت
+ٱلْفُرْقَان · Al-Furqan · مکی · 77 آیت
 
 *چیز کہ چیز حق ءَ چہ باطل، ءُ بندہ کہ دعا بکن ءَ شپ.*
 
@@ -12178,7 +12178,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 26. الشعراء
 
-**ٱلشُّعَرَاء** · Ash-Shu'ara · مکی · 227 آیت
+ٱلشُّعَرَاء · Ash-Shu'ara · مکی · 227 آیت
 
 *چیز ءُ غرک بکن ءِ فرعون — موسیٰ’ کسہ گشت ءَ چیز.*
 
@@ -13098,7 +13098,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 27. النمل
 
-**ٱلنَّمْل** · An-Naml · مکی · 93 آیت
+ٱلنَّمْل · An-Naml · مکی · 93 آیت
 
 *چیز، سلیمان ءِ بادشاھی، ءُ یک چیز کہ گندت یک چیز کہ پرستش کت روچ.*
 
@@ -13484,7 +13484,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 28. القصص
 
-**ٱلْقَصَص** · Al-Qasas · مکی · 88 آیت
+ٱلْقَصَص · Al-Qasas · مکی · 88 آیت
 
 *چیز ءِ موسیٰ ءِ تہا مصر — یک عصا، یک مات، ءُ یک چیز کہ نہ بگند.*
 
@@ -13848,7 +13848,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 29. العنكبوت
 
-**ٱلْعَنْكَبُوت** · Al-Ankabut · مکی · 69 آیت
+ٱلْعَنْكَبُوت · Al-Ankabut · مکی · 69 آیت
 
 *چیز ءِ گِس: چیز ءِ نندگ جاھ، ءُ چیز ءِ ھما کہ اَنت آزمائش کت.*
 
@@ -14136,7 +14136,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 30. الروم
 
-**ٱلرُّوم** · Ar-Rum · مکی · 60 آیت
+ٱلرُّوم · Ar-Rum · مکی · 60 آیت
 
 *چیز چیز — ءُ یک وعدہ بکن آ زوت بہ بیت چیز. یک نشانی ءِ تہا چیز.*
 
@@ -14388,7 +14388,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 31. لقمان
 
-**لُقْمَان** · Luqman · مکی · 34 آیت
+لُقْمَان · Luqman · مکی · 34 آیت
 
 *لقمان ءِ چیز ءَ آئی ءِ بچ: بکن نہ چیز شریک ءَ اللہ، ءُ بگرد چیز.*
 
@@ -14536,7 +14536,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 32. السجدہ
 
-**ٱلسَّجْدَة** · As-Sajdah · مکی · 30 آیت
+ٱلسَّجْدَة · As-Sajdah · مکی · 30 آیت
 
 *چیز: پیدائش ءِ تہا چیز، ءُ یک آیت ءَ پیسرا کجام ایمان داروک بکپ چیر.*
 
@@ -14670,7 +14670,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 33. الأحزاب
 
-**ٱلْأَحْزَاب** · Al-Ahzab · مدنی · 73 آیت
+ٱلْأَحْزَاب · Al-Ahzab · مدنی · 73 آیت
 
 *اتحادی ءَ چیز — چیز، نبی ءِ چیز، ءُ یک زندگ مثال.*
 
@@ -14974,7 +14974,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 34. سبأ
 
-**سَبَأ** · Saba · مکی · 54 آیت
+سَبَأ · Saba · مکی · 54 آیت
 
 *سبا ءِ باغ، چیز ءِ خبر چیز، ءُ چیز کہ بدار یک برکت ءَ چہ چیز.*
 
@@ -15202,7 +15202,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 35. فاطر
 
-**فَاطِر** · Fatir · مکی · 45 آیت
+فَاطِر · Fatir · مکی · 45 آیت
 
 *چیز ءِ آسمان — فرشتگ ءَ گون چیز، ءُ ھچ خوشخبری دیوک ءِ بار ببر دگہ یک ءِ.*
 
@@ -15394,7 +15394,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 36. يس
 
-**يس** · Ya-Sin · مکی · 83 آیت
+يس · Ya-Sin · مکی · 83 آیت
 
 *چیز-گناہ: دل ءِ قرآن — یک شھر، دو رسول، ءُ سلام چون گپ ءِ پروردگار.*
 
@@ -15738,7 +15738,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 37. الصافات
 
-**ٱلصَّافَّات** · As-Saffat · مکی · 182 آیت
+ٱلصَّافَّات · As-Saffat · مکی · 182 آیت
 
 *ھما چیز ءِ تہا چیز: یک چیز چیز، ءُ کسہ ءِ ابراھیم ءُ چیز.*
 
@@ -16478,7 +16478,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 38. ص
 
-**ص** · Sad · مکی · 88 آیت
+ص · Sad · مکی · 88 آیت
 
 *چیز: داؤد فیصلہ بکن، سلیمان شکر کنوک، ءُ یک یاد دہانی نہ ءَ رند ءَ بہ رو ھما کہ چیز.*
 
@@ -16844,7 +16844,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 39. الزمر
 
-**ٱلزُّمَر** · Az-Zumar · مکی · 75 آیت
+ٱلزُّمَر · Az-Zumar · مکی · 75 آیت
 
 *چیز تہا بہ رو بھشت ءِ تہا چیز — ءُ یک آیت ءِ امید ءِ واست ءَ ھما کہ داراں کتگ غلط.*
 
@@ -17156,7 +17156,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 40. غافر
 
-**غَافِر** · Ghafir · مکی · 85 آیت
+غَافِر · Ghafir · مکی · 85 آیت
 
 *بخشوک: یک ایمان داروک ءِ تہا فرعون ءِ گِس کہ چیز وھدے چیز ات چیز.*
 
@@ -17508,7 +17508,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 41. فصلت
 
-**فُصِّلَت** · Fussilat · مکی · 54 آیت
+فُصِّلَت · Fussilat · مکی · 54 آیت
 
 *چیز: نشانی چیز، ءُ یک مردم کہ گشت مئے دل اَنت ءِ چیر ءَ چیز.*
 
@@ -17738,7 +17738,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 42. الشوری
 
-**ٱلشُّورَىٰ** · Ash-Shura · مکی · 53 آیت
+ٱلشُّورَىٰ · Ash-Shura · مکی · 53 آیت
 
 *چیز: چیز ءِ ایمان داروک اِنت چیز ءِ میان ءَ آواں ءَ چہ چیز.*
 
@@ -17962,7 +17962,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 43. الزخرف
 
-**ٱلزُّخْرُف** · Az-Zukhruf · مکی · 89 آیت
+ٱلزُّخْرُف · Az-Zukhruf · مکی · 89 آیت
 
 *طلا ءِ آرائش کہ نہ مانیت — ءُ قرآن کہ صافیں عربی ءَ آسان کتگ۔*
 
@@ -18330,7 +18330,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 44. الدخان
 
-**ٱلدُّخَان** · Ad-Dukhan · مکی · 59 آیت
+ٱلدُّخَان · Ad-Dukhan · مکی · 59 آیت
 
 *دُود کہ مردماں پوشیت — یک ھشدار، ءُ موسیٰ کہ یک ظالم ءَ راہ داتگ ات۔*
 
@@ -18578,7 +18578,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 45. الجاثيہ
 
-**ٱلْجَاثِيَة** · Al-Jathiyah · مکی · 37 آیت
+ٱلْجَاثِيَة · Al-Jathiyah · مکی · 37 آیت
 
 *کونڈگانی قوماں، ھر جماعت وتی ریکارڈ ءَ توار کتگ۔*
 
@@ -18738,7 +18738,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 46. الأحقاف
 
-**ٱلْأَحْقَاف** · Al-Ahqaf · مکی · 35 آیت
+ٱلْأَحْقَاف · Al-Ahqaf · مکی · 35 آیت
 
 *احقاف ءِ ریک ءِ ٹیلہاں، ءُ یک بچ کہ گشت: من ءَ قیامت ءِ بارہ ءَ تبلیغ مکن۔*
 
@@ -18890,7 +18890,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 47. محمد
 
-**مُحَمَّد** · Muhammad · مدنی · 38 آیت
+مُحَمَّد · Muhammad · مدنی · 38 آیت
 
 *محمد: آ کہ ایمان آرنت ءُ نیکی کننت، ءُ بھشت ءَ وعدہ داتگیں یک نالی۔*
 
@@ -19054,7 +19054,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 48. الفتح
 
-**ٱلْفَتْح** · Al-Fath · مدنی · 29 آیت
+ٱلْفَتْح · Al-Fath · مدنی · 29 آیت
 
 *یک ظاہریں فتح داتگ، ءُ درخت ءِ چیر ءَ عہد کہ اللہ ءَ وش کت۔*
 
@@ -19182,7 +19182,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 49. الحجرات
 
-**ٱلْحُجُرَات** · Al-Hujurat · مدنی · 18 آیت
+ٱلْحُجُرَات · Al-Hujurat · مدنی · 18 آیت
 
 *تہی کمرہاں: وتی آواز ءَ جھل بکنیت، ءُ یک قوم ءِ سرا مسخرہ مکنیت کہ شاید آ شما چہ بھتر بہ بنت۔*
 
@@ -19266,7 +19266,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 50. ق
 
-**ق** · Qaf · مکی · 45 آیت
+ق · Qaf · مکی · 45 آیت
 
 *قاف: قرآن یک یاد دہانی اِنت، ءُ ما انسان ءَ چہ آئی ءِ گردن ءِ رگ ءَ گیش نزدیک اِیں۔*
 
@@ -19458,7 +19458,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 51. الذاريات
 
-**ٱلذَّارِيَات** · Adh-Dhariyat · مکی · 60 آیت
+ٱلذَّارِيَات · Adh-Dhariyat · مکی · 60 آیت
 
 *پرشان کنوکیں گواتاں — آوانی سرا سوگند کہ پرشان کننت، یک وعدہ کہ راست اِنت۔*
 
@@ -19710,7 +19710,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 52. الطور
 
-**ٱلطُّور** · At-Tur · مکی · 49 آیت
+ٱلطُّور · At-Tur · مکی · 49 آیت
 
 *طور: یک کوہ، یک نبشتگیں کتاب، ءُ آ گِس کہ زیارت کتگ بیت۔*
 
@@ -19918,7 +19918,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 53. النجم
 
-**ٱلنَّجْم** · An-Najm · مکی · 62 آیت
+ٱلنَّجْم · An-Najm · مکی · 62 آیت
 
 *استار وھدے کہ نشت کنت — یک دیٹھ کہ دروغ نہ گشت، ءُ یک آخری سجدہ۔*
 
@@ -20180,7 +20180,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 54. القمر
 
-**ٱلْقَمَر** · Al-Qamar · مکی · 55 آیت
+ٱلْقَمَر · Al-Qamar · مکی · 55 آیت
 
 *ماہ نشانی ءَ پروشگ بوت — ءُ اے پدا گشتگیں گپ: پد منی ھشدار چے وڑ اتنت؟*
 
@@ -20412,7 +20412,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 55. الرحمن
 
-**ٱلرَّحْمَٰن** · Ar-Rahman · مدنی · 78 آیت
+ٱلرَّحْمَٰن · Ar-Rahman · مدنی · 78 آیت
 
 *بخشندہ ءَ قرآن دربرینت — شما وتی پروردگار ءِ کجام نعمت ءَ انکار کنیت؟*
 
@@ -20736,7 +20736,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 56. الواقعہ
 
-**ٱلْوَاقِعَة** · Al-Waqi'ah · مکی · 96 آیت
+ٱلْوَاقِعَة · Al-Waqi'ah · مکی · 96 آیت
 
 *نہ گریزیں واقعہ کہ ھچ کس انکار کت نہ کنت: سے گروہ، ءُ کانٹہ بیدیں درختانی میان ءَ آرام۔*
 
@@ -21132,7 +21132,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 57. الحديد
 
-**ٱلْحَدِيد** · Al-Hadid · مدنی · 29 آیت
+ٱلْحَدِيد · Al-Hadid · مدنی · 29 آیت
 
 *آسن، کہ طاقت ءَ گون چیر راہ داتگ — ءُ یک روژنائی کہ اللہ ھر کس ءَ کہ لوٹیت دنت۔*
 
@@ -21260,7 +21260,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 58. المجادلہ
 
-**ٱلْمُجَادِلَة** · Al-Mujadila · مدنی · 22 آیت
+ٱلْمُجَادِلَة · Al-Mujadila · مدنی · 22 آیت
 
 *جنین کہ فریاد کنگ ءَ ات: اللہ ءَ آ جنین ءِ گپ اشکتگ اَنت کہ آ گون تو بحث کنت۔*
 
@@ -21360,7 +21360,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 59. الحشر
 
-**ٱلْحَشْر** · Al-Hashr · مدنی · 24 آیت
+ٱلْحَشْر · Al-Hashr · مدنی · 24 آیت
 
 *جلاوطناں ءِ جمع بئیگ — ءُ یک باب کہ یک پروشگ بوتگیں عہد ءِ رشتہاں برت۔*
 
@@ -21468,7 +21468,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 60. الممتحنہ
 
-**ٱلْمُمْتَحَنَة** · Al-Mumtahanah · مدنی · 13 آیت
+ٱلْمُمْتَحَنَة · Al-Mumtahanah · مدنی · 13 آیت
 
 *جانچ کتگیں جنین: وھدے ایمان داروکیں جنیناں ھجرت کنوک بہ کاینت، آوانی ایمان ءَ بہ آزمائیت۔*
 
@@ -21532,7 +21532,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 61. الصف
 
-**ٱلصَّفّ** · As-Saff · مدنی · 14 آیت
+ٱلصَّفّ · As-Saff · مدنی · 14 آیت
 
 *یک صف چون یک پکائیں دیوال — شما چیا ھما گپ ءَ گشیت کہ نہ کنیت؟*
 
@@ -21600,7 +21600,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 62. الجمعہ
 
-**ٱلْجُمُعَة** · Al-Jumu'ah · مدنی · 11 آیت
+ٱلْجُمُعَة · Al-Jumu'ah · مدنی · 11 آیت
 
 *جمعہ: وھدے توار کتگ بیت سوداگری ءَ یلہ بدئیت، ءُ اللہ ءَ باز یاد بکنیت۔*
 
@@ -21656,7 +21656,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 63. المنافقون
 
-**ٱلْمُنَافِقُون** · Al-Munafiqun · مدنی · 11 آیت
+ٱلْمُنَافِقُون · Al-Munafiqun · مدنی · 11 آیت
 
 *منافقاں کہ گشت: آوانی سرا خرچ مکنیت کہ رسول ءَ گون اَنت۔*
 
@@ -21712,7 +21712,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 64. التغابن
 
-**ٱلتَّغَابُن** · At-Taghabun · مدنی · 18 آیت
+ٱلتَّغَابُن · At-Taghabun · مدنی · 18 آیت
 
 *آ روچ ءَ دو نیمگی نقصان ءُ فائدہ کہ دل پچ بنت۔*
 
@@ -21796,7 +21796,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 65. الطلاق
 
-**ٱلطَّلَاق** · At-Talaq · مدنی · 12 آیت
+ٱلطَّلَاق · At-Talaq · مدنی · 12 آیت
 
 *عزت ءَ گون طلاق: ودار بکنیت، گواہ بداریت، ءُ اللہ ءِ راہ ءَ سختی مکنیت۔*
 
@@ -21856,7 +21856,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 66. التحريم
 
-**ٱلتَّحْرِيم** · At-Tahrim · مدنی · 12 آیت
+ٱلتَّحْرِيم · At-Tahrim · مدنی · 12 آیت
 
 *منع: شما چیا ھما چیز ءَ منع کنیت کہ اللہ ءَ جائز کتگ، وش کنگ ءِ لوٹ ءَ؟*
 
@@ -21916,7 +21916,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 67. الملك
 
-**ٱلْمُلْك** · Al-Mulk · مکی · 30 آیت
+ٱلْمُلْك · Al-Mulk · مکی · 30 آیت
 
 *برکت داروک اِنت آ کہ آئی ءِ دست ءَ حکومت اِنت — کہ موت ءُ زند پیدا کت داں شما ءَ بہ آزمائیت۔*
 
@@ -22048,7 +22048,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 68. القلم
 
-**ٱلْقَلَم** · Al-Qalam · مکی · 52 آیت
+ٱلْقَلَم · Al-Qalam · مکی · 52 آیت
 
 *نون۔ قلم ءَ سوگند ءُ ھما چیز ءَ کہ آ نبشتہ کننت — یک مزنیں اخلاق ءِ کردار۔*
 
@@ -22268,7 +22268,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 69. الحاقہ
 
-**ٱلْحَاقَّة** · Al-Haqqah · مکی · 52 آیت
+ٱلْحَاقَّة · Al-Haqqah · مکی · 52 آیت
 
 *نہ گریزیں حقیقت: یک روچ کہ زمین ءُ کوہ بُرز کتگ ءُ پروشگ بنت۔*
 
@@ -22488,7 +22488,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 70. المعارج
 
-**ٱلْمَعَارِج** · Al-Ma'arij · مکی · 44 آیت
+ٱلْمَعَارِج · Al-Ma'arij · مکی · 44 آیت
 
 *یک سیڑھی راہ کہ فرشتگ پنجاہ ھزار سال ءِ یک روچ ءَ بُرز روَنت۔*
 
@@ -22676,7 +22676,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 71. نوح
 
-**نُوح** · Nuh · مکی · 28 آیت
+نُوح · Nuh · مکی · 28 آیت
 
 *نوح کہ شپ ءُ روچ توار کت، ءُ یک قوم کہ وتی لینکک وتی گوشاں نادینت اَنت۔*
 
@@ -22800,7 +22800,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 72. الجن
 
-**ٱلْجِنّ** · Al-Jinn · مکی · 28 آیت
+ٱلْجِنّ · Al-Jinn · مکی · 28 آیت
 
 *جنان ءِ یک گروہ کہ قرآن اشکت ءُ وتی قوم ءَ ھشدار دیوک جوڑ بہ واتر کت۔*
 
@@ -22924,7 +22924,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 73. المزمل
 
-**ٱلْمُزَّمِّل** · Al-Muzzammil · مکی · 20 آیت
+ٱلْمُزَّمِّل · Al-Muzzammil · مکی · 20 آیت
 
 *اے تو کہ وتی چادر ءَ پیچتگ ئے: شپ ءَ نماز ءَ اوشت، نیم ءَ چہ کمے کم۔*
 
@@ -23016,7 +23016,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 74. المدثر
 
-**ٱلْمُدَّثِّر** · Al-Muddaththir · مکی · 56 آیت
+ٱلْمُدَّثِّر · Al-Muddaththir · مکی · 56 آیت
 
 *اے چادر پوشتگیں: بُرز بہ بیت ءُ ھشدار بدات۔ وتی پروردگار ءَ مزن بکن، ءُ درستیں گندگی ءَ چہ دور بہ بیت۔*
 
@@ -23252,7 +23252,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 75. القيامہ
 
-**ٱلْقِيَامَة** · Al-Qiyamah · مکی · 40 آیت
+ٱلْقِيَامَة · Al-Qiyamah · مکی · 40 آیت
 
 *آ روچ کہ انسان وت ءِ خلاف گواہ بیت، اگچہ آ وتی عذراں پیش کنت۔*
 
@@ -23424,7 +23424,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 76. الإنسان
 
-**ٱلْإِنْسَان** · Al-Insan · مدنی · 31 آیت
+ٱلْإِنْسَان · Al-Insan · مدنی · 31 آیت
 
 *انسان اشتاپ ءَ پیدا کتگ ات — پد ھدایت کتگ، پد یلہ داتگ کہ ٹیکیں راہ ءَ گچین بکنت۔*
 
@@ -23560,7 +23560,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 77. المرسلات
 
-**ٱلْمُرْسَلَات** · Al-Mursalat · مکی · 50 آیت
+ٱلْمُرْسَلَات · Al-Mursalat · مکی · 50 آیت
 
 *آوانی سرا سوگند کہ یک ءَ پد یک راہ داتگ بنت — یک روچ کہ آوان ءَ گپ ءِ اجازت داتگ نہ بیت۔*
 
@@ -23772,7 +23772,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 78. النبأ
 
-**ٱلنَّبَأ** · An-Naba · مکی · 40 آیت
+ٱلنَّبَأ · An-Naba · مکی · 40 آیت
 
 *آ چے ءِ بارہ ءَ جست کنگ ءَ اَنت؟ مزنیں خبر ءِ بارہ ءَ، کہ آئی ءِ بارہ ءَ آ اختلاف دارنت۔*
 
@@ -23944,7 +23944,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 79. النازعات
 
-**ٱلنَّازِعَات** · An-Nazi'at · مکی · 46 آیت
+ٱلنَّازِعَات · An-Nazi'at · مکی · 46 آیت
 
 *آوانی سرا سوگند کہ تشدد ءَ گون کشنت، ءُ آوانی سرا کہ نرمی ءَ گون در کشنت۔*
 
@@ -24140,7 +24140,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 80. عبس
 
-**عَبَسَ** · Abasa · مکی · 42 آیت
+عَبَسَ · Abasa · مکی · 42 آیت
 
 *آ ترش رو بوت ءُ برگردت وھدے کوریں مردم آتک — یک سبق کہ کئے توجہ ءِ لائق اِنت۔*
 
@@ -24320,7 +24320,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 81. التكوير
 
-**ٱلتَّكْوِير** · At-Takwir · مکی · 29 آیت
+ٱلتَّكْوِير · At-Takwir · مکی · 29 آیت
 
 *وھدے روچ پروشگ بیت ءُ استار کپنت، ھر جان زانت کہ آ چے تیار کتگ۔*
 
@@ -24448,7 +24448,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 82. الإنفطار
 
-**ٱلْإِنْفِطَار** · Al-Infitar · مکی · 19 آیت
+ٱلْإِنْفِطَار · Al-Infitar · مکی · 19 آیت
 
 *وھدے آسمان ترک بیت، ءُ استار پرشان بنت، یک جان زانت کہ آ چے دیم ءَ راہ داتگ۔*
 
@@ -24536,7 +24536,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 83. المطففين
 
-**ٱلْمُطَفِّفِين** · Al-Mutaffifin · مکی · 36 آیت
+ٱلْمُطَفِّفِين · Al-Mutaffifin · مکی · 36 آیت
 
 *افسوس کم تول کنوکانی واست ءَ کہ پورا تول گرنت ءُ وھدے دگرانی واست ءَ تول کننت کم دئینت۔*
 
@@ -24692,7 +24692,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 84. الإنشقاق
 
-**ٱلْإِنْشِقَاق** · Al-Inshiqaq · مکی · 25 آیت
+ٱلْإِنْشِقَاق · Al-Inshiqaq · مکی · 25 آیت
 
 *وھدے آسمان ترک بیت ءُ وتی پروردگار ءَ اشکنت — چونکہ آئی ءَ ھمے کنگ اِنت۔*
 
@@ -24806,7 +24806,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 85. البروج
 
-**ٱلْبُرُوج** · Al-Buruj · مکی · 22 آیت
+ٱلْبُرُوج · Al-Buruj · مکی · 22 آیت
 
 *برجاں چہ پُریں آسمان ءَ سوگند، ءُ یک وعدہ داتگیں روچ — کھڈ ءِ مردماں۔*
 
@@ -24906,7 +24906,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 86. الطارق
 
-**ٱلطَّارِق** · At-Tariq · مکی · 17 آیت
+ٱلطَّارِق · At-Tariq · مکی · 17 آیت
 
 *آسمان ءَ سوگند ءُ شپ ءَ آیوک ءَ: یک تیزیں استار، ءُ یک جان کہ آئی ءِ نگہبان ھست۔*
 
@@ -24986,7 +24986,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 87. الأعلی
 
-**ٱلْأَعْلَىٰ** · Al-A'la · مکی · 19 آیت
+ٱلْأَعْلَىٰ · Al-A'la · مکی · 19 آیت
 
 *وتی پروردگار، درستاں چہ بُرز ءِ نام ءِ ستا بکن، کہ پیدا کت ءُ برابر جوڑ کت۔*
 
@@ -25074,7 +25074,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 88. الغاشيہ
 
-**ٱلْغَاشِيَة** · Al-Ghashiyah · مکی · 26 آیت
+ٱلْغَاشِيَة · Al-Ghashiyah · مکی · 26 آیت
 
 *آیا پوشوکیں واقعہ ترا رستگ؟ آ روچ دیم جھل بنت، یا روژن بنت۔*
 
@@ -25190,7 +25190,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 89. الفجر
 
-**ٱلْفَجْر** · Al-Fajr · مکی · 30 آیت
+ٱلْفَجْر · Al-Fajr · مکی · 30 آیت
 
 *بانگاہ ءَ سوگند، ءُ دہ شپاں، ءُ جفت ءُ طاق ءَ۔*
 
@@ -25322,7 +25322,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 90. البلد
 
-**ٱلْبَلَد** · Al-Balad · مکی · 20 آیت
+ٱلْبَلَد · Al-Balad · مکی · 20 آیت
 
 *من اے شھر ءَ سوگند وراں — یک انسان کہ سختی ءَ پیدا کتگ۔*
 
@@ -25414,7 +25414,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 91. الشمس
 
-**ٱلشَّمْس** · Ash-Shams · مکی · 15 آیت
+ٱلشَّمْس · Ash-Shams · مکی · 15 آیت
 
 *روچ ءَ سوگند ءُ آئی ءِ سہب ءِ روژنی ءَ، ءُ یک جان ءَ ءُ ھما چیز ءَ کہ آئی ءَ برابر جوڑ کت۔*
 
@@ -25486,7 +25486,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 92. الليل
 
-**ٱللَّيْل** · Al-Layl · مکی · 21 آیت
+ٱللَّيْل · Al-Layl · مکی · 21 آیت
 
 *شپ ءَ سوگند وھدے کہ پوشیت، ءُ روچ ءَ وھدے کہ چمکیت — دیگ ءُ اللہ ءَ چہ ترسگ۔*
 
@@ -25582,7 +25582,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 93. الضحی
 
-**ٱلضُّحَىٰ** · Ad-Duha · مکی · 11 آیت
+ٱلضُّحَىٰ · Ad-Duha · مکی · 11 آیت
 
 *سہب ءِ روژنی ءَ سوگند: تئی پروردگار ءَ تو یلہ نہ داتگ ئے، ءُ نہ آ ناراض اِنت۔*
 
@@ -25638,7 +25638,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 94. الشرح
 
-**ٱلشَّرْح** · Ash-Sharh · مکی · 8 آیت
+ٱلشَّرْح · Ash-Sharh · مکی · 8 آیت
 
 *آیا ما تئی سینہ پچ نہ کت، ءُ آ بار بُرز نہ کت کہ تئی پشت پروشگ ءَ ات؟*
 
@@ -25682,7 +25682,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 95. التين
 
-**ٱلتِّين** · At-Tin · مکی · 8 آیت
+ٱلتِّين · At-Tin · مکی · 8 آیت
 
 *انجیر ءَ سوگند ءُ زیتون ءَ، ءُ سینا کوہ ءَ، ءُ اے محفوظیں شھر ءَ۔*
 
@@ -25726,7 +25726,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 96. العلق
 
-**ٱلْعَلَق** · Al-Alaq · مکی · 19 آیت
+ٱلْعَلَق · Al-Alaq · مکی · 19 آیت
 
 *بوان، وتی پروردگار ءِ نام ءَ کہ پیدا کت — انسان ءَ ھون ءِ ٹکر ءَ چہ پیدا کت۔*
 
@@ -25816,7 +25816,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 97. القدر
 
-**ٱلْقَدْر** · Al-Qadr · مکی · 5 آیت
+ٱلْقَدْر · Al-Qadr · مکی · 5 آیت
 
 *ما آئی ءَ قدر ءِ شپ ءَ چیر راہ دات — سلام اِنت آ، داں بانگاہ ءِ بُرز بئیگ ءَ۔*
 
@@ -25848,7 +25848,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 98. البينہ
 
-**ٱلْبَيِّنَة** · Al-Bayyinah · مدنی · 8 آیت
+ٱلْبَيِّنَة · Al-Bayyinah · مدنی · 8 آیت
 
 *آ کہ کتاب ءِ مردمانی ءُ بت پرستانی تہا انکار کننت ات نہ بنت کہ بند بہ بنت۔*
 
@@ -25892,7 +25892,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 99. الزلزلہ
 
-**ٱلزَّلْزَلَة** · Az-Zalzalah · مدنی · 8 آیت
+ٱلزَّلْزَلَة · Az-Zalzalah · مدنی · 8 آیت
 
 *وھدے زمین وتی لرزگ ءَ گون لرزینتگ بیت، ءُ آ وتی باراں در کنت۔*
 
@@ -25936,7 +25936,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 100. العاديات
 
-**ٱلْعَادِيَات** · Al-Adiyat · مکی · 11 آیت
+ٱلْعَادِيَات · Al-Adiyat · مکی · 11 آیت
 
 *ھما اسپانی سرا سوگند کہ ھانپنت، چنگاریاں جننت، بانگاہ ءَ حملہ کننت۔*
 
@@ -25992,7 +25992,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 101. القارعہ
 
-**ٱلْقَارِعَة** · Al-Qari'ah · مکی · 11 آیت
+ٱلْقَارِعَة · Al-Qari'ah · مکی · 11 آیت
 
 *جنوکیں مصیبت: یک روچ کہ مردم پرشانیں پروانھاں ءِ وڑ ءَ بنت، کوہ کاتتگیں پشم ءِ وڑ ءَ۔*
 
@@ -26048,7 +26048,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 102. التكاثر
 
-**ٱلتَّكَاثُر** · At-Takathur · مکی · 8 آیت
+ٱلتَّكَاثُر · At-Takathur · مکی · 8 آیت
 
 *دنیادی گیشی ءِ مقابلہ شما ءَ غافل کنت، داں شما قبراں زیارت کنیت۔*
 
@@ -26092,7 +26092,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 103. العصر
 
-**ٱلْعَصْر** · Al-Asr · مکی · 3 آیت
+ٱلْعَصْر · Al-Asr · مکی · 3 آیت
 
 *وھد ءَ سوگند، انسان نقصان ءَ اِنت — ابید آوان کہ ایمان آرنت، نیکی کننت، ءُ حق ءُ صبر ءِ نصیحت کننت۔*
 
@@ -26116,7 +26116,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 104. الهمزہ
 
-**ٱلْهُمَزَة** · Al-Humazah · مکی · 9 آیت
+ٱلْهُمَزَة · Al-Humazah · مکی · 9 آیت
 
 *افسوس ھر پشت گو، تھمت جنوک ءِ واست ءَ، کہ مال جمع کنت ءُ آئی ءَ گنت۔*
 
@@ -26164,7 +26164,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 105. الفيل
 
-**ٱلْفِيل** · Al-Fil · مکی · 5 آیت
+ٱلْفِيل · Al-Fil · مکی · 5 آیت
 
 *آیا تو نہ گندتگ کہ تئی پروردگار ءَ پیل ءِ ھمراہانی گون چے کت؟*
 
@@ -26196,7 +26196,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 106. قريش
 
-**قُرَيْش** · Quraysh · مکی · 4 آیت
+قُرَيْش · Quraysh · مکی · 4 آیت
 
 *قریش ءِ امن ءِ واست ءَ — آوانی زھستان ءُ گرمی ءِ سفراں۔*
 
@@ -26224,7 +26224,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 107. الماعون
 
-**ٱلْمَاعُون** · Al-Ma'un · مکی · 7 آیت
+ٱلْمَاعُون · Al-Ma'un · مکی · 7 آیت
 
 *آیا تو آئی ءَ گندتگ کہ فیصلہ ءَ انکار کنت؟ ھمے اِنت کہ یتیم ءَ دُور کنت۔*
 
@@ -26264,7 +26264,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 108. الكوثر
 
-**ٱلْكَوْثَر** · Al-Kawthar · مکی · 3 آیت
+ٱلْكَوْثَر · Al-Kawthar · مکی · 3 آیت
 
 *ما ترا فراوانی داتگ — پس وتی پروردگار ءَ نماز بوان ءُ قربانی بکن۔*
 
@@ -26288,7 +26288,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 109. الكافرون
 
-**ٱلْكَافِرُون** · Al-Kafirun · مکی · 6 آیت
+ٱلْكَافِرُون · Al-Kafirun · مکی · 6 آیت
 
 *بگش: اے انکار کنوکاں، من ھما چیز ءِ پرستش نہ کناں کہ شما پرستش کنیت۔*
 
@@ -26324,7 +26324,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 110. النصر
 
-**ٱلنَّصْر** · An-Nasr · مدنی · 3 آیت
+ٱلنَّصْر · An-Nasr · مدنی · 3 آیت
 
 *وھدے اللہ ءِ مدد کیت، ءُ فتح، ءُ تو گندئے کہ مردم گروہاں دین ءَ تہا روَنت۔*
 
@@ -26348,7 +26348,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 111. المسد
 
-**ٱلْمَسَد** · Al-Masad · مکی · 5 آیت
+ٱلْمَسَد · Al-Masad · مکی · 5 آیت
 
 *شعلہ ءِ پت ءِ دست ھلاک بہ بنت — یک مال داروکیں مردم، یک جنین کہ لکڑ برت۔*
 
@@ -26380,7 +26380,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 112. الإخلاص
 
-**ٱلْإِخْلَاص** · Al-Ikhlas · مکی · 4 آیت
+ٱلْإِخْلَاص · Al-Ikhlas · مکی · 4 آیت
 
 *بگش: آ اللہ اِنت، یک۔ اللہ، مطلق۔ نہ آ پیدا کنت، ءُ نہ آ پیدا کتگ بوتگ۔*
 
@@ -26408,7 +26408,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 113. الفلق
 
-**ٱلْفَلَق** · Al-Falaq · مکی · 5 آیت
+ٱلْفَلَق · Al-Falaq · مکی · 5 آیت
 
 *بگش: من سہب ءِ پروردگار ءَ پناہ گرگ ءَ آں، ھما چیز ءِ بدی ءَ چہ کہ آئی ءَ پیدا کتگ۔*
 
@@ -26440,7 +26440,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 114. الناس
 
-**ٱلنَّاس** · An-Nas · مکی · 6 آیت
+ٱلنَّاس · An-Nas · مکی · 6 آیت
 
 *بگش: من مردمانی پروردگار ءَ پناہ گرگ ءَ آں، مردمانی بادشاہ، مردمانی اللہ۔*
 
