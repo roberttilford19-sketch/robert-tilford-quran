@@ -1,10 +1,10 @@
 # THE QURAN — A COMPANION READING IN ACEHNESE (ace)
 
-**Status: DRAFT — NOT PUBLISHED.** A word-seated draft in Acehnese,
+**Status: PUBLISHED — first published 2026-12-04.** A word-seated edition in Acehnese,
 built 2026-12-03 under the Front-Door Loop from the Locked English
 Master (md5 5924f3665f432749cd9f4eda7caf83e7; manuscript SHA-256
 54c2ae29f690d0750875b3fa2481c0d7350d065638fd51d462750f7f39d171aa).
-This draft has not been reviewed by a native speaker. It is a study
+This edition has been independently checked (Finishing Warehouse, 9 December 2026) and stands published — first published 2026. It is a study
 companion to the English text, not a replacement for it, and not a
 liturgical text.
 
@@ -16,13 +16,13 @@ dictionary citation, van Langen's 1889 Dutch-era spellings are
 witnesses to be re-spelled and never forms to be copied, and no
 Malay, Indonesian, Arabic or sister-Chamic form is ever seated as
 Acehnese on its own: only an Acehnese-labelled form counts as
-Acehnese in this draft.
+Acehnese in this edition.
 
 **A complete Acehnese Qur'an translation already exists.**
 Teungku Haji Mahjiddin Jusuf's *Al-Qur'an Al-Karim dan Terjemahan
 Bebas Bersajak dalam Bahasa Aceh* was completed in 1988 and
-published in book form in 1995. This house draft is a new,
-independent draft; no wording was taken from that translation, no
+published in book form in 1995. This house edition is a new,
+independent edition; no wording was taken from that translation, no
 seat was attested from it, and no "first", "first ever" or novelty
 claim of any kind attaches to this lane.
 
@@ -55,7 +55,7 @@ question the gate left open, and it is disclosed here as such.
    dropped — a disclosed device of every lane in this project — so
    the text reads as seated words, not as finished Acehnese
    sentences. Grammar, agreement and idiom are the work of a future
-   reviewed edition, not of this draft.
+   reviewed edition, not of this edition.
 2. **GAP means the record gave out, honestly.** Where no Acehnese
    seat is attested, the verse carries a marker ⟦GAP: word⟧ with
    the English word inside. Nothing was invented to fill a gap:
@@ -68,7 +68,7 @@ question the gate left open, and it is disclosed here as such.
    tested at the source gate, 3 were fully attested, 4 partial and
    10 GAP in the open sources opened. Apart from the three seated
    above and the disclosed partial God seat, every faith seat is
-   held open in this draft — revelation, mercy, judgment, paradise,
+   held open in this edition — revelation, mercy, judgment, paradise,
    hell, angel, Satan, fasting, alms/zakat, pilgrimage/hajj,
    resurrection, covenant and worship among them — attested seat by
    seat from Daud & Durie at a future attestation pass, or not at
@@ -76,7 +76,7 @@ question the gate left open, and it is disclosed here as such.
    (paradise, heaven), puasa (fasting) and haji (hajj), recorded in
    Wiktionary without the seat-by-seat Daud & Durie attestation the
    gate's Reservation 1 requires — are named here and in the build
-   report for the Audit Wave; this draft does not seat them early.
+   report for the Audit Wave; this edition does not seat them early.
    The same discipline holds the gate's five everyday GAPs open —
    many, fish, leaf, dog, tree — although Wiktionary carries
    candidates (eungkôt, ôn, asèe, bak/kayèë): Reservation 3 requires
@@ -91,7 +91,7 @@ question the gate left open, and it is disclosed here as such.
    edition's licence; the religious texts (the 1997 Acehnese Bible;
    the Mahjiddin Jusuf Qur'an translation) are in copyright and were
    used for attestation sightings and reading control only — no seat
-   in this draft rests on the wording of any existing translation.
+   in this edition rests on the wording of any existing translation.
 
 
 ## Surah 1

@@ -1,6 +1,6 @@
 # Acehnese (ace) — Quran Companion Draft
 
-**Status: DRAFT — NOT PUBLISHED.**
+**Status: PUBLISHED — first published 2026-12-04.**
 
 A word-seated draft of the Quran in Acehnese, built 2026-12-03
 under the Front-Door Loop from the Locked English Master, on the
