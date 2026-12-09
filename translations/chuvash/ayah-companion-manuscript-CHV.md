@@ -1,6 +1,6 @@
 # The Quran in Chuvash — a first-pass draft
 
-**DRAFT — NOT PUBLISHED**
+**PUBLISHED — first published 2026-12-04**
 
 A complete first-pass, engine-rendered draft translation of the Quran into Chuvash (ISO 639-3: chv), in the modern literary Cyrillic standard (the Russian alphabet plus Ӑӑ, Ӗӗ, Ҫҫ, Ӳӳ), built from the Locked English Master by Robert Tilford's desk. Every one of the 6,236 verses is present, seat by seat.
 
@@ -12,7 +12,7 @@ Honest position, stated on the face of the draft:
 - The complete Chuvash Bible (2009, Institute for Bible Translation, Moscow) and the Saifutdinov tafsir were used as fact and citation only; their wording is never reproduced. Their licences are unverified and are recorded as such in LICENCES-RECORDED-2026-11-28.md.
 - Disclosed plain-style devices: verbs seat in their dictionary citation form; the plural suffix -сем seats wherever the Master has a plural; the locative suffix -ра and the ablative suffix -рен (a kaikki suffix entry) seat as separate words for the Master's in / from / than; among/between seats the attested inessive form хушшинчи; articles and the vocative O are dropped, as Chuvash has neither; personal names and scripture titles are carried in the Master's forms.
 - The Basmalah seats as: Турӑ ятпа, Аван, Аванлӑх. ("In the name of God, the Good, the Kindness.") — Beneficent seated on аван "good" and Merciful on аванлӑх "kindness", both kaikki-attested, because no attested Chuvash mercy noun was found in the harvested inventories; that seating is disclosed here and in the glossary.
-- This draft has NOT been independently checked. It awaits a fresh independent checker. It has not been landed, shelved, committed, or published.
+- This edition has been independently checked (Finishing Warehouse, 8 December 2026) and stands published — first published 2026.
 
 ---
 
@@ -607,7 +607,7 @@ Honest position, stated on the face of the draft:
 
 **2:285**  элчӗ пур ӗнен ра мӗн пул уҫ вал ӑна рен унӑн хуҫа, пек ту ӗнен ҫын. вӗсем пурте пур ӗнен ра Турӑ, тата унӑн пирӗшти, тата унӑн кӗнеке, тата унӑн элчӗ: “эпир ту ҫук ⟦GAP: distinction⟧ хушшинчи хӑш ӑн унӑн элчӗ.” тата вӗсем кала, “эпир илт тата эпир итле. санӑн ⟦GAP: forgiveness⟧, пирӗн хуҫа. вал эсӗ пур тӳпе.”
 
-**2:286**  Турӑ ту мар ⟦GAP: burden⟧ хӑш чун ⟦GAP: beyond⟧ унӑн ⟦GAP: capacity⟧. вал унӑн ⟦GAP: credit⟧ пур мӗн вӑл ⟦GAP: earns⟧, тата хирӗҫ вӑл пур мӗн вӑл ⟦GAP: commits⟧. “пирӗн хуҫа, ту мар ⟦GAP: condemn⟧ пире пулсан эпир ⟦GAP: forget⟧ е ту йӑнӑш. пирӗн хуҫа, ту мар ⟦GAP: burden⟧ пире пек эсӗ пур ⟦GAP: burdened⟧ ҫавӑ малтан пире. пирӗн хуҫа, ту мар ⟦GAP: burden⟧ пире па ытларах рен эпир пур вӑй-хал вал упа; тата ⟦GAP: pardon⟧ пире, тата каҫар пире, тата пур аванлӑх ҫинче пире. эсӗ пул пирӗн хуҫа тата ⟦GAP: master⟧, ҫапла ⟦GAP: help⟧ пире хирӗҫ ӗнен мар халӑх.”
+**2:286**  Турӑ ту мар ⟦GAP: burden⟧ хӑш чун ⟦GAP: beyond⟧ унӑн ⟦GAP: capacity⟧. вал унӑн ⟦GAP: credit⟧ пур мӗн вӑл ⟦GAP: earns⟧, тата хирӗҫ вӑл пур мӗн вӑл ⟦GAP: commits⟧. “пирӗн хуҫа, ту мар ⟦GAP: condemn⟧ пире пулсан эпир ⟦GAP: forget⟧ е ту йӑнӑш. пирӗн хуҫа, ту мар ⟦GAP: burden⟧ пире пек эсӗ пур ⟦GAP: burdened⟧ ҫавӑ малтан пире. пирӗн хуҫа, ту мар ⟦GAP: burden⟧ пире па ытларах рен эпир пур вӑй-хал вал ⟦GAP: bear⟧; тата ⟦GAP: pardon⟧ пире, тата каҫар пире, тата пур аванлӑх ҫинче пире. эсӗ пул пирӗн хуҫа тата ⟦GAP: master⟧, ҫапла ⟦GAP: help⟧ пире хирӗҫ ӗнен мар халӑх.”
 
 
 ## Surah 3
@@ -648,7 +648,7 @@ Honest position, stated on the face of the draft:
 
 **3:17**  ⟦GAP: patient⟧, тата ⟦GAP: truthful⟧, тата ⟦GAP: reverent⟧, тата ⟦GAP: charitable⟧, тата ⟦GAP: seekers⟧ ӑн ⟦GAP: forgiveness⟧ ⟦GAP: at⟧ ⟦GAP: dawn⟧.
 
-**3:18**  Турӑ упасем ⟦GAP: witness⟧ ҫавӑ ҫук турӑ анчах вӑл, пек ту пирӗшти, тата ҫавӑ ⟦GAP: endowed⟧ па ⟦GAP: knowledge⟧—⟦GAP: upholding⟧ ⟦GAP: justice⟧. ҫук турӑ анчах вӑл, ⟦GAP: mighty⟧, ⟦GAP: wise⟧.
+**3:18**  Турӑ ⟦GAP: bears⟧ ⟦GAP: witness⟧ ҫавӑ ҫук турӑ анчах вӑл, пек ту пирӗшти, тата ҫавӑ ⟦GAP: endowed⟧ па ⟦GAP: knowledge⟧—⟦GAP: upholding⟧ ⟦GAP: justice⟧. ҫук турӑ анчах вӑл, ⟦GAP: mighty⟧, ⟦GAP: wise⟧.
 
 **3:19**  ⟦GAP: religion⟧ па Турӑ пур Islam. ҫавӑ вал ӑна кӗнеке пул пар ⟦GAP: differed⟧ ҫеҫ хыҫҫӑн ⟦GAP: knowledge⟧ кил вал вӗсене, ⟦GAP: out⟧ ӑн ⟦GAP: envy⟧ хушшинчи вӗсене. кам ⟦GAP: rejects⟧ паллӑ ӑн Турӑ—Турӑ пур ⟦GAP: quick⟧ вал ил ⟦GAP: account⟧.
 
@@ -716,7 +716,7 @@ Honest position, stated on the face of the draft:
 
 **3:51**  “Турӑ пур манӑн хуҫа тата санӑн хуҫа, ҫапла кӗлӗ ту ӑна. ҫавӑ пур тӳрӗ ҫул.”
 
-**3:52**  хӑҫан Jesus пӗл ⟦GAP: disbelief⟧ ҫинче вӗсен пай, вӑл кала, “кам пул манӑн ⟦GAP: allies⟧ ҫине Турӑ?” ⟦GAP: disciples⟧ кала, “эпир пул Турӑ’ ⟦GAP: allies⟧; эпир пур ӗнен ра Турӑ, тата упа ⟦GAP: witness⟧ ҫавӑ эпир ⟦GAP: submit⟧.”
+**3:52**  хӑҫан Jesus пӗл ⟦GAP: disbelief⟧ ҫинче вӗсен пай, вӑл кала, “кам пул манӑн ⟦GAP: allies⟧ ҫине Турӑ?” ⟦GAP: disciples⟧ кала, “эпир пул Турӑ’ ⟦GAP: allies⟧; эпир пур ӗнен ра Турӑ, тата ⟦GAP: bear⟧ ⟦GAP: witness⟧ ҫавӑ эпир ⟦GAP: submit⟧.”
 
 **3:53**  “пирӗн хуҫа, эпир пур ӗнен ра мӗн эсӗ пур уҫ, тата эпир пур ⟦GAP: followed⟧ элчӗ, ҫапла шутла пире хушшинчи ⟦GAP: witnesses⟧.”
 
@@ -740,7 +740,7 @@ Honest position, stated on the face of the draft:
 
 **3:63**  анчах пулсан вӗсем пӑр ⟦GAP: away⟧—Турӑ пӗл ⟦GAP: corrupt⟧.
 
-**3:64**  кала, “халӑх ӑн кӗнеке, ҫураҫ ахаль хушшинчи пире тата эсӗ: ҫавӑ эпир кӗлӗ ту ҫук анчах Турӑ, тата ҫавӑ эпир ⟦GAP: associate⟧ ҫук па ӑна, тата ҫавӑ ҫук ӑн пире ил ытти пек хуҫа сӑр Турӑ.” тата пулсан вӗсем пӑр ⟦GAP: away⟧, кала, “упа ⟦GAP: witness⟧ ҫавӑ эпир пур ⟦GAP: submitted⟧.”
+**3:64**  кала, “халӑх ӑн кӗнеке, ҫураҫ ахаль хушшинчи пире тата эсӗ: ҫавӑ эпир кӗлӗ ту ҫук анчах Турӑ, тата ҫавӑ эпир ⟦GAP: associate⟧ ҫук па ӑна, тата ҫавӑ ҫук ӑн пире ил ытти пек хуҫа сӑр Турӑ.” тата пулсан вӗсем пӑр ⟦GAP: away⟧, кала, “⟦GAP: bear⟧ ⟦GAP: witness⟧ ҫавӑ эпир пур ⟦GAP: submitted⟧.”
 
 **3:65**  халӑх ӑн кӗнеке! мӗншӗн ту эсӗ ⟦GAP: argue⟧ пирки Abraham, хӑҫан Torah тата Gospel пул мар уҫ ҫитиччен хыҫҫӑн ӑна? пулӗ эсӗ мар ҫӑмӑл?
 
@@ -774,7 +774,7 @@ Honest position, stated on the face of the draft:
 
 **3:80**  те пулӗ вӑл ⟦GAP: command⟧ эсӗ вал ил пирӗшти тата пӗлӗмҫӗ пек хуҫа. пулӗ вӑл ⟦GAP: command⟧ эсӗ вал ⟦GAP: infidelity⟧ хыҫҫӑн эсӗ пур ⟦GAP: submitted⟧?
 
-**3:81**  Турӑ ил ⟦GAP: covenant⟧ ӑн пӗлӗмҫӗ, “⟦GAP: inasmuch⟧ пек эпӗ пур пар эсӗ ӑн кӗнеке тата ӑслӑлӑх; ⟦GAP: should⟧ элчӗ кил вал эсӗ ⟦GAP: verifying⟧ мӗн эсӗ пур, эсӗ пулӗ ӗнен ра ӑна, тата ҫӗкле ӑна.” вӑл кала, “ту эсӗ ⟦GAP: affirm⟧ манӑн ⟦GAP: covenant⟧ тата ил вӑл ҫинче сире?” вӗсем кала, “эпир ⟦GAP: affirm⟧ вӑл.” вӑл кала, “вара упа ⟦GAP: witness⟧, тата эпӗ пул па эсӗ хушшинчи ⟦GAP: witnesses⟧.”
+**3:81**  Турӑ ил ⟦GAP: covenant⟧ ӑн пӗлӗмҫӗ, “⟦GAP: inasmuch⟧ пек эпӗ пур пар эсӗ ӑн кӗнеке тата ӑслӑлӑх; ⟦GAP: should⟧ элчӗ кил вал эсӗ ⟦GAP: verifying⟧ мӗн эсӗ пур, эсӗ пулӗ ӗнен ра ӑна, тата ҫӗкле ӑна.” вӑл кала, “ту эсӗ ⟦GAP: affirm⟧ манӑн ⟦GAP: covenant⟧ тата ил вӑл ҫинче сире?” вӗсем кала, “эпир ⟦GAP: affirm⟧ вӑл.” вӑл кала, “вара ⟦GAP: bear⟧ ⟦GAP: witness⟧, тата эпӗ пул па эсӗ хушшинчи ⟦GAP: witnesses⟧.”
 
 **3:82**  кам пӑр ⟦GAP: away⟧ хыҫҫӑн ҫавӑ—ҫакӑ пул ⟦GAP: deceitful⟧.
 
@@ -1063,7 +1063,7 @@ Honest position, stated on the face of the draft:
 
 **4:22**  ту мар авлан ⟦GAP: women⟧ ӑна санӑн аттесем ⟦GAP: married⟧, сӑр мӗн пур ⟦GAP: already⟧ ⟦GAP: past⟧. ҫавӑ пур ⟦GAP: improper⟧, ⟦GAP: indecent⟧, тата начар ⟦GAP: custom⟧.
 
-**4:23**  ⟦GAP: forbidden⟧ валли эсӗ пул санӑн амасем, санӑн хӗр, санӑн аппасем, санӑн ⟦GAP: paternal⟧ ⟦GAP: aunts⟧, санӑн ⟦GAP: maternal⟧ ⟦GAP: aunts⟧, санӑн ⟦GAP: brother's⟧ хӗр, санӑн аппасем хӗр, санӑн ⟦GAP: foster⟧-амасем кам ⟦GAP: nursed⟧ эсӗ, санӑн аппасем урлӑ ⟦GAP: nursing⟧, санӑн ⟦GAP: wives⟧' амасем, тата санӑн ⟦GAP: stepdaughters⟧ ра санӑн ⟦GAP: guardianship⟧—упа ӑн ⟦GAP: wives⟧ эсӗ пур ⟦GAP: gone⟧ ҫине—анчах пулсан эсӗ пур мар ⟦GAP: gone⟧ ҫине вӗсене, ҫук ⟦GAP: blame⟧ ҫинче эсӗ. тата ⟦GAP: wives⟧ ӑн санӑн ⟦GAP: genetic⟧ ывӑл, тата авлан иккӗ аппасем пӗрле. сӑр мӗн пур ⟦GAP: past⟧. Турӑ пур ⟦GAP: oft⟧-каҫар, чи аванлӑх.
+**4:23**  ⟦GAP: forbidden⟧ валли эсӗ пул санӑн амасем, санӑн хӗр, санӑн аппасем, санӑн ⟦GAP: paternal⟧ ⟦GAP: aunts⟧, санӑн ⟦GAP: maternal⟧ ⟦GAP: aunts⟧, санӑн ⟦GAP: brother's⟧ хӗр, санӑн аппасем хӗр, санӑн ⟦GAP: foster⟧-амасем кам ⟦GAP: nursed⟧ эсӗ, санӑн аппасем урлӑ ⟦GAP: nursing⟧, санӑн ⟦GAP: wives⟧' амасем, тата санӑн ⟦GAP: stepdaughters⟧ ра санӑн ⟦GAP: guardianship⟧—⟦GAP: born⟧ ӑн ⟦GAP: wives⟧ эсӗ пур ⟦GAP: gone⟧ ҫине—анчах пулсан эсӗ пур мар ⟦GAP: gone⟧ ҫине вӗсене, ҫук ⟦GAP: blame⟧ ҫинче эсӗ. тата ⟦GAP: wives⟧ ӑн санӑн ⟦GAP: genetic⟧ ывӑл, тата авлан иккӗ аппасем пӗрле. сӑр мӗн пур ⟦GAP: past⟧. Турӑ пур ⟦GAP: oft⟧-каҫар, чи аванлӑх.
 
 **4:24**  тата пурте ⟦GAP: married⟧ ⟦GAP: women⟧, сӑр ҫавӑ эсӗ ⟦GAP: rightfully⟧ ⟦GAP: possess⟧. ҫакӑ пур Турӑ’ ⟦GAP: decree⟧, хупӑ ҫинче эсӗ. ⟦GAP: permitted⟧ валли эсӗ пул ҫавӑ ҫавӑ ултав тул ҫакӑ ⟦GAP: limits⟧, пар эсӗ ⟦GAP: seek⟧ вӗсене ра ⟦GAP: legal⟧ ⟦GAP: marriage⟧, па ⟦GAP: gifts⟧ рен санӑн ⟦GAP: property⟧, ⟦GAP: seeking⟧ ⟦GAP: wedlock⟧, мар ⟦GAP: prostitution⟧. пулсан эсӗ ⟦GAP: wish⟧ вал ⟦GAP: enjoy⟧ вӗсене, вара пар вӗсене вӗсен ⟦GAP: dowry⟧— ⟦GAP: legal⟧ ⟦GAP: obligation⟧. эсӗ ⟦GAP: commit⟧ ҫук ⟦GAP: error⟧ вӗҫҫӗн ҫураҫ вал хӑш ⟦GAP: change⟧ вал ⟦GAP: dowry⟧. Турӑ пур пурте-пӗл, чи ⟦GAP: wise⟧.
 
@@ -1349,7 +1349,7 @@ Honest position, stated on the face of the draft:
 
 **4:165**  элчӗ кала аван хыпар, тата ил ⟦GAP: warnings⟧; ҫапла ҫавӑ халӑх пултар пур ҫук ⟦GAP: excuse⟧ малтан Турӑ хыҫҫӑн кил ӑн элчӗ. Турӑ пур ⟦GAP: powerful⟧ тата ⟦GAP: wise⟧.
 
-**4:166**  анчах Турӑ упасем ⟦GAP: witness⟧ вал мӗн вӑл уҫ вал эсӗ. вӑл уҫ вӑл па унӑн ⟦GAP: knowledge⟧. тата пирӗшти упа ⟦GAP: witness⟧. ⟦GAP: though⟧ Турӑ пур ⟦GAP: sufficient⟧ ⟦GAP: witness⟧.
+**4:166**  анчах Турӑ ⟦GAP: bears⟧ ⟦GAP: witness⟧ вал мӗн вӑл уҫ вал эсӗ. вӑл уҫ вӑл па унӑн ⟦GAP: knowledge⟧. тата пирӗшти ⟦GAP: bear⟧ ⟦GAP: witness⟧. ⟦GAP: though⟧ Турӑ пур ⟦GAP: sufficient⟧ ⟦GAP: witness⟧.
 
 **4:167**  ҫавӑ кам ӗнен мар тата ⟦GAP: repel⟧ рен Турӑ’ ҫул пур ⟦GAP: gone⟧ ⟦GAP: far⟧ ⟦GAP: astray⟧.
 
@@ -1432,7 +1432,7 @@ Honest position, stated on the face of the draft:
 
 **5:28**  “пулсан эсӗ ⟦GAP: extend⟧ санӑн алӑ вал вӗлер мана, эпӗ пулӗ мар ⟦GAP: extend⟧ манӑн алӑ вал вӗлер эсӗ; валли эпӗ хӑра Турӑ, хуҫа ӑн тӗнче.”
 
-**5:29**  “эпӗ пулӗ ⟦GAP: rather⟧ эсӗ упа манӑн ҫылӑх тата санӑн ҫылӑх, тата эсӗ пул хушшинчи ⟦GAP: inmates⟧ ӑн вут. ҫапла пур ⟦GAP: reward⟧ валли ⟦GAP: evildoers⟧.”
+**5:29**  “эпӗ пулӗ ⟦GAP: rather⟧ эсӗ ⟦GAP: bear⟧ манӑн ҫылӑх тата санӑн ҫылӑх, тата эсӗ пул хушшинчи ⟦GAP: inmates⟧ ӑн вут. ҫапла пур ⟦GAP: reward⟧ валли ⟦GAP: evildoers⟧.”
 
 **5:30**  вара унӑн чун ⟦GAP: prompted⟧ ӑна вал вӗлер унӑн ⟦GAP: brother⟧, ҫапла вӑл вӗлер ӑна, тата пул пӗр ӑн ⟦GAP: losers⟧.
 
@@ -1596,7 +1596,7 @@ Honest position, stated on the face of the draft:
 
 **5:110**  хӑҫан Турӑ пулӗ кала, “Jesus ывӑл ӑн Mary, ⟦GAP: recall⟧ манӑн ⟦GAP: favor⟧ ҫинче эсӗ тата ҫинче санӑн ама, мӗнле эпӗ ҫӗкле эсӗ па ⟦GAP: holy⟧ чун. эсӗ калаҫ вал халӑх рен ⟦GAP: crib⟧, тата ра ⟦GAP: maturity⟧. мӗнле эпӗ ⟦GAP: taught⟧ эсӗ кӗнеке тата ӑслӑлӑх, тата Torah тата Gospel. тата ⟦GAP: recall⟧ ҫавӑ эсӗ ⟦GAP: molded⟧ рен ⟦GAP: clay⟧ ⟦GAP: shape⟧ ӑн кайӑк, вӗҫҫӗн манӑн пӑрах, тата вара эсӗ сывла ҫине вӑл, тата вӑл пул кайӑк, вӗҫҫӗн манӑн пӑрах. тата эсӗ пӗтер ⟦GAP: blind⟧ тата ⟦GAP: leprous⟧, вӗҫҫӗн манӑн пӑрах; тата эсӗ ⟦GAP: revived⟧ ⟦GAP: dead⟧, вӗҫҫӗн манӑн пӑрах. тата ⟦GAP: recall⟧ ҫавӑ эпӗ ⟦GAP: restrained⟧ ача-пӑча ӑн Israel рен эсӗ хӑҫан эсӗ ил вӗсене ав ⟦GAP: miracles⟧. анчах ҫавӑ кам ӗнен мар хушшинчи вӗсене кала, `ҫакӑ пур ҫук анчах ⟦GAP: obvious⟧ ⟦GAP: sorcery⟧.'“
 
-**5:111**  “тата хӑҫан эпӗ ҫӗкле ⟦GAP: disciples⟧: `ӗнен ра мана тата ра манӑн элчӗ.' вӗсем кала, `эпир пур ӗнен, ҫапла упа ⟦GAP: witness⟧ ҫавӑ эпир пур ⟦GAP: submitted⟧.'“
+**5:111**  “тата хӑҫан эпӗ ҫӗкле ⟦GAP: disciples⟧: `ӗнен ра мана тата ра манӑн элчӗ.' вӗсем кала, `эпир пур ӗнен, ҫапла ⟦GAP: bear⟧ ⟦GAP: witness⟧ ҫавӑ эпир пур ⟦GAP: submitted⟧.'“
 
 **5:112**  “тата хӑҫан ⟦GAP: disciples⟧ кала, ' Jesus ывӑл ӑн Mary, пур санӑн хуҫа ⟦GAP: able⟧ вал ил ⟦GAP: down⟧ валли пире ⟦GAP: feast⟧ рен ҫӑтмах?' вӑл кала, 'хӑра Турӑ, пулсан эсӗ пул ӗнен ҫын.'“
 
@@ -1689,7 +1689,7 @@ Honest position, stated on the face of the draft:
 
 **6:34**  урӑх элчӗ малтан эсӗ пул ⟦GAP: rejected⟧, анчах вӗсем кур ⟦GAP: rejection⟧ тата ⟦GAP: persecution⟧ ҫитиччен пирӗн ⟦GAP: help⟧ кил вал вӗсене. унта пултар пул ҫук ⟦GAP: change⟧ вал Турӑ’ сӑмах. хыпар ӑн элчӗ пур ⟦GAP: already⟧ ҫит эсӗ.
 
-**6:35**  пулсан эсӗ туп вӗсен ⟦GAP: rejection⟧ йывӑр вал упа, вара пулсан эсӗ пултар, ⟦GAP: seek⟧ ⟦GAP: tunnel⟧ ҫине ҫӗр, е ⟦GAP: stairway⟧ ҫине ҫӑтмах, тата ил вӗсене паллӑ. пур Турӑ пулӗ, вӑл пултар пур пуҫтар вӗсене вал ⟦GAP: guidance⟧. ҫапла ту мар пул ӑн ⟦GAP: ignorant⟧.
+**6:35**  пулсан эсӗ туп вӗсен ⟦GAP: rejection⟧ йывӑр вал ⟦GAP: bear⟧, вара пулсан эсӗ пултар, ⟦GAP: seek⟧ ⟦GAP: tunnel⟧ ҫине ҫӗр, е ⟦GAP: stairway⟧ ҫине ҫӑтмах, тата ил вӗсене паллӑ. пур Турӑ пулӗ, вӑл пултар пур пуҫтар вӗсене вал ⟦GAP: guidance⟧. ҫапла ту мар пул ӑн ⟦GAP: ignorant⟧.
 
 **6:36**  ҫеҫ ҫавӑ кам итле пулӗ ⟦GAP: respond⟧. пек валли ⟦GAP: dead⟧, Турӑ пулӗ ⟦GAP: resurrect⟧ вӗсене; вара вал ӑна вӗсем пулӗ пул ⟦GAP: returned⟧.
 
@@ -1947,7 +1947,7 @@ Honest position, stated on the face of the draft:
 
 **6:163**  ҫук ⟦GAP: associate⟧ пур вӑл. ҫапла эпӗ пул ⟦GAP: commanded⟧, тата эпӗ пул пӗрремӗш ӑн ҫавӑ кам ⟦GAP: submit⟧.
 
-**6:164**  кала, “пул эпӗ вал ⟦GAP: seek⟧ хуҫа урӑх рен Турӑ, хӑҫан вӑл пур хуҫа ӑн пурте япаласем?” ҫук чун ҫит сӑр мӗн вӑл пур ⟦GAP: due⟧, тата ҫук чун упасем ⟦GAP: burdens⟧ ӑн тепӗр. вара вал санӑн хуҫа пур санӑн ⟦GAP: return⟧, вара вӑл пулӗ ⟦GAP: inform⟧ эсӗ ⟦GAP: regarding⟧ санӑн ⟦GAP: disputes⟧.
+**6:164**  кала, “пул эпӗ вал ⟦GAP: seek⟧ хуҫа урӑх рен Турӑ, хӑҫан вӑл пур хуҫа ӑн пурте япаласем?” ҫук чун ҫит сӑр мӗн вӑл пур ⟦GAP: due⟧, тата ҫук чун ⟦GAP: bears⟧ ⟦GAP: burdens⟧ ӑн тепӗр. вара вал санӑн хуҫа пур санӑн ⟦GAP: return⟧, вара вӑл пулӗ ⟦GAP: inform⟧ эсӗ ⟦GAP: regarding⟧ санӑн ⟦GAP: disputes⟧.
 
 **6:165**  вӑл пур вӑл кам ту эсӗ ⟦GAP: successors⟧ ҫинче ҫӗр, тата ⟦GAP: raised⟧ хӑш ӑн эсӗ ра ⟦GAP: ranks⟧ ҫинче ытти, ра йӗрке вал ⟦GAP: test⟧ эсӗ урлӑ мӗн вӑл пур пар эсӗ. санӑн хуҫа пур ⟦GAP: quick⟧ ра ⟦GAP: retribution⟧, тата вӑл пур каҫар тата аванлӑх.
 
@@ -2738,7 +2738,7 @@ Honest position, stated on the face of the draft:
 
 **9:106**  ытти пул тыт ра ⟦GAP: suspense⟧, ⟦GAP: awaiting⟧ Турӑ’ ⟦GAP: decree⟧, пек вал ⟦GAP: whether⟧ вӑл пулӗ ⟦GAP: punish⟧ вӗсене, е ҫӗкле вӗсен ⟦GAP: repentance⟧. Турӑ пур ⟦GAP: aware⟧ тата ⟦GAP: wise⟧.
 
-**9:107**  вара унта пул ҫавӑ кам ⟦GAP: establish⟧ мичӗт вал ⟦GAP: cause⟧ усал, тата ⟦GAP: disbelief⟧, тата ⟦GAP: disunity⟧ хушшинчи ӗнен ҫын, тата пек ⟦GAP: outpost⟧ валли ҫавӑ кам ҫапӑҫ Турӑ тата унӑн элчӗ. вӗсем пулӗ вӑрҫ: “пирӗн шухӑшсем пул ҫук анчах аван.” анчах Турӑ упасем ⟦GAP: witness⟧ ҫавӑ вӗсем пул ⟦GAP: liars⟧.
+**9:107**  вара унта пул ҫавӑ кам ⟦GAP: establish⟧ мичӗт вал ⟦GAP: cause⟧ усал, тата ⟦GAP: disbelief⟧, тата ⟦GAP: disunity⟧ хушшинчи ӗнен ҫын, тата пек ⟦GAP: outpost⟧ валли ҫавӑ кам ҫапӑҫ Турӑ тата унӑн элчӗ. вӗсем пулӗ вӑрҫ: “пирӗн шухӑшсем пул ҫук анчах аван.” анчах Турӑ ⟦GAP: bears⟧ ⟦GAP: witness⟧ ҫавӑ вӗсем пул ⟦GAP: liars⟧.
 
 **9:108**  ту мар тӳс ра вӑл, ⟦GAP: ever⟧. мичӗт ⟦GAP: founded⟧ ҫинче ⟦GAP: piety⟧ рен пӗрремӗш кун пур ⟦GAP: worthier⟧ ӑн санӑн тӳс ра вӑл. ра вӑл пул ⟦GAP: men⟧ кам юрату вал пул ⟦GAP: purified⟧. Турӑ юратусем ҫавӑ кам ⟦GAP: purify⟧ вӗсене.
 
@@ -3014,7 +3014,7 @@ Honest position, stated on the face of the draft:
 
 **11:1**  Alif, Lam, Ra. кӗнеке унӑн сыпӑксем пул аванлат, вара ⟦GAP: elaborated⟧, рен пӗр кам пур ⟦GAP: wise⟧ тата ⟦GAP: informed⟧.
 
-**11:2**  ҫавӑ эсӗ пулӗ кӗлӗ ту ҫук анчах Турӑ. “эпӗ пул ⟦GAP: warner⟧ вал эсӗ рен ӑна, тата упа ӑн аван хыпар.”
+**11:2**  ҫавӑ эсӗ пулӗ кӗлӗ ту ҫук анчах Турӑ. “эпӗ пул ⟦GAP: warner⟧ вал эсӗ рен ӑна, тата ⟦GAP: bearer⟧ ӑн аван хыпар.”
 
 **11:3**  “тата ыйт санӑн хуҫа валли ⟦GAP: forgiveness⟧, тата ⟦GAP: repent⟧ вал ӑна. вӑл пулӗ пар эсӗ па аван ⟦GAP: sustenance⟧ ҫитиччен ⟦GAP: stated⟧ ⟦GAP: term⟧, тата пулӗ ⟦GAP: bestow⟧ унӑн ⟦GAP: grace⟧ ҫинче пур ⟦GAP: possessor⟧ ӑн ⟦GAP: virtue⟧. анчах пулсан эсӗ пӑр ⟦GAP: away⟧, вара эпӗ хӑра валли эсӗ ⟦GAP: punishment⟧ ӑн ⟦GAP: grievous⟧ кун.”
 
@@ -3453,7 +3453,7 @@ Honest position, stated on the face of the draft:
 
 **12:95**  вӗсем кала, “вӗҫҫӗн Турӑ, эсӗ пул ҫапах ра санӑн кивӗ ⟦GAP: confusion⟧.”
 
-**12:96**  вара, хӑҫан упа ӑн аван хыпар кил, вӑл ⟦GAP: laid⟧ вӑл ҫинче унӑн аяк, тата вӑл ⟦GAP: regained⟧ унӑн ⟦GAP: sight⟧. вӑл кала, “ту эпӗ мар кала вал эсӗ ҫавӑ эпӗ пӗл рен Турӑ мӗн эсӗ ту мар пӗл?”
+**12:96**  вара, хӑҫан ⟦GAP: bearer⟧ ӑн аван хыпар кил, вӑл ⟦GAP: laid⟧ вӑл ҫинче унӑн аяк, тата вӑл ⟦GAP: regained⟧ унӑн ⟦GAP: sight⟧. вӑл кала, “ту эпӗ мар кала вал эсӗ ҫавӑ эпӗ пӗл рен Турӑ мӗн эсӗ ту мар пӗл?”
 
 **12:97**  вӗсем кала, “атте, кӗлӗ ту валли ⟦GAP: forgiveness⟧ ӑн пирӗн ҫылӑх; эпир пул ӗнтӗ ⟦GAP: at⟧ авари.”
 
@@ -3504,7 +3504,7 @@ Honest position, stated on the face of the draft:
 
 **13:7**  ҫавӑ кам ӗнен мар кала, “мӗншӗн пул ⟦GAP: miracle⟧ мар ⟦GAP: sent⟧ ⟦GAP: down⟧ вал ӑна рен унӑн хуҫа?” эсӗ пул ҫеҫ ⟦GAP: warner⟧, тата вал пур ⟦GAP: community⟧ пур ⟦GAP: guide⟧.
 
-**13:8**  Турӑ пӗл мӗн пур ама упасем, тата пур ⟦GAP: increase⟧ тата ⟦GAP: decrease⟧ ӑн варсем. па ӑна, йӑлт пур вӗҫҫӗн ⟦GAP: measure⟧.
+**13:8**  Турӑ пӗл мӗн пур ама ⟦GAP: bears⟧, тата пур ⟦GAP: increase⟧ тата ⟦GAP: decrease⟧ ӑн варсем. па ӑна, йӑлт пур вӗҫҫӗн ⟦GAP: measure⟧.
 
 **13:9**  пӗл ӑн ⟦GAP: invisible⟧ тата палӑр; ⟦GAP: grand⟧, ⟦GAP: supreme⟧.
 
@@ -4362,7 +4362,7 @@ Honest position, stated on the face of the draft:
 
 **17:104**  хыҫҫӑн ӑна, эпир кала вал ача-пӑча ӑн Israel, “⟦GAP: inhabit⟧ ҫӗр, тата хӑҫан ⟦GAP: promise⟧ ӑн ⟦GAP: hereafter⟧ кил, эпир пулӗ ил эсӗ пурте пӗрле.”
 
-**17:105**  па тӗрӗс эпир ⟦GAP: sent⟧ вӑл ⟦GAP: down⟧, тата па тӗрӗс вӑл ан. эпир ⟦GAP: sent⟧ эсӗ ҫеҫ пек упа ӑн аван хыпар тата ⟦GAP: warner⟧.
+**17:105**  па тӗрӗс эпир ⟦GAP: sent⟧ вӑл ⟦GAP: down⟧, тата па тӗрӗс вӑл ан. эпир ⟦GAP: sent⟧ эсӗ ҫеҫ пек ⟦GAP: bearer⟧ ӑн аван хыпар тата ⟦GAP: warner⟧.
 
 **17:106**  Quran ҫавӑ эпир ⟦GAP: unfolded⟧ ⟦GAP: gradually⟧, ҫавӑ эсӗ пултар кала вал халӑх ҫинче вӑхӑт. тата эпир уҫ вӑл ра сыпӑксем.
 
@@ -4634,7 +4634,7 @@ Honest position, stated on the face of the draft:
 
 **19:14**  тата ⟦GAP: kind⟧ вал унӑн атте-анне; тата вӑл пул мар ⟦GAP: disobedient⟧ ⟦GAP: tyrant⟧.
 
-**19:15**  тата салам пул ҫинче ӑна кун вӑл пул упа, тата кун вӑл вил, тата кун вӑл пур ⟦GAP: raised⟧ ⟦GAP: alive⟧.
+**19:15**  тата салам пул ҫинче ӑна кун вӑл пул ⟦GAP: born⟧, тата кун вӑл вил, тата кун вӑл пур ⟦GAP: raised⟧ ⟦GAP: alive⟧.
 
 **19:16**  тата ⟦GAP: mention⟧ ра кӗнеке Mary, хӑҫан вӑл ⟦GAP: withdrew⟧ рен унӑн халӑх вал ⟦GAP: eastern⟧ тӗл.
 
@@ -4670,7 +4670,7 @@ Honest position, stated on the face of the draft:
 
 **19:32**  тата ⟦GAP: kind⟧ вал манӑн ама, тата вӑл ту мар ту мана ⟦GAP: disobedient⟧ ⟦GAP: rebel⟧.
 
-**19:33**  ҫапла салам пур ҫинче мана кун эпӗ пул упа, тата кун эпӗ вил, тата кун эпӗ ҫит ⟦GAP: resurrected⟧ ⟦GAP: alive⟧.”
+**19:33**  ҫапла салам пур ҫинче мана кун эпӗ пул ⟦GAP: born⟧, тата кун эпӗ вил, тата кун эпӗ ҫит ⟦GAP: resurrected⟧ ⟦GAP: alive⟧.”
 
 **19:34**  ҫавӑ пур Jesus ывӑл ӑн Mary— сӑмах ӑн тӗрӗс пирки ҫавӑ вӗсем ⟦GAP: doubt⟧.
 
@@ -5065,7 +5065,7 @@ Honest position, stated on the face of the draft:
 
 **20:129**  пул вӑл мар валли сӑмах ҫавӑ ача рен санӑн хуҫа, ⟦GAP: inevitable⟧ пулӗ пур ӳк, анчах пур ⟦GAP: appointed⟧ ⟦GAP: term⟧.
 
-**20:130**  ҫапла упа ⟦GAP: patiently⟧ мӗн вӗсем кала, тата ⟦GAP: celebrate⟧ ⟦GAP: praises⟧ ӑн санӑн хуҫа малтан тул ӑн хӗвел, тата малтан унӑн ⟦GAP: setting⟧. тата ⟦GAP: during⟧ ⟦GAP: hours⟧ ӑн каҫ ⟦GAP: glorify⟧ ӑна, тата ⟦GAP: at⟧ ⟦GAP: borders⟧ ӑн кун, ҫавӑ эсӗ пултар кан.
+**20:130**  ҫапла ⟦GAP: bear⟧ ⟦GAP: patiently⟧ мӗн вӗсем кала, тата ⟦GAP: celebrate⟧ ⟦GAP: praises⟧ ӑн санӑн хуҫа малтан тул ӑн хӗвел, тата малтан унӑн ⟦GAP: setting⟧. тата ⟦GAP: during⟧ ⟦GAP: hours⟧ ӑн каҫ ⟦GAP: glorify⟧ ӑна, тата ⟦GAP: at⟧ ⟦GAP: borders⟧ ӑн кун, ҫавӑ эсӗ пултар кан.
 
 **20:131**  тата ту мар ⟦GAP: extend⟧ санӑн ⟦GAP: glance⟧ ҫине мӗн эпир пур пар хӑш ⟦GAP: classes⟧ ӑн вӗсене вал ⟦GAP: enjoy⟧— ⟦GAP: splendor⟧ ӑн пурнӑҫ ӑн ҫакӑ тӗнче—ҫавӑ эпир пултар ⟦GAP: test⟧ вӗсене ⟦GAP: thereby⟧. санӑн хуҫа’ ⟦GAP: provision⟧ пур аванлат, тата ытларах юлашки.
 
@@ -5192,7 +5192,7 @@ Honest position, stated on the face of the draft:
 
 **21:55**  вӗсем кала, “пул эсӗ кала пире тӗрӗс, е пул эсӗ ⟦GAP: just⟧ кала?”
 
-**21:56**  вӑл кала, “санӑн хуҫа пур хуҫа ӑн ҫӑтмах тата ҫӗр, пӗр кам ту вӗсене, тата эпӗ упа ⟦GAP: witness⟧ вал ҫавӑ.
+**21:56**  вӑл кала, “санӑн хуҫа пур хуҫа ӑн ҫӑтмах тата ҫӗр, пӗр кам ту вӗсене, тата эпӗ ⟦GAP: bear⟧ ⟦GAP: witness⟧ вал ҫавӑ.
 
 **21:57**  “вӗҫҫӗн Турӑ, эпӗ пулӗ пур шухӑш валли санӑн ⟦GAP: statues⟧ хыҫҫӑн эсӗ пур ⟦GAP: gone⟧ ⟦GAP: away⟧.”
 
@@ -5733,7 +5733,7 @@ Honest position, stated on the face of the draft:
 
 **24:10**  пул вӑл мар валли Турӑ’ ⟦GAP: grace⟧ ҫинче эсӗ, тата унӑн аванлӑх, тата ҫавӑ Турӑ пур ⟦GAP: conciliatory⟧ тата ⟦GAP: wise⟧.
 
-**24:11**  ҫавӑ кам ⟦GAP: perpetrated⟧ ⟦GAP: slander⟧ пул ⟦GAP: band⟧ ӑн эсӗ. ту мар ⟦GAP: consider⟧ вӑл начар валли эсӗ, анчах вӑл пур аван валли эсӗ. кашни пуҫ хушшинчи вӗсене упасем унӑн пай ра ҫылӑх. пек валли ӑна кам кала ⟦GAP: major⟧ ⟦GAP: role⟧—валли ӑна пур ⟦GAP: terrible⟧ ⟦GAP: punishment⟧.
+**24:11**  ҫавӑ кам ⟦GAP: perpetrated⟧ ⟦GAP: slander⟧ пул ⟦GAP: band⟧ ӑн эсӗ. ту мар ⟦GAP: consider⟧ вӑл начар валли эсӗ, анчах вӑл пур аван валли эсӗ. кашни пуҫ хушшинчи вӗсене ⟦GAP: bears⟧ унӑн пай ра ҫылӑх. пек валли ӑна кам кала ⟦GAP: major⟧ ⟦GAP: role⟧—валли ӑна пур ⟦GAP: terrible⟧ ⟦GAP: punishment⟧.
 
 **24:12**  мӗншӗн, хӑҫан эсӗ илт пирки вӑл, ӗнен ⟦GAP: men⟧ тата ⟦GAP: women⟧ ту мар шутла аван ӑн пӗр тепӗр, тата кала, “ҫакӑ пур ⟦GAP: obvious⟧ ултав”?
 
@@ -5988,7 +5988,7 @@ Honest position, stated on the face of the draft:
 
 **25:71**  кам ⟦GAP: repents⟧ тата ⟦GAP: acts⟧ тӗрӗс—пур ⟦GAP: inclined⟧ ҫине Турӑ па ⟦GAP: repentance⟧.
 
-**25:72**  тата ҫавӑ кам ту мар упа ⟦GAP: false⟧ ⟦GAP: witness⟧; тата хӑҫан вӗсем кил ⟦GAP: across⟧ ⟦GAP: indecencies⟧, вӗсем тул вӗҫҫӗн па ⟦GAP: dignity⟧.
+**25:72**  тата ҫавӑ кам ту мар ⟦GAP: bear⟧ ⟦GAP: false⟧ ⟦GAP: witness⟧; тата хӑҫан вӗсем кил ⟦GAP: across⟧ ⟦GAP: indecencies⟧, вӗсем тул вӗҫҫӗн па ⟦GAP: dignity⟧.
 
 **25:73**  тата ҫавӑ кам, хӑҫан ⟦GAP: reminded⟧ ӑн ⟦GAP: revelations⟧ ӑн вӗсен хуҫа, ту мар ӳк малтан вӗсене ⟦GAP: deaf⟧ тата ⟦GAP: blind⟧.
 
@@ -7069,7 +7069,7 @@ Honest position, stated on the face of the draft:
 
 **30:45**  ҫапла ҫавӑ вӑл пултар ⟦GAP: reward⟧ ҫавӑ кам пур ӗнен тата ту тӗрӗс ⟦GAP: deeds⟧ ⟦GAP: out⟧ ӑн унӑн ⟦GAP: bounty⟧. ӗнтӗ, вӑл ту мар юрату ⟦GAP: ungrateful⟧.
 
-**30:46**  тата ӑн унӑн паллӑ пур ҫавӑ вӑл ⟦GAP: sends⟧ ҫил упа аван хыпар, вал пар эсӗ тутӑ ӑн унӑн аванлӑх, тата ҫапла ҫавӑ ⟦GAP: ships⟧ пултар ярӑн вӗҫҫӗн унӑн ⟦GAP: command⟧, тата ҫапла ҫавӑ эсӗ пултар ⟦GAP: seek⟧ ӑн унӑн ⟦GAP: bounty⟧, тата ҫапла ҫавӑ эсӗ пултар пар ⟦GAP: thanks⟧.
+**30:46**  тата ӑн унӑн паллӑ пур ҫавӑ вӑл ⟦GAP: sends⟧ ҫил ⟦GAP: bearing⟧ аван хыпар, вал пар эсӗ тутӑ ӑн унӑн аванлӑх, тата ҫапла ҫавӑ ⟦GAP: ships⟧ пултар ярӑн вӗҫҫӗн унӑн ⟦GAP: command⟧, тата ҫапла ҫавӑ эсӗ пултар ⟦GAP: seek⟧ ӑн унӑн ⟦GAP: bounty⟧, тата ҫапла ҫавӑ эсӗ пултар пар ⟦GAP: thanks⟧.
 
 **30:47**  малтан эсӗ, эпир ⟦GAP: sent⟧ элчӗ вал вӗсен халӑх. вӗсем кил вал вӗсене па ав ⟦GAP: proofs⟧. вара эпир ил ⟦GAP: revenge⟧ ҫинче ҫавӑ кам ⟦GAP: sinned⟧. вӑл пур ⟦GAP: incumbent⟧ ҫинче пире вал ⟦GAP: help⟧ ӗнен ҫын.
 
@@ -7330,7 +7330,7 @@ Honest position, stated on the face of the draft:
 
 **33:44**  вӗсен салам ҫинче кун вӗсем ⟦GAP: meet⟧ ӑна пур, “салам,” тата вӑл пур ⟦GAP: prepared⟧ валли вӗсене тутӑ ⟦GAP: reward⟧.
 
-**33:45**  пӗлӗмҫӗ! эпир пур ⟦GAP: sent⟧ эсӗ пек ⟦GAP: witness⟧, тата упа ӑн аван хыпар, тата ⟦GAP: warner⟧.
+**33:45**  пӗлӗмҫӗ! эпир пур ⟦GAP: sent⟧ эсӗ пек ⟦GAP: witness⟧, тата ⟦GAP: bearer⟧ ӑн аван хыпар, тата ⟦GAP: warner⟧.
 
 **33:46**  тата ⟦GAP: caller⟧ ҫине Турӑ вӗҫҫӗн унӑн пӑрах, тата ⟦GAP: illuminating⟧ ⟦GAP: beacon⟧.
 
@@ -7356,7 +7356,7 @@ Honest position, stated on the face of the draft:
 
 **33:57**  ҫавӑ кам хур Турӑ тата унӑн элчӗ, Турӑ пур ⟦GAP: cursed⟧ вӗсене ра ҫакӑ пурнӑҫ тата ра ⟦GAP: hereafter⟧, тата пур ⟦GAP: prepared⟧ валли вӗсене ⟦GAP: demeaning⟧ ⟦GAP: punishment⟧.
 
-**33:58**  ҫавӑ кам усал ӗнен ⟦GAP: men⟧ тата ӗнен ⟦GAP: women⟧, валли ⟦GAP: acts⟧ вӗсем ту мар ⟦GAP: commit⟧, упа ⟦GAP: burden⟧ ӑн ⟦GAP: perjury⟧ тата ⟦GAP: flagrant⟧ ҫылӑх.
+**33:58**  ҫавӑ кам усал ӗнен ⟦GAP: men⟧ тата ӗнен ⟦GAP: women⟧, валли ⟦GAP: acts⟧ вӗсем ту мар ⟦GAP: commit⟧, ⟦GAP: bear⟧ ⟦GAP: burden⟧ ӑн ⟦GAP: perjury⟧ тата ⟦GAP: flagrant⟧ ҫылӑх.
 
 **33:59**  пӗлӗмҫӗ! кала санӑн ⟦GAP: wives⟧, тата санӑн хӗр, тата ⟦GAP: women⟧ ӑн ӗнен ҫын, вал ⟦GAP: lengthen⟧ вӗсен ⟦GAP: garments⟧. ҫавӑ пур ытларах ⟦GAP: proper⟧, ҫапла вӗсем пулӗ пул хур тата мар ⟦GAP: harassed⟧. Турӑ пур каҫар тата аванлӑх.
 
@@ -7384,7 +7384,7 @@ Honest position, stated on the face of the draft:
 
 **33:71**  вӑл пулӗ ⟦GAP: rectify⟧ санӑн лар валли эсӗ, тата пулӗ каҫар эсӗ санӑн ҫылӑх. кам итле Турӑ тата унӑн элчӗ пур выля пысӑк ⟦GAP: victory⟧.
 
-**33:72**  эпир ⟦GAP: offered⟧ ⟦GAP: trust⟧ вал ҫӑтмах, тата ҫӗр, тата ту; анчах вӗсем ⟦GAP: refused⟧ вал упа вӑл, тата пул ⟦GAP: apprehensive⟧ ӑн вӑл; анчах ҫын ҫӗкле вӑл. вӑл пул ⟦GAP: unfair⟧ тата ⟦GAP: ignorant⟧.
+**33:72**  эпир ⟦GAP: offered⟧ ⟦GAP: trust⟧ вал ҫӑтмах, тата ҫӗр, тата ту; анчах вӗсем ⟦GAP: refused⟧ вал ⟦GAP: bear⟧ вӑл, тата пул ⟦GAP: apprehensive⟧ ӑн вӑл; анчах ҫын ҫӗкле вӑл. вӑл пул ⟦GAP: unfair⟧ тата ⟦GAP: ignorant⟧.
 
 **33:73**  Турӑ пулӗ ⟦GAP: punish⟧ ⟦GAP: hypocrites⟧, ⟦GAP: men⟧ тата ⟦GAP: women⟧, тата ⟦GAP: idolaters⟧, ⟦GAP: men⟧ тата ⟦GAP: women⟧. тата Турӑ пулӗ ⟦GAP: redeem⟧ ӗнен ҫын, ⟦GAP: men⟧ тата ⟦GAP: women⟧. Турӑ пур ⟦GAP: ever⟧-каҫар, чи аванлӑх.
 
@@ -7552,7 +7552,7 @@ Honest position, stated on the face of the draft:
 
 **35:23**  эсӗ пул ҫеҫ ⟦GAP: warner⟧.
 
-**35:24**  эпир ⟦GAP: sent⟧ эсӗ па тӗрӗс; упа ӑн аван хыпар, тата ⟦GAP: warner⟧. ҫук ⟦GAP: community⟧ анчах ⟦GAP: warner⟧ пур тул урлӑ вӑл.
+**35:24**  эпир ⟦GAP: sent⟧ эсӗ па тӗрӗс; ⟦GAP: bearer⟧ ӑн аван хыпар, тата ⟦GAP: warner⟧. ҫук ⟦GAP: community⟧ анчах ⟦GAP: warner⟧ пур тул урлӑ вӑл.
 
 **35:25**  пулсан вӗсем ӗнен мар эсӗ, ҫавӑ малтан вӗсене ҫапла ӗнен мар. вӗсен элчӗ кил вал вӗсене па ав ⟦GAP: proofs⟧, па Psalms, тата па ⟦GAP: enlightening⟧ кӗнеке.
 
@@ -8334,7 +8334,7 @@ Honest position, stated on the face of the draft:
 
 **39:6**  вӑл ту эсӗ рен пӗр пуҫ, вара ту рен вӑл унӑн ⟦GAP: mate⟧, тата ил ⟦GAP: down⟧ выльӑх валли эсӗ—саккӑр ⟦GAP: kinds⟧ ра парсем. вӑл ту эсӗ ра варсем ӑн санӑн амасем, ра ⟦GAP: successive⟧ ⟦GAP: formations⟧, ра ⟦GAP: triple⟧ ⟦GAP: darkness⟧. ҫапла пур Турӑ, санӑн хуҫа. унӑн пур ⟦GAP: kingdom⟧. ҫук турӑ анчах вӑл. ҫапла мӗн ту эсӗ ⟦GAP: deviate⟧?
 
-**39:7**  пулсан эсӗ ӗнен мар, Турӑ пур ⟦GAP: independent⟧ ӑн эсӗ, ҫапах вӑл ту мар ⟦GAP: approve⟧ ⟦GAP: ingratitude⟧ ҫинче пай ӑн унӑн ⟦GAP: servants⟧. тата пулсан эсӗ пул ⟦GAP: thankful⟧, вӑл пулӗ ⟦GAP: approve⟧ ҫавӑ ра эсӗ. ҫук упа ӑн ⟦GAP: burden⟧ пултар упа ⟦GAP: burden⟧ ӑн тепӗр. вара вал санӑн хуҫа пур санӑн ⟦GAP: return⟧; тата вӑл пулӗ ⟦GAP: inform⟧ эсӗ ӑн мӗн эсӗ усӑ кур вал ту. вӑл пур ⟦GAP: aware⟧ ӑн мӗн чӗре ⟦GAP: contain⟧.
+**39:7**  пулсан эсӗ ӗнен мар, Турӑ пур ⟦GAP: independent⟧ ӑн эсӗ, ҫапах вӑл ту мар ⟦GAP: approve⟧ ⟦GAP: ingratitude⟧ ҫинче пай ӑн унӑн ⟦GAP: servants⟧. тата пулсан эсӗ пул ⟦GAP: thankful⟧, вӑл пулӗ ⟦GAP: approve⟧ ҫавӑ ра эсӗ. ҫук ⟦GAP: bearer⟧ ӑн ⟦GAP: burden⟧ пултар ⟦GAP: bear⟧ ⟦GAP: burden⟧ ӑн тепӗр. вара вал санӑн хуҫа пур санӑн ⟦GAP: return⟧; тата вӑл пулӗ ⟦GAP: inform⟧ эсӗ ӑн мӗн эсӗ усӑ кур вал ту. вӑл пур ⟦GAP: aware⟧ ӑн мӗн чӗре ⟦GAP: contain⟧.
 
 **39:8**  хӑҫан хӑш ⟦GAP: adversity⟧ ⟦GAP: touches⟧ ҫын, вӑл кӗлӗ ту вал унӑн хуҫа, ⟦GAP: repenting⟧ вал ӑна. анчах вара, хӑҫан вӑл ⟦GAP: confers⟧ ҫинче ӑна ⟦GAP: grace⟧ ӑн унӑн, вӑл ⟦GAP: forgets⟧ мӗн вӑл пул кӗлӗ ту валли малтан, тата вӑл ⟦GAP: attributes⟧ ⟦GAP: rivals⟧ вал Турӑ, ра йӗрке вал ҫавӑт ⟦GAP: astray⟧ рен унӑн ҫул. кала, “⟦GAP: enjoy⟧ санӑн ⟦GAP: disbelief⟧ валли сахал ⟦GAP: while⟧; эсӗ пулӗ пул хушшинчи ⟦GAP: inmates⟧ ӑн вут.”
 
@@ -9289,7 +9289,7 @@ Honest position, stated on the face of the draft:
 
 **46:14**  ҫакӑ пул халӑх ӑн ҫӑтмах, ӑҫта вӗсем пулӗ ⟦GAP: dwell⟧ ⟦GAP: forever⟧— ⟦GAP: reward⟧ валли мӗн вӗсем усӑ кур вал ту.
 
-**46:15**  эпир пур ⟦GAP: enjoined⟧ ҫинче арҫын аванлӑх вал унӑн атте-анне. унӑн ама ⟦GAP: carried⟧ ӑна аран, тата кала ӑна аран. унӑн упа тата ⟦GAP: weaning⟧ ил вӑтӑр уйӑх. ҫитиччен, хӑҫан вӑл пур ⟦GAP: attained⟧ унӑн ⟦GAP: maturity⟧, тата пур ҫит хӗрӗх ҫул, вӑл кала, “хуҫа, ⟦GAP: enable⟧ мана вал ⟦GAP: appreciate⟧ ⟦GAP: blessings⟧ эсӗ пур ⟦GAP: bestowed⟧ ҫинче мана тата ҫинче манӑн атте-анне, тата вал ⟦GAP: act⟧ па ⟦GAP: righteousness⟧, ⟦GAP: pleasing⟧ эсӗ. тата аванлан манӑн ача-пӑча валли мана. эпӗ пур ⟦GAP: sincerely⟧ ⟦GAP: repented⟧ вал эсӗ, тата эпӗ пул ӑн ҫавӑ кам пур ⟦GAP: surrendered⟧.”
+**46:15**  эпир пур ⟦GAP: enjoined⟧ ҫинче арҫын аванлӑх вал унӑн атте-анне. унӑн ама ⟦GAP: carried⟧ ӑна аран, тата кала ӑна аран. унӑн ⟦GAP: bearing⟧ тата ⟦GAP: weaning⟧ ил вӑтӑр уйӑх. ҫитиччен, хӑҫан вӑл пур ⟦GAP: attained⟧ унӑн ⟦GAP: maturity⟧, тата пур ҫит хӗрӗх ҫул, вӑл кала, “хуҫа, ⟦GAP: enable⟧ мана вал ⟦GAP: appreciate⟧ ⟦GAP: blessings⟧ эсӗ пур ⟦GAP: bestowed⟧ ҫинче мана тата ҫинче манӑн атте-анне, тата вал ⟦GAP: act⟧ па ⟦GAP: righteousness⟧, ⟦GAP: pleasing⟧ эсӗ. тата аванлан манӑн ача-пӑча валли мана. эпӗ пур ⟦GAP: sincerely⟧ ⟦GAP: repented⟧ вал эсӗ, тата эпӗ пул ӑн ҫавӑ кам пур ⟦GAP: surrendered⟧.”
 
 **46:16**  ҫавӑ пул вӗсем рен ӑна эпир ҫӗкле ⟦GAP: best⟧ ӑн вӗсен ⟦GAP: deeds⟧, тата эпир ⟦GAP: overlook⟧ вӗсен ⟦GAP: misdeeds⟧, хушшинчи ⟦GAP: dwellers⟧ ӑн ҫӑтмах— ⟦GAP: promise⟧ ӑн тӗрӗс ҫавӑ вӗсем пул ⟦GAP: promised⟧.
 
@@ -9431,7 +9431,7 @@ Honest position, stated on the face of the draft:
 
 **48:7**  вал Турӑ ⟦GAP: belong⟧ ҫар ӑн ҫӑтмах тата ҫӗр. Турӑ пур ⟦GAP: mighty⟧ тата ⟦GAP: wise⟧.
 
-**48:8**  эпир ⟦GAP: sent⟧ эсӗ пек ⟦GAP: witness⟧, тата упа ӑн аван хыпар, тата ⟦GAP: warner⟧.
+**48:8**  эпир ⟦GAP: sent⟧ эсӗ пек ⟦GAP: witness⟧, тата ⟦GAP: bearer⟧ ӑн аван хыпар, тата ⟦GAP: warner⟧.
 
 **48:9**  ҫавӑ эсӗ пултар ӗнен ра Турӑ тата унӑн элчӗ, тата ҫӗкле ӑна, тата ⟦GAP: honor⟧ ӑна, тата ⟦GAP: praise⟧ ӑна ⟦GAP: morning⟧ тата каҫ.
 
@@ -9918,7 +9918,7 @@ Honest position, stated on the face of the draft:
 
 **53:37**  тата ӑн Abraham, кам ⟦GAP: fulfilled⟧?
 
-**53:38**  ҫавӑ ҫук чун упасем ⟦GAP: burdens⟧ ӑн тепӗр чун.
+**53:38**  ҫавӑ ҫук чун ⟦GAP: bears⟧ ⟦GAP: burdens⟧ ӑн тепӗр чун.
 
 **53:39**  тата ҫавӑ ҫын ⟦GAP: attains⟧ ҫеҫ мӗн вӑл кас валли.
 
@@ -10578,7 +10578,7 @@ Honest position, stated on the face of the draft:
 
 **59:10**  тата ҫавӑ кам кил хыҫҫӑн вӗсене, кала, “пирӗн хуҫа, каҫар пире, тата пирӗн ⟦GAP: brethren⟧ кам ⟦GAP: preceded⟧ пире ра ӗненӳ, тата пӑрах ҫук ⟦GAP: malice⟧ ра пирӗн чӗре ҫине ҫавӑ кам ӗнен. пирӗн хуҫа, эсӗ пул ⟦GAP: clement⟧ тата аванлӑх.”
 
-**59:11**  пур эсӗ мар ⟦GAP: considered⟧ ҫавӑ кам ⟦GAP: act⟧ ⟦GAP: hypocritically⟧? вӗсем кала вал вӗсен ⟦GAP: brethren⟧ кам ӗнен мар хушшинчи халӑх ӑн кӗнеке, “пулсан эсӗ пул ⟦GAP: evicted⟧, эпир пулӗ пӑрах па эсӗ, тата пулӗ мар итле кам хирӗҫ эсӗ; тата ⟦GAP: should⟧ кам ҫапӑҫ эсӗ, эпир пулӗ ⟦GAP: certainly⟧ ҫӗкле эсӗ.” анчах Турӑ упасем ⟦GAP: witness⟧ ҫавӑ вӗсем пул ⟦GAP: liars⟧.
+**59:11**  пур эсӗ мар ⟦GAP: considered⟧ ҫавӑ кам ⟦GAP: act⟧ ⟦GAP: hypocritically⟧? вӗсем кала вал вӗсен ⟦GAP: brethren⟧ кам ӗнен мар хушшинчи халӑх ӑн кӗнеке, “пулсан эсӗ пул ⟦GAP: evicted⟧, эпир пулӗ пӑрах па эсӗ, тата пулӗ мар итле кам хирӗҫ эсӗ; тата ⟦GAP: should⟧ кам ҫапӑҫ эсӗ, эпир пулӗ ⟦GAP: certainly⟧ ҫӗкле эсӗ.” анчах Турӑ ⟦GAP: bears⟧ ⟦GAP: witness⟧ ҫавӑ вӗсем пул ⟦GAP: liars⟧.
 
 **59:12**  пулсан вӗсем пул ⟦GAP: evicted⟧, вӗсем пулӗ мар пӑрах па вӗсене; тата пулсан кам ҫапӑҫ вӗсене, вӗсем пулӗ мар ҫӗкле вӗсене; тата пулсан вӗсем кай вал вӗсен ⟦GAP: aid⟧, вӗсем пулӗ пӑр вӗсен ⟦GAP: backs⟧ тата ⟦GAP: flee⟧; вара вӗсем пулӗ ил ҫук ҫӗкле.
 
@@ -10702,7 +10702,7 @@ Honest position, stated on the face of the draft:
 
 Турӑ ятпа, Аван, Аванлӑх.
 
-**63:1**  хӑҫан ⟦GAP: hypocrites⟧ кил вал эсӗ, вӗсем кала, “эпир упа ⟦GAP: witness⟧ ҫавӑ эсӗ пул Турӑ’ элчӗ.” Турӑ пӗл ҫавӑ эсӗ пул унӑн элчӗ, тата Турӑ упасем ⟦GAP: witness⟧ ҫавӑ ⟦GAP: hypocrites⟧ пул ⟦GAP: liars⟧.
+**63:1**  хӑҫан ⟦GAP: hypocrites⟧ кил вал эсӗ, вӗсем кала, “эпир ⟦GAP: bear⟧ ⟦GAP: witness⟧ ҫавӑ эсӗ пул Турӑ’ элчӗ.” Турӑ пӗл ҫавӑ эсӗ пул унӑн элчӗ, тата Турӑ ⟦GAP: bears⟧ ⟦GAP: witness⟧ ҫавӑ ⟦GAP: hypocrites⟧ пул ⟦GAP: liars⟧.
 
 **63:2**  вӗсем пӑх вӗсен шӑртсем пек пус, тата ҫапла вӗсем ⟦GAP: repel⟧ ытти рен Турӑ’ ҫул. усал пур мӗн вӗсем ту.
 
@@ -12815,7 +12815,7 @@ Honest position, stated on the face of the draft:
 
 **100:6**  ӗнтӗ, ҫын пур ⟦GAP: ungrateful⟧ вал унӑн хуҫа.
 
-**100:7**  тата вӑл упасем ⟦GAP: witness⟧ вал ҫавӑ.
+**100:7**  тата вӑл ⟦GAP: bears⟧ ⟦GAP: witness⟧ вал ҫавӑ.
 
 **100:8**  тата вӑл пур ⟦GAP: fierce⟧ ра унӑн юрату ӑн ⟦GAP: wealth⟧.
 
