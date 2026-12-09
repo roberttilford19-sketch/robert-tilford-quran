@@ -4,14 +4,14 @@
 
 Rendered from Robert Tilford's corrected English master (the Locked English Master). Translated by Robert Tilford. © 2026 Robert Tilford.
 
-**دەربارەی ئەم وەشانە / About this edition:**
-- **بنەمای دەقەکە**: گێڕانەوە وشەبەوشە مۆرکراوەکەی ڕۆبەرت تیڵفۆرد بە ئینگلیزی (ماستەری ئینگلیزیی قفڵکراو؛ 114 سوورەت / 6,236 ئایەت)؛ دەقی عەرەبی لە تەنیشتییەوە دەمێنێتەوە، ئایەت بە ئایەت.
-- **شێواز**: قورئان بەتەنیا. زەکات هەرگیز ڕێژەی سەدی وەرناگرێت، چونکە قورئان هیچ ڕێژەیەک دیاری ناکات؛ هیچ حەدیس و هیچ کەرەستەیەکی تەفسیر زیاد نەکراوە.
-- **زمان**: سۆرانییەکی سادە و ڕوونی ستانداردی ئەمڕۆ — سادەترین شێوە کە خوێنەری ئاسایی لێی تێبگات.
-- **دۆخ**: Translated by Robert Tilford. © 2026 Robert Tilford.
-- **یارمەتیی زیرەکی دەستکرد**: Prepared with AI assistance from the corrected English master.
-- **یەکەم وەرگێڕان نییە**: وەرگێڕانی قورئان بۆ سۆرانی پێشتر هەن (لەوانە وەرگێڕانەکەی محەممەد ساڵح بامۆکی). ئەمە یەکەم وەرگێڕان نییە؛ پێشڕەشنووسێکی زمانی سادەیە بە شێوازی قورئان بەتەنیا. / Sorani Qurans already exist; this is a Quran-alone plain-language draft, not a first translation.
-- **بەخۆڕایی دەدرێت**: ئەم پێشڕەشنووسە بەخۆڕاییە؛ کۆپی، ڕاستکردنەوە و وەشانی باشتر بەخێرهاتوون. / Freely given; copies, corrections, and better versions are welcomed.
+دەربارەی ئەم وەشانە / About this edition:
+- بنەمای دەقەکە: گێڕانەوە وشەبەوشە مۆرکراوەکەی ڕۆبەرت تیڵفۆرد بە ئینگلیزی (ماستەری ئینگلیزیی قفڵکراو؛ 114 سوورەت / 6,236 ئایەت)؛ دەقی عەرەبی لە تەنیشتییەوە دەمێنێتەوە، ئایەت بە ئایەت.
+- شێواز: قورئان بەتەنیا. زەکات هەرگیز ڕێژەی سەدی وەرناگرێت، چونکە قورئان هیچ ڕێژەیەک دیاری ناکات؛ هیچ حەدیس و هیچ کەرەستەیەکی تەفسیر زیاد نەکراوە.
+- زمان: سۆرانییەکی سادە و ڕوونی ستانداردی ئەمڕۆ — سادەترین شێوە کە خوێنەری ئاسایی لێی تێبگات.
+- دۆخ: Translated by Robert Tilford. © 2026 Robert Tilford.
+- یارمەتیی زیرەکی دەستکرد: Prepared with AI assistance from the corrected English master.
+- یەکەم وەرگێڕان نییە: وەرگێڕانی قورئان بۆ سۆرانی پێشتر هەن (لەوانە وەرگێڕانەکەی محەممەد ساڵح بامۆکی). ئەمە یەکەم وەرگێڕان نییە؛ پێشڕەشنووسێکی زمانی سادەیە بە شێوازی قورئان بەتەنیا. / Sorani Qurans already exist; this is a Quran-alone plain-language draft, not a first translation.
+- بەخۆڕایی دەدرێت: ئەم پێشڕەشنووسە بەخۆڕاییە؛ کۆپی، ڕاستکردنەوە و وەشانی باشتر بەخێرهاتوون. / Freely given; copies, corrections, and better versions are welcomed.
 
 # ناوەڕۆک
 
@@ -138,7 +138,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 1. فاتیحە
 
-**ٱلْفَاتِحَة** · Al-Fatihah · مەککە · 7 ئایەت
+ٱلْفَاتِحَة · Al-Fatihah · مەککە · 7 ئایەت
 
 *حەوت ئایەتە دووبارەبووەکە کە ھەموو نوێژێک دەکەنەوە — ستایش، ڕێنمایی و پەیمانێک لەگەڵ پەروەردگاری جیھانیان.*
 
@@ -174,7 +174,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 2. بەقەرە
 
-**ٱلْبَقَرَة** · Al-Baqarah · مەدینە · 286 ئایەت
+ٱلْبَقَرَة · Al-Baqarah · مەدینە · 286 ئایەت
 
 *درێژترین سوورەت: یاسا، چیرۆک و ئایەتی کورسییەکە — دەستوورێک بۆ کۆمەڵگەیەک کە فێری باوەڕ دەبێت.*
 
@@ -1330,7 +1330,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 3. ئال عیمران
 
-**آلِ عِمْرَان** · Aal-Imran · مەدینە · 200 ئایەت
+آلِ عِمْرَان · Aal-Imran · مەدینە · 200 ئایەت
 
 *خێزانی عیمران، لەدایکبوونی مەریەم و بانگەوازێک بۆ پێکەوە گرتن بە پەتی خوا.*
 
@@ -2142,7 +2142,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 4. نیسا
 
-**ٱلنِّسَاء** · An-Nisa · مەدینە · 176 ئایەت
+ٱلنِّسَاء · An-Nisa · مەدینە · 176 ئایەت
 
 *مافەکان، دادپەروەری و شکۆی ژنان — بەشێکە گرنگی بە لاوازەکان و ھەتیوەکان دەدات.*
 
@@ -2858,7 +2858,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 5. مائیدە
 
-**ٱلْمَائِدَة** · Al-Ma'idah · مەدینە · 120 ئایەت
+ٱلْمَائِدَة · Al-Ma'idah · مەدینە · 120 ئایەت
 
 *سفرەی بڵاوکراوە: خۆراکی ڕەوا، پاراستنی سوێندەکان و تەواوکردنی ئەوەی ئاشکراکردنەکانی پێشتر دەستیان پێ کردبوو.*
 
@@ -3354,7 +3354,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 6. ئەنعام
 
-**ٱلْأَنْعَام** · Al-An'am · مەککە · 165 ئایەت
+ٱلْأَنْعَام · Al-An'am · مەککە · 165 ئایەت
 
 *تاکبوونی خوا لە ڕێی ئاسمانەکان و ئاژەڵەکان و گەڕانی ئیبراھیمەوە بۆ ڕاستی دەسەلمێنرێت.*
 
@@ -4026,7 +4026,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 7. ئەعراف
 
-**ٱلْأَعْرَاف** · Al-A'raf · مەککە · 206 ئایەت
+ٱلْأَعْرَاف · Al-A'raf · مەککە · 206 ئایەت
 
 *بەرزاییەکانی نێوان بەھەشت و ئاگر — و کەوانە درێژەکەی پێغەمبەران لە ئادەمەوە تا مووسا.*
 
@@ -4864,7 +4864,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 8. ئەنفال
 
-**ٱلْأَنْفَال** · Al-Anfal · مەدینە · 75 ئایەت
+ٱلْأَنْفَال · Al-Anfal · مەدینە · 75 ئایەت
 
 *تاڵان، دیسپلین و ئاکاری ململانێ دوای یەکەم شەڕە گەورەکە.*
 
@@ -5176,7 +5176,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 9. تەوبە
 
-**ٱلتَّوْبَة** · At-Tawbah · مەدینە · 129 ئایەت
+ٱلتَّوْبَة · At-Tawbah · مەدینە · 129 ئایەت
 
 *تۆبە بەبێ بەسمەلە — بەشێکی توند لەسەر دووڕوویی، پەیمانەکان و گەڕانەوە.*
 
@@ -5700,7 +5700,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 10. یوونس
 
-**يُونُس** · Yunus · مەککە · 109 ئایەت
+يُونُس · Yunus · مەککە · 109 ئایەت
 
 *یوونس و ئەو خەڵکەی باوەڕیان ھێنا پێش ئەوەی سزا بکەوێت — میھرەبانی کە لە کاتی خۆیدا دەگات.*
 
@@ -6148,7 +6148,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 11. هوود
 
-**هُود** · Hud · مەککە · 123 ئایەت
+هُود · Hud · مەککە · 123 ئایەت
 
 *هوود و نەتەوە لەناوچووەکان: ئاگادارکردنەوەیەک کە لووتبەرزی لە با زیاتر تەمەن ناکات.*
 
@@ -6652,7 +6652,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 12. یووسف
 
-**يُوسُف** · Yusuf · مەککە · 111 ئایەت
+يُوسُف · Yusuf · مەککە · 111 ئایەت
 
 *یووسف: جوانترین چیرۆکەکان — دوورکەوتنەوە، ئارامگرتن و یەکگرتنەوەیەک کە پێشوەختە نووسراوە.*
 
@@ -7108,7 +7108,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 13. ڕەعد
 
-**ٱلرَّعْد** · Ar-Ra'd · مەدینە · 43 ئایەت
+ٱلرَّعْد · Ar-Ra'd · مەدینە · 43 ئایەت
 
 *ھەورەبروسکە کە ستایشی خوا دەکات — ئاشکراکردن وەک باران و دڵانێک کە لە یادکردندا ئارامی دەدۆزنەوە.*
 
@@ -7294,7 +7294,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 14. ئیبراهیم
 
-**إِبْرَاهِيم** · Ibrahim · مەککە · 52 ئایەت
+إِبْرَاهِيم · Ibrahim · مەککە · 52 ئایەت
 
 *دوعای ئیبراهیم بۆ منداڵەکانی و یادکردنەوەیەک کە سوپاسگوزاری دیارییەکە زیاد دەکات.*
 
@@ -7514,7 +7514,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 15. حیجر
 
-**ٱلْحِجْر** · Al-Hijr · مەککە · 99 ئایەت
+ٱلْحِجْر · Al-Hijr · مەککە · 99 ئایەت
 
 *شاری بەردینی حیجر: ئاگادارکردنەوەیەکی کورتکراوەی مەککەیی کە بە چیرۆکی بەردنیشینەکان پێچراوەتەوە.*
 
@@ -7922,7 +7922,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 16. نەحل
 
-**ٱلنَّحْل** · An-Nahl · مەککە · 128 ئایەت
+ٱلنَّحْل · An-Nahl · مەککە · 128 ئایەت
 
 *مێشھەنگ، شانەھەنگوینەکە و بەشێک لە نیشانەکان لە جیھانی ئاساییدا.*
 
@@ -8448,7 +8448,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 17. ئیسرا
 
-**ٱلْإِسْرَاء** · Al-Isra · مەککە · 111 ئایەت
+ٱلْإِسْرَاء · Al-Isra · مەککە · 111 ئایەت
 
 *گەشتی شەو لە مزگەوتی حەرامەوە — و ئایەتی بەربەستە شاراوەکە.*
 
@@ -8906,7 +8906,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 18. کەهف
 
-**ٱلْكَهْف** · Al-Kahf · مەککە · 110 ئایەت
+ٱلْكَهْف · Al-Kahf · مەککە · 110 ئایەت
 
 *ھاوەڵانی ئەشکەوتەکە، مووسا و خدر، دولقەرنەین — سێ چیرۆک لە دژی بێھیوایی.*
 
@@ -9358,7 +9358,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 19. مەریەم
 
-**مَرْيَم** · Maryam · مەککە · 98 ئایەت
+مَرْيَم · Maryam · مەککە · 98 ئایەت
 
 *مەریەم: بەشێک لە نەرمی، دارخورماکە و منداڵێک کە لە بێشکەدا قسە دەکات.*
 
@@ -9764,7 +9764,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 20. تاها
 
-**طه** · Ta-Ha · مەککە · 135 ئایەت
+طه · Ta-Ha · مەککە · 135 ئایەت
 
 *تاها: مووسا لە لای ئاگرەکە، گۆچانێک کە دەبێتە مار، و خوا کە ھەموو شتێک دەبیستێت.*
 
@@ -10316,7 +10316,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 21. ئەنبیا
 
-**ٱلْأَنْبِيَاء** · Al-Anbiya · مەککە · 112 ئایەت
+ٱلْأَنْبِيَاء · Al-Anbiya · مەککە · 112 ئایەت
 
 *پێغەمبەران وەک یەک کۆمەڵگا — ھەر نەتەوەیەک ئاگادارکەرەوەیەکی بۆ نێردراوە، ھەر چیرۆکێک میھرەبانییەکە.*
 
@@ -10776,7 +10776,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 22. حەج
 
-**ٱلْحَجّ** · Al-Hajj · مەدینە · 78 ئایەت
+ٱلْحَجّ · Al-Hajj · مەدینە · 78 ئایەت
 
 *حەج: ڕێوڕەسم، قوربانی و وتارێک کە ھەموو لەش زیندوو دەکرێتەوە.*
 
@@ -11104,7 +11104,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 23. موئمینوون
 
-**ٱلْمُؤْمِنُون** · Al-Mu'minun · مەککە · 118 ئایەت
+ٱلْمُؤْمِنُون · Al-Mu'minun · مەککە · 118 ئایەت
 
 *باوەڕداران کە بە ملکەچی دەڕۆن، متمانەکانیان دەپارێزن و بەھەشت میرات دەگرن.*
 
@@ -11588,7 +11588,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 24. نوور
 
-**ٱلنُّور** · An-Nur · مەدینە · 64 ئایەت
+ٱلنُّور · An-Nur · مەدینە · 64 ئایەت
 
 *ڕووناکی: خوا ڕووناکی ئاسمانەکان و زەوییە — چرا یەک لە شوێنێکی دیاریکراودا.*
 
@@ -11856,7 +11856,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 25. فورقان
 
-**ٱلْفُرْقَان** · Al-Furqan · مەککە · 77 ئایەت
+ٱلْفُرْقَان · Al-Furqan · مەککە · 77 ئایەت
 
 *فورقانەکە کە ڕاستی لە درۆ جیا دەکاتەوە، و ئەو بەندەیەی شەوانە نوێژی دەکرد.*
 
@@ -12178,7 +12178,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 26. شوعەرا
 
-**ٱلشُّعَرَاء** · Ash-Shu'ara · مەککە · 227 ئایەت
+ٱلشُّعَرَاء · Ash-Shu'ara · مەککە · 227 ئایەت
 
 *شاعیرەکان و خنکانی فیرعەون — چیرۆکی مووسا بە درێژی گێڕدراوەتەوە.*
 
@@ -13098,7 +13098,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 27. نەمل
 
-**ٱلنَّمْل** · An-Naml · مەککە · 93 ئایەت
+ٱلنَّمْل · An-Naml · مەککە · 93 ئایەت
 
 *مێروولەکان، پادشایەتی سولەیمان، و ھودھودێک کە شاژنێکی دۆزییەوە کە خۆری دەپەرست.*
 
@@ -13484,7 +13484,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 28. قەسەس
 
-**ٱلْقَصَص** · Al-Qasas · مەککە · 88 ئایەت
+ٱلْقَصَص · Al-Qasas · مەککە · 88 ئایەت
 
 *گێڕانەوەکانی مووسا لە میسر — گۆچانێک، دایکێک، و ستەمکارێک کە نەیویست ببینێت.*
 
@@ -13848,7 +13848,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 29. عەنکەبووت
 
-**ٱلْعَنْكَبُوت** · Al-Ankabut · مەککە · 69 ئایەت
+ٱلْعَنْكَبُوت · Al-Ankabut · مەککە · 69 ئایەت
 
 *ماڵی جاڵجاڵۆکە: لاوازترینی ماڵەکان، و ئارامی ئەوانەی تاقی دەکرێنەوە.*
 
@@ -14136,7 +14136,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 30. ڕووم
 
-**ٱلرُّوم** · Ar-Rum · مەککە · 60 ئایەت
+ٱلرُّوم · Ar-Rum · مەککە · 60 ئایەت
 
 *ڕۆمییەکان شکستیان ھێنا — و بەڵێنێک کە بەم زووانە سەردەکەون. نیشانەیەک لە مێژوودا.*
 
@@ -14388,7 +14388,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 31. لوقمان
 
-**لُقْمَان** · Luqman · مەککە · 34 ئایەت
+لُقْمَان · Luqman · مەککە · 34 ئایەت
 
 *ئامۆژگاری لوقمان بۆ کوڕەکەی: ھاوبەش بۆ خوا دامەنێ، و بە خۆبەکەمزانینەوە بڕۆ.*
 
@@ -14536,7 +14536,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 32. سەجدە
 
-**ٱلسَّجْدَة** · As-Sajdah · مەککە · 30 ئایەت
+ٱلسَّجْدَة · As-Sajdah · مەککە · 30 ئایەت
 
 *سووجدە: دروستکردن بە قۆناغ، و ئایەتێک کە باوەڕدار لە بەردەمیدا سووجدە دەبات.*
 
@@ -14670,7 +14670,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 33. ئەحزاب
 
-**ٱلْأَحْزَاب** · Al-Ahzab · مەدینە · 73 ئایەت
+ٱلْأَحْزَاب · Al-Ahzab · مەدینە · 73 ئایەت
 
 *ھاوپەیمانان لە خەندەقەکەدا — ئازایەتی، ماڵی پێغەمبەر، و نموونەیەکی زیندوو.*
 
@@ -14974,7 +14974,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 34. سەبە
 
-**سَبَأ** · Saba · مەککە · 54 ئایەت
+سَبَأ · Saba · مەککە · 54 ئایەت
 
 *باخی سەبە، ھەواڵی ھودھودەکە پووچەڵ بووەوە، و سوپاسگوزاری کە نیعمەتێک لە ونبوون دەپارێزێت.*
 
@@ -15202,7 +15202,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 35. فاتیر
 
-**فَاطِر** · Fatir · مەککە · 45 ئایەت
+فَاطِر · Fatir · مەککە · 45 ئایەت
 
 *دروستکەری ئاسمانەکان — فریشتەکان بە باڵەوە، و ھیچ ھەڵگرێکی بارەکان باری کەسێکی تر ھەڵناگرێت.*
 
@@ -15394,7 +15394,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 36. یاسین
 
-**يس** · Ya-Sin · مەککە · 83 ئایەت
+يس · Ya-Sin · مەککە · 83 ئایەت
 
 *یاسین: دڵی قورئان — شارێک، دوو نێردراو، و ئاشتی وەک وشەی پەروەردگار.*
 
@@ -15738,7 +15738,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 37. ساففات
 
-**ٱلصَّافَّات** · As-Saffat · مەککە · 182 ئایەت
+ٱلصَّافَّات · As-Saffat · مەککە · 182 ئایەت
 
 *ئەوانەی لە ستوونەکاندا ڕیز بوون: کاروانێکی ئاسمانی، و چیرۆکی ئیبراھیم و قوربانییەکە.*
 
@@ -16478,7 +16478,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 38. ساد
 
-**ص** · Sad · مەککە · 88 ئایەت
+ص · Sad · مەککە · 88 ئایەت
 
 *ساد: داوودی دادوەر، سولەیمانی سوپاسگوزار، و یادکردنەوەیەک کە شوێن ئەوانە نەکەویت کە گومڕا دەبن.*
 
@@ -16844,7 +16844,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 39. زومەر
 
-**ٱلزُّمَر** · Az-Zumar · مەککە · 75 ئایەت
+ٱلزُّمَر · Az-Zumar · مەککە · 75 ئایەت
 
 *کۆمەڵەکان کە بە گرووپ دێنە نێو بەھەشتەوە — و ئایەتێکی ھیوا بۆ ئەوانەی خراپەیان کردووە.*
 
@@ -17156,7 +17156,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 40. غافیر
 
-**غَافِر** · Ghafir · مەککە · 85 ئایەت
+غَافِر · Ghafir · مەککە · 85 ئایەت
 
 *لێبوردەکە: باوەڕدارێک لە ماڵی فیرعەوندا کە قسەی کرد کاتێک بێدەنگی سەلامەتتر بوو.*
 
@@ -17508,7 +17508,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 41. فوسیلەت
 
-**فُصِّلَت** · Fussilat · مەککە · 54 ئایەت
+فُصِّلَت · Fussilat · مەککە · 54 ئایەت
 
 *وردەکاریکراو: نیشانەکان ڕوون کراونەتەوە، و گەلێک کە وتیان دڵمان لە ژێر داپۆشراودایە.*
 
@@ -17738,7 +17738,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 42. شوورا
 
-**ٱلشُّورَىٰ** · Ash-Shura · مەککە · 53 ئایەت
+ٱلشُّورَىٰ · Ash-Shura · مەککە · 53 ئایەت
 
 *ڕاوێژ: کاری باوەڕداران لە نێوان خۆیاندا بە ڕاوێژ بڕیار دەدرێت.*
 
@@ -17962,7 +17962,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 43. زوخروف
 
-**ٱلزُّخْرُف** · Az-Zukhruf · مەککە · 89 ئایەت
+ٱلزُّخْرُف · Az-Zukhruf · مەککە · 89 ئایەت
 
 *زێڕینە ڕازاوەکان کە نامێننەوە — و قورئان بە عەرەبییەکی ڕوون ئاسان کراوە.*
 
@@ -18330,7 +18330,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 44. دوخان
 
-**ٱلدُّخَان** · Ad-Dukhan · مەککە · 59 ئایەت
+ٱلدُّخَان · Ad-Dukhan · مەککە · 59 ئایەت
 
 *دووکەڵەکە کە خەڵک دادەپۆشێت — ئاگادارییەک، و مووسا بۆ ستەمکارێک نێردراوە.*
 
@@ -18578,7 +18578,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 45. جاسیە
 
-**ٱلْجَاثِيَة** · Al-Jathiyah · مەککە · 37 ئایەت
+ٱلْجَاثِيَة · Al-Jathiyah · مەککە · 37 ئایەت
 
 *نەتەوە چۆکدادەدەرەکان، ھەموو کۆمەڵگەیەک بەرەو تۆمارەکەی بانگ دەکرێت.*
 
@@ -18738,7 +18738,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 46. ئەحقاف
 
-**ٱلْأَحْقَاف** · Al-Ahqaf · مەککە · 35 ئایەت
+ٱلْأَحْقَاف · Al-Ahqaf · مەککە · 35 ئایەت
 
 *تەپۆڵکە لمەکانی ئەحقاف — و کوڕێک کە گوتی، ‹دەربارەی زیندووبوونەوە ئامۆژگاریم مەکە.›*
 
@@ -18890,7 +18890,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 47. محەممەد
 
-**مُحَمَّد** · Muhammad · مەدینە · 38 ئایەت
+مُحَمَّد · Muhammad · مەدینە · 38 ئایەت
 
 *محەممەد: ئەوانەی باوەڕ دێنن و چاکە دەکەن، و ڕووبارێکی پەیماندراو لە بەھەشتدا.*
 
@@ -19054,7 +19054,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 48. فەتح
 
-**ٱلْفَتْح** · Al-Fath · مەدینە · 29 ئایەت
+ٱلْفَتْح · Al-Fath · مەدینە · 29 ئایەت
 
 *سەرکەوتنێکی ڕوون درا، و پەیمانێک لەژێر دارەکەدا کە خوا پێی ڕازی بوو.*
 
@@ -19182,7 +19182,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 49. حوجورات
 
-**ٱلْحُجُرَات** · Al-Hujurat · مەدینە · 18 ئایەت
+ٱلْحُجُرَات · Al-Hujurat · مەدینە · 18 ئایەت
 
 *ژوورە ناوەکییەکان: دەنگتان نزم بکەن، و گاڵتە بە گەلێک مەکەن کە لەوانەیە لە ئێوە باشتر بن.*
 
@@ -19266,7 +19266,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 50. قاف
 
-**ق** · Qaf · مەککە · 45 ئایەت
+ق · Qaf · مەککە · 45 ئایەت
 
 *قاف: قورئان بیرخستنەوەیەکە، و ئێمە لە شاڕەگی ملی مرۆڤ نزیکترین.*
 
@@ -19458,7 +19458,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 51. زارییات
 
-**ٱلذَّارِيَات** · Adh-Dhariyat · مەککە · 60 ئایەت
+ٱلذَّارِيَات · Adh-Dhariyat · مەککە · 60 ئایەت
 
 *با بڵاوکەرەوەکان — بەوانەی بڵاو دەکەنەوە، سوێندێک کە پەیمانەکە ڕاستە.*
 
@@ -19710,7 +19710,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 52. توور
 
-**ٱلطُّور** · At-Tur · مەککە · 49 ئایەت
+ٱلطُّور · At-Tur · مەککە · 49 ئایەت
 
 *توور: چیایەک، کتێبێکی لەسەر نووسراو، و ماڵەکە کە سەردانی دەکرێت.*
 
@@ -19918,7 +19918,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 53. نەجم
 
-**ٱلنَّجْم** · An-Najm · مەککە · 62 ئایەت
+ٱلنَّجْم · An-Najm · مەککە · 62 ئایەت
 
 *ئەستێرەکە کاتێک ئاوا دەبێت — بینینێک کە درۆی نەکردووە، و سووجدەیەکی کۆتایی.*
 
@@ -20180,7 +20180,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 54. قەمەر
 
-**ٱلْقَمَر** · Al-Qamar · مەککە · 55 ئایەت
+ٱلْقَمَر · Al-Qamar · مەککە · 55 ئایەت
 
 *مانگەکە وەک نیشانەیەک لەت بوو، و دووبارەبووەکە: ئەی چۆن بوون ئاگادارییەکانم؟*
 
@@ -20412,7 +20412,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 55. ڕەحمان
 
-**ٱلرَّحْمَٰن** · Ar-Rahman · مەدینە · 78 ئایەت
+ٱلرَّحْمَٰن · Ar-Rahman · مەدینە · 78 ئایەت
 
 *بەخشندەکە قورئانی فێر کرد — کام لە بەخشینەکانی پەروەردگارتان ڕەت دەکەنەوە؟*
 
@@ -20736,7 +20736,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 56. واقیعە
 
-**ٱلْوَاقِعَة** · Al-Waqi'ah · مەککە · 96 ئایەت
+ٱلْوَاقِعَة · Al-Waqi'ah · مەککە · 96 ئایەت
 
 *ئەو حەتمییەی کەس ناتوانێت ڕەتی بکاتەوە: سێ کۆمەڵ، و حەسانەوەیەک لەناو دارە سیدرەکاندا.*
 
@@ -21132,7 +21132,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 57. حەدید
 
-**ٱلْحَدِيد** · Al-Hadid · مەدینە · 29 ئایەت
+ٱلْحَدِيد · Al-Hadid · مەدینە · 29 ئایەت
 
 *ئاسن، بە ھێزەوە نێردراوەتە ژێر — و ڕووناکییەک کە خوا بە ھەرکەس بیەوێت دەیدات.*
 
@@ -21260,7 +21260,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 58. موجادەلە
 
-**ٱلْمُجَادِلَة** · Al-Mujadila · مەدینە · 22 ئایەت
+ٱلْمُجَادِلَة · Al-Mujadila · مەدینە · 22 ئایەت
 
 *ئەو ژنەی سکاڵای کرد: خوا قسەکانی ئەوەی بیستووە کە لەگەڵ تۆدا مشتومڕ دەکات.*
 
@@ -21360,7 +21360,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 59. حەشر
 
-**ٱلْحَشْر** · Al-Hashr · مەدینە · 24 ئایەت
+ٱلْحَشْر · Al-Hashr · مەدینە · 24 ئایەت
 
 *کۆبوونەوەی دەربەدەرەکان — و سوورەتێک کە پەیوەندییەکانی پەیمانێکی شکاوی بڕی.*
 
@@ -21468,7 +21468,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 60. مومتەحەنە
 
-**ٱلْمُمْتَحَنَة** · Al-Mumtahanah · مەدینە · 13 ئایەت
+ٱلْمُمْتَحَنَة · Al-Mumtahanah · مەدینە · 13 ئایەت
 
 *ژنە تاقیکراوەکە: کاتێک ژنانی باوەڕدار وەک کۆچبەر دێن، باوەڕەکەیان تاقی بکەنەوە.*
 
@@ -21532,7 +21532,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 61. سەف
 
-**ٱلصَّفّ** · As-Saff · مەدینە · 14 ئایەت
+ٱلصَّفّ · As-Saff · مەدینە · 14 ئایەت
 
 *ڕیزێک وەک دیوارێکی پتەو — بۆچی ئەوە دەڵێن کە نایکەن؟*
 
@@ -21600,7 +21600,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 62. جومعە
 
-**ٱلْجُمُعَة** · Al-Jumu'ah · مەدینە · 11 ئایەت
+ٱلْجُمُعَة · Al-Jumu'ah · مەدینە · 11 ئایەت
 
 *ھەینی: کاتێک بانگەکە دەکرێت بازرگانی بەجێ بھێڵن، و زۆر یادی خوا بکەن.*
 
@@ -21656,7 +21656,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 63. مونافیقوون
 
-**ٱلْمُنَافِقُون** · Al-Munafiqun · مەدینە · 11 ئایەت
+ٱلْمُنَافِقُون · Al-Munafiqun · مەدینە · 11 ئایەت
 
 *دووڕووەکان کە وتیان: ‹لەسەر ئەوانەی لەگەڵ نێردراوەکەدان خەرج مەکەن.›*
 
@@ -21712,7 +21712,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 64. تەغابوون
 
-**ٱلتَّغَابُن** · At-Taghabun · مەدینە · 18 ئایەت
+ٱلتَّغَابُن · At-Taghabun · مەدینە · 18 ئایەت
 
 *زیان و قازانجی دوولایەنە لە ڕۆژێکدا کە دڵەکان ئاشکرا دەکرێن.*
 
@@ -21796,7 +21796,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 65. تەلاق
 
-**ٱلطَّلَاق** · At-Talaq · مەدینە · 12 ئایەت
+ٱلطَّلَاق · At-Talaq · مەدینە · 12 ئایەت
 
 *تەڵاق بە شکۆوە: چاوەڕوان بکەن، شاھیدی بگرن، و ڕێگەی خوا مەکەنە سەختی.*
 
@@ -21856,7 +21856,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 66. تەحریم
 
-**ٱلتَّحْرِيم** · At-Tahrim · مەدینە · 12 ئایەت
+ٱلتَّحْرِيم · At-Tahrim · مەدینە · 12 ئایەت
 
 *قەدەغەکردنەکە: بۆچی ئەوە قەدەغە دەکەیت کە خوا ڕەوای کردووە، بەدوای ڕازیکردندا دەگەڕێیت؟*
 
@@ -21916,7 +21916,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 67. مولک
 
-**ٱلْمُلْك** · Al-Mulk · مەککە · 30 ئایەت
+ٱلْمُلْك · Al-Mulk · مەککە · 30 ئایەت
 
 *پیرۆزە ئەوەی دەسەڵات لە دەستیدایە — کە مردن و ژیانی دروست کرد بۆ ئەوەی تاقیتان بکاتەوە.*
 
@@ -22048,7 +22048,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 68. قەلەم
 
-**ٱلْقَلَم** · Al-Qalam · مەککە · 52 ئایەت
+ٱلْقَلَم · Al-Qalam · مەککە · 52 ئایەت
 
 *نوون. بە قەڵەمەکە و ئەوەی دەینووسن سوێند — ڕەوشتێکی ھەڵسوکەوتی شکۆدار.*
 
@@ -22268,7 +22268,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 69. حاققە
 
-**ٱلْحَاقَّة** · Al-Haqqah · مەککە · 52 ئایەت
+ٱلْحَاقَّة · Al-Haqqah · مەککە · 52 ئایەت
 
 *ڕاستییە حەتمییەکە: ڕۆژێک کە زەوی و شاخەکان بەرز دەکرێنەوە و ورد دەکرێن.*
 
@@ -22488,7 +22488,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 70. مەعاریج
 
-**ٱلْمَعَارِج** · Al-Ma'arij · مەککە · 44 ئایەت
+ٱلْمَعَارِج · Al-Ma'arij · مەککە · 44 ئایەت
 
 *پەرژینێک کە فریشتەکان لە ڕۆژێکدا کە پەنجا ھەزار ساڵە پێدا سەردەکەون.*
 
@@ -22676,7 +22676,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 71. نووح
 
-**نُوح** · Nuh · مەککە · 28 ئایەت
+نُوح · Nuh · مەککە · 28 ئایەت
 
 *نووح کە بە شەو و بە ڕۆژ بانگی دەکرد، و گەلێک کە پەنجەکانیان دەخستە گوێیەکانیان.*
 
@@ -22800,7 +22800,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 72. جین
 
-**ٱلْجِنّ** · Al-Jinn · مەککە · 28 ئایەت
+ٱلْجِنّ · Al-Jinn · مەککە · 28 ئایەت
 
 *کۆمەڵێک لە جنۆکەکان کە گوێیان لە قورئان گرت و وەک ئاگادارکەر گەڕانەوە بۆ گەلەکەیان.*
 
@@ -22924,7 +22924,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 73. موزەممیل
 
-**ٱلْمُزَّمِّل** · Al-Muzzammil · مەککە · 20 ئایەت
+ٱلْمُزَّمِّل · Al-Muzzammil · مەککە · 20 ئایەت
 
 *ئەی ئەوەی بە عەباکەت خۆت پێچراوەتەوە: بە شەو لە نوێژدا بوەستە، کەمێک کەمتر لە نیوە.*
 
@@ -23016,7 +23016,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 74. مودەسسیر
 
-**ٱلْمُدَّثِّر** · Al-Muddaththir · مەککە · 56 ئایەت
+ٱلْمُدَّثِّر · Al-Muddaththir · مەککە · 56 ئایەت
 
 *ئەی ئەوەی بە عەبا داپۆشراویت: ھەستە و ئاگادار بکەرەوە. پەروەردگارەکەت گەورە بکە، و لە ھەموو پیسێتییەک دوور بکەوەرەوە.*
 
@@ -23252,7 +23252,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 75. قیامە
 
-**ٱلْقِيَامَة** · Al-Qiyamah · مەککە · 40 ئایەت
+ٱلْقِيَامَة · Al-Qiyamah · مەککە · 40 ئایەت
 
 *ئەو ڕۆژەی مرۆڤ شایەت دەبێت لە دژی خۆی، ھەرچەندە بیانووەکانی پێشکەش بکات.*
 
@@ -23424,7 +23424,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 76. ئینسان
 
-**ٱلْإِنْسَان** · Al-Insan · مەدینە · 31 ئایەت
+ٱلْإِنْسَان · Al-Insan · مەدینە · 31 ئایەت
 
 *مرۆڤ بە پەلە دروست کرا — پاشان ڕێنمایی کرا، پاشان بەجێ ھێڵرا بۆ ھەڵبژاردنی ڕێگای سەخت.*
 
@@ -23560,7 +23560,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 77. مورسەلات
 
-**ٱلْمُرْسَلَات** · Al-Mursalat · مەککە · 50 ئایەت
+ٱلْمُرْسَلَات · Al-Mursalat · مەککە · 50 ئایەت
 
 *سوێند بەوانەی بە یەک لەدوای یەک دەنێردرێن — ڕۆژێک کە ڕێگەیان پێ نادرێت قسە بکەن.*
 
@@ -23772,7 +23772,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 78. نەبە
 
-**ٱلنَّبَأ** · An-Naba · مەککە · 40 ئایەت
+ٱلنَّبَأ · An-Naba · مەککە · 40 ئایەت
 
 *لەبارەی چییەوە دەپرسن؟ لە ھەواڵە گەورەکە، کە لەبارەیەوە جیاوازن.*
 
@@ -23944,7 +23944,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 79. نازیعات
 
-**ٱلنَّازِعَات** · An-Nazi'at · مەککە · 46 ئایەت
+ٱلنَّازِعَات · An-Nazi'at · مەککە · 46 ئایەت
 
 *سوێند بەوانەی بە توندی دەکێشن، و ئەوانەی بە نەرمی دەردەھێنن.*
 
@@ -24140,7 +24140,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 80. عەبەسە
 
-**عَبَسَ** · Abasa · مەککە · 42 ئایەت
+عَبَسَ · Abasa · مەککە · 42 ئایەت
 
 *ئەو ڕووی گرژ کرد و ڕووی وەرگێڕا کاتێک کوێرەکە ھات — وانەیەک لەوەی کێ شایستەی گرنگیپێدانە.*
 
@@ -24320,7 +24320,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 81. تەکویر
 
-**ٱلتَّكْوِير** · At-Takwir · مەککە · 29 ئایەت
+ٱلتَّكْوِير · At-Takwir · مەککە · 29 ئایەت
 
 *کاتێک خۆر ڕاگوێزرا و ئەستێرەکان کەوتن، ھەموو گیانێک دەزانێت چی ئامادە کردووە.*
 
@@ -24448,7 +24448,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 82. ئینفیتار
 
-**ٱلْإِنْفِطَار** · Al-Infitar · مەککە · 19 ئایەت
+ٱلْإِنْفِطَار · Al-Infitar · مەککە · 19 ئایەت
 
 *کاتێک ئاسمان لەت بوو، و ئەستێرەکان بڵاو بوون، گیانێک دەزانێت چی پێش خستووە.*
 
@@ -24536,7 +24536,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 83. موتەففیفین
 
-**ٱلْمُطَفِّفِين** · Al-Mutaffifin · مەککە · 36 ئایەت
+ٱلْمُطَفِّفِين · Al-Mutaffifin · مەککە · 36 ئایەت
 
 *وەی بۆ ساختەکاران کە پێوانەی تەواو وەردەگرن و کاتێک بۆ ئەوانی تر دەپێون کەم دەدەن.*
 
@@ -24692,7 +24692,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 84. ئینشیقاق
 
-**ٱلْإِنْشِقَاق** · Al-Inshiqaq · مەککە · 25 ئایەت
+ٱلْإِنْشِقَاق · Al-Inshiqaq · مەککە · 25 ئایەت
 
 *کاتێک ئاسمان لەت بوو و گوێ لە پەروەردگارەکەی گرت — وەک دەبێت.*
 
@@ -24806,7 +24806,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 85. بورووج
 
-**ٱلْبُرُوج** · Al-Buruj · مەککە · 22 ئایەت
+ٱلْبُرُوج · Al-Buruj · مەککە · 22 ئایەت
 
 *سوێند بە ئاسمانی پڕ لە کۆمەڵە ئەستێرەکان، و ڕۆژێک کە پەیمانی دراوە — خەڵکی چاڵەکە.*
 
@@ -24906,7 +24906,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 86. تاریق
 
-**ٱلطَّارِق** · At-Tariq · مەککە · 17 ئایەت
+ٱلطَّارِق · At-Tariq · مەککە · 17 ئایەت
 
 *سوێند بە ئاسمان و ھاتووەکەی شەو: ئەستێرەیەکی کونکەر، و گیانێک پاسەوانی ھەیە.*
 
@@ -24986,7 +24986,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 87. ئەعلا
 
-**ٱلْأَعْلَىٰ** · Al-A'la · مەککە · 19 ئایەت
+ٱلْأَعْلَىٰ · Al-A'la · مەککە · 19 ئایەت
 
 *ناوی پەروەردگارەکەت، بەرزترین، شکۆمەند بکە، ئەوەی دروست کرد و ڕێکی خست.*
 
@@ -25074,7 +25074,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 88. غاشیە
 
-**ٱلْغَاشِيَة** · Al-Ghashiyah · مەککە · 26 ئایەت
+ٱلْغَاشِيَة · Al-Ghashiyah · مەککە · 26 ئایەت
 
 *ئایا ڕووداوی داپۆشەر گەیشتە تۆ؟ دەموچاوەکان لەو ڕۆژەدا سەرشۆڕ دەبن، یان گەش دەبن.*
 
@@ -25190,7 +25190,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 89. فەجر
 
-**ٱلْفَجْر** · Al-Fajr · مەککە · 30 ئایەت
+ٱلْفَجْر · Al-Fajr · مەککە · 30 ئایەت
 
 *سوێند بە بەرەبەیان، و دە شەوەکە، و جووت و تاک.*
 
@@ -25322,7 +25322,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 90. بەلەد
 
-**ٱلْبَلَد** · Al-Balad · مەککە · 20 ئایەت
+ٱلْبَلَد · Al-Balad · مەککە · 20 ئایەت
 
 *سوێند دەخۆم بەم شارە — مرۆڤێک لە سەختیدا دروست کراوە.*
 
@@ -25414,7 +25414,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 91. شەمس
 
-**ٱلشَّمْس** · Ash-Shams · مەککە · 15 ئایەت
+ٱلشَّمْس · Ash-Shams · مەککە · 15 ئایەت
 
 *سوێند بە خۆر و گەشی بەیانییەکەی، و گیانێک و ئەوەی ڕێکی خست.*
 
@@ -25486,7 +25486,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 92. لەیل
 
-**ٱللَّيْل** · Al-Layl · مەککە · 21 ئایەت
+ٱللَّيْل · Al-Layl · مەککە · 21 ئایەت
 
 *سوێند بە شەو کاتێک دادەپۆشێت، و ڕۆژ کاتێک دەگەشێتەوە — بەخشین و ھۆشیاریی خوا.*
 
@@ -25582,7 +25582,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 93. دوحا
 
-**ٱلضُّحَىٰ** · Ad-Duha · مەککە · 11 ئایەت
+ٱلضُّحَىٰ · Ad-Duha · مەککە · 11 ئایەت
 
 *سوێند بە ڕووناکی بەیانی: پەروەردگارەکەت بەجێی نەھێشتوویت، و ئەو ناڕازی نییە.*
 
@@ -25638,7 +25638,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 94. شەرح
 
-**ٱلشَّرْح** · Ash-Sharh · مەککە · 8 ئایەت
+ٱلشَّرْح · Ash-Sharh · مەککە · 8 ئایەت
 
 *ئایا سنگمان فراوان نەکرد، و بارەکەمان ھەڵگرت کە پشتت دەشکاند؟*
 
@@ -25682,7 +25682,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 95. تین
 
-**ٱلتِّين** · At-Tin · مەککە · 8 ئایەت
+ٱلتِّين · At-Tin · مەککە · 8 ئایەت
 
 *سوێند بە ھەنجیر و زەیتوون، و چیای سینا، و ئەم شارە ئەمینە.*
 
@@ -25726,7 +25726,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 96. عەلەق
 
-**ٱلْعَلَق** · Al-Alaq · مەککە · 19 ئایەت
+ٱلْعَلَق · Al-Alaq · مەککە · 19 ئایەت
 
 *بخوێنەرەوە، بە ناوی پەروەردگارەکەت کە دروستی کرد — مرۆڤی لە خوێنی مەییو دروست کرد.*
 
@@ -25816,7 +25816,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 97. قەدر
 
-**ٱلْقَدْر** · Al-Qadr · مەککە · 5 ئایەت
+ٱلْقَدْر · Al-Qadr · مەککە · 5 ئایەت
 
 *ئێمە لە شەوی قەدردا ناردمان — ئاشتییە، تا ھەڵھاتنی بەرەبەیان.*
 
@@ -25848,7 +25848,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 98. بەینە
 
-**ٱلْبَيِّنَة** · Al-Bayyinah · مەدینە · 8 ئایەت
+ٱلْبَيِّنَة · Al-Bayyinah · مەدینە · 8 ئایەت
 
 *ئەوانەی بێباوەڕن لە نێو خەڵکی کتێب و بتپەرستاندا نەدەبوو واز بھێنن.*
 
@@ -25892,7 +25892,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 99. زەلزەلە
 
-**ٱلزَّلْزَلَة** · Az-Zalzalah · مەدینە · 8 ئایەت
+ٱلزَّلْزَلَة · Az-Zalzalah · مەدینە · 8 ئایەت
 
 *کاتێک زەوی بە لەرزینەکەی دەلەرزێت، و بارەکانی دەردەھێنێت.*
 
@@ -25936,7 +25936,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 100. عادییات
 
-**ٱلْعَادِيَات** · Al-Adiyat · مەککە · 11 ئایەت
+ٱلْعَادِيَات · Al-Adiyat · مەککە · 11 ئایەت
 
 *سوێند بە ھێرشبەرەکانی ھەناسەکێش، پریشکدەر، کە لە بەرەبەیاندا ھێرش دەکەن.*
 
@@ -25992,7 +25992,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 101. قاریعە
 
-**ٱلْقَارِعَة** · Al-Qari'ah · مەککە · 11 ئایەت
+ٱلْقَارِعَة · Al-Qari'ah · مەککە · 11 ئایەت
 
 *کارەساتی لێدەر: ڕۆژێک خەڵک وەک پەروانەی بڵاوبوو دەبن، چیاکان وەک خوری شیکراوە.*
 
@@ -26048,7 +26048,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 102. تەکاسوور
 
-**ٱلتَّكَاثُر** · At-Takathur · مەککە · 8 ئایەت
+ٱلتَّكَاثُر · At-Takathur · مەککە · 8 ئایەت
 
 *کێبڕکێ لە زیادبوونی دنیاییدا سەرگەردانتان دەکات، تا سەردانی گۆڕەکان دەکەن.*
 
@@ -26092,7 +26092,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 103. عەسر
 
-**ٱلْعَصْر** · Al-Asr · مەککە · 3 ئایەت
+ٱلْعَصْر · Al-Asr · مەککە · 3 ئایەت
 
 *سوێند بە کات، مرۆڤ لە زیاندایە — جگە لەوانەی باوەڕیان ھێناوە، چاک دەکەن، و ئامۆژگاری ڕاستی و ئارامی دەکەن.*
 
@@ -26116,7 +26116,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 104. هومەزە
 
-**ٱلْهُمَزَة** · Al-Humazah · مەککە · 9 ئایەت
+ٱلْهُمَزَة · Al-Humazah · مەککە · 9 ئایەت
 
 *وای لە ھەموو پشتملەگۆیەک و لەکەدارکەرێک، کە سامان کۆ دەکاتەوە و دەژمێرێت.*
 
@@ -26164,7 +26164,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 105. فیل
 
-**ٱلْفِيل** · Al-Fil · مەککە · 5 ئایەت
+ٱلْفِيل · Al-Fil · مەککە · 5 ئایەت
 
 *ئایا نەتبینی پەروەردگارەکەت چی بە ھاوڕێیانی فیلەکە کرد؟*
 
@@ -26196,7 +26196,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 106. قورەیش
 
-**قُرَيْش** · Quraysh · مەککە · 4 ئایەت
+قُرَيْش · Quraysh · مەککە · 4 ئایەت
 
 *بۆ ئاسایشی قورەیش — گەشتەکانیان لە زستان و ھاویندا.*
 
@@ -26224,7 +26224,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 107. ماعوون
 
-**ٱلْمَاعُون** · Al-Ma'un · مەککە · 7 ئایەت
+ٱلْمَاعُون · Al-Ma'un · مەککە · 7 ئایەت
 
 *ئایا ئەوەت بینی کە ڕۆژی دادوەری ڕەت دەکاتەوە؟ ئەوە ئەوەیە کە ھەتیوەکە پاڵ دەداتەوە.*
 
@@ -26264,7 +26264,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 108. کەوسەر
 
-**ٱلْكَوْثَر** · Al-Kawthar · مەککە · 3 ئایەت
+ٱلْكَوْثَر · Al-Kawthar · مەککە · 3 ئایەت
 
 *ئێمە خۆشییەکی زۆرمان پێ دایت — کەواتە نوێژ بۆ پەروەردگارەکەت بکە و قوربانی بکە.*
 
@@ -26288,7 +26288,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 109. کافیروون
 
-**ٱلْكَافِرُون** · Al-Kafirun · مەککە · 6 ئایەت
+ٱلْكَافِرُون · Al-Kafirun · مەککە · 6 ئایەت
 
 *بڵێ: ئەی بێباوەڕەکان، ئەوەی ئێوە دەپەرستن من نایپەرستم.*
 
@@ -26324,7 +26324,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 110. نەسر
 
-**ٱلنَّصْر** · An-Nasr · مەدینە · 3 ئایەت
+ٱلنَّصْر · An-Nasr · مەدینە · 3 ئایەت
 
 *کاتێک یارمەتی خوا دێت، و سەرکەوتن، و دەبینیت خەڵک بە کۆمەڵ دەچنە ناو ئایینەکەوە.*
 
@@ -26348,7 +26348,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 111. مەسەد
 
-**ٱلْمَسَد** · Al-Masad · مەککە · 5 ئایەت
+ٱلْمَسَد · Al-Masad · مەککە · 5 ئایەت
 
 *دەستەکانی باوکی بڵێسە لەناو بچن — پیاوێکی ساماندار، ژنێک کە دار ھەڵدەگرێت.*
 
@@ -26380,7 +26380,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 112. ئیخلاس
 
-**ٱلْإِخْلَاص** · Al-Ikhlas · مەککە · 4 ئایەت
+ٱلْإِخْلَاص · Al-Ikhlas · مەککە · 4 ئایەت
 
 *بڵێ: ئەو خوایە، تاکە. خوا، بێنیازی ڕەھا. ئەو نە کەسی لێ بووە و نە ئەو لە کەس بووە.*
 
@@ -26408,7 +26408,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 113. فەلەق
 
-**ٱلْفَلَق** · Al-Falaq · مەککە · 5 ئایەت
+ٱلْفَلَق · Al-Falaq · مەککە · 5 ئایەت
 
 *بڵێ: پەنا دەبەم بۆ پەروەردگاری بەرەبەیان، لە خراپی ئەوەی دروستی کردووە.*
 
@@ -26440,7 +26440,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 114. ناس
 
-**ٱلنَّاس** · An-Nas · مەککە · 6 ئایەت
+ٱلنَّاس · An-Nas · مەککە · 6 ئایەت
 
 *بڵێ: پەنا دەبەم بۆ پەروەردگاری مرۆڤایەتی، پاشای مرۆڤایەتی، خوای مرۆڤایەتی.*
 
