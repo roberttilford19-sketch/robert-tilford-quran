@@ -3,14 +3,14 @@
 ### پنجابی نسخہ (شاہ مکھی)
 
 PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English manuscript by Robert Tilford.
-**ایس ایڈیشن بارے / About this edition:**
-- **بنیادی متن**: رابرٹ ٹلفورڈ دا درست کیتا ہویا انگریزی نسخہ (114 سورہ / 6,236 آیت); عربی متن آیت در آیت اسے نسخے توں نال رکھیا گیا اے۔ / Source: Robert Tilford’s corrected English master (114 surahs / 6,236 verses); Arabic placed verse by verse from the same master.
-- **طریقہ**: صرف قرآن — لفظ قرآن توں ای سمجھائے گئے نیں۔ زکات تے کوئی فیصد نہیں، کیوں جے قرآن کوئی فیصد نہیں دیندا; کوئی حدیث یا روایتی وادھا شامل نہیں۔ / Quran-alone: terms defined by the Quran itself; zakat carries NO percentage; no hadith/traditional additions.
-- **بولی**: سدھی، صاف، اج دی پنجابی — شاہ مکھی لپی وچ، مرکزی مجھی پیمانے تے؛ اک عام پڑھن والا آسانی نال سمجھ سکے۔ گرمکھی ایڈیشن وکھرا مستقبل دا سوال اے — ایتھے نہیں ورتیا گیا۔ / Plain modern Punjabi in Shahmukhi (Majhi standard); a Gurmukhi edition is a separate future question, not used here.
-- **درجہ**: Translated by Robert Tilford. © 2026 Robert Tilford.
-- **AI دا سہیوگ**: Prepared with AI assistance from the corrected English master.
-- **پہلا ترجمہ نہیں**: پنجابی قرآن پہلاں توں موجود نیں تے سماج وچ ورتے جاندے نیں۔ ایہہ صرف قرآن-طریقے والا سدھا پنجابی مسودہ اے، پہلا ترجمہ نہیں۔ / Punjabi Qurans already exist in community use; this is a Quran-alone plain-language draft, not a first translation.
-- **مفت دِتا**: ایہہ مسودہ مفت دِتا گیا اے؛ کاپیاں، سدھار تے ہور چنگے نسخے خوش آمدید نیں۔ / Freely given; copies, corrections, and better versions are welcomed.
+ایس ایڈیشن بارے / About this edition:
+- بنیادی متن: رابرٹ ٹلفورڈ دا درست کیتا ہویا انگریزی نسخہ (114 سورہ / 6,236 آیت); عربی متن آیت در آیت اسے نسخے توں نال رکھیا گیا اے۔ / Source: Robert Tilford’s corrected English master (114 surahs / 6,236 verses); Arabic placed verse by verse from the same master.
+- طریقہ: صرف قرآن — لفظ قرآن توں ای سمجھائے گئے نیں۔ زکات تے کوئی فیصد نہیں، کیوں جے قرآن کوئی فیصد نہیں دیندا; کوئی حدیث یا روایتی وادھا شامل نہیں۔ / Quran-alone: terms defined by the Quran itself; zakat carries NO percentage; no hadith/traditional additions.
+- بولی: سدھی، صاف، اج دی پنجابی — شاہ مکھی لپی وچ، مرکزی مجھی پیمانے تے؛ اک عام پڑھن والا آسانی نال سمجھ سکے۔ گرمکھی ایڈیشن وکھرا مستقبل دا سوال اے — ایتھے نہیں ورتیا گیا۔ / Plain modern Punjabi in Shahmukhi (Majhi standard); a Gurmukhi edition is a separate future question, not used here.
+- درجہ: Translated by Robert Tilford. © 2026 Robert Tilford.
+- AI دا سہیوگ: Prepared with AI assistance from the corrected English master.
+- پہلا ترجمہ نہیں: پنجابی قرآن پہلاں توں موجود نیں تے سماج وچ ورتے جاندے نیں۔ ایہہ صرف قرآن-طریقے والا سدھا پنجابی مسودہ اے، پہلا ترجمہ نہیں۔ / Punjabi Qurans already exist in community use; this is a Quran-alone plain-language draft, not a first translation.
+- مفت دِتا: ایہہ مسودہ مفت دِتا گیا اے؛ کاپیاں، سدھار تے ہور چنگے نسخے خوش آمدید نیں۔ / Freely given; copies, corrections, and better versions are welcomed.
 
 # فہرست
 
@@ -137,7 +137,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 1. الفاتحہ
 
-**ٱلْفَاتِحَة** · Al-Fatihah · مکہ · 7 آیتاں
+ٱلْفَاتِحَة · Al-Fatihah · مکہ · 7 آیتاں
 
 *ست بار بار دہرائی جان والیاں آیتاں جیہڑیاں ہر نماز نوں شروع کردیاں نے؛ تعریف، ہدایت تے سارے جہاناں دے رب نال اک عہد۔*
 
@@ -173,7 +173,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 2. البقرہ
 
-**ٱلْبَقَرَة** · Al-Baqarah · مدینہ · 286 آیتاں
+ٱلْبَقَرَة · Al-Baqarah · مدینہ · 286 آیتاں
 
 *سب توں لمی سورت؛ قانون، کہانی تے تخت والی آیت؛ اک جماعت لئی دستور جیہڑی ایمان لیاؤنا سکھ رہی اے۔*
 
@@ -1329,7 +1329,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 3. آل عمران
 
-**آلِ عِمْرَان** · Aal-Imran · مدینہ · 200 آیتاں
+آلِ عِمْرَان · Aal-Imran · مدینہ · 200 آیتاں
 
 *عمران دا ٹبر، مریم دی پیدائش، تے اللہ دی رسی نوں اکٹھے مضبوطی نال پھڑ کے رکھن دی سدا۔*
 
@@ -2141,7 +2141,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 4. النساء
 
-**ٱلنِّسَاء** · An-Nisa · مدینہ · 176 آیتاں
+ٱلنِّسَاء · An-Nisa · مدینہ · 176 آیتاں
 
 *حقوق، انصاف، تے عورتاں دی عزت، اک باب جیڑا کمزوراں تے یتیماں بارے اے۔*
 
@@ -2857,7 +2857,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 5. المائدہ
 
-**ٱلْمَائِدَة** · Al-Ma'idah · مدینہ · 120 آیتاں
+ٱلْمَائِدَة · Al-Ma'idah · مدینہ · 120 آیتاں
 
 *پھیلیا ہویا دسترخوان، حلال کھانا، سُگنداں پوریاں رکھنا، تے جیہڑا کم پچھلیاں وحیاں نے شروع کیتا سی اوہنوں پورا کرنا۔*
 
@@ -3353,7 +3353,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 6. الانعام
 
-**ٱلْأَنْعَام** · Al-An'am · مکہ · 165 آیتاں
+ٱلْأَنْعَام · Al-An'am · مکہ · 165 آیتاں
 
 *اللہ دی وحدانیت، آسماناں، مویشیاں تے ابراہیم دی سچ دی تلاش راہیں دلیلاں نال۔*
 
@@ -4025,7 +4025,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 7. الاعراف
 
-**ٱلْأَعْرَاف** · Al-A'raf · مکہ · 206 آیتاں
+ٱلْأَعْرَاف · Al-A'raf · مکہ · 206 آیتاں
 
 *جنت تے جہنم دے درمیان دیاں اچائیاں، تے آدم توں موسیٰ تک پیغمبراں دا لمبا سفر۔*
 
@@ -4863,7 +4863,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 8. الانفال
 
-**ٱلْأَنْفَال** · Al-Anfal · مدینہ · 75 آیتاں
+ٱلْأَنْفَال · Al-Anfal · مدینہ · 75 آیتاں
 
 *مال غنیمت، نظم و ضبط، تے پہلی وڈی لڑائی مگروں لڑائی دے اخلاق۔*
 
@@ -5175,7 +5175,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 9. التوبہ
 
-**ٱلتَّوْبَة** · At-Tawbah · مدینہ · 129 آیتاں
+ٱلتَّوْبَة · At-Tawbah · مدینہ · 129 آیتاں
 
 *توبہ ناں دی سورت، بنا بسم اللہ دے، منافقت، معاہدیاں تے مڑ آؤن بارے اک سخت گل۔*
 
@@ -5699,7 +5699,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 10. یونس
 
-**يُونُس** · Yunus · مکہ · 109 آیتاں
+يُونُس · Yunus · مکہ · 109 آیتاں
 
 *یونس تے اوہ قوم جہڑی سزا ڈگن توں پہلاں ایمان لے آئی — اوہ مہربانی جہڑی ٹھیک ویلے تے آندی اے۔*
 
@@ -6147,7 +6147,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 11. ہود
 
-**هُود** · Hud · مکہ · 123 آیتاں
+هُود · Hud · مکہ · 123 آیتاں
 
 *ہود تے تباہ ہویاں قوماں: اک تنبیہ کہ تکبر ہوا توں لمبا جی نہیں سکدا۔*
 
@@ -6651,7 +6651,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 12. یوسف
 
-**يُوسُف** · Yusuf · مکہ · 111 آیتاں
+يُوسُف · Yusuf · مکہ · 111 آیتاں
 
 *یوسف: سب توں سوہنی کہانی — جلاوطنی، صبر، تے اک ملاقات جہڑی پہلاں ای لکھی گئی سی۔*
 
@@ -7107,7 +7107,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 13. الرعد
 
-**ٱلرَّعْد** · Ar-Ra'd · مدینہ · 43 آیتاں
+ٱلرَّعْد · Ar-Ra'd · مدینہ · 43 آیتاں
 
 *گرج جو اللہ دی تعریف کردی اے — وحی مینہہ ورگی، تے دل جہڑے یاد وچ چین پاندے نیں۔*
 
@@ -7293,7 +7293,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 14. ابراہیم
 
-**إِبْرَاهِيم** · Ibrahim · مکہ · 52 آیتاں
+إِبْرَاهِيم · Ibrahim · مکہ · 52 آیتاں
 
 *ابراہیم دی اپنے بچیاں لئی دعا، تے ایہہ یاد دہانی کہ شکر نال نعمت ودھدی اے۔*
 
@@ -7513,7 +7513,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 15. الحجر
 
-**ٱلْحِجْر** · Al-Hijr · مکہ · 99 آیتاں
+ٱلْحِجْر · Al-Hijr · مکہ · 99 آیتاں
 
 *حجر دی پتھر بستی، پتھر والیاں دی کہانی وچ لپیٹی ہوئی اک نکی جہی مکی تنبیہ۔*
 
@@ -7921,7 +7921,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 16. النحل
 
-**ٱلنَّحْل** · An-Nahl · مکہ · 128 آیتاں
+ٱلنَّحْل · An-Nahl · مکہ · 128 آیتاں
 
 *مکھی، شہد دا چھتا، تے عام دنیا وچ نشانیاں دا اک باب۔*
 
@@ -8447,7 +8447,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 17. الاسراء
 
-**ٱلْإِسْرَاء** · Al-Isra · مکہ · 111 آیتاں
+ٱلْإِسْرَاء · Al-Isra · مکہ · 111 آیتاں
 
 *مقدس مسجد توں رات دا سفر، تے لکی ہوئی رکاوٹ والی آیت۔*
 
@@ -8905,7 +8905,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 18. الکہف
 
-**ٱلْكَهْف** · Al-Kahf · مکہ · 110 آیتاں
+ٱلْكَهْف · Al-Kahf · مکہ · 110 آیتاں
 
 *غار دے ساتھی، موسیٰ تے خضر، ذوالقرنین، ناامیدی دے خلاف تن کہانیاں۔*
 
@@ -9357,7 +9357,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 19. مریم
 
-**مَرْيَم** · Maryam · مکہ · 98 آیتاں
+مَرْيَم · Maryam · مکہ · 98 آیتاں
 
 *مریم: نرمی، کھجور دے رکھ تے جھولے وچ بولن والے بالاں دی اک سورت۔*
 
@@ -9763,7 +9763,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 20. طہ
 
-**طه** · Ta-Ha · مکہ · 135 آیتاں
+طه · Ta-Ha · مکہ · 135 آیتاں
 
 *طہ: اگ کول موسیٰ، ڈنڈا جو سپ بن جاندا اے، تے اللہ جو سبھ کجھ سنن والا اے۔*
 
@@ -10315,7 +10315,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 21. الانبیاء
 
-**ٱلْأَنْبِيَاء** · Al-Anbiya · مکہ · 112 آیتاں
+ٱلْأَنْبِيَاء · Al-Anbiya · مکہ · 112 آیتاں
 
 *نبی اک ای قوم طور — ہر قوم ول اک ڈراؤن والا بھیجیا گیا، ہر کہانی اک رحمت۔*
 
@@ -10775,7 +10775,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 22. الحج
 
-**ٱلْحَجّ** · Al-Hajj · مدینہ · 78 آیتاں
+ٱلْحَجّ · Al-Hajj · مدینہ · 78 آیتاں
 
 *حج: رسم، قربانی، تے اک تقریر کہ سارا جسم اٹھایا جائے گا۔*
 
@@ -11103,7 +11103,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 23. المؤمنون
 
-**ٱلْمُؤْمِنُون** · Al-Mu'minun · مکہ · 118 آیتاں
+ٱلْمُؤْمِنُون · Al-Mu'minun · مکہ · 118 آیتاں
 
 *ایمان والے جیہڑے نماتا نال ٹردے نے، امانتاں دا خیال رکھدے نے تے جنت دے وارث ہوندے نے۔*
 
@@ -11587,7 +11587,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 24. النور
 
-**ٱلنُّور** · An-Nur · مدینہ · 64 آیتاں
+ٱلنُّور · An-Nur · مدینہ · 64 آیتاں
 
 *روشنی: اللہ اسماناں تے زمین دی روشنی اے، اک آلا وچ اک دیوا۔*
 
@@ -11855,7 +11855,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 25. الفرقان
 
-**ٱلْفُرْقَان** · Al-Furqan · مکہ · 77 آیتاں
+ٱلْفُرْقَان · Al-Furqan · مکہ · 77 آیتاں
 
 *عقیدہ جیہڑا سچّ نوں جھوٹ توں وکھ کردا اے، تے اوہ بندہ جیہڑا رات نوں نماز پڑھدا اے۔*
 
@@ -12177,7 +12177,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 26. الشعراء
 
-**ٱلشُّعَرَاء** · Ash-Shu'ara · مکہ · 227 آیتاں
+ٱلشُّعَرَاء · Ash-Shu'ara · مکہ · 227 آیتاں
 
 *شاعراں تے فرعون دا ڈبنا، موسیٰ دی کہانی لمبی دسی گئی اے۔*
 
@@ -13097,7 +13097,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 27. النمل
 
-**ٱلنَّمْل** · An-Naml · مکہ · 93 آیتاں
+ٱلنَّمْل · An-Naml · مکہ · 93 آیتاں
 
 *کیڑیاں، سلیمان دی بادشاہی، تے اک ہدہد جیہنوں اک ملکہ لبھی جو سورج نوں پوجدی سی۔*
 
@@ -13483,7 +13483,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 28. القصص
 
-**ٱلْقَصَص** · Al-Qasas · مکہ · 88 آیتاں
+ٱلْقَصَص · Al-Qasas · مکہ · 88 آیتاں
 
 *مصر وچ موسیٰ دیاں داستاناں، اک سوٹی، اک ماں، تے اک ظالم جیہڑا نہیں ویکھدا سی۔*
 
@@ -13847,7 +13847,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 29. العنکبوت
 
-**ٱلْعَنْكَبُوت** · Al-Ankabut · مکہ · 69 آیتاں
+ٱلْعَنْكَبُوت · Al-Ankabut · مکہ · 69 آیتاں
 
 *مکڑی دا گھر؛ سبھ گھراں وچوں سبھ توں کمزور گھر، تے اوہناں لوکاں دا صبر جیہڑے آزمائے جاندے نیں۔*
 
@@ -14135,7 +14135,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 30. الروم
 
-**ٱلرُّوم** · Ar-Rum · مکہ · 60 آیتاں
+ٱلرُّوم · Ar-Rum · مکہ · 60 آیتاں
 
 *رومی ہار گئے ؛ تے وعدہ کہ اوہ جلدی جتن گے۔ تریخ وچ اک نشانی۔*
 
@@ -14387,7 +14387,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 31. لقمان
 
-**لُقْمَان** · Luqman · مکہ · 34 آیتاں
+لُقْمَان · Luqman · مکہ · 34 آیتاں
 
 *لقمان دی اپنے پتر نوں نصیحت؛ اللہ نال کسے نوں شریک نہ ٹھہرا، تے نرمی نال چل۔*
 
@@ -14535,7 +14535,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 32. السجدہ
 
-**ٱلسَّجْدَة** · As-Sajdah · مکہ · 30 آیتاں
+ٱلسَّجْدَة · As-Sajdah · مکہ · 30 آیتاں
 
 *سجدہ؛ مرحلیاں وچ بناوٹ، تے اک آیت جیہدے سامنے ایمان والا ڈگ پیندا اے۔*
 
@@ -14669,7 +14669,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 33. الاحزاب
 
-**ٱلْأَحْزَاب** · Al-Ahzab · مدینہ · 73 آیتاں
+ٱلْأَحْزَاب · Al-Ahzab · مدینہ · 73 آیتاں
 
 *خندق اتے اتحادی ؛ ہمت، پیغمبر دا گھر، تے اک جیوندی مثال۔*
 
@@ -14973,7 +14973,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 34. سبا
 
-**سَبَأ** · Saba · مکہ · 54 آیتاں
+سَبَأ · Saba · مکہ · 54 آیتاں
 
 *سبا دا باغ، ہد ہد دی خبر الٹ گئی، تے شکر جیہڑا نعمت نوں جان توں روکدا اے۔*
 
@@ -15201,7 +15201,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 35. فاطر
 
-**فَاطِر** · Fatir · مکہ · 45 آیتاں
+فَاطِر · Fatir · مکہ · 45 آیتاں
 
 *اسماناں دا پیدا کرن والا ؛ کھمباں والے فرشتے، تے کوئی بوجھ چکن والا دوجے دا بوجھ نہیں چکدا۔*
 
@@ -15393,7 +15393,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 36. یس
 
-**يس** · Ya-Sin · مکہ · 83 آیتاں
+يس · Ya-Sin · مکہ · 83 آیتاں
 
 *یا سین؛ قرآن دا دل ؛ اک شہر، دو رسول، تے رب دا لفظ وجوں امن۔*
 
@@ -15737,7 +15737,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 37. الصفت
 
-**ٱلصَّافَّات** · As-Saffat · مکہ · 182 آیتاں
+ٱلصَّافَّات · As-Saffat · مکہ · 182 آیتاں
 
 *قطاراں وچ کھلوتے ہوئے؛ اک آسمانی جلوس، تے ابراہیم تے قربانی دی کہانی۔*
 
@@ -16477,7 +16477,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 38. ص
 
-**ص** · Sad · مکہ · 88 آیتاں
+ص · Sad · مکہ · 88 آیتاں
 
 *ص؛ داؤد جج، سلیمان شکر گزار، تے بھٹکن والیاں پچھے نہ چلن دی یاد دہانی۔*
 
@@ -16843,7 +16843,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 39. الزمر
 
-**ٱلزُّمَر** · Az-Zumar · مکہ · 75 آیتاں
+ٱلزُّمَر · Az-Zumar · مکہ · 75 آیتاں
 
 *ٹولیاں وچ جنت وچ وڑدے ٹولے، تے جنہاں نے زیادتی کیتی اوہناں لئی امید دی آیت۔*
 
@@ -17155,7 +17155,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 40. غافر
 
-**غَافِر** · Ghafir · مکہ · 85 آیتاں
+غَافِر · Ghafir · مکہ · 85 آیتاں
 
 *معاف کرن والا؛ فرعون دے گھر وچ اک ایمان والا جیہڑا بولیا جدوں چپ رہنا سوکھا سی۔*
 
@@ -17507,7 +17507,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 41. فصلت
 
-**فُصِّلَت** · Fussilat · مکہ · 54 آیتاں
+فُصِّلَت · Fussilat · مکہ · 54 آیتاں
 
 *تفصیل نال بیان کیتیاں آیتاں، نشانیاں کھول کے سمجھائیاں، تے اک قوم جیہڑی آکھدی اے کہ ساڈے دل پردیاں ہیٹھ نیں۔*
 
@@ -17737,7 +17737,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 42. الشوری
 
-**ٱلشُّورَىٰ** · Ash-Shura · مکہ · 53 آیتاں
+ٱلشُّورَىٰ · Ash-Shura · مکہ · 53 آیتاں
 
 *مشورہ؛ ایمان والیاں دا معاملہ اوہناں دے آپس دے مشورے نال طے ہوندا اے۔*
 
@@ -17961,7 +17961,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 43. الزخرف
 
-**ٱلزُّخْرُف** · Az-Zukhruf · مکہ · 89 آیتاں
+ٱلزُّخْرُف · Az-Zukhruf · مکہ · 89 آیتاں
 
 *سونے دیاں سجاوٹاں جیہڑیاں نہیں رہندیاں، تے قرآن اک صاف عربی وچ آسان بنایا گیا۔*
 
@@ -18329,7 +18329,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 44. الدخان
 
-**ٱلدُّخَان** · Ad-Dukhan · مکہ · 59 آیتاں
+ٱلدُّخَان · Ad-Dukhan · مکہ · 59 آیتاں
 
 *دھواں جیہڑا لوکاں نوں ڈھک لے گا، اک ڈراوا، تے موسیٰ اک ظالم ول بھیجیا گیا۔*
 
@@ -18577,7 +18577,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 45. الجاثیہ
 
-**ٱلْجَاثِيَة** · Al-Jathiyah · مکہ · 37 آیتاں
+ٱلْجَاثِيَة · Al-Jathiyah · مکہ · 37 آیتاں
 
 *گوڈیاں اتے بیٹھیاں قوماں، ہر جماعت اپنے حساب ول بلائی گئی۔*
 
@@ -18737,7 +18737,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 46. الاحقاف
 
-**ٱلْأَحْقَاف** · Al-Ahqaf · مکہ · 35 آیتاں
+ٱلْأَحْقَاف · Al-Ahqaf · مکہ · 35 آیتاں
 
 *احقاف دیاں ریت دیاں ٹبیاں، تے اک پتر جیہنے آکھیا، مینوں جی اٹھن دی تبلیغ نہ کرو۔*
 
@@ -18889,7 +18889,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 47. محمد
 
-**مُحَمَّد** · Muhammad · مدینہ · 38 آیتاں
+مُحَمَّد · Muhammad · مدینہ · 38 آیتاں
 
 *محمد، جیہڑے ایمان لیاوندے تے چنگا کردے نے، تے جنت وچ وعدہ کیتا گیا دریا۔*
 
@@ -19053,7 +19053,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 48. الفتح
 
-**ٱلْفَتْح** · Al-Fath · مدینہ · 29 آیتاں
+ٱلْفَتْح · Al-Fath · مدینہ · 29 آیتاں
 
 *اک کھلی جت دتی گئی، تے درخت ہیٹھ کیتا گیا اوہ عہد جیہڑا اللہ نوں پسند آیا۔*
 
@@ -19181,7 +19181,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 49. الحجرات
 
-**ٱلْحُجُرَات** · Al-Hujurat · مدینہ · 18 آیتاں
+ٱلْحُجُرَات · Al-Hujurat · مدینہ · 18 آیتاں
 
 *اندرلے کمرے، اپنی آواز ہیٹھ رکھو، تے اک قوم دا مذاق نہ اڈاؤ جیہڑی تہاڈے نالوں چنگی ہو سکدی اے۔*
 
@@ -19265,7 +19265,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 50. ق
 
-**ق** · Qaf · مکہ · 45 آیتاں
+ق · Qaf · مکہ · 45 آیتاں
 
 *قاف، قرآن اک یاد دہانی اے، تے اسیں انسان دے اوہدی شاہ رگ نالوں وی نیڑے ہاں۔*
 
@@ -19457,7 +19457,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 51. الذاریت
 
-**ٱلذَّارِيَات** · Adh-Dhariyat · مکہ · 60 آیتاں
+ٱلذَّارِيَات · Adh-Dhariyat · مکہ · 60 آیتاں
 
 *کھلارن والیاں ہواواں — اوہناں دی سونہہ جیہڑیاں کھلاردیاں نیں، اک وعدہ کہ وعدہ سچا اے۔*
 
@@ -19709,7 +19709,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 52. الطور
 
-**ٱلطُّور** · At-Tur · مکہ · 49 آیتاں
+ٱلطُّور · At-Tur · مکہ · 49 آیتاں
 
 *پہاڑ: اک پہاڑ، اک لکھی ہوئی کتاب، تے اوہ گھر جیہدے وچ آیا جاندا اے۔*
 
@@ -19917,7 +19917,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 53. النجم
 
-**ٱلنَّجْم** · An-Najm · مکہ · 62 آیتاں
+ٱلنَّجْم · An-Najm · مکہ · 62 آیتاں
 
 *تارا جدوں ڈبدا اے — اک نظارہ جیہنے جھوٹھ نہیں آکھیا، تے اک آخری سجدہ۔*
 
@@ -20179,7 +20179,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 54. القمر
 
-**ٱلْقَمَر** · Al-Qamar · مکہ · 55 آیتاں
+ٱلْقَمَر · Al-Qamar · مکہ · 55 آیتاں
 
 *چن نشانی طور پھٹیا، تے دہرایا جان والا سوال: تدوں میریاں چیتاونیاں کیویں سن؟*
 
@@ -20411,7 +20411,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 55. الرحمن
 
-**ٱلرَّحْمَٰن** · Ar-Rahman · مدینہ · 78 آیتاں
+ٱلرَّحْمَٰن · Ar-Rahman · مدینہ · 78 آیتاں
 
 *رحم والے نے قرآن سکھایا — تسیں اپنے رب دیاں کنیاں نعمتاں نوں جھٹلاؤ گے؟*
 
@@ -20735,7 +20735,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 56. الواقعہ
 
-**ٱلْوَاقِعَة** · Al-Waqi'ah · مکہ · 96 آیتاں
+ٱلْوَاقِعَة · Al-Waqi'ah · مکہ · 96 آیتاں
 
 *یقینی آؤن والی جیہنوں کوئی جھٹلا نہیں سکدا: تین ٹولیاں، تے بیری دے درختاں وچکار آرام۔*
 
@@ -21131,7 +21131,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 57. الحدید
 
-**ٱلْحَدِيد** · Al-Hadid · مدینہ · 29 آیتاں
+ٱلْحَدِيد · Al-Hadid · مدینہ · 29 آیتاں
 
 *لوہا، طاقت نال بھیجیا گیا — تے اک نور جیہڑا اللہ دیندا اے جیہنوں چاہے۔*
 
@@ -21259,7 +21259,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 58. المجادلہ
 
-**ٱلْمُجَادِلَة** · Al-Mujadila · مدینہ · 22 آیتاں
+ٱلْمُجَادِلَة · Al-Mujadila · مدینہ · 22 آیتاں
 
 *جھگڑا کرن والی عورت: اللہ نے اوہدے لفظ سنے نیں جیہڑی تیرے نال جھگڑا کردی اے۔*
 
@@ -21359,7 +21359,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 59. الحشر
 
-**ٱلْحَشْر** · Al-Hashr · مدینہ · 24 آیتاں
+ٱلْحَشْر · Al-Hashr · مدینہ · 24 آیتاں
 
 *جلاوطن لوکاں دا اکٹھ — تے اک باب جیہڑا ٹٹے ہوئے عہد دے بندھن کٹدا اے۔*
 
@@ -21467,7 +21467,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 60. الممتحنہ
 
-**ٱلْمُمْتَحَنَة** · Al-Mumtahanah · مدینہ · 13 آیتاں
+ٱلْمُمْتَحَنَة · Al-Mumtahanah · مدینہ · 13 آیتاں
 
 *اوہ عورت جنہوں پرکھیا جاوے؛ جیویں ایمان والیاں عورتاں مہاجر بن کے آؤن، اوہناں دے ایمان دی پرکھ کرو۔*
 
@@ -21531,7 +21531,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 61. الصف
 
-**ٱلصَّفّ** · As-Saff · مدینہ · 14 آیتاں
+ٱلصَّفّ · As-Saff · مدینہ · 14 آیتاں
 
 *اک صف جیویں ٹھوس دیوار — تسیں اوہ کیوں آکھدے او جو تسیں کردے نہیں؟*
 
@@ -21599,7 +21599,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 62. الجمعہ
 
-**ٱلْجُمُعَة** · Al-Jumu'ah · مدینہ · 11 آیتاں
+ٱلْجُمُعَة · Al-Jumu'ah · مدینہ · 11 آیتاں
 
 *جمعہ؛ جدوں پکار آوے تے تجارت چھڈ دو، تے اللہ نوں بہتا یاد کرو۔*
 
@@ -21655,7 +21655,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 63. المنافقون
 
-**ٱلْمُنَافِقُون** · Al-Munafiqun · مدینہ · 11 آیتاں
+ٱلْمُنَافِقُون · Al-Munafiqun · مدینہ · 11 آیتاں
 
 *منافق جیہڑے آکھدے سن، «اوہناں اتے خرچ نہ کرو جیہڑے رسول دے نال نیں۔»*
 
@@ -21711,7 +21711,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 64. التغابن
 
-**ٱلتَّغَابُن** · At-Taghabun · مدینہ · 18 آیتاں
+ٱلتَّغَابُن · At-Taghabun · مدینہ · 18 آیتاں
 
 *جس دن دل کھولے جان گے اوہدے دن آپسی نقصان تے فیدا۔*
 
@@ -21795,7 +21795,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 65. الطلاق
 
-**ٱلطَّلَاق** · At-Talaq · مدینہ · 12 آیتاں
+ٱلطَّلَاق · At-Talaq · مدینہ · 12 آیتاں
 
 *عزت نال طلاق؛ انتظار کرو، گواہ بناؤ، تے اللہ دے رستے نوں اوکھا نہ بناؤ۔*
 
@@ -21855,7 +21855,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 66. التحریم
 
-**ٱلتَّحْرِيم** · At-Tahrim · مدینہ · 12 آیتاں
+ٱلتَّحْرِيم · At-Tahrim · مدینہ · 12 آیتاں
 
 *حرام کرن بارے؛ توں اوہ کیوں حرام کردا ایں جو اللہ نے حلال کیتا اے، خوش کرن لئی؟*
 
@@ -21915,7 +21915,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 67. الملک
 
-**ٱلْمُلْك** · Al-Mulk · مکہ · 30 آیتاں
+ٱلْمُلْك · Al-Mulk · مکہ · 30 آیتاں
 
 *اوہ مبارک اے جیہدے ہتھ وچ بادشاہی اے — جنہے موت تے زندگی پیدا کیتی تاں جو اوہ توانوں آزمائے۔*
 
@@ -22047,7 +22047,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 68. القلم
 
-**ٱلْقَلَم** · Al-Qalam · مکہ · 52 آیتاں
+ٱلْقَلَم · Al-Qalam · مکہ · 52 آیتاں
 
 *ن۔ قلم دی قسم تے جو اوہ لکھدے نیں — عظیم الشان کردار۔*
 
@@ -22267,7 +22267,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 69. الحاقہ
 
-**ٱلْحَاقَّة** · Al-Haqqah · مکہ · 52 آیتاں
+ٱلْحَاقَّة · Al-Haqqah · مکہ · 52 آیتاں
 
 *ناگزیر حقیقت؛ اک دن جدوں زمین تے پہاڑ چُکے جان گے تے چور چور کر دتے جان گے۔*
 
@@ -22487,7 +22487,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 70. المعارج
 
-**ٱلْمَعَارِج** · Al-Ma'arij · مکہ · 44 آیتاں
+ٱلْمَعَارِج · Al-Ma'arij · مکہ · 44 آیتاں
 
 *اک پوڑھی جیہدے اتے فرشتے پنجاہ ہزار سال دے دن وچ چڑھدے نیں۔*
 
@@ -22675,7 +22675,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 71. نوح
 
-**نُوح** · Nuh · مکہ · 28 آیتاں
+نُوح · Nuh · مکہ · 28 آیتاں
 
 *نوح جیہڑا رات دن پکاردا رہیا، تے اک قوم جیہڑی انگلاں کناں وچ رکھدی اے۔*
 
@@ -22799,7 +22799,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 72. الجن
 
-**ٱلْجِنّ** · Al-Jinn · مکہ · 28 آیتاں
+ٱلْجِنّ · Al-Jinn · مکہ · 28 آیتاں
 
 *جناں دے اک ٹولے نے قرآن سنیا تے اپنی قوم ول ڈراؤن والے بن کے مڑیا۔*
 
@@ -22923,7 +22923,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 73. المزمل
 
-**ٱلْمُزَّمِّل** · Al-Muzzammil · مکہ · 20 آیتاں
+ٱلْمُزَّمِّل · Al-Muzzammil · مکہ · 20 آیتاں
 
 *اے کمبل وچ لپٹیا ہویا؛ رات نماز لئی کھڑا ہو، ادھے توں تھوڑا گھٹ۔*
 
@@ -23015,7 +23015,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 74. المدثر
 
-**ٱلْمُدَّثِّر** · Al-Muddaththir · مکہ · 56 آیتاں
+ٱلْمُدَّثِّر · Al-Muddaththir · مکہ · 56 آیتاں
 
 *اے چادر وچ لپٹیا ہویا؛ اٹھ تے ڈراؤ۔ اپنے رب دی بڑائی بیان کر، تے ہر گندگی توں بچ۔*
 
@@ -23251,7 +23251,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 75. القیامہ
 
-**ٱلْقِيَامَة** · Al-Qiyamah · مکہ · 40 آیتاں
+ٱلْقِيَامَة · Al-Qiyamah · مکہ · 40 آیتاں
 
 *جس دن انسان اپنے خلاف آپ گواہ ہووے گا، بھاویں اوہ اپنے بہانے پیش کرے۔*
 
@@ -23423,7 +23423,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 76. الانسان
 
-**ٱلْإِنْسَان** · Al-Insan · مدینہ · 31 آیتاں
+ٱلْإِنْسَان · Al-Insan · مدینہ · 31 آیتاں
 
 *انسان جلدی وچ بنایا گیا — پھر اونھوں ہدایت دتی گئی، پھر اونھوں اوکھی چڑھائی چنن لئی چھڈ دتا گیا۔*
 
@@ -23559,7 +23559,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 77. المرسلات
 
-**ٱلْمُرْسَلَات** · Al-Mursalat · مکہ · 50 آیتاں
+ٱلْمُرْسَلَات · Al-Mursalat · مکہ · 50 آیتاں
 
 *اوہناں دے ناں نال جیہڑے اک مگروں اک بھیجے گئے — اک دن جدوں اوہناں نوں بولن دی اجازت نہیں دتی جاوے گی۔*
 
@@ -23771,7 +23771,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 78. النباء
 
-**ٱلنَّبَأ** · An-Naba · مکہ · 40 آیتاں
+ٱلنَّبَأ · An-Naba · مکہ · 40 آیتاں
 
 *اوہ کس بارے پچھ رہے نے؟ اوس وڈی خبر بارے، جیہدے بارے اوہ وکھ وکھ رائے رکھدے نے۔*
 
@@ -23943,7 +23943,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 79. النازعات
 
-**ٱلنَّازِعَات** · An-Nazi'at · مکہ · 46 آیتاں
+ٱلنَّازِعَات · An-Nazi'at · مکہ · 46 آیتاں
 
 *اوہناں دی قسم جیہڑے زور نال کھچدے نے، تے اوہناں دی جیہڑے ہولی ہولی کڈھدے نے۔*
 
@@ -24139,7 +24139,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 80. عبس
 
-**عَبَسَ** · Abasa · مکہ · 42 آیتاں
+عَبَسَ · Abasa · مکہ · 42 آیتاں
 
 *اونہے مونھ وگاڑیا تے پٹھ موڑی جدوں اننھا اوہدے کول آیا — اک سبق کہ کون دھیان جوگا اے۔*
 
@@ -24319,7 +24319,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 81. التکویر
 
-**ٱلتَّكْوِير** · At-Takwir · مکہ · 29 آیتاں
+ٱلتَّكْوِير · At-Takwir · مکہ · 29 آیتاں
 
 *جدوں سورج الٹایا جاوے گا تے تارے ڈگن گے، ہر جان جانے گی کہ اوہنے کی تیار کیتا اے۔*
 
@@ -24447,7 +24447,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 82. الانفطار
 
-**ٱلْإِنْفِطَار** · Al-Infitar · مکہ · 19 آیتاں
+ٱلْإِنْفِطَار · Al-Infitar · مکہ · 19 آیتاں
 
 *جدوں آسمان پھٹے گا، تے تارے بکھر جان گے، اک جان جانے گی کہ اوہنے کی اگے بھیجیا اے۔*
 
@@ -24535,7 +24535,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 83. المطففین
 
-**ٱلْمُطَفِّفِين** · Al-Mutaffifin · مکہ · 36 آیتاں
+ٱلْمُطَفِّفِين · Al-Mutaffifin · مکہ · 36 آیتاں
 
 *اوہناں ڈنڈی مارن والیاں لئی تباہی اے جیہڑے پورا ناپ لیندے نے تے دوجیاں لئی ناپن ویلے گھٹ دیندے نے۔*
 
@@ -24691,7 +24691,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 84. الانشقاق
 
-**ٱلْإِنْشِقَاق** · Al-Inshiqaq · مکہ · 25 آیتاں
+ٱلْإِنْشِقَاق · Al-Inshiqaq · مکہ · 25 آیتاں
 
 *جدوں آسمان پھٹے گا تے اپنے رب دی سنے گا — جیویں اونھوں کرنا ای پیندا اے۔*
 
@@ -24805,7 +24805,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 85. البروج
 
-**ٱلْبُرُوج** · Al-Buruj · مکہ · 22 آیتاں
+ٱلْبُرُوج · Al-Buruj · مکہ · 22 آیتاں
 
 *برجاں والے آسمان دی قسم، تے اک وعدہ کیتے دن دی — ٹوئے والے لوک۔*
 
@@ -24905,7 +24905,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 86. الطارق
 
-**ٱلطَّارِق** · At-Tariq · مکہ · 17 آیتاں
+ٱلطَّارِق · At-Tariq · مکہ · 17 آیتاں
 
 *آسمان دی قسم تے رات نوں آؤن والے دی: اک چمکدا تارا، تے اک جان جیہدے اتے نگران اے۔*
 
@@ -24985,7 +24985,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 87. الاعلی
 
-**ٱلْأَعْلَىٰ** · Al-A'la · مکہ · 19 آیتاں
+ٱلْأَعْلَىٰ · Al-A'la · مکہ · 19 آیتاں
 
 *اپنے رب دے ناں دی پاکی بیان کر، جیہڑا سب توں اچا اے، جیہنے بنایا تے ٹھیک انداز کیتا۔*
 
@@ -25073,7 +25073,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 88. الغاشیہ
 
-**ٱلْغَاشِيَة** · Al-Ghashiyah · مکہ · 26 آیتاں
+ٱلْغَاشِيَة · Al-Ghashiyah · مکہ · 26 آیتاں
 
 *کی تینوں ڈھکن والے واقعے دی خبر اپڑی اے؟ اوس دن چہرے جھکے ہون گے، یا چمکدے۔*
 
@@ -25189,7 +25189,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 89. الفجر
 
-**ٱلْفَجْر** · Al-Fajr · مکہ · 30 آیتاں
+ٱلْفَجْر · Al-Fajr · مکہ · 30 آیتاں
 
 *سویر دی قسم، تے دس راتاں دی، تے جوڑا تے اکلا۔*
 
@@ -25321,7 +25321,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 90. البلد
 
-**ٱلْبَلَد** · Al-Balad · مکہ · 20 آیتاں
+ٱلْبَلَد · Al-Balad · مکہ · 20 آیتاں
 
 *میں ایس شہر دی قسم کھاندا آں — اک انسان جیہڑا اوکھ وچ بنایا گیا۔*
 
@@ -25413,7 +25413,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 91. الشمس
 
-**ٱلشَّمْس** · Ash-Shams · مکہ · 15 آیتاں
+ٱلشَّمْس · Ash-Shams · مکہ · 15 آیتاں
 
 *سورج دی قسم تے اوہدی سویر دی چمک دی، تے اک جان دی تے جیہنے اونھوں ٹھیک انداز کیتا۔*
 
@@ -25485,7 +25485,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 92. اللیل
 
-**ٱللَّيْل** · Al-Layl · مکہ · 21 آیتاں
+ٱللَّيْل · Al-Layl · مکہ · 21 آیتاں
 
 *رات دی قسم جدوں اوہ لُک جاندی اے، تے دن دی جدوں اوہ چمکدا اے — دینا تے اللہ توں ڈرنا۔*
 
@@ -25581,7 +25581,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 93. الضحی
 
-**ٱلضُّحَىٰ** · Ad-Duha · مکہ · 11 آیتاں
+ٱلضُّحَىٰ · Ad-Duha · مکہ · 11 آیتاں
 
 *سویر دی روشنی دی قسم: تیرے رب نے تینوں نہیں چھڈیا، تے نہ اوہ تیتھوں ناراض اے۔*
 
@@ -25637,7 +25637,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 94. الشرح
 
-**ٱلشَّرْح** · Ash-Sharh · مکہ · 8 آیتاں
+ٱلشَّرْح · Ash-Sharh · مکہ · 8 آیتاں
 
 *کیا اساں تیرا سینہ نہیں کھولیا، تے اوہ بوجھ نہیں لاہیا جیہڑا تیری کمر توڑ رہیا سی؟*
 
@@ -25681,7 +25681,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 95. التین
 
-**ٱلتِّين** · At-Tin · مکہ · 8 آیتاں
+ٱلتِّين · At-Tin · مکہ · 8 آیتاں
 
 *انجیر تے زیتون دی قسم، تے کوہ سینا، تے ایہہ امن والا شہر۔*
 
@@ -25725,7 +25725,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 96. العلق
 
-**ٱلْعَلَق** · Al-Alaq · مکہ · 19 آیتاں
+ٱلْعَلَق · Al-Alaq · مکہ · 19 آیتاں
 
 *پڑھ، اپنے رب دے ناں نال جیہنے پیدا کیتا — انسان نوں جمے ہوئے خون توں پیدا کیتا۔*
 
@@ -25815,7 +25815,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 97. القدر
 
-**ٱلْقَدْر** · Al-Qadr · مکہ · 5 آیتاں
+ٱلْقَدْر · Al-Qadr · مکہ · 5 آیتاں
 
 *اساں ایہنوں فیصلے دی رات وچ تھلے گھلیا — ایہہ امن ای امن اے، فجر طلوع ہوڻ تک۔*
 
@@ -25847,7 +25847,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 98. البینہ
 
-**ٱلْبَيِّنَة** · Al-Bayyinah · مدینہ · 8 آیتاں
+ٱلْبَيِّنَة · Al-Bayyinah · مدینہ · 8 آیتاں
 
 *کتاب والیاں تے بت پوجن والیاں وچوں جیہڑے نہیں مندے، اوہ باز نہیں آئے۔*
 
@@ -25891,7 +25891,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 99. الزلزال
 
-**ٱلزَّلْزَلَة** · Az-Zalzalah · مدینہ · 8 آیتاں
+ٱلزَّلْزَلَة · Az-Zalzalah · مدینہ · 8 آیتاں
 
 *جدوں زمین اپنے بھوچال نال ہلائی جائے گی، تے اوہ اپنے بوجھ باہر کڈھے گی۔*
 
@@ -25935,7 +25935,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 100. العادیات
 
-**ٱلْعَادِيَات** · Al-Adiyat · مکہ · 11 آیتاں
+ٱلْعَادِيَات · Al-Adiyat · مکہ · 11 آیتاں
 
 *ہانپدے دوڑن والیاں دی قسم، چنگیاڑیاں کڈھدے، سویرے حملہ کردے۔*
 
@@ -25991,7 +25991,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 101. القارعہ
 
-**ٱلْقَارِعَة** · Al-Qari'ah · مکہ · 11 آیتاں
+ٱلْقَارِعَة · Al-Qari'ah · مکہ · 11 آیتاں
 
 *دہلا دین والی مصیبت: اک دن لوک کھلرے ہوئے پتنگیاں وانگ ہوڻ گے، پہاڑ پھمبے ہوئے اون وانگ۔*
 
@@ -26047,7 +26047,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 102. التکاثر
 
-**ٱلتَّكَاثُر** · At-Takathur · مکہ · 8 آیتاں
+ٱلتَّكَاثُر · At-Takathur · مکہ · 8 آیتاں
 
 *ودھ مال دی دوڑ تہانوں غافل کر دیندی اے، جدوں تک تسیں قبراں تک نہیں پہنچ جاندے۔*
 
@@ -26091,7 +26091,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 103. العصر
 
-**ٱلْعَصْر** · Al-Asr · مکہ · 3 آیتاں
+ٱلْعَصْر · Al-Asr · مکہ · 3 آیتاں
 
 *ویلہے دی قسم، انسان گھاٹے وچ اے — سوائے اوہناں دے جیہڑے ایمان لیائے، نیک کم کیتے، تے سچ تے صبر دی صلاح دتی۔*
 
@@ -26115,7 +26115,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 104. الهمزہ
 
-**ٱلْهُمَزَة** · Al-Humazah · مکہ · 9 آیتاں
+ٱلْهُمَزَة · Al-Humazah · مکہ · 9 آیتاں
 
 *تباہی اے ہر پچھے گل کرن والے، عیب کڈھن والے لئی، جیہڑا مال جوڑدا اے تے اوہنوں گندا اے۔*
 
@@ -26163,7 +26163,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 105. الفیل
 
-**ٱلْفِيل** · Al-Fil · مکہ · 5 آیتاں
+ٱلْفِيل · Al-Fil · مکہ · 5 آیتاں
 
 *کیا توں نہیں ویکھیا تیرے رب نے ہاتھی والیاں نال کی کیتا؟*
 
@@ -26195,7 +26195,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 106. قریش
 
-**قُرَيْش** · Quraysh · مکہ · 4 آیتاں
+قُرَيْش · Quraysh · مکہ · 4 آیتاں
 
 *قریش دی سلامتی لئی — اوہناں دے سردی تے گرمی دے سفراں لئی۔*
 
@@ -26223,7 +26223,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 107. الماعون
 
-**ٱلْمَاعُون** · Al-Ma'un · مکہ · 7 آیتاں
+ٱلْمَاعُون · Al-Ma'un · مکہ · 7 آیتاں
 
 *کیا توں اوہنوں ویکھیا جیہڑا فیصلے نوں جھٹلاؤندا اے؟ اوہ ای یتیم نوں دھکا دیندا اے۔*
 
@@ -26263,7 +26263,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 108. الکوثر
 
-**ٱلْكَوْثَر** · Al-Kawthar · مکہ · 3 آیتاں
+ٱلْكَوْثَر · Al-Kawthar · مکہ · 3 آیتاں
 
 *اساں تینوں بے حساب بھلائی دتی اے — ایس لئی اپنے رب لئی نماز پڑھ تے قربانی کر۔*
 
@@ -26287,7 +26287,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 109. الکافرون
 
-**ٱلْكَافِرُون** · Al-Kafirun · مکہ · 6 آیتاں
+ٱلْكَافِرُون · Al-Kafirun · مکہ · 6 آیتاں
 
 *آکھ: اے کافرو، میں اوہدی عبادت نہیں کردا جیہدی تسیں عبادت کردے او۔*
 
@@ -26323,7 +26323,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 110. النصر
 
-**ٱلنَّصْر** · An-Nasr · مدینہ · 3 آیتاں
+ٱلنَّصْر · An-Nasr · مدینہ · 3 آیتاں
 
 *جدوں اللہ دی مدد آوے، تے جت آوے، تے توں لوکاں نوں اللہ دے دین وچ ٹولیاں بن کے داخل ہوندا ویکھیں۔*
 
@@ -26347,7 +26347,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 111. المسد
 
-**ٱلْمَسَد** · Al-Masad · مکہ · 5 آیتاں
+ٱلْمَسَد · Al-Masad · مکہ · 5 آیتاں
 
 *ابی لہب دے ہتھ تباہ ہو گئے — مال والا بندہ، لکڑاں چکن والی اوہدی تِیمیں۔*
 
@@ -26379,7 +26379,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 112. الاخلاص
 
-**ٱلْإِخْلَاص** · Al-Ikhlas · مکہ · 4 آیتاں
+ٱلْإِخْلَاص · Al-Ikhlas · مکہ · 4 آیتاں
 
 *آکھ: اوہ اللہ اے، اک۔ اللہ، اوہ مکمل بے نیاز ذات۔ نہ اوہنے کسے نوں جمیا، تے نہ اوہ جمیا گیا۔*
 
@@ -26407,7 +26407,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 113. الفلق
 
-**ٱلْفَلَق** · Al-Falaq · مکہ · 5 آیتاں
+ٱلْفَلَق · Al-Falaq · مکہ · 5 آیتاں
 
 *آکھ: میں سویر دے رب دی پناہ لینا آں، اوہدی بنائی ہوئی شے دی برائی توں۔*
 
@@ -26439,7 +26439,7 @@ PUNJABI (Shahmukhi) MANUSCRIPT. A Punjabi rendering of the corrected English man
 
 ## 114. الناس
 
-**ٱلنَّاس** · An-Nas · مکہ · 6 آیتاں
+ٱلنَّاس · An-Nas · مکہ · 6 آیتاں
 
 *آکھ: میں انساناں دے رب دی پناہ لینا آں، انساناں دے بادشاہ، انساناں دے اللہ دی۔*
 
