@@ -1,19 +1,19 @@
 # The Quran in Southern Sámi — a first-pass draft
 
-**DRAFT — NOT PUBLISHED**
+**PUBLISHED — first published 2026-12-04**
 
 A complete first-pass, engine-rendered draft translation of the Quran into Southern Sámi (ISO 639-3: sma; endonym åarjelsaemien gïele), in the settled official orthography in its Norwegian spelling practice (æ, ø, å), built from the Locked English Master by Robert Tilford's desk. Every one of the 6,236 verses is present, seat by seat.
 
 Honest position, stated on the face of the draft:
 
 - No Southern Sámi Qur'an was found in the searches named in the lane's candidate brief (27 November 2026: web search by name including the Norwegian and Swedish forms, the QuranEnc translation list, and the Quran Touch library list). That finding is recorded at its proper tier — not found, not proven non-existent — and no claim of being first is made anywhere in this draft.
-- This is a machine-rendered first pass, not a finished translation. Every verse seat is filled from licence-verified open sources: the English–South Saami Dictionary (2022), public domain by its authors' own statement, and the GiellaLT lang-sma lexical inventory (GPL v3 or later). Every Master content word with no verified Southern Sámi seat carries the visible marker ⟦GAP: <english term>⟧ inline rather than an invented or borrowed form. The GAP census is large — 24673 markers across 5762 of 6,236 seats, 3509 distinct terms — and is disclosed here rather than hidden. The largest gaps are structural: "of" (the genitive relation, which Southern Sámi carries by case endings this plain-style draft does not generate), "lord", "angel", "prophet", "scripture", "reward", and "revelation", for which no attested seat was found in the harvested licence-verified sources.
+- This is a machine-rendered first pass, not a finished translation. Every verse seat is filled from licence-verified open sources: the English–South Saami Dictionary (2022), public domain by its authors' own statement, and the GiellaLT lang-sma lexical inventory (GPL v3 or later). Every Master content word with no verified Southern Sámi seat carries the visible marker ⟦GAP: <english term>⟧ inline rather than an invented or borrowed form. The GAP census is large — 24781 markers across 5765 of 6,236 seats, 3511 distinct terms — and is disclosed here rather than hidden. The largest gaps are structural: "of" (the genitive relation, which Southern Sámi carries by case endings this plain-style draft does not generate), "lord", "angel", "prophet", "scripture", "reward", and "revelation", for which no attested seat was found in the harvested licence-verified sources.
 - No Northern Sámi (sme), Lule Sámi (smj), or Skolt Sámi (sms) form has been seated as Southern Sámi; the three are distinct languages, and Skolt Sámi is not touched by this work in any way.
 - The 2024 New Testament in Southern Sámi (Orre testamente, Norwegian and Swedish Bible Societies), the Bergsland & Magga (1993) and Magga (2009) dictionaries, and the SIKOR corpus were used as fact and citation only; their wording is never reproduced. Their licences are unverified and are recorded as such in LICENCES-RECORDED-2026-11-28.md.
 - Spelling practice: the Norwegian practice (æ, ø) is used throughout, per the lane's build specification; source forms written in the Swedish practice (ä, ö) were converted mechanically — the difference is presentational, not phonological. The Swedish practice stands as preserved dissent in the working record.
 - Disclosed plain-style devices: verbs and nouns seat in their dictionary citation form, with person, tense, case, and number carried by the subject and by time words; no case or plural suffix is generated, because Southern Sámi case and plural formation involves stem changes (Umlaut) that a regular-suffix device cannot carry honestly; pronouns seat in their attested nominative forms for all seats; articles and the vocative O are dropped, as Southern Sámi has no articles; personal names and scripture titles are carried in the Master's forms.
 - The Basmalah seats as: Nomme Jupmele, Åårmegs, Åårmegs. ("Name God, the Merciful, the Merciful.") — nomme "name", Jupmele "God", and åårmegs "merciful" are all attested in the 2022 public-domain dictionary; both mercy names rest on the one attested adjective åårmegs, and that seating is disclosed here and in the glossary.
-- This draft has NOT been independently checked. It awaits a fresh independent checker. It has not been landed, shelved, committed, or published.
+- This edition has been independently checked (Finishing Warehouse, 8 December 2026) and stands published — first published 2026.
 
 ---
 
@@ -86,7 +86,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **2:24**  men jis datne darjodh ij—jah datne edtjedh ij—dellie ⟦GAP: beware⟧ dålle ⟦GAP: whose⟧ båeltemes-moere årrodh sïejve jah spaenjie, leekedh åvteste ⟦GAP: disbelievers⟧.
 
-**2:25**  jah ⟦GAP: give⟧ hijven orr'-aske gåajkoe dah mij jaehkedh jah darjodh ⟦GAP: righteous⟧ ⟦GAP: deeds⟧; ahte sijjieh edtjedh utnedh ⟦GAP: gardens⟧ ⟦GAP: beneath⟧ mij johke gabpeldidh. ⟦GAP: whenever⟧ sijjieh årrodh jieliehtidh gujmie muerjie ⟦GAP: therefrom⟧ goh ⟦GAP: sustenance⟧, sijjieh edtjedh jiehtedh, “daate årrodh mij mijjieh årrodh jieliehtidh gujmie eannan,” jah sijjieh edtjedh årrodh ⟦GAP: given⟧ mojjesadtje ⟦GAP: of⟧ satne. jah sijjieh edtjedh utnedh raejnies sæjjasadtje ⟦GAP: therein⟧, jah sijjieh edtjedh ⟦GAP: abide⟧ ⟦GAP: therein⟧ ihkuve.
+**2:25**  jah ⟦GAP: give⟧ hijven ⟦GAP: news⟧ gåajkoe dah mij jaehkedh jah darjodh ⟦GAP: righteous⟧ ⟦GAP: deeds⟧; ahte sijjieh edtjedh utnedh ⟦GAP: gardens⟧ ⟦GAP: beneath⟧ mij johke gabpeldidh. ⟦GAP: whenever⟧ sijjieh årrodh jieliehtidh gujmie muerjie ⟦GAP: therefrom⟧ goh ⟦GAP: sustenance⟧, sijjieh edtjedh jiehtedh, “daate årrodh mij mijjieh årrodh jieliehtidh gujmie eannan,” jah sijjieh edtjedh årrodh ⟦GAP: given⟧ mojjesadtje ⟦GAP: of⟧ satne. jah sijjieh edtjedh utnedh raejnies sæjjasadtje ⟦GAP: therein⟧, jah sijjieh edtjedh ⟦GAP: abide⟧ ⟦GAP: therein⟧ ihkuve.
 
 **2:26**  Jupmele darjodh ij plievvies gåhkese luvhtie darjodh ⟦GAP: example⟧ ⟦GAP: of⟧ ⟦GAP: gnat⟧, jallh naakede bijjielisnie satne. goh åvteste dah mij jaehkedh, sijjieh daejredh ahte satne årrodh reaktoe luvhtie sijjieh ⟦GAP: lord⟧. men goh åvteste dah mij ⟦GAP: disbelieve⟧, sijjieh jiehtedh, “mij darjodh Jupmele ientedh ⟦GAP: by⟧ daate ⟦GAP: example⟧?” satne lijredh slïejhth-nïejte jïjnjh ⟦GAP: thereby⟧, jah satne ⟦GAP: guides⟧ jïjnjh ⟦GAP: thereby⟧; men satne tjeejehtidh ⟦GAP: thereby⟧ barre ⟦GAP: evildoers⟧.
 
@@ -230,7 +230,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **2:96**  datne edtjedh gaavnedh sijjieh, ⟦GAP: of⟧ gaajhke ⟦GAP: mankind⟧, jeenemes aanta åvteste jieleme, raaktan jienebe enn ⟦GAP: polytheists⟧. fïere akte ⟦GAP: of⟧ sijjieh tjoermehtasse satne ⟦GAP: could⟧ veasodh tovsene jaepie; men gåajkoe årrodh ⟦GAP: granted⟧ guhkies jieleme edtjedh ij nalhkedidh satne luvhtie bysvehts. Jupmele årrodh vuejnedh ⟦GAP: of⟧ mij sijjieh darjodh.
 
-**2:97**  jiehtedh, “ihkebe årrodh gaetskies gåajkoe Gabriel—satne årrodh satne mij ⟦GAP: revealed⟧ satne gåajkoe datne vaajmoe ⟦GAP: by⟧ Jupmele’ ⟦GAP: leave⟧, nænnoestidh mij ⟦GAP: preceded⟧ satne, jah bïhkedimmie jah hijven orr'-aske åvteste guhtsije.”
+**2:97**  jiehtedh, “ihkebe årrodh gaetskies gåajkoe Gabriel—satne årrodh satne mij ⟦GAP: revealed⟧ satne gåajkoe datne vaajmoe ⟦GAP: by⟧ Jupmele’ ⟦GAP: leave⟧, nænnoestidh mij ⟦GAP: preceded⟧ satne, jah bïhkedimmie jah hijven ⟦GAP: news⟧ åvteste guhtsije.”
 
 **2:98**  ihkebe årrodh gaetskies gåajkoe Jupmele, jah satne ⟦GAP: angels⟧, jah satne båvroe, jah Gabriel, jah Michael—Jupmele årrodh gaetskies gåajkoe ⟦GAP: faithless⟧.
 
@@ -274,7 +274,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **2:118**  dah mij darjodh ij daejredh jiehtedh, “jis barre Jupmele edtjedh soptsestidh gåajkoe mijjieh, jallh naaktje-lååte edtjedh båetedh gåajkoe mijjieh.” dannasinie jiehtedh dah mij årrodh eannan sijjieh. sijjieh vaajmoe årrodh ⟦GAP: alike⟧. mijjieh utnedh darjodh naaktje-lååte møøkedh åvteste sïejve mij årrodh vihtie.
 
-**2:119**  mijjieh utnedh seedtedh datne gujmie reaktoe—buektedh hijven orr'-aske, jah ⟦GAP: giving⟧ vååreds. datne edtjedh ij årrodh gyhtjelasse bïjre ⟦GAP: inmates⟧ ⟦GAP: of⟧ vøølehtje.
+**2:119**  mijjieh utnedh seedtedh datne gujmie reaktoe—buektedh hijven ⟦GAP: news⟧, jah ⟦GAP: giving⟧ vååreds. datne edtjedh ij årrodh gyhtjelasse bïjre ⟦GAP: inmates⟧ ⟦GAP: of⟧ vøølehtje.
 
 **2:120**  Jews jah Christians edtjedh ij ⟦GAP: approve⟧ ⟦GAP: of⟧ datne, ⟦GAP: unless⟧ datne fulkedh sijjieh ⟦GAP: creed⟧. jiehtedh, “Jupmele’ bïhkedimmie årrodh bïhkedimmie.” edtjedh datne fulkedh sijjieh ⟦GAP: desires⟧, mænngan daejreme ahte utnedh båetedh gåajkoe datne, datne edtjedh utnedh gåetesne Jupmele ⟦GAP: neither⟧ ⟦GAP: guardian⟧ ⟦GAP: nor⟧ gaalkehtæjja.
 
@@ -346,7 +346,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **2:154**  jah darjodh ij jiehtedh ⟦GAP: of⟧ dah mij årrodh buvvedh gåetesne ⟦GAP: cause⟧ ⟦GAP: of⟧ Jupmele, “jaame.” buerebh, sijjieh årrodh veasoje, men datne darjodh ij ⟦GAP: perceive⟧.
 
-**2:155**  mijjieh edtjedh badth pryøvedh datne gujmie muvhte leejhkedh jah nealkodh, jah muvhte ⟦GAP: loss⟧ ⟦GAP: of⟧ eeke jah veasodh jah uvrie. men ⟦GAP: give⟧ hijven orr'-aske gåajkoe ⟦GAP: steadfast⟧.
+**2:155**  mijjieh edtjedh badth pryøvedh datne gujmie muvhte leejhkedh jah nealkodh, jah muvhte ⟦GAP: loss⟧ ⟦GAP: of⟧ eeke jah veasodh jah uvrie. men ⟦GAP: give⟧ hijven ⟦GAP: news⟧ gåajkoe ⟦GAP: steadfast⟧.
 
 **2:156**  dah mij, gåessie ⟦GAP: calamity⟧ ⟦GAP: afflicts⟧ sijjieh, jiehtedh, “gåajkoe Jupmele mijjieh ⟦GAP: belong⟧, jah gåajkoe satne mijjieh edtjedh deavhkedh.”
 
@@ -462,7 +462,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **2:212**  ⟦GAP: beautified⟧ årrodh jieleme ⟦GAP: of⟧ daate vearelde åvteste dah mij ⟦GAP: disbelieve⟧, jah sijjieh ⟦GAP: ridicule⟧ dah mij jaehkedh. men ⟦GAP: righteous⟧ edtjedh årrodh bijjielisnie sijjieh bïenje biejjie ⟦GAP: of⟧ ⟦GAP: resurrection⟧. Jupmele jieliehtidh gåajkoe ⟦GAP: whomever⟧ satne edtjedh baaltelen mïetedh.
 
-**2:213**  ⟦GAP: humanity⟧ ⟦GAP: used⟧ gåajkoe årrodh akte ⟦GAP: community⟧; dellie Jupmele seedtedh ⟦GAP: prophets⟧, buektedh hijven orr'-aske jah ⟦GAP: giving⟧ vååreds. jah satne seedtedh vuelnie gujmie sijjieh ⟦GAP: scripture⟧, gujmie reaktoe, gåajkoe dåapmere gaskesne sïejve bïjre sijjieh joekehts. men ij ⟦GAP: differed⟧ bijjelen satne ⟦GAP: except⟧ dah mij årrodh ⟦GAP: given⟧ satne—mænngan ⟦GAP: proofs⟧ utnedh båetedh gåajkoe sijjieh—olkese ⟦GAP: of⟧ vyøki ååvede gaskesne sijjieh. dellie Jupmele ⟦GAP: guided⟧ dah mij jaehkedh gåajkoe reaktoe sijjieh utnedh ⟦GAP: disputed⟧, gåetesne ⟦GAP: accordance⟧ gujmie satne edtjedh. Jupmele ⟦GAP: guides⟧ ⟦GAP: whom⟧ satne edtjedh gåajkoe rïekte geajnoe.
+**2:213**  ⟦GAP: humanity⟧ ⟦GAP: used⟧ gåajkoe årrodh akte ⟦GAP: community⟧; dellie Jupmele seedtedh ⟦GAP: prophets⟧, buektedh hijven ⟦GAP: news⟧ jah ⟦GAP: giving⟧ vååreds. jah satne seedtedh vuelnie gujmie sijjieh ⟦GAP: scripture⟧, gujmie reaktoe, gåajkoe dåapmere gaskesne sïejve bïjre sijjieh joekehts. men ij ⟦GAP: differed⟧ bijjelen satne ⟦GAP: except⟧ dah mij årrodh ⟦GAP: given⟧ satne—mænngan ⟦GAP: proofs⟧ utnedh båetedh gåajkoe sijjieh—olkese ⟦GAP: of⟧ vyøki ååvede gaskesne sijjieh. dellie Jupmele ⟦GAP: guided⟧ dah mij jaehkedh gåajkoe reaktoe sijjieh utnedh ⟦GAP: disputed⟧, gåetesne ⟦GAP: accordance⟧ gujmie satne edtjedh. Jupmele ⟦GAP: guides⟧ ⟦GAP: whom⟧ satne edtjedh gåajkoe rïekte geajnoe.
 
 **2:214**  jallh darjodh datne vuertedh gåajkoe ⟦GAP: enter⟧ ⟦GAP: paradise⟧ eannan ⟦GAP: example⟧ ⟦GAP: of⟧ dah mij båetedh eannan datne utnedh jaksedh datne? ⟦GAP: adversity⟧ jah ⟦GAP: hardship⟧ utnedh ⟦GAP: afflicted⟧ sijjieh, jah sijjieh årrodh die ⟦GAP: shaken⟧ tjåadtjodh, ahte båvroe jah dah mij jaehkedh gujmie satne jiehtedh, “gåessie årrodh Jupmele’ ⟦GAP: victory⟧?” gujht, Jupmele’ ⟦GAP: victory⟧ årrodh gietskie.
 
@@ -482,7 +482,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **2:222**  jah sijjieh birredh datne bïjre gujne-lemmie: jiehtedh, “satne årrodh ⟦GAP: harmful⟧, die aajmone gåhkese luvhtie ⟦GAP: women⟧ ⟦GAP: during⟧ gujne-lemmie. jah darjodh ij geatskanidh sijjieh gosse sijjieh utnedh sjïdtedh raejnies. gosse sijjieh utnedh sjïdtedh raejnies, geatskanidh sijjieh gåetesne gogkoe Jupmele utnedh ⟦GAP: directed⟧ datne.” Jupmele ⟦GAP: loves⟧ ⟦GAP: repentant⟧, jah satne ⟦GAP: loves⟧ dah mij aajmone riejnies.”
 
-**2:223**  datne ⟦GAP: women⟧ årrodh ⟦GAP: cultivation⟧ åvteste datne; die geatskanidh datne ⟦GAP: cultivation⟧ ⟦GAP: whenever⟧ datne mojjesadtje, jah seedtedh åvte åvteste ⟦GAP: yourselves⟧. jah leejhkedh Jupmele, jah daejredh ahte datne edtjedh råakedh satne. jah ⟦GAP: give⟧ hijven orr'-aske gåajkoe guhtsije.
+**2:223**  datne ⟦GAP: women⟧ årrodh ⟦GAP: cultivation⟧ åvteste datne; die geatskanidh datne ⟦GAP: cultivation⟧ ⟦GAP: whenever⟧ datne mojjesadtje, jah seedtedh åvte åvteste ⟦GAP: yourselves⟧. jah leejhkedh Jupmele, jah daejredh ahte datne edtjedh råakedh satne. jah ⟦GAP: give⟧ hijven ⟦GAP: news⟧ gåajkoe guhtsije.
 
 **2:224**  jah darjodh ij ⟦GAP: allow⟧ datne vuernie gåetesne Jupmele nomme gåajkoe fïjnehtidh datne luvhtie ⟦GAP: virtue⟧, jah ⟦GAP: righteousness⟧, jah darjodh raeffie gaskesne sïejve. Jupmele årrodh ⟦GAP: listener⟧ jah daejredh.
 
@@ -691,7 +691,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **3:38**  ⟦GAP: thereupon⟧ Zechariah rohkelidh gåajkoe satne ⟦GAP: lord⟧; satne jiehtedh, “manne ⟦GAP: lord⟧, ⟦GAP: bestow⟧ bïenje manne hijven ⟦GAP: offspring⟧ luvhtie datne ⟦GAP: presence⟧; datne årrodh govledh ⟦GAP: of⟧ tjoermehtasse.”
 
-**3:39**  dellie ⟦GAP: angels⟧ gåhtjodh olkese gåajkoe satne, goh satne ⟦GAP: stood⟧ rohkelidh gåetesne ⟦GAP: sanctuary⟧: “Jupmele ⟦GAP: gives⟧ datne hijven orr'-aske ⟦GAP: of⟧ John; nænnoestidh baakoe luvhtie Jupmele, jah hearremes, jah ⟦GAP: moral⟧, jah ⟦GAP: prophet⟧; akte ⟦GAP: of⟧ seajka.”
+**3:39**  dellie ⟦GAP: angels⟧ gåhtjodh olkese gåajkoe satne, goh satne ⟦GAP: stood⟧ rohkelidh gåetesne ⟦GAP: sanctuary⟧: “Jupmele ⟦GAP: gives⟧ datne hijven ⟦GAP: news⟧ ⟦GAP: of⟧ John; nænnoestidh baakoe luvhtie Jupmele, jah hearremes, jah ⟦GAP: moral⟧, jah ⟦GAP: prophet⟧; akte ⟦GAP: of⟧ seajka.”
 
 **3:40**  satne jiehtedh, “manne ⟦GAP: lord⟧, man edtjedh manne utnedh elkie, gåessie ⟦GAP: old⟧ aaltere utnedh ⟦GAP: overtaken⟧ manne, jah manne ⟦GAP: wife⟧ årrodh ⟦GAP: barren⟧?” satne jiehtedh, “raaktan die, Jupmele darjodh ⟦GAP: whatever⟧ satne edtjedh.”
 
@@ -703,7 +703,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **3:44**  daate årrodh ⟦GAP: accounts⟧ luvhtie ⟦GAP: unseen⟧, mij mijjieh ⟦GAP: reveal⟧ gåajkoe datne. datne årrodh ij gujmie sijjieh gåessie sijjieh sleengkedh sijjieh vuerpie goh gåajkoe mij ⟦GAP: of⟧ sijjieh edtjedh vaeltedh meehtedh ⟦GAP: of⟧ Mary; ⟦GAP: nor⟧ årrodh datne gujmie sijjieh goh sijjieh klaatere.
 
-**3:45**  ⟦GAP: angels⟧ jiehtedh, “Mary, Jupmele ⟦GAP: gives⟧ datne hijven orr'-aske ⟦GAP: of⟧ baakoe luvhtie satne. satne nomme årrodh Messiah, Jesus, elkie ⟦GAP: of⟧ Mary, hijven-⟦GAP: esteemed⟧ gåetesne daate vearelde jah minngebe, jah akte ⟦GAP: of⟧ lïhkemes.
+**3:45**  ⟦GAP: angels⟧ jiehtedh, “Mary, Jupmele ⟦GAP: gives⟧ datne hijven ⟦GAP: news⟧ ⟦GAP: of⟧ baakoe luvhtie satne. satne nomme årrodh Messiah, Jesus, elkie ⟦GAP: of⟧ Mary, hijven-⟦GAP: esteemed⟧ gåetesne daate vearelde jah minngebe, jah akte ⟦GAP: of⟧ lïhkemes.
 
 **3:46**  satne edtjedh soptsestidh gåajkoe sïejve luvhtie ⟦GAP: crib⟧, jah gåetesne ⟦GAP: adulthood⟧, jah edtjedh årrodh akte ⟦GAP: of⟧ ⟦GAP: righteous⟧.”
 
@@ -1184,7 +1184,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **4:82**  darjodh sijjieh ij jïermestidh Quran? utnedh satne årrodh luvhtie ⟦GAP: any⟧ mubpie enn Jupmele, sijjieh edtjedh utnedh gaavnedh gåetesne satne gellie ⟦GAP: discrepancy⟧.
 
-**4:83**  gåessie muvhte orr'-aske ⟦GAP: of⟧ ⟦GAP: security⟧ jallh ⟦GAP: alarm⟧ båetedh sijjieh gogkoe, sijjieh ⟦GAP: broadcast⟧ satne. men utnedh sijjieh ⟦GAP: referred⟧ satne gåajkoe båvroe, jah gåajkoe dah gåetesne åajvaladtje gaskesne sijjieh, dah mij ⟦GAP: can⟧ giesedh ⟦GAP: conclusions⟧ luvhtie satne edtjedh utnedh ⟦GAP: comprehended⟧ satne. årrodh satne ij åvteste Jupmele’ sjugnehts jah aarmoe bïenje datne, datne edtjedh utnedh fulkedh bahha, ⟦GAP: except⟧ åvteste ⟦GAP: few⟧.
+**4:83**  gåessie muvhte ⟦GAP: news⟧ ⟦GAP: of⟧ ⟦GAP: security⟧ jallh ⟦GAP: alarm⟧ båetedh sijjieh gogkoe, sijjieh ⟦GAP: broadcast⟧ satne. men utnedh sijjieh ⟦GAP: referred⟧ satne gåajkoe båvroe, jah gåajkoe dah gåetesne åajvaladtje gaskesne sijjieh, dah mij ⟦GAP: can⟧ giesedh ⟦GAP: conclusions⟧ luvhtie satne edtjedh utnedh ⟦GAP: comprehended⟧ satne. årrodh satne ij åvteste Jupmele’ sjugnehts jah aarmoe bïenje datne, datne edtjedh utnedh fulkedh bahha, ⟦GAP: except⟧ åvteste ⟦GAP: few⟧.
 
 **4:84**  die dåaroe gåetesne ⟦GAP: cause⟧ ⟦GAP: of⟧ Jupmele; datne årrodh ⟦GAP: responsible⟧ barre åvteste ⟦GAP: yourself⟧. jah baavhkestidh guhtsije. ⟦GAP: perhaps⟧ Jupmele edtjedh ⟦GAP: restrain⟧ ⟦GAP: might⟧ ⟦GAP: of⟧ dah mij ⟦GAP: disbelieve⟧. Jupmele årrodh tjarke gåetesne ⟦GAP: might⟧, jah jienebe bæsvosh.
 
@@ -1348,7 +1348,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **4:164**  muvhte båvroe mijjieh utnedh joe ⟦GAP: told⟧ datne bïjre, ståanta muvhte båvroe mijjieh utnedh ij ⟦GAP: told⟧ datne bïjre. jah Jupmele soptsestidh gåajkoe Moses ⟦GAP: directly⟧.
 
-**4:165**  båvroe deallahtidh hijven orr'-aske, jah buektedh vååreds; juktie sïejve fihkedh utnedh ïmme gïertedh eannan Jupmele mænngan båetije ⟦GAP: of⟧ båvroe. Jupmele årrodh ⟦GAP: powerful⟧ jah jïermijes.
+**4:165**  båvroe deallahtidh hijven ⟦GAP: news⟧, jah buektedh vååreds; juktie sïejve fihkedh utnedh ïmme gïertedh eannan Jupmele mænngan båetije ⟦GAP: of⟧ båvroe. Jupmele årrodh ⟦GAP: powerful⟧ jah jïermijes.
 
 **4:166**  men Jupmele bïere vïhnege gåajkoe mij satne ⟦GAP: revealed⟧ gåajkoe datne. satne ⟦GAP: revealed⟧ satne gujmie satne daejreme. jah ⟦GAP: angels⟧ bïere vïhnege. ⟦GAP: though⟧ Jupmele årrodh velvie vïhnege.
 
@@ -1607,7 +1607,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **5:115**  Jupmele jiehtedh, “manne edtjedh seedtedh satne vuelnie gåajkoe datne. men ihkebe gaskesne datne ⟦GAP: disbelieves⟧ dehtie, manne edtjedh bæsvosh satne gujmie bysvehts mojjesadtje ⟦GAP: of⟧ mij manne ij bæsvosh ⟦GAP: any⟧ mubpie voejkenes.”
 
-**5:116**  jah Jupmele edtjedh jiehtedh, “Jesus elkie ⟦GAP: of⟧ Mary, darjodh datne jiehtedh gåajkoe sïejve, `vaeltedh manne jah manne tjidtjie goh Jupmele buerebh enn Jupmele?'“satne edtjedh jiehtedh, “⟦GAP: glory⟧ årrodh gåajkoe datne! satne årrodh ij åvteste manne gåajkoe jiehtedh mij manne utnedh ïmme åelkies gåajkoe. utnedh manne jiehtedh satne, datne edtjedh utnedh jaahtens satne. datne daejredh mij årrodh gåetesne manne hïegke, jah manne darjodh ij daejredh mij årrodh gåetesne datne hïegke. datne årrodh daejredh ⟦GAP: of⟧ vøørhkedh.
+**5:116**  jah Jupmele edtjedh jiehtedh, “Jesus elkie ⟦GAP: of⟧ Mary, darjodh datne jiehtedh gåajkoe sïejve, `vaeltedh manne jah manne tjidtjie goh ⟦GAP: gods⟧ buerebh enn Jupmele?'“satne edtjedh jiehtedh, “⟦GAP: glory⟧ årrodh gåajkoe datne! satne årrodh ij åvteste manne gåajkoe jiehtedh mij manne utnedh ïmme åelkies gåajkoe. utnedh manne jiehtedh satne, datne edtjedh utnedh jaahtens satne. datne daejredh mij årrodh gåetesne manne hïegke, jah manne darjodh ij daejredh mij årrodh gåetesne datne hïegke. datne årrodh daejredh ⟦GAP: of⟧ vøørhkedh.
 
 **5:117**  manne barre ⟦GAP: told⟧ sijjieh mij datne neejpedh manne: ahte datne edtjedh ⟦GAP: worship⟧ Jupmele, manne ⟦GAP: lord⟧ jah datne ⟦GAP: lord⟧. jah manne årrodh vïhnege bijjelen sijjieh ståanta manne årrodh gaskesne sijjieh; men gåessie datne vaeltedh manne gåajkoe ⟦GAP: yourself⟧, datne sjïdtedh klåhkoe bijjelen sijjieh—datne årrodh vïhnege bijjelen ⟦GAP: everything⟧.
 
@@ -1630,7 +1630,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **6:4**  ij akte ⟦GAP: of⟧ sijjieh ⟦GAP: lord⟧’ naaktje-lååte båetedh gåajkoe sijjieh, men sijjieh jarkedh gåhkese luvhtie satne.
 
-**6:5**  sijjieh ⟦GAP: denied⟧ reaktoe gåessie satne utnedh båetedh gåajkoe sijjieh; men snaarhte edtjedh jaksedh sijjieh orr'-aske ⟦GAP: of⟧ mij sijjieh ⟦GAP: used⟧ gåajkoe ⟦GAP: ridicule⟧.
+**6:5**  sijjieh ⟦GAP: denied⟧ reaktoe gåessie satne utnedh båetedh gåajkoe sijjieh; men snaarhte edtjedh jaksedh sijjieh ⟦GAP: news⟧ ⟦GAP: of⟧ mij sijjieh ⟦GAP: used⟧ gåajkoe ⟦GAP: ridicule⟧.
 
 **6:6**  utnedh sijjieh ij ussjedadtedh man jïjnjh boelve mijjieh bïejstenidh eannan sijjieh? mijjieh utnedh ⟦GAP: established⟧ sijjieh bïenje moelte jienebe nænnoes enn mijjieh ⟦GAP: established⟧ datne, jah mijjieh seedtedh balve liebnedh vuelnie veljies ebrie bïenje sijjieh, jah mijjieh darjodh johke gabpeldidh ⟦GAP: beneath⟧ sijjieh. men mijjieh bïejstenidh sijjieh åvteste sijjieh sådtoe, jah ⟦GAP: established⟧ mubpie ⟦GAP: civilizations⟧ mænngan sijjieh.
 
@@ -1658,7 +1658,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **6:18**  satne årrodh ⟦GAP: supreme⟧ bijjelen satne deanere. satne årrodh jïermijes, ⟦GAP: expert⟧.
 
-**6:19**  jiehtedh, “mij biehkie årrodh jienebe ⟦GAP: solemn⟧ gåetesne ⟦GAP: testimony⟧?” jiehtedh, “Jupmele årrodh vïhnege gaskesne datne jah manne. daate Quran årrodh ⟦GAP: revealed⟧ gåajkoe manne, ahte manne fihkedh tsåajkoehtidh datne gujmie satne, jah ⟦GAP: whomever⟧ satne fihkedh jaksedh. darjodh datne gujht vïhnestidh ahte hæjph årrodh mubpie Jupmele gujmie Jupmele?” jiehtedh, “manne ⟦GAP: myself⟧ darjodh ij vïhnestidh.” jiehtedh, “satne årrodh men akte Jupmele, jah manne årrodh ov-såahtan ⟦GAP: of⟧ datne ⟦GAP: idolatry⟧.”
+**6:19**  jiehtedh, “mij biehkie årrodh jienebe ⟦GAP: solemn⟧ gåetesne ⟦GAP: testimony⟧?” jiehtedh, “Jupmele årrodh vïhnege gaskesne datne jah manne. daate Quran årrodh ⟦GAP: revealed⟧ gåajkoe manne, ahte manne fihkedh tsåajkoehtidh datne gujmie satne, jah ⟦GAP: whomever⟧ satne fihkedh jaksedh. darjodh datne gujht vïhnestidh ahte hæjph årrodh mubpie ⟦GAP: gods⟧ gujmie Jupmele?” jiehtedh, “manne ⟦GAP: myself⟧ darjodh ij vïhnestidh.” jiehtedh, “satne årrodh men akte Jupmele, jah manne årrodh ov-såahtan ⟦GAP: of⟧ datne ⟦GAP: idolatry⟧.”
 
 **6:20**  dah gåajkoe ⟦GAP: whom⟧ mijjieh utnedh ⟦GAP: given⟧ gærja damtedh satne goh sijjieh damtedh sijjieh jïjtjene ⟦GAP: children⟧; men dah mij utnedh gaerviehtidh sijjieh hïegke darjodh ij jaehkedh.
 
@@ -1688,7 +1688,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **6:33**  mijjieh daejredh ahte mij sijjieh jiehtedh sorkedh datne. satne årrodh ij datne sijjieh pruskiehtidh, men satne årrodh Jupmele ⟦GAP: revelations⟧ ahte vesties nøøktedh.
 
-**6:34**  mubpie båvroe eannan datne årrodh pruskiehtidh, men sijjieh ⟦GAP: endured⟧ ⟦GAP: rejection⟧ jah ⟦GAP: persecution⟧ gosse mijjieh viehkie båetedh gåajkoe sijjieh. hæjph ⟦GAP: can⟧ årrodh ïmme jarkoestidh gåajkoe Jupmele’ baakoe. orr'-aske ⟦GAP: of⟧ båvroe utnedh joe jaksedh datne.
+**6:34**  mubpie båvroe eannan datne årrodh pruskiehtidh, men sijjieh ⟦GAP: endured⟧ ⟦GAP: rejection⟧ jah ⟦GAP: persecution⟧ gosse mijjieh viehkie båetedh gåajkoe sijjieh. hæjph ⟦GAP: can⟧ årrodh ïmme jarkoestidh gåajkoe Jupmele’ baakoe. ⟦GAP: news⟧ ⟦GAP: of⟧ båvroe utnedh joe jaksedh datne.
 
 **6:35**  jis datne gaavnedh sijjieh ⟦GAP: rejection⟧ garre gåajkoe bïere, dellie jis datne ⟦GAP: can⟧, ⟦GAP: seek⟧ ⟦GAP: tunnel⟧ ⟦GAP: into⟧ moelte, jallh ⟦GAP: stairway⟧ ⟦GAP: into⟧ elmie, jah buektedh sijjieh naaktje-lååte. utnedh Jupmele edtjedh, satne ⟦GAP: could⟧ utnedh tjåenghkies sijjieh gåajkoe bïhkedimmie. die darjodh ij årrodh ⟦GAP: of⟧ guffe.
 
@@ -1716,7 +1716,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **6:47**  jiehtedh, “utnedh datne ussjedadtedh? jis Jupmele bysvehts vualanidh bïenje datne dastegh jallh ⟦GAP: gradually⟧, edtjedh ⟦GAP: any⟧ årrodh bïejstenidh ⟦GAP: except⟧ ⟦GAP: wrongdoing⟧ sïejve?”
 
-**6:48**  mijjieh seedtedh båvroe barre goh ⟦GAP: bearers⟧ ⟦GAP: of⟧ hijven orr'-aske jah goh ⟦GAP: warners⟧. dah mij jaehkedh jah ⟦GAP: reform⟧ utnedh ij gåajkoe leejhkedh, ⟦GAP: nor⟧ edtjedh sijjieh sorkedh.
+**6:48**  mijjieh seedtedh båvroe barre goh ⟦GAP: bearers⟧ ⟦GAP: of⟧ hijven ⟦GAP: news⟧ jah goh ⟦GAP: warners⟧. dah mij jaehkedh jah ⟦GAP: reform⟧ utnedh ij gåajkoe leejhkedh, ⟦GAP: nor⟧ edtjedh sijjieh sorkedh.
 
 **6:49**  men goh åvteste dah mij pruskiehtidh mijjieh ⟦GAP: revelations⟧, bæjnoe edtjedh ⟦GAP: afflict⟧ sijjieh juktie ⟦GAP: of⟧ sijjieh ⟦GAP: defiance⟧.
 
@@ -1768,7 +1768,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **6:73**  satne årrodh satne mij sjugniedidh elmie jah moelte gåetesne reaktoe. bïenje biejjie gåessie satne jiehtedh: “årrodh,” satne edtjedh årrodh. satne soptsestalleme-plïere årrodh reaktoe, jah satne årrodh ⟦GAP: sovereignty⟧ bïenje biejjie gåessie trompe årrodh ⟦GAP: blown⟧. daejredh ⟦GAP: of⟧ suelede jah bæjhkoehtimmie. satne årrodh jïermijes, ⟦GAP: expert⟧.
 
-**6:74**  Abraham jiehtedh gåajkoe satne aehtjie Azar, “darjodh datne vaeltedh ⟦GAP: idols⟧ åvteste Jupmele? manne vuejnedh ahte datne jah datne sïejve årrodh gåetesne ⟦GAP: evident⟧ ⟦GAP: error⟧.”
+**6:74**  Abraham jiehtedh gåajkoe satne aehtjie Azar, “darjodh datne vaeltedh ⟦GAP: idols⟧ åvteste ⟦GAP: gods⟧? manne vuejnedh ahte datne jah datne sïejve årrodh gåetesne ⟦GAP: evident⟧ ⟦GAP: error⟧.”
 
 **6:75**  dannasinie mijjieh vuesiehtidh Abraham ⟦GAP: empire⟧ ⟦GAP: of⟧ elmie jah moelte, ahte satne ⟦GAP: might⟧ årrodh akte ⟦GAP: of⟧ dah gujmie ⟦GAP: certainty⟧.
 
@@ -2209,7 +2209,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **7:126**  “datne årrodh vaeltedh haadtoe bïenje mijjieh barre juktie mijjieh utnedh jaehkedh gåetesne naaktje-lååte ⟦GAP: of⟧ mijjieh ⟦GAP: lord⟧ gåessie sijjieh utnedh båetedh gåajkoe mijjieh.” “mijjieh ⟦GAP: lord⟧! liebnedh olkese arhpedh bïenje mijjieh, jah dåastodh mijjieh hïegke gåetesne ⟦GAP: submission⟧.”
 
-**7:127**  åajvaladtje ⟦GAP: of⟧ ⟦GAP: pharaoh's⟧ sïejve jiehtedh, “edtjedh datne baajedh Moses jah satne sïejve ⟦GAP: cause⟧ nuskehtidh gåetesne eatneme, jah ⟦GAP: forsake⟧ datne jah datne Jupmele?” satne jiehtedh, “mijjieh edtjedh buvvedh sijjieh elkie, jah aarjoehtidh sijjieh ⟦GAP: women⟧. mijjieh utnedh ⟦GAP: absolute⟧ ⟦GAP: power⟧ bijjelen sijjieh.”
+**7:127**  åajvaladtje ⟦GAP: of⟧ ⟦GAP: pharaoh's⟧ sïejve jiehtedh, “edtjedh datne baajedh Moses jah satne sïejve ⟦GAP: cause⟧ nuskehtidh gåetesne eatneme, jah ⟦GAP: forsake⟧ datne jah datne ⟦GAP: gods⟧?” satne jiehtedh, “mijjieh edtjedh buvvedh sijjieh elkie, jah aarjoehtidh sijjieh ⟦GAP: women⟧. mijjieh utnedh ⟦GAP: absolute⟧ ⟦GAP: power⟧ bijjelen sijjieh.”
 
 **7:128**  Moses jiehtedh gåajkoe satne sïejve, “⟦GAP: seek⟧ viehkie gåetesne Jupmele, jah årrodh vïssjeles. moelte ⟦GAP: belongs⟧ gåajkoe Jupmele. satne ⟦GAP: gives⟧ satne gåetesne eeke gåajkoe ⟦GAP: whomever⟧ satne edtjedh ⟦GAP: of⟧ satne deanere, jah båetije ⟦GAP: belongs⟧ gåajkoe ⟦GAP: righteous⟧.”
 
@@ -2231,7 +2231,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **7:137**  jah mijjieh darjodh ⟦GAP: oppressed⟧ sïejve ⟦GAP: inherit⟧ ⟦GAP: eastern⟧ jah gåehpele ⟦GAP: parts⟧ ⟦GAP: of⟧ eatneme, mij mijjieh utnedh sjïgneds. dannasinie maarhna luhpie ⟦GAP: of⟧ datne ⟦GAP: lord⟧ gåajkoe ⟦GAP: children⟧ ⟦GAP: of⟧ Israel årrodh ⟦GAP: fulfilled⟧, juktie ⟦GAP: of⟧ sijjieh faamoe. jah mijjieh bïejstenidh mij Pharaoh jah satne sïejve utnedh bigkedh, jah mij sijjieh utnedh ⟦GAP: harvested⟧.
 
-**7:138**  jah mijjieh deallahtidh ⟦GAP: children⟧ ⟦GAP: of⟧ Israel ⟦GAP: across⟧ haave. jah gåessie sijjieh båetedh bïenje sïejve mij årrodh ⟦GAP: devoted⟧ gåajkoe muvhte ⟦GAP: statues⟧ ⟦GAP: of⟧ sijjieh, sijjieh jiehtedh, “Moses, darjodh åvteste mijjieh Jupmele, goh sijjieh utnedh Jupmele.” satne jiehtedh, “datne årrodh maa guffe sïejve.”
+**7:138**  jah mijjieh deallahtidh ⟦GAP: children⟧ ⟦GAP: of⟧ Israel ⟦GAP: across⟧ haave. jah gåessie sijjieh båetedh bïenje sïejve mij årrodh ⟦GAP: devoted⟧ gåajkoe muvhte ⟦GAP: statues⟧ ⟦GAP: of⟧ sijjieh, sijjieh jiehtedh, “Moses, darjodh åvteste mijjieh Jupmele, goh sijjieh utnedh ⟦GAP: gods⟧.” satne jiehtedh, “datne årrodh maa guffe sïejve.”
 
 **7:139**  “mij daate sïejve årrodh ⟦GAP: concerned⟧ gujmie årrodh ⟦GAP: perdition⟧, jah sijjieh ⟦GAP: deeds⟧ årrodh ⟦GAP: based⟧ bïenje ⟦GAP: falsehoods⟧.”
 
@@ -2331,7 +2331,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **7:187**  sijjieh birredh datne bïjre tæjmoe, “gåessie edtjedh satne båetedh?” jiehtedh, “daejreme ⟦GAP: of⟧ satne lïegkedimmie gujmie manne ⟦GAP: lord⟧. ij ⟦GAP: can⟧ ⟦GAP: reveal⟧ altese båetije ⟦GAP: except⟧ satne. satne vïekesjidh ⟦GAP: heavily⟧ bïenje elmie jah moelte. satne edtjedh ij båetedh bïenje datne ⟦GAP: except⟧ dastegh.” sijjieh birredh datne goh datne årrodh ⟦GAP: responsible⟧ åvteste satne. jiehtedh, “daejreme ⟦GAP: of⟧ satne lïegkedimmie gujmie Jupmele,” men jeenemes sïejve darjodh ij daejredh.
 
-**7:188**  jiehtedh, “manne utnedh ïmme ⟦GAP: control⟧ bijjelen ⟦GAP: any⟧ aevhkie jallh irhkedh gåajkoe ⟦GAP: myself⟧, ⟦GAP: except⟧ goh Jupmele edtjedh. utnedh manne jaahtens båetije, manne edtjedh utnedh vejtiestidh gellie hijven, jah ïmme irhkedh edtjedh utnedh doehtedh manne. manne årrodh barre tsåajkoehtidh, jah ⟦GAP: herald⟧ ⟦GAP: of⟧ hijven orr'-aske gåajkoe sïejve mij jaehkedh.”
+**7:188**  jiehtedh, “manne utnedh ïmme ⟦GAP: control⟧ bijjelen ⟦GAP: any⟧ aevhkie jallh irhkedh gåajkoe ⟦GAP: myself⟧, ⟦GAP: except⟧ goh Jupmele edtjedh. utnedh manne jaahtens båetije, manne edtjedh utnedh vejtiestidh gellie hijven, jah ïmme irhkedh edtjedh utnedh doehtedh manne. manne årrodh barre tsåajkoehtidh, jah ⟦GAP: herald⟧ ⟦GAP: of⟧ hijven ⟦GAP: news⟧ gåajkoe sïejve mij jaehkedh.”
 
 **7:189**  satne årrodh satne mij sjugniedidh datne luvhtie ⟦GAP: single⟧ almetje, jah darjodh luvhtie satne altese skïeredh, ahte satne fihkedh gaavnedh ⟦GAP: comfort⟧ gujmie satne. dellie, gåessie satne utnedh ⟦GAP: covered⟧ satne, satne ⟦GAP: conceives⟧ geehpes mååjsedidh, jah satne guedteme-gåvle satne bïjre. men gåessie satne utnedh geerve leevles, sijjieh rohkelidh gåajkoe Jupmele sijjieh ⟦GAP: lord⟧, “jis datne ⟦GAP: give⟧ mijjieh hijven maana, mijjieh edtjedh årrodh gaskesne ⟦GAP: thankful⟧.”
 
@@ -2567,7 +2567,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **9:20**  dah mij jaehkedh, jah ⟦GAP: emigrate⟧, jah do gåetesne Jupmele’ geajnoe gujmie sijjieh eeke jah sijjieh almetje, årrodh ⟦GAP: of⟧ fløøredh ⟦GAP: rank⟧ gujmie Jupmele. daate årrodh ⟦GAP: winners⟧.
 
-**9:21**  sijjieh ⟦GAP: lord⟧ bïeljelidh gåajkoe sijjieh hijven orr'-aske ⟦GAP: of⟧ aarmoe luvhtie satne, jah ⟦GAP: acceptance⟧, jah ⟦GAP: gardens⟧ ⟦GAP: wherein⟧ sijjieh edtjedh utnedh minngemes ⟦GAP: bliss⟧.
+**9:21**  sijjieh ⟦GAP: lord⟧ bïeljelidh gåajkoe sijjieh hijven ⟦GAP: news⟧ ⟦GAP: of⟧ aarmoe luvhtie satne, jah ⟦GAP: acceptance⟧, jah ⟦GAP: gardens⟧ ⟦GAP: wherein⟧ sijjieh edtjedh utnedh minngemes ⟦GAP: bliss⟧.
 
 **9:22**  ⟦GAP: abiding⟧ ⟦GAP: therein⟧ ihkuve. gujmie Jupmele årrodh stoere ⟦GAP: reward⟧.
 
@@ -2749,7 +2749,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **9:111**  Jupmele utnedh ⟦GAP: purchased⟧ luvhtie guhtsije sijjieh veasodh jah sijjieh eeke gåetesne låtnoe åvteste ⟦GAP: paradise⟧. sijjieh dåaroe gåetesne Jupmele’ gogkoe, jah sijjieh buvvedh jah åadtjodh buvvedh. satne årrodh luhpie ⟦GAP: binding⟧ bïenje satne gåetesne Torah, jah Gospel, jah Quran. jah mij årrodh jienebe rïekte gåajkoe satne luhpie enn Jupmele? die ⟦GAP: rejoice⟧ gåetesne darjodh daagkeres låtnoe—ahte årrodh ⟦GAP: supreme⟧ åajsodh.
 
-**9:112**  dah mij ⟦GAP: repent⟧, dah mij ⟦GAP: worship⟧, dah mij heevehtidh, dah mij ⟦GAP: journey⟧, dah mij slienghkiehtidh, dah mij davhkese vuelnie, dah mij ⟦GAP: advocate⟧ ⟦GAP: righteousness⟧ jah nihtedh skaajhvoeh, jah dah mij aajmone Jupmele’ ⟦GAP: limits⟧—⟦GAP: give⟧ hijven orr'-aske gåajkoe guhtsije.
+**9:112**  dah mij ⟦GAP: repent⟧, dah mij ⟦GAP: worship⟧, dah mij heevehtidh, dah mij ⟦GAP: journey⟧, dah mij slienghkiehtidh, dah mij davhkese vuelnie, dah mij ⟦GAP: advocate⟧ ⟦GAP: righteousness⟧ jah nihtedh skaajhvoeh, jah dah mij aajmone Jupmele’ ⟦GAP: limits⟧—⟦GAP: give⟧ hijven ⟦GAP: news⟧ gåajkoe guhtsije.
 
 **9:113**  satne årrodh ij åvteste ⟦GAP: prophet⟧ jah dah mij jaehkedh gåajkoe birredh ⟦GAP: forgiveness⟧ åvteste ⟦GAP: polytheists⟧, raaktan jis sijjieh årrodh gietskie sleakte, mænngan satne utnedh sjïdtedh møøkedh gåajkoe sijjieh ahte sijjieh årrodh sïejve ⟦GAP: of⟧ ⟦GAP: hellfire⟧.
 
@@ -2792,7 +2792,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **10:1**  Alif, Lam, Ra. daate årrodh låhka-baaka ⟦GAP: of⟧ jïermijes gærja.
 
-**10:2**  årrodh satne ⟦GAP: wonder⟧ gåajkoe sïejve ahte mijjieh ⟦GAP: inspired⟧ almetje luvhtie gaskesne sijjieh: “tsåajkoehtidh ⟦GAP: mankind⟧, jah ⟦GAP: give⟧ hijven orr'-aske gåajkoe dah mij jaehkedh ahte sijjieh årrodh bïenje tjoeje juelkie gujmie sijjieh ⟦GAP: lord⟧”? ⟦GAP: disbelievers⟧ jiehtedh, “daate årrodh ⟦GAP: manifest⟧ raavmere.”
+**10:2**  årrodh satne ⟦GAP: wonder⟧ gåajkoe sïejve ahte mijjieh ⟦GAP: inspired⟧ almetje luvhtie gaskesne sijjieh: “tsåajkoehtidh ⟦GAP: mankind⟧, jah ⟦GAP: give⟧ hijven ⟦GAP: news⟧ gåajkoe dah mij jaehkedh ahte sijjieh årrodh bïenje tjoeje juelkie gujmie sijjieh ⟦GAP: lord⟧”? ⟦GAP: disbelievers⟧ jiehtedh, “daate årrodh ⟦GAP: manifest⟧ raavmere.”
 
 **10:3**  datne ⟦GAP: lord⟧ årrodh Jupmele, mij sjugniedidh elmie jah moelte gåetesne govhte biejjie, dellie ⟦GAP: settled⟧ bijjelen ⟦GAP: throne⟧, ⟦GAP: governing⟧ gaajhke biehkie. hæjph årrodh ïmme ⟦GAP: intercessor⟧ ⟦GAP: except⟧ mænngan satne luhpie. daagkeres årrodh Jupmele, datne ⟦GAP: lord⟧—die bøørestidh satne. edtjedh datne ij ⟦GAP: reflect⟧?
 
@@ -2916,7 +2916,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **10:63**  dah mij jaehkedh jah årrodh skearkedh.
 
-**10:64**  åvteste sijjieh årrodh hijven orr'-aske gåetesne daate jieleme, jah gåetesne ⟦GAP: hereafter⟧. hæjph årrodh ïmme ⟦GAP: alteration⟧ gåajkoe baakoe ⟦GAP: of⟧ Jupmele. ahte årrodh ⟦GAP: supreme⟧ åajsodh.
+**10:64**  åvteste sijjieh årrodh hijven ⟦GAP: news⟧ gåetesne daate jieleme, jah gåetesne ⟦GAP: hereafter⟧. hæjph årrodh ïmme ⟦GAP: alteration⟧ gåajkoe baakoe ⟦GAP: of⟧ Jupmele. ahte årrodh ⟦GAP: supreme⟧ åajsodh.
 
 **10:65**  jah baajedh ij sijjieh soptsestalleme-plïere ⟦GAP: dishearten⟧ datne. gaajhke ⟦GAP: power⟧ årrodh Jupmele’. satne årrodh govledh, daejredh.
 
@@ -2962,7 +2962,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **10:86**  “jah deallahtidh mijjieh, ⟦GAP: by⟧ datne aarmoe, luvhtie ⟦GAP: disbelieving⟧ sïejve.”
 
-**10:87**  jah mijjieh ⟦GAP: inspired⟧ Moses jah satne vïelle, “⟦GAP: settle⟧ datne sïejve gåetesne Egypt, jah darjodh datne hïejme sijjie ⟦GAP: of⟧ ⟦GAP: worship⟧, jah ⟦GAP: perform⟧ tjoermehtasse, jah ⟦GAP: give⟧ hijven orr'-aske gåajkoe guhtsije.”
+**10:87**  jah mijjieh ⟦GAP: inspired⟧ Moses jah satne vïelle, “⟦GAP: settle⟧ datne sïejve gåetesne Egypt, jah darjodh datne hïejme sijjie ⟦GAP: of⟧ ⟦GAP: worship⟧, jah ⟦GAP: perform⟧ tjoermehtasse, jah ⟦GAP: give⟧ hijven ⟦GAP: news⟧ gåajkoe guhtsije.”
 
 **10:88**  Moses jiehtedh, “mijjieh ⟦GAP: lord⟧, datne utnedh ⟦GAP: given⟧ Pharaoh jah satne åajvaladtje ⟦GAP: splendor⟧ jah jieleme gåetesne vearelde jieleme. mijjieh ⟦GAP: lord⟧, åvteste sijjieh gåajkoe lijredh gåhkese luvhtie datne geajnoe. mijjieh ⟦GAP: lord⟧, ⟦GAP: obliterate⟧ sijjieh jieleme, jah garredh sijjieh vaajmoe, sijjieh edtjedh ij jaehkedh gosse sijjieh vuejnedh baaktjes bæjnoe.”
 
@@ -3015,7 +3015,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **11:1**  Alif, Lam, Ra. ⟦GAP: scripture⟧ ⟦GAP: whose⟧ låhka-baaka årrodh ⟦GAP: perfected⟧, dellie ⟦GAP: elaborated⟧, luvhtie akte mij årrodh jïermijes jah voervelidh.
 
-**11:2**  ahte datne edtjedh ⟦GAP: worship⟧ ij men Jupmele. “manne årrodh tsåajkoehtidh gåajkoe datne luvhtie satne, jah bïere ⟦GAP: of⟧ hijven orr'-aske.”
+**11:2**  ahte datne edtjedh ⟦GAP: worship⟧ ij men Jupmele. “manne årrodh tsåajkoehtidh gåajkoe datne luvhtie satne, jah bïere ⟦GAP: of⟧ hijven ⟦GAP: news⟧.”
 
 **11:3**  “jah birredh datne ⟦GAP: lord⟧ åvteste ⟦GAP: forgiveness⟧, jah ⟦GAP: repent⟧ gåajkoe satne. satne edtjedh jieliehtidh datne gujmie hijven ⟦GAP: sustenance⟧ gosse ⟦GAP: stated⟧ ⟦GAP: term⟧, jah edtjedh ⟦GAP: bestow⟧ satne ⟦GAP: grace⟧ bïenje fïere ⟦GAP: possessor⟧ ⟦GAP: of⟧ ⟦GAP: virtue⟧. men jis datne jarkedh gåhkese, dellie manne leejhkedh åvteste datne bysvehts ⟦GAP: of⟧ ⟦GAP: grievous⟧ biejjie.”
 
@@ -3117,9 +3117,9 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **11:52**  “manne sïejve, birredh ⟦GAP: forgiveness⟧ luvhtie datne ⟦GAP: lord⟧, jah ⟦GAP: repent⟧ gåajkoe satne. satne edtjedh slyøhpedh elmie liebnedh vuelnie bïenje datne, jah edtjedh ⟦GAP: add⟧ faamoe gåajkoe datne faamoe. jah darjodh ij jarkedh gåhkese jah årrodh vesties.”
 
-**11:53**  sijjieh jiehtedh, “Hud, datne darjodh ij buektedh mijjieh ⟦GAP: any⟧ ⟦GAP: evidence⟧, jah mijjieh årrodh ij bïjre gåajkoe ⟦GAP: abandon⟧ mijjieh Jupmele luvnie datne baakoe, jah mijjieh årrodh ij guhtsije gåetesne datne.”
+**11:53**  sijjieh jiehtedh, “Hud, datne darjodh ij buektedh mijjieh ⟦GAP: any⟧ ⟦GAP: evidence⟧, jah mijjieh årrodh ij bïjre gåajkoe ⟦GAP: abandon⟧ mijjieh ⟦GAP: gods⟧ luvnie datne baakoe, jah mijjieh årrodh ij guhtsije gåetesne datne.”
 
-**11:54**  “mijjieh barre jiehtedh ahte muvhte ⟦GAP: of⟧ mijjieh Jupmele utnedh ⟦GAP: possessed⟧ datne gujmie skaajhvoeh.” satne jiehtedh, “manne gåhtjodh Jupmele gåajkoe vïhnege, jah datne gåajkoe vïhnege, ahte manne årrodh ov-såahtan ⟦GAP: of⟧ mij datne ⟦GAP: associate⟧.
+**11:54**  “mijjieh barre jiehtedh ahte muvhte ⟦GAP: of⟧ mijjieh ⟦GAP: gods⟧ utnedh ⟦GAP: possessed⟧ datne gujmie skaajhvoeh.” satne jiehtedh, “manne gåhtjodh Jupmele gåajkoe vïhnege, jah datne gåajkoe vïhnege, ahte manne årrodh ov-såahtan ⟦GAP: of⟧ mij datne ⟦GAP: associate⟧.
 
 **11:55**  baaktoe satne. die ⟦GAP: scheme⟧ sontere manne, gaajhke ⟦GAP: of⟧ datne, jah darjodh ij ⟦GAP: hesitate⟧.
 
@@ -3149,17 +3149,17 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **11:68**  goh sijjieh utnedh ij ⟦GAP: prospered⟧ ⟦GAP: therein⟧. gujht, Thamood pruskiehtidh sijjieh ⟦GAP: lord⟧, die gåhkese gujmie Thamood.
 
-**11:69**  mijjieh båvroe båetedh gåajkoe Abraham gujmie hijven orr'-aske. sijjieh jiehtedh, “raeffie.” satne jiehtedh, “raeffie.” snaarhte mænngan, satne båetedh gujmie ⟦GAP: roasted⟧ gaelpie.
+**11:69**  mijjieh båvroe båetedh gåajkoe Abraham gujmie hijven ⟦GAP: news⟧. sijjieh jiehtedh, “raeffie.” satne jiehtedh, “raeffie.” snaarhte mænngan, satne båetedh gujmie ⟦GAP: roasted⟧ gaelpie.
 
 **11:70**  men gåessie satne vuejnedh sijjieh gïete ij jaksedh ⟦GAP: towards⟧ satne, satne sjïdtedh beavnjahtalledh ⟦GAP: of⟧ sijjieh, jah ⟦GAP: conceived⟧ leejhkedh ⟦GAP: of⟧ sijjieh. sijjieh jiehtedh, “darjodh ij leejhkedh, mijjieh årrodh seedtedh gåajkoe sïejve ⟦GAP: of⟧ vuerpie.”
 
-**11:71**  satne ⟦GAP: wife⟧ årrodh ⟦GAP: standing⟧ ⟦GAP: by⟧, die satne føørhkedidh. jah mijjieh ⟦GAP: gave⟧ satne hijven orr'-aske ⟦GAP: of⟧ Isaac; jah mænngan Isaac, Jacob.
+**11:71**  satne ⟦GAP: wife⟧ årrodh ⟦GAP: standing⟧ ⟦GAP: by⟧, die satne føørhkedidh. jah mijjieh ⟦GAP: gave⟧ satne hijven ⟦GAP: news⟧ ⟦GAP: of⟧ Isaac; jah mænngan Isaac, Jacob.
 
 **11:72**  satne jiehtedh, “⟦GAP: alas⟧ åvteste manne. edtjedh manne ⟦GAP: give⟧ baersieldidh, gåessie manne årrodh ⟦GAP: old⟧ nyjsene, jah daate, manne ⟦GAP: husband⟧, årrodh ⟦GAP: old⟧ almetje? daate årrodh maa rovnegs biehkie.”
 
 **11:73**  sijjieh jiehtedh, “darjodh datne onterdidh luvnie ⟦GAP: decree⟧ ⟦GAP: of⟧ Jupmele? aarmoe jah sjugnehts ⟦GAP: of⟧ Jupmele årrodh bïenje datne, sïejve ⟦GAP: of⟧ gåetie. satne årrodh ⟦GAP: praiseworthy⟧ jah ⟦GAP: glorious⟧.”
 
-**11:74**  gåessie ⟦GAP: abraham's⟧ leejhkedh ⟦GAP: subsided⟧, jah hijven orr'-aske utnedh jaksedh satne, satne ⟦GAP: started⟧ bïedtedh gujmie mijjieh ⟦GAP: concerning⟧ sïejve ⟦GAP: of⟧ vuerpie.
+**11:74**  gåessie ⟦GAP: abraham's⟧ leejhkedh ⟦GAP: subsided⟧, jah hijven ⟦GAP: news⟧ utnedh jaksedh satne, satne ⟦GAP: started⟧ bïedtedh gujmie mijjieh ⟦GAP: concerning⟧ sïejve ⟦GAP: of⟧ vuerpie.
 
 **11:75**  Abraham årrodh plievvies, slaaje, ⟦GAP: penitent⟧.
 
@@ -3213,7 +3213,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **11:100**  daate årrodh ⟦GAP: of⟧ ⟦GAP: reports⟧ ⟦GAP: of⟧ staare—mijjieh ⟦GAP: relate⟧ sijjieh gåajkoe datne. muvhte årrodh ⟦GAP: still⟧ ⟦GAP: standing⟧, jah muvhte utnedh aasne gåhkese.
 
-**11:101**  mijjieh darjodh ij gåarhmoeh sijjieh, men sijjieh gåarhmoeh ⟦GAP: themselves⟧. sijjieh Jupmele, ⟦GAP: whom⟧ sijjieh gohtjedidh baaktoe Jupmele, ⟦GAP: availed⟧ sijjieh ij gåessie neejpedh ⟦GAP: of⟧ datne ⟦GAP: lord⟧ ⟦GAP: arrived⟧. hujht, sijjieh ⟦GAP: added⟧ barre gåajkoe sijjieh arhkedh.
+**11:101**  mijjieh darjodh ij gåarhmoeh sijjieh, men sijjieh gåarhmoeh ⟦GAP: themselves⟧. sijjieh ⟦GAP: gods⟧, ⟦GAP: whom⟧ sijjieh gohtjedidh baaktoe Jupmele, ⟦GAP: availed⟧ sijjieh ij gåessie neejpedh ⟦GAP: of⟧ datne ⟦GAP: lord⟧ ⟦GAP: arrived⟧. hujht, sijjieh ⟦GAP: added⟧ barre gåajkoe sijjieh arhkedh.
 
 **11:102**  daagkeres årrodh kreemsedh ⟦GAP: of⟧ datne ⟦GAP: lord⟧ gåessie satne nïerhkedh staare gåetesne ⟦GAP: midst⟧ ⟦GAP: of⟧ sijjieh sådtoe. satne kreemsedh årrodh jeenemes baaktjes, jeenemes jihtseles.
 
@@ -3300,7 +3300,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **12:18**  jah sijjieh buektedh satne sjåarhtoe, gujmie ⟦GAP: fake⟧ vïrre bïenje satne. satne jiehtedh, “datne hïegke ⟦GAP: enticed⟧ datne gåajkoe darjodh naakede. men arhpedh årrodh tjaebpies, jah Jupmele årrodh manne viehkie sontere mij datne ⟦GAP: describe⟧.”
 
-**12:19**  ⟦GAP: caravan⟧ sealma ⟦GAP: by⟧, jah sijjieh seedtedh sijjieh tjaetsie-guedtije. satne vueliedidh satne bæhtoe, jah jiehtedh, “hijven orr'-aske. daesnie årrodh baernie.” jah sijjieh vøørhkedh satne goh vaaroeh. men Jupmele årrodh skearkedh ⟦GAP: of⟧ mij sijjieh darjodh.
+**12:19**  ⟦GAP: caravan⟧ sealma ⟦GAP: by⟧, jah sijjieh seedtedh sijjieh tjaetsie-guedtije. satne vueliedidh satne bæhtoe, jah jiehtedh, “hijven ⟦GAP: news⟧. daesnie årrodh baernie.” jah sijjieh vøørhkedh satne goh vaaroeh. men Jupmele årrodh skearkedh ⟦GAP: of⟧ mij sijjieh darjodh.
 
 **12:20**  jah sijjieh doekedh satne åvteste aelpies åasa— ⟦GAP: few⟧ slaampa—sijjieh ussjedadtedh satne gåajkoe årrodh ⟦GAP: of⟧ onne ⟦GAP: value⟧.
 
@@ -3454,7 +3454,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **12:95**  sijjieh jiehtedh, “⟦GAP: by⟧ Jupmele, datne årrodh ⟦GAP: still⟧ gåetesne datne ⟦GAP: old⟧ ⟦GAP: confusion⟧.”
 
-**12:96**  dellie, gåessie bïere ⟦GAP: of⟧ hijven orr'-aske ⟦GAP: arrived⟧, satne ⟦GAP: laid⟧ satne bijjelen satne ååredæjja, jah satne ⟦GAP: regained⟧ satne sikte. satne jiehtedh, “darjodh manne ij jiehtedh gåajkoe datne ahte manne daejredh luvhtie Jupmele mij datne darjodh ij daejredh?”
+**12:96**  dellie, gåessie bïere ⟦GAP: of⟧ hijven ⟦GAP: news⟧ ⟦GAP: arrived⟧, satne ⟦GAP: laid⟧ satne bijjelen satne ååredæjja, jah satne ⟦GAP: regained⟧ satne sikte. satne jiehtedh, “darjodh manne ij jiehtedh gåajkoe datne ahte manne daejredh luvhtie Jupmele mij datne darjodh ij daejredh?”
 
 **12:97**  sijjieh jiehtedh, “aehtjie, rohkelidh åvteste ⟦GAP: forgiveness⟧ ⟦GAP: of⟧ mijjieh sådtoe; mijjieh årrodh gujht luvnie skåltoe.”
 
@@ -3466,7 +3466,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **12:101**  “manne ⟦GAP: lord⟧, datne utnedh ⟦GAP: given⟧ manne muvhte åajvaladtje, jah bïhkedidh manne muvhte ⟦GAP: interpretation⟧ ⟦GAP: of⟧ ⟦GAP: events⟧. ⟦GAP: initiator⟧ ⟦GAP: of⟧ elmie jah moelte; datne årrodh manne ⟦GAP: protector⟧ gåetesne daate jieleme jah gåetesne ⟦GAP: hereafter⟧. dåastodh manne hïegke gåetesne ⟦GAP: submission⟧, jah ektiedidh manne gujmie ⟦GAP: righteous⟧.”
 
-**12:102**  daate årrodh orr'-aske luvhtie ⟦GAP: past⟧ ahte mijjieh ⟦GAP: reveal⟧ gåajkoe datne. datne årrodh ij ⟦GAP: present⟧ gujmie sijjieh gåessie sijjieh ⟦GAP: plotted⟧ jah latjkedh bïenje ⟦GAP: plan⟧.
+**12:102**  daate årrodh ⟦GAP: news⟧ luvhtie ⟦GAP: past⟧ ahte mijjieh ⟦GAP: reveal⟧ gåajkoe datne. datne årrodh ij ⟦GAP: present⟧ gujmie sijjieh gåessie sijjieh ⟦GAP: plotted⟧ jah latjkedh bïenje ⟦GAP: plan⟧.
 
 **12:103**  men jeenemes sïejve, åvteste gaajhke datne ⟦GAP: eagerness⟧, årrodh ij guhtsije.
 
@@ -3795,11 +3795,11 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **15:52**  gåessie sijjieh ⟦GAP: entered⟧ bïenje satne, jah jiehtedh, “raeffie.” satne jiehtedh, “mijjieh årrodh sohtehtidh ⟦GAP: of⟧ datne.”
 
-**15:53**  sijjieh jiehtedh, “darjodh ij leejhkedh; mijjieh buektedh datne hijven orr'-aske ⟦GAP: of⟧ baernie ⟦GAP: endowed⟧ gujmie daejreme.”
+**15:53**  sijjieh jiehtedh, “darjodh ij leejhkedh; mijjieh buektedh datne hijven ⟦GAP: news⟧ ⟦GAP: of⟧ baernie ⟦GAP: endowed⟧ gujmie daejreme.”
 
-**15:54**  satne jiehtedh, “darjodh datne buektedh manne hijven orr'-aske, gåessie ⟦GAP: old⟧ aaltere utnedh ⟦GAP: overtaken⟧ manne? mij hijven orr'-aske darjodh datne buektedh?”
+**15:54**  satne jiehtedh, “darjodh datne buektedh manne hijven ⟦GAP: news⟧, gåessie ⟦GAP: old⟧ aaltere utnedh ⟦GAP: overtaken⟧ manne? mij hijven ⟦GAP: news⟧ darjodh datne buektedh?”
 
-**15:55**  sijjieh jiehtedh, “mijjieh buektedh datne hijven orr'-aske gåetesne reaktoe, die darjodh ij ⟦GAP: despair⟧.”
+**15:55**  sijjieh jiehtedh, “mijjieh buektedh datne hijven ⟦GAP: news⟧ gåetesne reaktoe, die darjodh ij ⟦GAP: despair⟧.”
 
 **15:56**  satne jiehtedh, “jah mij ⟦GAP: despairs⟧ ⟦GAP: of⟧ satne ⟦GAP: lord⟧’ aarmoe men gaerviehtidh?”
 
@@ -3994,7 +3994,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **16:50**  sijjieh leejhkedh sijjieh ⟦GAP: lord⟧ bijjielisnie sijjieh, jah sijjieh darjodh mij sijjieh årrodh neejpedh.
 
-**16:51**  Jupmele utnedh jiehtedh: “darjodh ij vaeltedh gøøkte Jupmele; satne årrodh barre akte Jupmele; die leejhkedh barre manne.”
+**16:51**  Jupmele utnedh jiehtedh: “darjodh ij vaeltedh gøøkte ⟦GAP: gods⟧; satne årrodh barre akte Jupmele; die leejhkedh barre manne.”
 
 **16:52**  gåajkoe satne ⟦GAP: belongs⟧ ⟦GAP: everything⟧ gåetesne elmie jah moelte; jah gåajkoe satne ⟦GAP: obedience⟧ årrodh ⟦GAP: due⟧ iktesth. darjodh datne, dellie, leejhkedh ⟦GAP: anyone⟧ mubpie enn Jupmele?
 
@@ -4008,9 +4008,9 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **16:57**  jah sijjieh ⟦GAP: attribute⟧ gåajkoe Jupmele neajtoe—⟦GAP: exalted⟧ årrodh satne—jah åvteste ⟦GAP: themselves⟧ mij sijjieh ⟦GAP: desire⟧.
 
-**16:58**  jah gåessie akte ⟦GAP: of⟧ sijjieh årrodh ⟦GAP: given⟧ orr'-aske ⟦GAP: of⟧ ⟦GAP: female⟧ ⟦GAP: infant⟧, satne ååredæjja sjuevnjiedidh, jah satne ⟦GAP: chokes⟧ gujmie sårkoe.
+**16:58**  jah gåessie akte ⟦GAP: of⟧ sijjieh årrodh ⟦GAP: given⟧ ⟦GAP: news⟧ ⟦GAP: of⟧ ⟦GAP: female⟧ ⟦GAP: infant⟧, satne ååredæjja sjuevnjiedidh, jah satne ⟦GAP: chokes⟧ gujmie sårkoe.
 
-**16:59**  satne vøørhkedh luvhtie sïejve juktie ⟦GAP: of⟧ geerve orr'-aske ⟦GAP: given⟧ gåajkoe satne. edtjedh satne aajmone satne gåetesne ⟦GAP: humiliation⟧, jallh ⟦GAP: bury⟧ satne gåetesne tsumhtsie? skaajhvoeh årrodh ⟦GAP: decision⟧ sijjieh darjodh.
+**16:59**  satne vøørhkedh luvhtie sïejve juktie ⟦GAP: of⟧ geerve ⟦GAP: news⟧ ⟦GAP: given⟧ gåajkoe satne. edtjedh satne aajmone satne gåetesne ⟦GAP: humiliation⟧, jallh ⟦GAP: bury⟧ satne gåetesne tsumhtsie? skaajhvoeh årrodh ⟦GAP: decision⟧ sijjieh darjodh.
 
 **16:60**  dah mij darjodh ij jaehkedh gåetesne ⟦GAP: hereafter⟧ bïejedh geerve ⟦GAP: example⟧, ståanta Jupmele bïejedh fløøredh ⟦GAP: example⟧. satne årrodh ⟦GAP: mighty⟧, jïermijes.
 
@@ -4070,7 +4070,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **16:88**  dah mij ⟦GAP: disbelieve⟧ jah ⟦GAP: obstruct⟧ luvhtie Jupmele’ geajnoe—mijjieh edtjedh ⟦GAP: add⟧ bysvehts gåajkoe sijjieh bysvehts, bïenje ⟦GAP: account⟧ ⟦GAP: of⟧ gïmpeldidh sijjieh ⟦GAP: used⟧ gåajkoe darjodh.
 
-**16:89**  bïenje biejjie gåessie mijjieh eeledh gåetesne fïere ⟦GAP: community⟧ vïhnege sontere sijjieh, luvhtie gaskesne sijjieh, jah buektedh datne goh vïhnege sontere daate. mijjieh utnedh ⟦GAP: revealed⟧ gåajkoe datne gærja, goh kreajne ⟦GAP: of⟧ gaajhke biehkie, jah bïhkedimmie, jah aarmoe jah hijven orr'-aske åvteste dah mij ⟦GAP: submit⟧.
+**16:89**  bïenje biejjie gåessie mijjieh eeledh gåetesne fïere ⟦GAP: community⟧ vïhnege sontere sijjieh, luvhtie gaskesne sijjieh, jah buektedh datne goh vïhnege sontere daate. mijjieh utnedh ⟦GAP: revealed⟧ gåajkoe datne gærja, goh kreajne ⟦GAP: of⟧ gaajhke biehkie, jah bïhkedimmie, jah aarmoe jah hijven ⟦GAP: news⟧ åvteste dah mij ⟦GAP: submit⟧.
 
 **16:90**  Jupmele neejpedh ⟦GAP: justice⟧, jah ⟦GAP: goodness⟧, jah ⟦GAP: generosity⟧ ⟦GAP: towards⟧ sleakte. jah satne nihtedh ⟦GAP: immorality⟧, jah ov-rïektes, jah ⟦GAP: oppression⟧. satne ⟦GAP: advises⟧ datne, juktie datne fihkedh vaeltedh dåarjodh.
 
@@ -4096,7 +4096,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **16:101**  gåessie mijjieh ⟦GAP: substitute⟧ låhka-baaka gåetesne sijjie ⟦GAP: of⟧ ⟦GAP: another⟧ låhka-baaka—jah Jupmele daejredh bøøremes mij satne ⟦GAP: reveals⟧—sijjieh jiehtedh, “datne årrodh ⟦GAP: impostor⟧.” men jeenemes ⟦GAP: of⟧ sijjieh darjodh ij daejredh.
 
-**16:102**  jiehtedh, “aejlies voejkene utnedh buektedh satne vuelnie luvhtie datne ⟦GAP: lord⟧, ⟦GAP: truthfully⟧, gåetesne dongkedh gåajkoe ⟦GAP: stabilize⟧ dah mij jaehkedh, jah goh bïhkedimmie jah hijven orr'-aske åvteste dah mij ⟦GAP: submit⟧.”
+**16:102**  jiehtedh, “aejlies voejkene utnedh buektedh satne vuelnie luvhtie datne ⟦GAP: lord⟧, ⟦GAP: truthfully⟧, gåetesne dongkedh gåajkoe ⟦GAP: stabilize⟧ dah mij jaehkedh, jah goh bïhkedimmie jah hijven ⟦GAP: news⟧ åvteste dah mij ⟦GAP: submit⟧.”
 
 **16:103**  mijjieh årrodh hijven skearkedh ahte sijjieh jiehtedh, “satne årrodh ⟦GAP: human⟧ voejkenes mij årrodh bïhkedidh satne.” men njoektjeme ⟦GAP: of⟧ satne sijjieh ⟦GAP: allude⟧ gåajkoe årrodh ⟦GAP: foreign⟧, ståanta daate årrodh møøkedh Arabic njoektjeme.
 
@@ -4171,7 +4171,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **17:8**  ⟦GAP: perhaps⟧ datne ⟦GAP: lord⟧ edtjedh utnedh aarmoe bïenje datne. men jis datne ⟦GAP: revert⟧, mijjieh edtjedh ⟦GAP: revert⟧. mijjieh utnedh darjodh vøølehtje faangke åvteste ⟦GAP: disbelievers⟧.
 
-**17:9**  daate Quran ⟦GAP: guides⟧ gåajkoe mij årrodh jeenemes seajka; jah satne ⟦GAP: gives⟧ hijven orr'-aske gåajkoe guhtsije mij darjodh hijven ⟦GAP: deeds⟧, ahte sijjieh edtjedh utnedh stoere ⟦GAP: reward⟧.
+**17:9**  daate Quran ⟦GAP: guides⟧ gåajkoe mij årrodh jeenemes seajka; jah satne ⟦GAP: gives⟧ hijven ⟦GAP: news⟧ gåajkoe guhtsije mij darjodh hijven ⟦GAP: deeds⟧, ahte sijjieh edtjedh utnedh stoere ⟦GAP: reward⟧.
 
 **17:10**  jah dah mij darjodh ij jaehkedh gåetesne ⟦GAP: hereafter⟧—mijjieh utnedh leekedh åvteste sijjieh baaktjes bysvehts.
 
@@ -4237,7 +4237,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **17:41**  mijjieh utnedh goerkelidh gåetesne daate Quran gåetesne måadtese gogkoe, ahte sijjieh fihkedh mujhtedh, men satne barre ⟦GAP: adds⟧ gåajkoe sijjieh ⟦GAP: rebellion⟧.
 
-**17:42**  jiehtedh, “jis hæjph årrodh mubpie Jupmele gujmie satne, goh sijjieh jiehtedh, sijjieh edtjedh utnedh ⟦GAP: sought⟧ gogkoe gåajkoe ⟦GAP: lord⟧ ⟦GAP: of⟧ ⟦GAP: throne⟧.”
+**17:42**  jiehtedh, “jis hæjph årrodh mubpie ⟦GAP: gods⟧ gujmie satne, goh sijjieh jiehtedh, sijjieh edtjedh utnedh ⟦GAP: sought⟧ gogkoe gåajkoe ⟦GAP: lord⟧ ⟦GAP: of⟧ ⟦GAP: throne⟧.”
 
 **17:43**  årrodh satne ⟦GAP: glorified⟧. satne årrodh ⟦GAP: exalted⟧, guhkene bijjielisnie mij sijjieh jiehtedh.
 
@@ -4363,7 +4363,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **17:104**  mænngan satne, mijjieh jiehtedh gåajkoe ⟦GAP: children⟧ ⟦GAP: of⟧ Israel, “⟦GAP: inhabit⟧ eatneme, jah gåessie luhpie ⟦GAP: of⟧ ⟦GAP: hereafter⟧ ⟦GAP: arrives⟧, mijjieh edtjedh buektedh datne gaajhke ektesne.”
 
-**17:105**  gujmie reaktoe mijjieh seedtedh satne vuelnie, jah gujmie reaktoe satne vualanidh. mijjieh seedtedh datne barre goh bïere ⟦GAP: of⟧ hijven orr'-aske jah tsåajkoehtidh.
+**17:105**  gujmie reaktoe mijjieh seedtedh satne vuelnie, jah gujmie reaktoe satne vualanidh. mijjieh seedtedh datne barre goh bïere ⟦GAP: of⟧ hijven ⟦GAP: news⟧ jah tsåajkoehtidh.
 
 **17:106**  Quran mij mijjieh ⟦GAP: unfolded⟧ ⟦GAP: gradually⟧, ahte datne fihkedh ⟦GAP: recite⟧ gåajkoe sïejve bijjelen tïjje. jah mijjieh ⟦GAP: revealed⟧ satne gåetesne sjåårhte.
 
@@ -4384,7 +4384,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **18:1**  heevehtidh årrodh gåajkoe Jupmele, mij ⟦GAP: revealed⟧ gærja gåajkoe satne deanere, jah do gåetesne satne ïmme ⟦GAP: distortion⟧.
 
-**18:2**  ⟦GAP: valuable⟧—gåajkoe tsåajkoehtidh ⟦GAP: of⟧ jihtseles bysvehts luvhtie ⟦GAP: himself⟧; jah gåajkoe deallahtidh hijven orr'-aske gåajkoe guhtsije mij darjodh ⟦GAP: righteous⟧ ⟦GAP: deeds⟧, ahte sijjieh edtjedh utnedh åajvoe ⟦GAP: reward⟧.
+**18:2**  ⟦GAP: valuable⟧—gåajkoe tsåajkoehtidh ⟦GAP: of⟧ jihtseles bysvehts luvhtie ⟦GAP: himself⟧; jah gåajkoe deallahtidh hijven ⟦GAP: news⟧ gåajkoe guhtsije mij darjodh ⟦GAP: righteous⟧ ⟦GAP: deeds⟧, ahte sijjieh edtjedh utnedh åajvoe ⟦GAP: reward⟧.
 
 **18:3**  gåetesne mij sijjieh edtjedh ⟦GAP: abide⟧ ihkuve.
 
@@ -4410,7 +4410,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **18:14**  jah mijjieh ⟦GAP: strengthened⟧ sijjieh vaajmoe, gåessie sijjieh ⟦GAP: stood⟧ tjåadtjodh jah jiehtedh, “mijjieh ⟦GAP: lord⟧ årrodh ⟦GAP: lord⟧ ⟦GAP: of⟧ elmie jah moelte; mijjieh edtjedh ij gåhtjodh bïenje ⟦GAP: any⟧ Jupmele baaktoe satne, åvteste dellie mijjieh edtjedh utnedh soptsestidh ⟦GAP: outrage⟧.”
 
-**18:15**  “daate sïejve, mijjieh sïejve, utnedh ⟦GAP: taken⟧ gåajkoe ⟦GAP: themselves⟧ Jupmele mubpie enn satne. mïsse darjodh sijjieh ij buektedh møøkedh ⟦GAP: proof⟧ ⟦GAP: concerning⟧ sijjieh? mij, dellie, darjodh stoere gåarhmoeh enn satne mij ⟦GAP: invents⟧ gaajranidh jah ⟦GAP: attributes⟧ sijjieh gåajkoe Jupmele?”
+**18:15**  “daate sïejve, mijjieh sïejve, utnedh ⟦GAP: taken⟧ gåajkoe ⟦GAP: themselves⟧ ⟦GAP: gods⟧ mubpie enn satne. mïsse darjodh sijjieh ij buektedh møøkedh ⟦GAP: proof⟧ ⟦GAP: concerning⟧ sijjieh? mij, dellie, darjodh stoere gåarhmoeh enn satne mij ⟦GAP: invents⟧ gaajranidh jah ⟦GAP: attributes⟧ sijjieh gåajkoe Jupmele?”
 
 **18:16**  “daelie ahte datne utnedh ⟦GAP: withdrawn⟧ luvhtie sijjieh, jah luvhtie mij sijjieh ⟦GAP: worship⟧ baaktoe Jupmele, vaeltedh ⟦GAP: shelter⟧ gåetesne ⟦GAP: cave⟧. jah datne ⟦GAP: lord⟧ edtjedh ⟦GAP: unfold⟧ satne aarmoe åvteste datne, jah edtjedh bïejedh datne ⟦GAP: affair⟧ ⟦GAP: towards⟧ ⟦GAP: ease⟧.”
 
@@ -4492,7 +4492,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **18:55**  mij fïjnehtidh sïejve luvhtie ⟦GAP: accepting⟧ jaahkoe, gåessie bïhkedimmie utnedh båetedh gåajkoe sijjieh, jah luvhtie ⟦GAP: seeking⟧ sijjieh ⟦GAP: lord⟧’ ⟦GAP: forgiveness⟧? ⟦GAP: unless⟧ sijjieh årrodh vuertedh åvteste ⟦GAP: precedent⟧ ⟦GAP: of⟧ dïpme-baaletje gåajkoe ⟦GAP: befall⟧ sijjieh, jallh gåajkoe utnedh bysvehts båetedh bïenje sijjieh ååredæjja gåajkoe ååredæjja.
 
-**18:56**  mijjieh seedtedh båvroe barre goh ⟦GAP: deliverers⟧ ⟦GAP: of⟧ hijven orr'-aske jah ⟦GAP: warners⟧. dah mij ⟦GAP: disbelieve⟧ treahtodh gujmie ⟦GAP: false⟧ tsælloe, gåetesne dongkedh gåajkoe ⟦GAP: defeat⟧ reaktoe ⟦GAP: thereby⟧. sijjieh vaeltedh manne låhka-baaka, jah vååreds, åvteste gaastadidh.
+**18:56**  mijjieh seedtedh båvroe barre goh ⟦GAP: deliverers⟧ ⟦GAP: of⟧ hijven ⟦GAP: news⟧ jah ⟦GAP: warners⟧. dah mij ⟦GAP: disbelieve⟧ treahtodh gujmie ⟦GAP: false⟧ tsælloe, gåetesne dongkedh gåajkoe ⟦GAP: defeat⟧ reaktoe ⟦GAP: thereby⟧. sijjieh vaeltedh manne låhka-baaka, jah vååreds, åvteste gaastadidh.
 
 **18:57**  mij darjodh stoere gåarhmoeh enn satne, mij, gåessie mujhtiehtidh ⟦GAP: of⟧ satne ⟦GAP: lord⟧’ ⟦GAP: revelations⟧, jarkedh gåhkese luvhtie sijjieh, jah åajaldidh mij satne gïete utnedh rijtedh fraamme? mijjieh utnedh sijjie ⟦GAP: coverings⟧ bijjelen sijjieh vaajmoe, ⟦GAP: lest⟧ sijjieh guarkedh satne, jah ⟦GAP: heaviness⟧ gåetesne sijjieh bieljie. jah jis datne gåhtjodh sijjieh gåajkoe bïhkedimmie, sijjieh edtjedh ij årrodh ⟦GAP: guided⟧, ⟦GAP: ever⟧.
 
@@ -4619,7 +4619,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **19:6**  gåajkoe ⟦GAP: inherit⟧ manne, jah ⟦GAP: inherit⟧ luvhtie gåetie ⟦GAP: of⟧ Jacob, jah darjodh satne, manne ⟦GAP: lord⟧, sjollehke.”
 
-**19:7**  “Zechariah, mijjieh ⟦GAP: give⟧ datne hijven orr'-aske ⟦GAP: of⟧ elkie, ⟦GAP: whose⟧ nomme årrodh John, nomme mijjieh utnedh ij ⟦GAP: given⟧ eannan.”
+**19:7**  “Zechariah, mijjieh ⟦GAP: give⟧ datne hijven ⟦GAP: news⟧ ⟦GAP: of⟧ elkie, ⟦GAP: whose⟧ nomme årrodh John, nomme mijjieh utnedh ij ⟦GAP: given⟧ eannan.”
 
 **19:8**  satne jiehtedh, “manne ⟦GAP: lord⟧, man ⟦GAP: can⟧ manne utnedh elkie, gåessie manne ⟦GAP: wife⟧ årrodh ⟦GAP: barren⟧, jah manne utnedh sjïdtedh ⟦GAP: decrepit⟧ gujmie ⟦GAP: old⟧ aaltere?”
 
@@ -4697,7 +4697,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **19:45**  manne aehtjie, manne leejhkedh ahte bysvehts luvhtie åårmegs edtjedh ⟦GAP: afflict⟧ datne, jah datne sjïdtedh ⟦GAP: ally⟧ ⟦GAP: of⟧ bahha.”
 
-**19:46**  satne jiehtedh, “årrodh datne ⟦GAP: renouncing⟧ manne Jupmele, Abraham? jis datne darjodh ij ⟦GAP: desist⟧, manne edtjedh spaenjie datne. die ⟦GAP: leave⟧ manne oktebisnie åvteste ståanta.”
+**19:46**  satne jiehtedh, “årrodh datne ⟦GAP: renouncing⟧ manne ⟦GAP: gods⟧, Abraham? jis datne darjodh ij ⟦GAP: desist⟧, manne edtjedh spaenjie datne. die ⟦GAP: leave⟧ manne oktebisnie åvteste ståanta.”
 
 **19:47**  satne jiehtedh, “raeffie årrodh bïenje datne. manne edtjedh birredh manne ⟦GAP: lord⟧ gåajkoe ⟦GAP: forgive⟧ datne; satne utnedh årrodh slaaje gåajkoe manne.
 
@@ -4767,7 +4767,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **19:80**  dellie mijjieh edtjedh ⟦GAP: inherit⟧ luvhtie satne mij satne soptsestidh ⟦GAP: of⟧, jah satne edtjedh båetedh gåajkoe mijjieh oktebisnie.
 
-**19:81**  jah sijjieh vaeltedh, baaktoe Jupmele, mubpie Jupmele, gåajkoe årrodh åvteste sijjieh gïerege ⟦GAP: of⟧ faamoe.
+**19:81**  jah sijjieh vaeltedh, baaktoe Jupmele, mubpie ⟦GAP: gods⟧, gåajkoe årrodh åvteste sijjieh gïerege ⟦GAP: of⟧ faamoe.
 
 **19:82**  ⟦GAP: by⟧ ïmme raerie! sijjieh edtjedh pruskiehtidh sijjieh ⟦GAP: worship⟧ ⟦GAP: of⟧ sijjieh, jah sjïdtedh ⟦GAP: opponents⟧ gåajkoe sijjieh.
 
@@ -4799,7 +4799,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **19:96**  dah mij jaehkedh jah darjodh ⟦GAP: righteous⟧ ⟦GAP: deeds⟧, jeenemes åårmegs edtjedh ⟦GAP: give⟧ sijjieh ⟦GAP: love⟧.
 
-**19:97**  mijjieh darjodh satne aelhkies gåetesne datne njoektjeme, gåetesne dongkedh gåajkoe deallahtidh hijven orr'-aske gåajkoe ⟦GAP: righteous⟧, jah gåajkoe tsåajkoehtidh gujmie satne gaetskies sïejve.
+**19:97**  mijjieh darjodh satne aelhkies gåetesne datne njoektjeme, gåetesne dongkedh gåajkoe deallahtidh hijven ⟦GAP: news⟧ gåajkoe ⟦GAP: righteous⟧, jah gåajkoe tsåajkoehtidh gujmie satne gaetskies sïejve.
 
 **19:98**  man jïjnjh boelve utnedh mijjieh bïejstenidh eannan sijjieh? ⟦GAP: can⟧ datne domtedh ⟦GAP: single⟧ akte ⟦GAP: of⟧ sijjieh, jallh govledh luvhtie sijjieh ⟦GAP: slightest⟧ sepkedh?
 
@@ -5123,13 +5123,13 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **21:20**  sijjieh heevehtidh jïjje jah biejjie, baaltelen ⟦GAP: ever⟧ gïevredidh.
 
-**21:21**  jallh utnedh sijjieh ⟦GAP: taken⟧ gåajkoe ⟦GAP: themselves⟧ Jupmele luvhtie moelte mij ⟦GAP: resurrect⟧?
+**21:21**  jallh utnedh sijjieh ⟦GAP: taken⟧ gåajkoe ⟦GAP: themselves⟧ ⟦GAP: gods⟧ luvhtie moelte mij ⟦GAP: resurrect⟧?
 
-**21:22**  jis hæjph årrodh gåetesne sijjieh Jupmele mubpie enn Jupmele, sijjieh edtjedh utnedh ⟦GAP: gone⟧ gåajkoe arhkedh. die ⟦GAP: glory⟧ årrodh gåajkoe Jupmele, ⟦GAP: lord⟧ ⟦GAP: of⟧ ⟦GAP: throne⟧, ålkolen mij sijjieh ⟦GAP: allege⟧.
+**21:22**  jis hæjph årrodh gåetesne sijjieh ⟦GAP: gods⟧ mubpie enn Jupmele, sijjieh edtjedh utnedh ⟦GAP: gone⟧ gåajkoe arhkedh. die ⟦GAP: glory⟧ årrodh gåajkoe Jupmele, ⟦GAP: lord⟧ ⟦GAP: of⟧ ⟦GAP: throne⟧, ålkolen mij sijjieh ⟦GAP: allege⟧.
 
 **21:23**  satne edtjedh ij årrodh gyhtjelasse bïjre mij satne darjodh, men sijjieh edtjedh årrodh gyhtjelasse.
 
-**21:24**  jallh utnedh sijjieh ⟦GAP: taken⟧, baaktoe satne, mubpie Jupmele? jiehtedh, “buektedh datne ⟦GAP: proof⟧. daate årrodh båara åvteste dah gujmie manne, jah båara ⟦GAP: of⟧ dah eannan manne.” men jeenemes ⟦GAP: of⟧ sijjieh darjodh ij daejredh reaktoe, die sijjieh jarkedh gåhkese.
+**21:24**  jallh utnedh sijjieh ⟦GAP: taken⟧, baaktoe satne, mubpie ⟦GAP: gods⟧? jiehtedh, “buektedh datne ⟦GAP: proof⟧. daate årrodh båara åvteste dah gujmie manne, jah båara ⟦GAP: of⟧ dah eannan manne.” men jeenemes ⟦GAP: of⟧ sijjieh darjodh ij daejredh reaktoe, die sijjieh jarkedh gåhkese.
 
 **21:25**  mijjieh ij seedtedh båvroe eannan datne baaltelen ⟦GAP: inspiring⟧ satne ahte: “hæjph årrodh ïmme Jupmele men manne, die ⟦GAP: worship⟧ manne.”
 
@@ -5153,7 +5153,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **21:35**  fïere hïegke edtjedh smaahke jaemede. mijjieh maajsoe datne gujmie ⟦GAP: adversity⟧ jah ⟦GAP: prosperity⟧— pryøvedh. jah gåajkoe mijjieh datne edtjedh årrodh deavhkedh.
 
-**21:36**  gåessie dah mij ⟦GAP: disbelieve⟧ vuejnedh datne, sijjieh tjeavadidh datne barre gujmie ⟦GAP: ridicule⟧: “årrodh daate akte mij ållermaehtedh datne Jupmele?” jah sijjieh pruskiehtidh ållermaehtedh ⟦GAP: of⟧ åårmegs.
+**21:36**  gåessie dah mij ⟦GAP: disbelieve⟧ vuejnedh datne, sijjieh tjeavadidh datne barre gujmie ⟦GAP: ridicule⟧: “årrodh daate akte mij ållermaehtedh datne ⟦GAP: gods⟧?” jah sijjieh pruskiehtidh ållermaehtedh ⟦GAP: of⟧ åårmegs.
 
 **21:37**  ⟦GAP: human⟧ voejkenes årrodh sjugniedidh ⟦GAP: of⟧ ⟦GAP: haste⟧. manne edtjedh vuesiehtidh datne manne naaktje-lååte, die darjodh ij ⟦GAP: seek⟧ gåajkoe sjovvedh manne.
 
@@ -5167,7 +5167,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **21:42**  jiehtedh, “mij geehtije datne sontere åårmegs ⟦GAP: by⟧ jïjje jah ⟦GAP: by⟧ biejjie?” men sijjieh jarkedh gåhkese luvhtie ållermaehtedh ⟦GAP: of⟧ sijjieh ⟦GAP: lord⟧.
 
-**21:43**  jallh darjodh sijjieh utnedh Jupmele mij ⟦GAP: can⟧ vaarjelidh sijjieh sontere mijjieh? sijjieh ⟦GAP: cannot⟧ viehkie ⟦GAP: themselves⟧, ⟦GAP: nor⟧ edtjedh sijjieh årrodh vaarjelidh luvhtie mijjieh.
+**21:43**  jallh darjodh sijjieh utnedh ⟦GAP: gods⟧ mij ⟦GAP: can⟧ vaarjelidh sijjieh sontere mijjieh? sijjieh ⟦GAP: cannot⟧ viehkie ⟦GAP: themselves⟧, ⟦GAP: nor⟧ edtjedh sijjieh årrodh vaarjelidh luvhtie mijjieh.
 
 **21:44**  mijjieh utnedh ⟦GAP: given⟧ daate tråjje, jah sijjieh ⟦GAP: ancestors⟧, gosse tïjje sjïdtedh guhkies bïenje sijjieh. darjodh sijjieh ij vuejnedh man mijjieh ⟦GAP: gradually⟧ vaeniedidh eatneme luvhtie altese ⟦GAP: extremities⟧? årrodh sijjieh dellie ⟦GAP: victors⟧?
 
@@ -5199,13 +5199,13 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **21:58**  die satne vaeniedidh sijjieh ⟦GAP: into⟧ stuhtje, ⟦GAP: except⟧ åvteste sijjieh ⟦GAP: biggest⟧, ahte sijjieh fihkedh deavhkedh gåajkoe satne.
 
-**21:59**  sijjieh jiehtedh, “mij darjodh daate gåajkoe mijjieh Jupmele? satne årrodh badth akte ⟦GAP: of⟧ ⟦GAP: wrongdoers⟧.”
+**21:59**  sijjieh jiehtedh, “mij darjodh daate gåajkoe mijjieh ⟦GAP: gods⟧? satne årrodh badth akte ⟦GAP: of⟧ ⟦GAP: wrongdoers⟧.”
 
 **21:60**  sijjieh jiehtedh, “mijjieh govledh noereh ållermaehtedh sijjieh. satne årrodh gåhtjodh Abraham.”
 
 **21:61**  sijjieh jiehtedh, “buektedh satne eannan tjelmie ⟦GAP: of⟧ sïejve, juktie sijjieh fihkedh vïhnege.”
 
-**21:62**  sijjieh jiehtedh, “årrodh datne akte mij darjodh daate gåajkoe mijjieh Jupmele, Abraham?”
+**21:62**  sijjieh jiehtedh, “årrodh datne akte mij darjodh daate gåajkoe mijjieh ⟦GAP: gods⟧, Abraham?”
 
 **21:63**  satne jiehtedh, “men satne årrodh daate ⟦GAP: biggest⟧ ⟦GAP: of⟧ sijjieh ahte darjodh satne. birredh sijjieh, jis sijjieh ⟦GAP: can⟧ soptsestidh.”
 
@@ -5217,7 +5217,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **21:67**  ⟦GAP: fie⟧ bïenje datne, jah bïenje mij datne ⟦GAP: worship⟧ sæjjan ⟦GAP: of⟧ Jupmele. darjodh datne ij guarkedh?”
 
-**21:68**  sijjieh jiehtedh, “skurkiehtidh satne jah dovtege datne Jupmele, jis datne årrodh ⟦GAP: going⟧ gåajkoe jiermiehtovvedh.”
+**21:68**  sijjieh jiehtedh, “skurkiehtidh satne jah dovtege datne ⟦GAP: gods⟧, jis datne årrodh ⟦GAP: going⟧ gåajkoe jiermiehtovvedh.”
 
 **21:69**  mijjieh jiehtedh, “dålle, årrodh ⟦GAP: coolness⟧ jah ⟦GAP: safety⟧ bïenje Abraham.”
 
@@ -5279,7 +5279,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **21:98**  datne jah mij datne ⟦GAP: worship⟧ baaktoe Jupmele årrodh båeltemes-moere åvteste vøølehtje. datne edtjedh vualanidh ⟦GAP: into⟧ satne.
 
-**21:99**  utnedh daate årrodh Jupmele, sijjieh edtjedh ij utnedh vualanidh ⟦GAP: into⟧ satne. gaajhke edtjedh ⟦GAP: abide⟧ gåetesne satne.
+**21:99**  utnedh daate årrodh ⟦GAP: gods⟧, sijjieh edtjedh ij utnedh vualanidh ⟦GAP: into⟧ satne. gaajhke edtjedh ⟦GAP: abide⟧ gåetesne satne.
 
 **21:100**  gåetesne satne sijjieh edtjedh aejvierdidh. gåetesne satne sijjieh edtjedh ij govledh.
 
@@ -5378,13 +5378,13 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **22:33**  gåetesne sijjieh årrodh aevhkie åvteste datne gosse vihtie tïjje. dellie sijjieh sijjie årrodh ⟦GAP: by⟧ dïpme-baaletje gåetie.
 
-**22:34**  mijjieh utnedh nammoehtidh ⟦GAP: rite⟧ åvteste fïere ⟦GAP: nation⟧, ahte sijjieh fihkedh ⟦GAP: commemorate⟧ Jupmele’ nomme bijjelen buvvie satne utnedh jieliehtidh åvteste sijjieh. datne Jupmele årrodh akte Jupmele, die gåajkoe satne ⟦GAP: submit⟧, jah bïeljelidh hijven orr'-aske gåajkoe ⟦GAP: humble⟧.
+**22:34**  mijjieh utnedh nammoehtidh ⟦GAP: rite⟧ åvteste fïere ⟦GAP: nation⟧, ahte sijjieh fihkedh ⟦GAP: commemorate⟧ Jupmele’ nomme bijjelen buvvie satne utnedh jieliehtidh åvteste sijjieh. datne Jupmele årrodh akte Jupmele, die gåajkoe satne ⟦GAP: submit⟧, jah bïeljelidh hijven ⟦GAP: news⟧ gåajkoe ⟦GAP: humble⟧.
 
 **22:35**  dah ⟦GAP: whose⟧ vaajmoe skïelpedh gåessie Jupmele årrodh ållermaehtedh, jah dah mij ⟦GAP: endure⟧ mij utnedh ⟦GAP: befallen⟧ sijjieh, jah dah mij ⟦GAP: perform⟧ tjoermehtasse jah ⟦GAP: spend⟧ luvhtie mij mijjieh utnedh jieliehtidh åvteste sijjieh.
 
 **22:36**  mijjieh utnedh darjodh kreeke ⟦GAP: offerings⟧ ⟦GAP: emblems⟧ ⟦GAP: of⟧ Jupmele åvteste datne. gåetesne sijjieh årrodh ⟦GAP: goodness⟧ åvteste datne. die ⟦GAP: pronounce⟧ Jupmele’ nomme bïenje sijjieh goh sijjieh raaste tjåadtjodh. dellie, gåessie sijjieh utnedh ⟦GAP: fallen⟧ bïenje sijjieh sæjroe, ⟦GAP: eat⟧ ⟦GAP: of⟧ sijjieh jah bïepmedh tråjjadidh jah njerrie. dannasinie mijjieh utnedh ⟦GAP: subjected⟧ sijjieh gåajkoe datne, ahte datne fihkedh årrodh ⟦GAP: thankful⟧.
 
-**22:37**  ⟦GAP: neither⟧ sijjieh åedtjije, ⟦GAP: nor⟧ sijjieh vïrre, ⟦GAP: ever⟧ jaksedh Jupmele. mij jaksedh satne årrodh ⟦GAP: righteousness⟧ luvhtie datne. dannasinie satne ⟦GAP: subdued⟧ sijjieh gåajkoe datne, ahte datne fihkedh ⟦GAP: glorify⟧ Jupmele åvteste ⟦GAP: guiding⟧ datne. jah ⟦GAP: give⟧ hijven orr'-aske gåajkoe ⟦GAP: charitable⟧.
+**22:37**  ⟦GAP: neither⟧ sijjieh åedtjije, ⟦GAP: nor⟧ sijjieh vïrre, ⟦GAP: ever⟧ jaksedh Jupmele. mij jaksedh satne årrodh ⟦GAP: righteousness⟧ luvhtie datne. dannasinie satne ⟦GAP: subdued⟧ sijjieh gåajkoe datne, ahte datne fihkedh ⟦GAP: glorify⟧ Jupmele åvteste ⟦GAP: guiding⟧ datne. jah ⟦GAP: give⟧ hijven ⟦GAP: news⟧ gåajkoe ⟦GAP: charitable⟧.
 
 **22:38**  Jupmele vaarjelidh dah mij jaehkedh. Jupmele darjodh ij ⟦GAP: love⟧ ⟦GAP: any⟧ ⟦GAP: ungrateful⟧ bïehtedæjja.
 
@@ -5851,7 +5851,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **25:2**  satne gåajkoe ⟦GAP: whom⟧ ⟦GAP: belongs⟧ raedtie ⟦GAP: of⟧ elmie jah moelte, mij vaeltedh gåajkoe ⟦GAP: himself⟧ ïmme elkie, mij ij utnedh ⟦GAP: partner⟧ gåetesne satne ⟦GAP: kingship⟧; mij sjugniedidh ⟦GAP: everything⟧ jah rååresjidh altese mïetedh.
 
-**25:3**  jah gujht, sæjjan ⟦GAP: of⟧ satne, sijjieh ⟦GAP: produce⟧ åvteste ⟦GAP: themselves⟧ Jupmele ahte sjugniedidh ij, men årrodh ⟦GAP: themselves⟧ sjugniedidh; ahte utnedh ïmme ⟦GAP: power⟧ gåajkoe irhkedh jallh aevhkie ⟦GAP: themselves⟧; jah ïmme ⟦GAP: power⟧ bijjelen jieleme, jaemede, jallh ⟦GAP: resurrection⟧.
+**25:3**  jah gujht, sæjjan ⟦GAP: of⟧ satne, sijjieh ⟦GAP: produce⟧ åvteste ⟦GAP: themselves⟧ ⟦GAP: gods⟧ ahte sjugniedidh ij, men årrodh ⟦GAP: themselves⟧ sjugniedidh; ahte utnedh ïmme ⟦GAP: power⟧ gåajkoe irhkedh jallh aevhkie ⟦GAP: themselves⟧; jah ïmme ⟦GAP: power⟧ bijjelen jieleme, jaemede, jallh ⟦GAP: resurrection⟧.
 
 **25:4**  dah mij ⟦GAP: disbelieve⟧ jiehtedh, “daate årrodh ij men gaajranidh ahte satne darjodh tjåadtjodh, jah mubpie utnedh viehkie satne luvnie satne.” sijjieh utnedh ⟦GAP: committed⟧ ov-rïektes jah ⟦GAP: perjury⟧.
 
@@ -5889,7 +5889,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **25:21**  dah mij darjodh ij vuertedh gåajkoe råakedh mijjieh jiehtedh, “jis barre ⟦GAP: angels⟧ årrodh seedtedh vuelnie gåajkoe mijjieh, jallh mijjieh ⟦GAP: could⟧ vuejnedh mijjieh ⟦GAP: lord⟧.” sijjieh utnedh geerve tjåalpoeh sisnie ⟦GAP: themselves⟧, jah utnedh sjïdtedh ⟦GAP: excessively⟧ ⟦GAP: defiant⟧.
 
-**25:22**  bïenje biejjie gåessie sijjieh vuejnedh ⟦GAP: angels⟧—hæjph edtjedh årrodh ïmme hijven orr'-aske åvteste sådtere bïenje ahte biejjie; jah sijjieh edtjedh jiehtedh, “⟦GAP: protective⟧ ⟦GAP: refuge⟧.”
+**25:22**  bïenje biejjie gåessie sijjieh vuejnedh ⟦GAP: angels⟧—hæjph edtjedh årrodh ïmme hijven ⟦GAP: news⟧ åvteste sådtere bïenje ahte biejjie; jah sijjieh edtjedh jiehtedh, “⟦GAP: protective⟧ ⟦GAP: refuge⟧.”
 
 **25:23**  mijjieh edtjedh ⟦GAP: proceed⟧ gåajkoe barkoe sijjieh darjodh, jah edtjedh jarkedh sijjieh ⟦GAP: into⟧ bårras tsumhtsie.
 
@@ -5929,7 +5929,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **25:41**  jah gåessie sijjieh vuejnedh datne, sijjieh vaeltedh datne åvteste ij men ⟦GAP: mockery⟧: “årrodh daate akte Jupmele seedtedh goh båvroe?”
 
-**25:42**  “satne gietskie lijredh mijjieh gåhkese luvhtie mijjieh Jupmele, utnedh mijjieh ij vïssjeles ⟦GAP: adhered⟧ gåajkoe sijjieh.” men sijjieh edtjedh daejredh, gåessie sijjieh vïhnege bæjnoe, mij årrodh ⟦GAP: further⟧ gåhkese luvhtie gogkoe.
+**25:42**  “satne gietskie lijredh mijjieh gåhkese luvhtie mijjieh ⟦GAP: gods⟧, utnedh mijjieh ij vïssjeles ⟦GAP: adhered⟧ gåajkoe sijjieh.” men sijjieh edtjedh daejredh, gåessie sijjieh vïhnege bæjnoe, mij årrodh ⟦GAP: further⟧ gåhkese luvhtie gogkoe.
 
 **25:43**  utnedh datne ⟦GAP: seen⟧ satne mij veeljedh satne ⟦GAP: desire⟧ goh satne Jupmele? edtjedh datne årrodh ⟦GAP: agent⟧ åvteste satne?
 
@@ -5941,7 +5941,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **25:47**  jah satne årrodh satne mij darjodh jïjje ⟦GAP: covering⟧ åvteste datne, jah åeredh åvteste lïegkedimmie; jah satne darjodh biejjie ⟦GAP: revival⟧.
 
-**25:48**  jah satne årrodh satne mij seedtedh vuernie, buektedh bæjjalgidh orr'-aske ⟦GAP: of⟧ satne aarmoe; jah mijjieh seedtedh vuelnie luvhtie elmie raejnies tjaetsie.
+**25:48**  jah satne årrodh satne mij seedtedh vuernie, buektedh bæjjalgidh ⟦GAP: news⟧ ⟦GAP: of⟧ satne aarmoe; jah mijjieh seedtedh vuelnie luvhtie elmie raejnies tjaetsie.
 
 **25:49**  gåajkoe jealajidh jaame eatneme ⟦GAP: thereby⟧, jah gåajkoe jieliehtidh jovkedh åvteste veahka ⟦GAP: of⟧ kreeke jah ⟦GAP: humans⟧ mijjieh sjugniedidh.
 
@@ -5957,7 +5957,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **25:55**  jah gujht, sæjjan ⟦GAP: of⟧ Jupmele, sijjieh bøørestidh mij ⟦GAP: neither⟧ ⟦GAP: profits⟧ sijjieh ⟦GAP: nor⟧ irhkedh sijjieh. ⟦GAP: disbeliever⟧ utnedh iktesth jarkedh satne rudtje bïenje satne ⟦GAP: lord⟧.
 
-**25:56**  mijjieh seedtedh datne barre goh ⟦GAP: herald⟧ ⟦GAP: of⟧ hijven orr'-aske jah tsåajkoehtidh.
+**25:56**  mijjieh seedtedh datne barre goh ⟦GAP: herald⟧ ⟦GAP: of⟧ hijven ⟦GAP: news⟧ jah tsåajkoehtidh.
 
 **25:57**  jiehtedh, “manne birredh ⟦GAP: of⟧ datne ïmme maaksoe åvteste daate—barre ahte ihkebe edtjedh fihkedh vaeltedh geajnoe gåajkoe satne ⟦GAP: lord⟧.”
 
@@ -6016,7 +6016,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **26:5**  ïmme friskies mujhtiehtidh båetedh gåajkoe sijjieh luvhtie jeenemes åårmegs, men sijjieh jarkedh sijjieh rudtje luvnie satne.
 
-**26:6**  sijjieh utnedh ⟦GAP: denied⟧ reaktoe, men snaarhte edtjedh båetedh gåajkoe sijjieh orr'-aske ⟦GAP: of⟧ mij sijjieh ⟦GAP: ridiculed⟧.
+**26:6**  sijjieh utnedh ⟦GAP: denied⟧ reaktoe, men snaarhte edtjedh båetedh gåajkoe sijjieh ⟦GAP: news⟧ ⟦GAP: of⟧ mij sijjieh ⟦GAP: ridiculed⟧.
 
 **26:7**  utnedh sijjieh ij ⟦GAP: seen⟧ moelte, jah man jïjnjh tjaebpies paarre mijjieh ⟦GAP: produced⟧ ⟦GAP: therein⟧?
 
@@ -6467,7 +6467,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **27:1**  Ta, ⟦GAP: seen⟧. daate årrodh naaktje-lååte ⟦GAP: of⟧ Quran— gærja ahte darjodh biehkie møøkedh.
 
-**27:2**  bïhkedimmie jah hijven orr'-aske åvteste guhtsije.
+**27:2**  bïhkedimmie jah hijven ⟦GAP: news⟧ åvteste guhtsije.
 
 **27:3**  dah mij vïhtesjidh tjoermehtasse, jah ⟦GAP: give⟧ ⟦GAP: charity⟧ ⟦GAP: regularly⟧, jah årrodh vihtie ⟦GAP: of⟧ ⟦GAP: hereafter⟧.
 
@@ -6477,7 +6477,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **27:6**  datne årrodh dåastodh Quran luvhtie gaajhke-jïermijes, gaajhke-daejredh.
 
-**27:7**  gåessie Moses jiehtedh gåajkoe satne fuelhkie, “manne utnedh vuejniestidh dålle. manne edtjedh buektedh datne muvhte orr'-aske luvhtie satne; jallh buektedh datne ⟦GAP: firebrand⟧, ahte datne fihkedh baahke ⟦GAP: yourselves⟧.”
+**27:7**  gåessie Moses jiehtedh gåajkoe satne fuelhkie, “manne utnedh vuejniestidh dålle. manne edtjedh buektedh datne muvhte ⟦GAP: news⟧ luvhtie satne; jallh buektedh datne ⟦GAP: firebrand⟧, ahte datne fihkedh baahke ⟦GAP: yourselves⟧.”
 
 **27:8**  dellie, gåessie satne jaksedh satne, satne årrodh gåhtjodh: “sjïgneds årrodh satne mij årrodh sisnie dålle, jah satne mij årrodh bïjre satne, jah ⟦GAP: glorified⟧ årrodh Jupmele, ⟦GAP: lord⟧ ⟦GAP: of⟧ vearelde.
 
@@ -6897,7 +6897,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **29:30**  satne jiehtedh, “manne ⟦GAP: lord⟧, viehkie manne sontere sïejve ⟦GAP: of⟧ ⟦GAP: corruption⟧.”
 
-**29:31**  jah gåessie mijjieh ⟦GAP: envoys⟧ buektedh Abraham hijven orr'-aske, sijjieh jiehtedh, “mijjieh årrodh ⟦GAP: going⟧ gåajkoe ræjvodh sïejve ⟦GAP: of⟧ daate staare; altese sïejve årrodh ⟦GAP: wrongdoers⟧.”
+**29:31**  jah gåessie mijjieh ⟦GAP: envoys⟧ buektedh Abraham hijven ⟦GAP: news⟧, sijjieh jiehtedh, “mijjieh årrodh ⟦GAP: going⟧ gåajkoe ræjvodh sïejve ⟦GAP: of⟧ daate staare; altese sïejve årrodh ⟦GAP: wrongdoers⟧.”
 
 **29:32**  satne jiehtedh, “gujht vuerpie årrodh gåetesne satne.” sijjieh jiehtedh, “mijjieh årrodh hijven skearkedh ⟦GAP: of⟧ mij årrodh gåetesne satne. mijjieh edtjedh spååredh satne, jah satne fuelhkie, ⟦GAP: except⟧ åvteste satne ⟦GAP: wife⟧, mij edtjedh baetsedh minngie.”
 
@@ -7070,7 +7070,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **30:45**  juktie satne fihkedh ⟦GAP: reward⟧ dah mij utnedh jaehkedh jah darjodh ⟦GAP: righteous⟧ ⟦GAP: deeds⟧ olkese ⟦GAP: of⟧ satne ⟦GAP: bounty⟧. gujht, satne darjodh ij ⟦GAP: love⟧ ⟦GAP: ungrateful⟧.
 
-**30:46**  jah ⟦GAP: of⟧ satne naaktje-lååte årrodh ahte satne seedtedh vuernie viejsjie hijven orr'-aske, gåajkoe ⟦GAP: give⟧ datne smaahke ⟦GAP: of⟧ satne aarmoe, jah juktie skïehpe fihkedh sigledh ⟦GAP: by⟧ satne neejpedh, jah juktie datne fihkedh ⟦GAP: seek⟧ ⟦GAP: of⟧ satne ⟦GAP: bounty⟧, jah juktie datne fihkedh ⟦GAP: give⟧ gæjhtoe.
+**30:46**  jah ⟦GAP: of⟧ satne naaktje-lååte årrodh ahte satne seedtedh vuernie viejsjie hijven ⟦GAP: news⟧, gåajkoe ⟦GAP: give⟧ datne smaahke ⟦GAP: of⟧ satne aarmoe, jah juktie skïehpe fihkedh sigledh ⟦GAP: by⟧ satne neejpedh, jah juktie datne fihkedh ⟦GAP: seek⟧ ⟦GAP: of⟧ satne ⟦GAP: bounty⟧, jah juktie datne fihkedh ⟦GAP: give⟧ gæjhtoe.
 
 **30:47**  eannan datne, mijjieh seedtedh båvroe gåajkoe sijjieh sïejve. sijjieh båetedh gåajkoe sijjieh gujmie møøkedh ⟦GAP: proofs⟧. dellie mijjieh vaeltedh haadtoe bïenje dah mij ⟦GAP: sinned⟧. satne årrodh ⟦GAP: incumbent⟧ bïenje mijjieh gåajkoe viehkie guhtsije.
 
@@ -7281,7 +7281,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **33:19**  voejkenes saajke ⟦GAP: towards⟧ datne. jah gåessie leejhkedh geatskanidh, datne vuejnedh sijjieh naestie luvnie datne—sijjieh tjelmie jårrestidh—mojjesadtje guhte svæjmoedidh luvnie jaemede. dellie, gåessie ⟦GAP: panic⟧ årrodh bijjelen, sijjieh slåavedh datne gujmie besteles njoektjeme. sijjieh ⟦GAP: resent⟧ datne ⟦GAP: any⟧ hijven. daate utnedh ij jaehkedh, die Jupmele utnedh ⟦GAP: nullified⟧ sijjieh barkoe; sjïekenaste aelhkies åvteste Jupmele.
 
-**33:20**  sijjieh vïentedh ahte ⟦GAP: confederates⟧ utnedh ij ⟦GAP: withdrawn⟧. men årrodh ⟦GAP: confederates⟧ gåajkoe bæjjalgidh, sijjieh edtjedh tjoermehtasse sijjieh årrodh gåetesne ⟦GAP: desert⟧ gujmie Bedouins, goerehtalledh bïjre datne orr'-aske. jah jis sijjieh årrodh gaskesne datne, sijjieh edtjedh utnedh darjodh onne dåaroe.
+**33:20**  sijjieh vïentedh ahte ⟦GAP: confederates⟧ utnedh ij ⟦GAP: withdrawn⟧. men årrodh ⟦GAP: confederates⟧ gåajkoe bæjjalgidh, sijjieh edtjedh tjoermehtasse sijjieh årrodh gåetesne ⟦GAP: desert⟧ gujmie Bedouins, goerehtalledh bïjre datne ⟦GAP: news⟧. jah jis sijjieh årrodh gaskesne datne, sijjieh edtjedh utnedh darjodh onne dåaroe.
 
 **33:21**  datne utnedh åajvoe ⟦GAP: example⟧ gåetesne båvroe ⟦GAP: of⟧ Jupmele; åvteste ⟦GAP: anyone⟧ mij ⟦GAP: seeks⟧ Jupmele jah minngemes biejjie, jah mujhtedh Jupmele ⟦GAP: frequently⟧.
 
@@ -7331,11 +7331,11 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **33:44**  sijjieh heelsedh bïenje biejjie sijjieh råakedh satne årrodh, “raeffie,” jah satne utnedh leekedh åvteste sijjieh vedteles ⟦GAP: reward⟧.
 
-**33:45**  ⟦GAP: prophet⟧! mijjieh utnedh seedtedh datne goh vïhnege, jah bïere ⟦GAP: of⟧ hijven orr'-aske, jah tsåajkoehtidh.
+**33:45**  ⟦GAP: prophet⟧! mijjieh utnedh seedtedh datne goh vïhnege, jah bïere ⟦GAP: of⟧ hijven ⟦GAP: news⟧, jah tsåajkoehtidh.
 
 **33:46**  jah guvhkiehtæjja ⟦GAP: towards⟧ Jupmele ⟦GAP: by⟧ satne ⟦GAP: leave⟧, jah tjoevkesjidh ⟦GAP: beacon⟧.
 
-**33:47**  jah ⟦GAP: give⟧ guhtsije hijven orr'-aske ahte åvteste sijjieh årrodh stoere ⟦GAP: reward⟧.
+**33:47**  jah ⟦GAP: give⟧ guhtsije hijven ⟦GAP: news⟧ ahte åvteste sijjieh årrodh stoere ⟦GAP: reward⟧.
 
 **33:48**  jah darjodh ij jæjhkijh ⟦GAP: blasphemers⟧ jah ⟦GAP: hypocrites⟧, jah ⟦GAP: ignore⟧ sijjieh hatsvedh, jah ⟦GAP: rely⟧ bïenje Jupmele. Jupmele årrodh velvie ⟦GAP: protector⟧.
 
@@ -7553,7 +7553,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **35:23**  datne årrodh barre tsåajkoehtidh.
 
-**35:24**  mijjieh seedtedh datne gujmie reaktoe; bïere ⟦GAP: of⟧ hijven orr'-aske, jah tsåajkoehtidh. hæjph årrodh ïmme ⟦GAP: community⟧ men tsåajkoehtidh utnedh sealma tjïrrh satne.
+**35:24**  mijjieh seedtedh datne gujmie reaktoe; bïere ⟦GAP: of⟧ hijven ⟦GAP: news⟧, jah tsåajkoehtidh. hæjph årrodh ïmme ⟦GAP: community⟧ men tsåajkoehtidh utnedh sealma tjïrrh satne.
 
 **35:25**  jis sijjieh ⟦GAP: disbelieve⟧ datne, dah eannan sijjieh aaj ⟦GAP: disbelieved⟧. sijjieh båvroe båetedh gåajkoe sijjieh gujmie møøkedh ⟦GAP: proofs⟧, gujmie Psalms, jah gujmie ⟦GAP: enlightening⟧ ⟦GAP: scripture⟧.
 
@@ -7622,7 +7622,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **36:10**  satne årrodh seamma åvteste sijjieh, ⟦GAP: whether⟧ datne tsåajkoehtidh sijjieh, jallh darjodh ij tsåajkoehtidh sijjieh—sijjieh edtjedh ij jaehkedh.
 
-**36:11**  datne tsåajkoehtidh barre satne mij fulkedh båara, jah leejhkedh åårmegs ⟦GAP: inwardly⟧. die ⟦GAP: give⟧ satne hijven orr'-aske ⟦GAP: of⟧ ⟦GAP: forgiveness⟧, jah vedteles ⟦GAP: reward⟧.
+**36:11**  datne tsåajkoehtidh barre satne mij fulkedh båara, jah leejhkedh åårmegs ⟦GAP: inwardly⟧. die ⟦GAP: give⟧ satne hijven ⟦GAP: news⟧ ⟦GAP: of⟧ ⟦GAP: forgiveness⟧, jah vedteles ⟦GAP: reward⟧.
 
 **36:12**  satne årrodh mijjieh mij jealajidh jaame; jah mijjieh tjaeledh vuelnie mij sijjieh utnedh fraamme, jah sijjieh geasastahke. mijjieh utnedh ⟦GAP: tallied⟧ gaajhke biehkie gåetesne møøkedh ⟦GAP: record⟧.
 
@@ -7646,7 +7646,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **36:22**  “jah mïsse edtjedh manne ij ⟦GAP: worship⟧ satne mij sjugniedidh manne, jah gåajkoe ⟦GAP: whom⟧ datne edtjedh årrodh deavhkedh?
 
-**36:23**  edtjedh manne vaeltedh mubpie Jupmele sæjjan ⟦GAP: of⟧ satne? jis åårmegs ⟦GAP: desires⟧ irhkedh åvteste manne, sijjieh ⟦GAP: intercession⟧ edtjedh ij ⟦GAP: avail⟧ manne minnie, ⟦GAP: nor⟧ edtjedh sijjieh spååredh manne.
+**36:23**  edtjedh manne vaeltedh mubpie ⟦GAP: gods⟧ sæjjan ⟦GAP: of⟧ satne? jis åårmegs ⟦GAP: desires⟧ irhkedh åvteste manne, sijjieh ⟦GAP: intercession⟧ edtjedh ij ⟦GAP: avail⟧ manne minnie, ⟦GAP: nor⟧ edtjedh sijjieh spååredh manne.
 
 **36:24**  gåetesne ahte ⟦GAP: case⟧, manne edtjedh årrodh aejvie gaerviehtidh.
 
@@ -7748,7 +7748,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **36:73**  jah sijjieh utnedh gåetesne sijjieh mubpie aevhkie, jah jovkedh. edtjedh sijjieh ij ⟦GAP: give⟧ gæjhtoe?
 
-**36:74**  gujht sijjieh utnedh ⟦GAP: taken⟧ gåajkoe ⟦GAP: themselves⟧ Jupmele mubpie enn Jupmele, ahte ⟦GAP: perhaps⟧ sijjieh fihkedh årrodh viehkie.
+**36:74**  gujht sijjieh utnedh ⟦GAP: taken⟧ gåajkoe ⟦GAP: themselves⟧ ⟦GAP: gods⟧ mubpie enn Jupmele, ahte ⟦GAP: perhaps⟧ sijjieh fihkedh årrodh viehkie.
 
 **36:75**  sijjieh ⟦GAP: cannot⟧ viehkie sijjieh, maaje sijjieh årrodh ⟦GAP: arrayed⟧ goh ⟦GAP: troops⟧ åvteste sijjieh.
 
@@ -7843,7 +7843,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **37:35**  gåessie satne årrodh jiehtedh gåajkoe sijjieh, “hæjph årrodh ïmme Jupmele ⟦GAP: except⟧ Jupmele,” sijjieh sjïdtedh tjåalpoeh.
 
-**37:36**  jah jiehtedh, “årrodh mijjieh gåajkoe ⟦GAP: abandon⟧ mijjieh Jupmele åvteste ⟦GAP: mad⟧ ⟦GAP: poet⟧?”
+**37:36**  jah jiehtedh, “årrodh mijjieh gåajkoe ⟦GAP: abandon⟧ mijjieh ⟦GAP: gods⟧ åvteste ⟦GAP: mad⟧ ⟦GAP: poet⟧?”
 
 **37:37**  hujht, satne båetedh gujmie reaktoe, jah satne nænnoestidh båvroe.
 
@@ -7943,7 +7943,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **37:85**  satne jiehtedh gåajkoe satne aehtjie jah satne sïejve, “mij årrodh datne ⟦GAP: worshiping⟧?
 
-**37:86**  årrodh satne ⟦GAP: falsified⟧ Jupmele, sæjjan ⟦GAP: of⟧ Jupmele, ahte datne sïjhtedh?
+**37:86**  årrodh satne ⟦GAP: falsified⟧ ⟦GAP: gods⟧, sæjjan ⟦GAP: of⟧ Jupmele, ahte datne sïjhtedh?
 
 **37:87**  die mij årrodh datne veanhtoe bïjre ⟦GAP: lord⟧ ⟦GAP: of⟧ vearelde?”
 
@@ -7953,7 +7953,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **37:90**  men sijjieh jarkedh sijjieh rudtje bïenje satne, jah mïnnedh gåhkese.
 
-**37:91**  dellie satne jarkedh gåajkoe sijjieh Jupmele, jah jiehtedh, “edtjedh datne ij ⟦GAP: eat⟧?
+**37:91**  dellie satne jarkedh gåajkoe sijjieh ⟦GAP: gods⟧, jah jiehtedh, “edtjedh datne ij ⟦GAP: eat⟧?
 
 **37:92**  mij årrodh satne gujmie datne, ahte datne darjodh ij soptsestidh?”
 
@@ -7973,7 +7973,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **37:100**  “manne ⟦GAP: lord⟧, ⟦GAP: give⟧ manne akte ⟦GAP: of⟧ ⟦GAP: righteous⟧.”
 
-**37:101**  die mijjieh ⟦GAP: gave⟧ satne hijven orr'-aske ⟦GAP: of⟧ ⟦GAP: clement⟧ baernie.
+**37:101**  die mijjieh ⟦GAP: gave⟧ satne hijven ⟦GAP: news⟧ ⟦GAP: of⟧ ⟦GAP: clement⟧ baernie.
 
 **37:102**  dellie, gåessie satne årrodh ⟦GAP: old⟧ nuekie gåajkoe dåeriedidh satne, satne jiehtedh, “manne elkie, manne vuejnedh gåetesne nahkere ahte manne årrodh sjïele datne; vuejnedh mij datne aajahtalledh.” satne jiehtedh, “manne aehtjie, darjodh goh datne årrodh neejpedh; datne edtjedh gaavnedh manne, Jupmele edtjedh, akte ⟦GAP: of⟧ ⟦GAP: steadfast⟧.”
 
@@ -7995,7 +7995,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **37:111**  satne årrodh akte ⟦GAP: of⟧ mijjieh jaehkedh deanere.
 
-**37:112**  jah mijjieh ⟦GAP: gave⟧ satne hijven orr'-aske ⟦GAP: of⟧ Isaac, ⟦GAP: prophet⟧, akte ⟦GAP: of⟧ ⟦GAP: righteous⟧.
+**37:112**  jah mijjieh ⟦GAP: gave⟧ satne hijven ⟦GAP: news⟧ ⟦GAP: of⟧ Isaac, ⟦GAP: prophet⟧, akte ⟦GAP: of⟧ ⟦GAP: righteous⟧.
 
 **37:113**  jah mijjieh sjïgneds satne, jah Isaac. men gaskesne sijjieh ⟦GAP: descendants⟧ årrodh muvhte mij årrodh ⟦GAP: righteous⟧, jah muvhte mij årrodh møøkedh ⟦GAP: unjust⟧ gåajkoe ⟦GAP: themselves⟧.
 
@@ -8150,9 +8150,9 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **38:4**  jah sijjieh onterdidh ahte tsåajkoehtidh utnedh båetedh gåajkoe sijjieh luvhtie gaskesne sijjieh. ⟦GAP: disbelievers⟧ jiehtedh, “daate årrodh ⟦GAP: lying⟧ ⟦GAP: magician⟧.”
 
-**38:5**  “darjodh satne jarkedh gaajhke Jupmele ⟦GAP: into⟧ akte Jupmele? daate årrodh naakede rovnegs.”
+**38:5**  “darjodh satne jarkedh gaajhke ⟦GAP: gods⟧ ⟦GAP: into⟧ akte Jupmele? daate årrodh naakede rovnegs.”
 
-**38:6**  ⟦GAP: notables⟧ gaskesne sijjieh bïeljelidh: “mïnnedh bïenje, jah utnedh fååstedh gåajkoe datne Jupmele. daate årrodh naakede ⟦GAP: planned⟧.
+**38:6**  ⟦GAP: notables⟧ gaskesne sijjieh bïeljelidh: “mïnnedh bïenje, jah utnedh fååstedh gåajkoe datne ⟦GAP: gods⟧. daate årrodh naakede ⟦GAP: planned⟧.
 
 **38:7**  mijjieh ij govledh ⟦GAP: of⟧ daate gåetesne dovletje jaahkoe. daate årrodh ij men ⟦GAP: fabrication⟧.
 
@@ -8355,7 +8355,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **39:16**  sijjieh edtjedh utnedh ⟦GAP: layers⟧ ⟦GAP: of⟧ dålle bijjielisnie sijjieh, jah ⟦GAP: layers⟧ ⟦GAP: beneath⟧ sijjieh. ahte årrodh man Jupmele ⟦GAP: strikes⟧ leejhkedh ⟦GAP: into⟧ satne deanere—“manne deanere! ⟦GAP: beware⟧ ⟦GAP: of⟧ manne!”
 
-**39:17**  goh åvteste dah mij rïevedh ⟦GAP: worship⟧ ⟦GAP: of⟧ ⟦GAP: idols⟧, jah ⟦GAP: devote⟧ ⟦GAP: themselves⟧ gåajkoe Jupmele—sijjieh årrodh hijven orr'-aske. die ⟦GAP: give⟧ hijven orr'-aske gåajkoe manne deanere.
+**39:17**  goh åvteste dah mij rïevedh ⟦GAP: worship⟧ ⟦GAP: of⟧ ⟦GAP: idols⟧, jah ⟦GAP: devote⟧ ⟦GAP: themselves⟧ gåajkoe Jupmele—sijjieh årrodh hijven ⟦GAP: news⟧. die ⟦GAP: give⟧ hijven ⟦GAP: news⟧ gåajkoe manne deanere.
 
 **39:18**  dah mij ⟦GAP: listen⟧ gåajkoe baakoe, jah fulkedh bøøremes ⟦GAP: of⟧ satne. daate årrodh sijjieh ⟦GAP: whom⟧ Jupmele utnedh ⟦GAP: guided⟧. daate årrodh sijjieh mij ⟦GAP: possess⟧ ⟦GAP: intellect⟧.
 
@@ -8659,7 +8659,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **41:3**  ⟦GAP: scripture⟧ ⟦GAP: whose⟧ låhka-baaka årrodh ⟦GAP: detailed⟧, Quran gåetesne Arabic åvteste sïejve mij daejredh.
 
-**41:4**  buektedh hijven orr'-aske, jah ⟦GAP: giving⟧ vååreds. men jeenemes ⟦GAP: of⟧ sijjieh jarkedh gåhkese, die sijjieh darjodh ij ⟦GAP: listen⟧.
+**41:4**  buektedh hijven ⟦GAP: news⟧, jah ⟦GAP: giving⟧ vååreds. men jeenemes ⟦GAP: of⟧ sijjieh jarkedh gåhkese, die sijjieh darjodh ij ⟦GAP: listen⟧.
 
 **41:5**  jah sijjieh jiehtedh, “mijjieh vaajmoe årrodh bïerjese luvhtie mij datne gåhtjodh mijjieh gåajkoe, jah gåetesne mijjieh bieljie årrodh ⟦GAP: deafness⟧, jah gaskesne mijjieh jah datne årrodh dåastove. die darjodh mij datne sïjhtedh, jah die edtjedh mijjieh.”
 
@@ -8711,7 +8711,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **41:29**  dah mij ⟦GAP: disbelieved⟧ edtjedh jiehtedh, “mijjieh ⟦GAP: lord⟧, vuesiehtidh mijjieh dah mij lijredh mijjieh slïejhth-nïejte—gaskesne ⟦GAP: jinn⟧ jah ⟦GAP: humans⟧—jah mijjieh edtjedh trøøredh sijjieh nuelesne mijjieh ⟦GAP: feet⟧, die sijjieh sjïdtedh gaskesne ⟦GAP: of⟧ vuelehts.”
 
-**41:30**  jearsoe, dah mij jiehtedh: “mijjieh ⟦GAP: lord⟧ årrodh Jupmele,” jah dellie mïnnedh rïekte, ⟦GAP: angels⟧ edtjedh vualanidh bïenje sijjieh: “darjodh ij leejhkedh, jah darjodh ij sorkedh, men ⟦GAP: rejoice⟧ gåetesne orr'-aske ⟦GAP: of⟧ ⟦GAP: garden⟧ mij datne årrodh luhpie.
+**41:30**  jearsoe, dah mij jiehtedh: “mijjieh ⟦GAP: lord⟧ årrodh Jupmele,” jah dellie mïnnedh rïekte, ⟦GAP: angels⟧ edtjedh vualanidh bïenje sijjieh: “darjodh ij leejhkedh, jah darjodh ij sorkedh, men ⟦GAP: rejoice⟧ gåetesne ⟦GAP: news⟧ ⟦GAP: of⟧ ⟦GAP: garden⟧ mij datne årrodh luhpie.
 
 **41:31**  mijjieh årrodh datne ⟦GAP: allies⟧ gåetesne daate jieleme jah gåetesne ⟦GAP: hereafter⟧, ⟦GAP: wherein⟧ datne edtjedh utnedh ⟦GAP: whatever⟧ datne hïegke ⟦GAP: desire⟧, jah datne edtjedh utnedh ⟦GAP: therein⟧ ⟦GAP: whatever⟧ datne gåhtjodh åvteste.
 
@@ -8810,7 +8810,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **42:22**  datne edtjedh vuejnedh ⟦GAP: unjust⟧ ⟦GAP: terrified⟧ ⟦GAP: of⟧ mij sijjieh utnedh dïenesjidh, jah satne edtjedh ⟦GAP: befall⟧ sijjieh. goh åvteste dah mij jaehkedh jah darjodh hijven ⟦GAP: deeds⟧, sijjieh edtjedh årrodh gåetesne ⟦GAP: meadows⟧ ⟦GAP: of⟧ ⟦GAP: gardens⟧; sijjieh edtjedh utnedh ⟦GAP: whatever⟧ sijjieh ⟦GAP: please⟧ gåetesne ⟦GAP: presence⟧ ⟦GAP: of⟧ sijjieh ⟦GAP: lord⟧; ahte årrodh ⟦GAP: supreme⟧ sjugnehts.
 
-**42:23**  ahte årrodh hijven orr'-aske Jupmele ⟦GAP: gives⟧ gåajkoe satne deanere mij jaehkedh jah darjodh hijven ⟦GAP: deeds⟧. jiehtedh, “manne birredh ⟦GAP: of⟧ datne ïmme baalhka åvteste satne, ⟦GAP: except⟧ ⟦GAP: affection⟧ gaskesne gietskie ⟦GAP: of⟧ ⟦GAP: kin⟧.” ihkebe darjodh hijven ⟦GAP: deed⟧, mijjieh edtjedh jeananidh altese ⟦GAP: goodness⟧ åvteste satne. Jupmele årrodh ⟦GAP: forgiving⟧ jah ⟦GAP: appreciative⟧.
+**42:23**  ahte årrodh hijven ⟦GAP: news⟧ Jupmele ⟦GAP: gives⟧ gåajkoe satne deanere mij jaehkedh jah darjodh hijven ⟦GAP: deeds⟧. jiehtedh, “manne birredh ⟦GAP: of⟧ datne ïmme baalhka åvteste satne, ⟦GAP: except⟧ ⟦GAP: affection⟧ gaskesne gietskie ⟦GAP: of⟧ ⟦GAP: kin⟧.” ihkebe darjodh hijven ⟦GAP: deed⟧, mijjieh edtjedh jeananidh altese ⟦GAP: goodness⟧ åvteste satne. Jupmele årrodh ⟦GAP: forgiving⟧ jah ⟦GAP: appreciative⟧.
 
 **42:24**  jallh darjodh sijjieh jiehtedh, “satne smirredh gaajranidh bïjre Jupmele.” jis Jupmele die edtjedh, satne ⟦GAP: could⟧ utnedh kååbpe datne vaajmoe. men Jupmele ⟦GAP: obliterates⟧ ⟦GAP: false⟧, jah nænnoestidh rïekte ⟦GAP: by⟧ satne baakoe. satne daejredh mij årrodh gåetesne vaajmoe.
 
@@ -8909,7 +8909,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **43:16**  jallh utnedh satne veeljedh åvteste ⟦GAP: himself⟧ neajtoe luvhtie mij satne sjugniedidh, jah ⟦GAP: favored⟧ datne gujmie elkie?
 
-**43:17**  gujht gåessie akte ⟦GAP: of⟧ sijjieh årrodh ⟦GAP: given⟧ orr'-aske ⟦GAP: of⟧ mij satne ⟦GAP: attributes⟧ gåajkoe åårmegs, satne ååredæjja sjuevnjiedidh, jah satne ⟦GAP: suppresses⟧ sårkoe.
+**43:17**  gujht gåessie akte ⟦GAP: of⟧ sijjieh årrodh ⟦GAP: given⟧ ⟦GAP: news⟧ ⟦GAP: of⟧ mij satne ⟦GAP: attributes⟧ gåajkoe åårmegs, satne ååredæjja sjuevnjiedidh, jah satne ⟦GAP: suppresses⟧ sårkoe.
 
 **43:18**  “guhte buektedh tjåadtjodh gåajkoe årrodh tjaebpies, jah ⟦GAP: unable⟧ gåajkoe viehkie gåetesne dåaroe?”
 
@@ -8965,7 +8965,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **43:44**  satne årrodh båara åvteste datne, jah åvteste datne sïejve; jah datne edtjedh årrodh gyhtjelasse.
 
-**43:45**  birredh dah ⟦GAP: of⟧ mijjieh båvroe mijjieh seedtedh eannan datne: “darjodh mijjieh nammoehtidh Jupmele baaktoe åårmegs gåajkoe årrodh ⟦GAP: worshiped⟧?”
+**43:45**  birredh dah ⟦GAP: of⟧ mijjieh båvroe mijjieh seedtedh eannan datne: “darjodh mijjieh nammoehtidh ⟦GAP: gods⟧ baaktoe åårmegs gåajkoe årrodh ⟦GAP: worshiped⟧?”
 
 **43:46**  mijjieh seedtedh Moses gujmie mijjieh ⟦GAP: revelations⟧ gåajkoe Pharaoh jah satne ⟦GAP: dignitaries⟧. satne jiehtedh, “manne årrodh båvroe ⟦GAP: of⟧ ⟦GAP: lord⟧ ⟦GAP: of⟧ vearelde.”
 
@@ -8991,7 +8991,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **43:57**  jah gåessie elkie ⟦GAP: of⟧ Mary årrodh ⟦GAP: cited⟧ goh ⟦GAP: example⟧, datne sïejve ⟦GAP: opposed⟧.
 
-**43:58**  sijjieh jiehtedh, “årrodh mijjieh Jupmele buerebe, jallh satne?” sijjieh ⟦GAP: cited⟧ satne barre åvteste tsælloe. hujht, sijjieh årrodh ⟦GAP: quarrelsome⟧ sïejve.
+**43:58**  sijjieh jiehtedh, “årrodh mijjieh ⟦GAP: gods⟧ buerebe, jallh satne?” sijjieh ⟦GAP: cited⟧ satne barre åvteste tsælloe. hujht, sijjieh årrodh ⟦GAP: quarrelsome⟧ sïejve.
 
 **43:59**  satne årrodh rïekte deanere ⟦GAP: whom⟧ mijjieh sjïgneds, jah mijjieh darjodh satne ⟦GAP: example⟧ åvteste ⟦GAP: children⟧ ⟦GAP: of⟧ Israel.
 
@@ -9284,7 +9284,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **46:11**  dah mij ⟦GAP: disbelieve⟧ jiehtedh gåajkoe dah mij jaehkedh, “jis satne årrodh ⟦GAP: anything⟧ hijven, sijjieh edtjedh ij utnedh ⟦GAP: preceded⟧ mijjieh gåajkoe satne.” jah juassah sijjieh årrodh ij ⟦GAP: guided⟧ ⟦GAP: by⟧ satne, sijjieh edtjedh jiehtedh, “daate årrodh dïpme-baaletje gaajranidh.”
 
-**46:12**  jah eannan satne årrodh gærja ⟦GAP: of⟧ Moses, ⟦GAP: model⟧ jah aarmoe. jah daate årrodh nænnoestidh gærja, gåetesne Arabic gïele, gåajkoe tsåajkoehtidh dah mij darjodh gåarhmoeh—jah hijven orr'-aske åvteste ⟦GAP: doers⟧ ⟦GAP: of⟧ hijven.
+**46:12**  jah eannan satne årrodh gærja ⟦GAP: of⟧ Moses, ⟦GAP: model⟧ jah aarmoe. jah daate årrodh nænnoestidh gærja, gåetesne Arabic gïele, gåajkoe tsåajkoehtidh dah mij darjodh gåarhmoeh—jah hijven ⟦GAP: news⟧ åvteste ⟦GAP: doers⟧ ⟦GAP: of⟧ hijven.
 
 **46:13**  dah mij jiehtedh, “mijjieh ⟦GAP: lord⟧ årrodh Jupmele,” dellie lijredh ⟦GAP: righteous⟧ jieleme—sijjieh utnedh ij gåajkoe leejhkedh, ⟦GAP: nor⟧ edtjedh sijjieh sorkedh.
 
@@ -9304,7 +9304,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **46:21**  jah ållermaehtedh vïelle ⟦GAP: of⟧ Aad, goh satne tsåajkoehtidh satne sïejve luvnie skuallah. vååreds utnedh sealma gåhkese eannan satne, jah mænngan satne: “⟦GAP: worship⟧ ij men Jupmele; manne leejhkedh åvteste datne bysvehts ⟦GAP: of⟧ ⟦GAP: tremendous⟧ biejjie.”
 
-**46:22**  sijjieh jiehtedh, “darjodh datne båetedh gåajkoe mijjieh gåajkoe ⟦GAP: divert⟧ mijjieh luvhtie mijjieh Jupmele? dellie buektedh mijjieh mij datne aejhtedh mijjieh gujmie, jis datne årrodh voejkenes ⟦GAP: truthful⟧.”
+**46:22**  sijjieh jiehtedh, “darjodh datne båetedh gåajkoe mijjieh gåajkoe ⟦GAP: divert⟧ mijjieh luvhtie mijjieh ⟦GAP: gods⟧? dellie buektedh mijjieh mij datne aejhtedh mijjieh gujmie, jis datne årrodh voejkenes ⟦GAP: truthful⟧.”
 
 **46:23**  satne jiehtedh, “daejreme årrodh barre gujmie Jupmele, jah manne voervelidh datne ⟦GAP: of⟧ mij manne årrodh seedtedh gujmie; men manne vuejnedh datne årrodh guffe sïejve.”
 
@@ -9432,7 +9432,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **48:7**  gåajkoe Jupmele ⟦GAP: belong⟧ ⟦GAP: troops⟧ ⟦GAP: of⟧ elmie jah moelte. Jupmele årrodh ⟦GAP: mighty⟧ jah jïermijes.
 
-**48:8**  mijjieh seedtedh datne goh vïhnege, jah bïere ⟦GAP: of⟧ hijven orr'-aske, jah tsåajkoehtidh.
+**48:8**  mijjieh seedtedh datne goh vïhnege, jah bïere ⟦GAP: of⟧ hijven ⟦GAP: news⟧, jah tsåajkoehtidh.
 
 **48:9**  ahte datne fihkedh jaehkedh gåetesne Jupmele jah satne båvroe, jah dovtege satne, jah earoe satne, jah heevehtidh satne aerede jah iehkede.
 
@@ -9491,7 +9491,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **49:5**  utnedh sijjieh baetsedh vïssjeles gosse datne båetedh olkese gåajkoe sijjieh, satne edtjedh utnedh årrodh buerebe åvteste sijjieh. men Jupmele årrodh ⟦GAP: forgiving⟧ jah åårmegs.
 
-**49:6**  datne mij jaehkedh! jis ⟦GAP: troublemaker⟧ buektedh datne ⟦GAP: any⟧ orr'-aske, goerehtidh, ⟦GAP: lest⟧ datne irhkedh sïejve olkese ⟦GAP: of⟧ ⟦GAP: ignorance⟧, jah datne sjïdtedh ⟦GAP: regretful⟧ åvteste mij datne utnedh darjodh.
+**49:6**  datne mij jaehkedh! jis ⟦GAP: troublemaker⟧ buektedh datne ⟦GAP: any⟧ ⟦GAP: news⟧, goerehtidh, ⟦GAP: lest⟧ datne irhkedh sïejve olkese ⟦GAP: of⟧ ⟦GAP: ignorance⟧, jah datne sjïdtedh ⟦GAP: regretful⟧ åvteste mij datne utnedh darjodh.
 
 **49:7**  jah daejredh ahte gaskesne datne årrodh båvroe ⟦GAP: of⟧ Jupmele. utnedh satne jæjhkijh datne gåetesne jïjnjh biehkie, datne edtjedh utnedh læjjadidh ⟦GAP: hardship⟧. men Jupmele utnedh ⟦GAP: given⟧ datne ⟦GAP: love⟧ ⟦GAP: of⟧ jaahkoe, jah kleebjedh satne gåetesne datne vaajmoe, jah darjodh ⟦GAP: disbelief⟧, gïmpeldidh, jah ⟦GAP: rebellion⟧ vissjies gåajkoe datne. daate årrodh åelkies ⟦GAP: guided⟧.
 
@@ -9671,7 +9671,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **51:27**  satne bïejedh satne eannan sijjieh. satne jiehtedh, “edtjedh datne ij ⟦GAP: eat⟧?”
 
-**51:28**  jah satne ⟦GAP: harbored⟧ leejhkedh ⟦GAP: of⟧ sijjieh. sijjieh jiehtedh, “darjodh ij leejhkedh,” jah sijjieh bïeljelidh gåajkoe satne hijven orr'-aske ⟦GAP: of⟧ maehteles baernie.
+**51:28**  jah satne ⟦GAP: harbored⟧ leejhkedh ⟦GAP: of⟧ sijjieh. sijjieh jiehtedh, “darjodh ij leejhkedh,” jah sijjieh bïeljelidh gåajkoe satne hijven ⟦GAP: news⟧ ⟦GAP: of⟧ maehteles baernie.
 
 **51:29**  satne ⟦GAP: wife⟧ båetedh fraamme tjyøreles. satne kruehkiehtidh satne ååredæjja, jah jiehtedh, “⟦GAP: barren⟧ ⟦GAP: old⟧ nyjsene?”
 
@@ -9980,7 +9980,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **54:3**  sijjieh gaajranidh, jah fulkedh sijjieh veanhtoe, men ⟦GAP: everything⟧ utnedh altese tïjje.
 
-**54:4**  jah hæjph båetedh gåajkoe sijjieh orr'-aske ⟦GAP: containing⟧ ⟦GAP: deterrent⟧.
+**54:4**  jah hæjph båetedh gåajkoe sijjieh ⟦GAP: news⟧ ⟦GAP: containing⟧ ⟦GAP: deterrent⟧.
 
 **54:5**  ⟦GAP: profound⟧ væjsehke—men vååreds årrodh ⟦GAP: of⟧ ïmme ⟦GAP: avail⟧.
 
@@ -10469,7 +10469,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **57:11**  mij årrodh satne mij edtjedh lååjkedidh Jupmele laajkoe ⟦GAP: of⟧ ⟦GAP: goodness⟧, ahte satne fihkedh guektien-gïerth satne åvteste satne, jah edtjedh utnedh vedteles ⟦GAP: reward⟧?
 
-**57:12**  bïenje biejjie gåessie datne vuejnedh jaehkedh ⟦GAP: men⟧ jah jaehkedh ⟦GAP: women⟧—sijjieh geehpes ⟦GAP: radiating⟧ åvte ⟦GAP: of⟧ sijjieh, jah gåajkoe sijjieh åelkies: “hijven orr'-aske åvteste datne daan: ⟦GAP: gardens⟧ ⟦GAP: beneath⟧ mij johke gabpeldidh, veasoe ⟦GAP: therein⟧ ihkuve. ahte årrodh stoere åajsodh.”
+**57:12**  bïenje biejjie gåessie datne vuejnedh jaehkedh ⟦GAP: men⟧ jah jaehkedh ⟦GAP: women⟧—sijjieh geehpes ⟦GAP: radiating⟧ åvte ⟦GAP: of⟧ sijjieh, jah gåajkoe sijjieh åelkies: “hijven ⟦GAP: news⟧ åvteste datne daan: ⟦GAP: gardens⟧ ⟦GAP: beneath⟧ mij johke gabpeldidh, veasoe ⟦GAP: therein⟧ ihkuve. ahte årrodh stoere åajsodh.”
 
 **57:13**  bïenje biejjie gåessie ⟦GAP: hypocritical⟧ ⟦GAP: men⟧ jah ⟦GAP: hypocritical⟧ ⟦GAP: women⟧ edtjedh jiehtedh gåajkoe dah mij jaehkedh, “vuertedh åvteste mijjieh; baajedh mijjieh ⟦GAP: absorb⟧ muvhte ⟦GAP: of⟧ datne geehpes.” satne edtjedh årrodh jiehtedh, “mïnnedh rudtje minngie datne, jah ⟦GAP: seek⟧ geehpes.” vïedtje edtjedh årrodh eeledh gaskesne sijjieh, gåetesne mij årrodh okse; sisnie satne årrodh aarmoe, jah ålkone satne årrodh ⟦GAP: agony⟧.
 
@@ -10653,7 +10653,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **61:5**  gåessie Moses jiehtedh gåajkoe satne sïejve, “manne sïejve, mïsse darjodh datne vaerhkedh manne, maaje datne daejredh ahte manne årrodh Jupmele’ båvroe gåajkoe datne?” jah gåessie sijjieh jårrestidh, Jupmele jårrestidh sijjieh vaajmoe. Jupmele darjodh ij ⟦GAP: guide⟧ sådteres sïejve.
 
-**61:6**  jah gåessie Jesus elkie ⟦GAP: of⟧ Mary jiehtedh, “⟦GAP: children⟧ ⟦GAP: of⟧ Israel, manne årrodh Jupmele’ båvroe gåajkoe datne, nænnoestidh mij ⟦GAP: preceded⟧ manne ⟦GAP: of⟧ Torah, jah bïeljelidh hijven orr'-aske ⟦GAP: of⟧ båvroe mij edtjedh båetedh mænngan manne, ⟦GAP: whose⟧ nomme årrodh Ahmad.” men gåessie satne vuesiehtidh sijjieh ⟦GAP: miracles⟧, sijjieh jiehtedh, “daate årrodh ⟦GAP: obvious⟧ ⟦GAP: sorcery⟧.”
+**61:6**  jah gåessie Jesus elkie ⟦GAP: of⟧ Mary jiehtedh, “⟦GAP: children⟧ ⟦GAP: of⟧ Israel, manne årrodh Jupmele’ båvroe gåajkoe datne, nænnoestidh mij ⟦GAP: preceded⟧ manne ⟦GAP: of⟧ Torah, jah bïeljelidh hijven ⟦GAP: news⟧ ⟦GAP: of⟧ båvroe mij edtjedh båetedh mænngan manne, ⟦GAP: whose⟧ nomme årrodh Ahmad.” men gåessie satne vuesiehtidh sijjieh ⟦GAP: miracles⟧, sijjieh jiehtedh, “daate årrodh ⟦GAP: obvious⟧ ⟦GAP: sorcery⟧.”
 
 **61:7**  jah mij årrodh stoere ⟦GAP: wrongdoer⟧ enn satne mij ⟦GAP: attributes⟧ ⟦GAP: falsehoods⟧ gåajkoe Jupmele, gåessie satne årrodh voejkenes ⟦GAP: invited⟧ gåajkoe Islam? Jupmele darjodh ij ⟦GAP: guide⟧ ⟦GAP: wrongdoing⟧ sïejve.
 
@@ -10667,7 +10667,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **61:12**  satne edtjedh ⟦GAP: forgive⟧ datne datne sådtoe; jah edtjedh bæjhkodh datne ⟦GAP: into⟧ ⟦GAP: gardens⟧ ⟦GAP: beneath⟧ mij johke gabpeldidh, jah ⟦GAP: into⟧ tjaebpies ⟦GAP: mansions⟧ gåetesne ⟦GAP: gardens⟧ ⟦GAP: of⟧ Eden. ahte årrodh ⟦GAP: supreme⟧ ⟦GAP: success⟧.
 
-**61:13**  jah naakede ⟦GAP: else⟧ datne ⟦GAP: love⟧: dovtege luvhtie Jupmele, jah ⟦GAP: imminent⟧ ⟦GAP: victory⟧. die ⟦GAP: give⟧ hijven orr'-aske gåajkoe guhtsije.
+**61:13**  jah naakede ⟦GAP: else⟧ datne ⟦GAP: love⟧: dovtege luvhtie Jupmele, jah ⟦GAP: imminent⟧ ⟦GAP: victory⟧. die ⟦GAP: give⟧ hijven ⟦GAP: news⟧ gåajkoe guhtsije.
 
 **61:14**  datne mij jaehkedh! årrodh ⟦GAP: supporters⟧ ⟦GAP: of⟧ Jupmele, goh Jesus elkie ⟦GAP: of⟧ Mary jiehtedh gåajkoe ⟦GAP: disciples⟧, “mij årrodh manne ⟦GAP: supporters⟧ ⟦GAP: towards⟧ Jupmele?” ⟦GAP: disciples⟧ jiehtedh, “mijjieh årrodh Jupmele ⟦GAP: supporters⟧.” die ⟦GAP: group⟧ ⟦GAP: of⟧ ⟦GAP: children⟧ ⟦GAP: of⟧ Israel jaehkedh, ståanta ⟦GAP: another⟧ ⟦GAP: group⟧ ⟦GAP: disbelieved⟧. mijjieh dovtege dah mij jaehkedh sontere sijjieh ⟦GAP: foe⟧, die sijjieh sjïdtedh ⟦GAP: dominant⟧.
 
@@ -10738,7 +10738,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **64:4**  satne daejredh ⟦GAP: everything⟧ gåetesne elmie jah moelte, jah satne daejredh mij datne tjïevnedh jah mij datne ⟦GAP: reveal⟧. jah Jupmele daejredh mij årrodh sisnie vaajmoe.
 
-**64:5**  utnedh orr'-aske ij jaksedh datne, ⟦GAP: of⟧ dah mij ⟦GAP: disbelieved⟧ eannan? sijjieh smaahke ⟦GAP: ill⟧ ⟦GAP: consequences⟧ ⟦GAP: of⟧ sijjieh ⟦GAP: conduct⟧, jah baaktjes bæjnoe vuertedh sijjieh.
+**64:5**  utnedh ⟦GAP: news⟧ ij jaksedh datne, ⟦GAP: of⟧ dah mij ⟦GAP: disbelieved⟧ eannan? sijjieh smaahke ⟦GAP: ill⟧ ⟦GAP: consequences⟧ ⟦GAP: of⟧ sijjieh ⟦GAP: conduct⟧, jah baaktjes bæjnoe vuertedh sijjieh.
 
 **64:6**  ahte årrodh juktie sijjieh båvroe båetedh gåajkoe sijjieh gujmie møøkedh kreajne, men sijjieh jiehtedh, “årrodh ⟦GAP: human⟧ voejkenes ⟦GAP: going⟧ gåajkoe ⟦GAP: guide⟧ mijjieh?” die sijjieh ⟦GAP: disbelieved⟧ jah jarkedh gåhkese. men Jupmele årrodh gåetesne ïmme daarpesjidh. Jupmele årrodh ⟦GAP: independent⟧ jah ⟦GAP: praiseworthy⟧.
 
@@ -11249,7 +11249,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 **71:22**  jah sijjieh ⟦GAP: schemed⟧ ⟦GAP: outrageous⟧ ⟦GAP: schemes⟧.
 
-**71:23**  jah sijjieh jiehtedh, “darjodh ij ⟦GAP: give⟧ tjåadtjodh datne Jupmele; darjodh ij ⟦GAP: give⟧ tjåadtjodh Wadd, ⟦GAP: nor⟧ Souwa, ⟦GAP: nor⟧ Yaghoos, jah Yaooq, jah Nassr.
+**71:23**  jah sijjieh jiehtedh, “darjodh ij ⟦GAP: give⟧ tjåadtjodh datne ⟦GAP: gods⟧; darjodh ij ⟦GAP: give⟧ tjåadtjodh Wadd, ⟦GAP: nor⟧ Souwa, ⟦GAP: nor⟧ Yaghoos, jah Yaooq, jah Nassr.
 
 **71:24**  sijjieh utnedh ⟦GAP: misled⟧ jïjnjh, die darjodh ij jeananidh ⟦GAP: wrongdoers⟧ ⟦GAP: except⟧ gåetesne ⟦GAP: confusion⟧.”
 
@@ -12386,7 +12386,7 @@ Nomme Jupmele, Åårmegs, Åårmegs.
 
 Nomme Jupmele, Åårmegs, Åårmegs.
 
-**88:1**  utnedh hæjph båetedh gåajkoe datne orr'-aske ⟦GAP: of⟧ ⟦GAP: overwhelming⟧?
+**88:1**  utnedh hæjph båetedh gåajkoe datne ⟦GAP: news⟧ ⟦GAP: of⟧ ⟦GAP: overwhelming⟧?
 
 **88:2**  ååredæjja bïenje ahte biejjie edtjedh årrodh skaamoe.
 
