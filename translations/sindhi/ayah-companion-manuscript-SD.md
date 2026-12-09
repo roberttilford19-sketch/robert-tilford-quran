@@ -3,14 +3,14 @@
 سنڌي مسودو
 
 SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manuscript by Robert Tilford.
-**هن ڇاپي بابت / About this edition:**
-- **متن جو بنياد**: رابرٽ ٽلفورڊ جي درست ڪيل انگريزي مسودي (114 سورتون / 6,236 آيتون) تان؛ عربي متن به انهيءَ مسودي تان آيت بہ آيت گڏ رکيو ويو آهي۔ / Text base: Robert Tilford's corrected English manuscript (114 surahs / 6,236 verses); the Arabic text is kept verse by verse beside it from that same manuscript.
-- **طريقو**: رڳو قرآن۔ زڪوات کي ڪڏهن به سيڪڙو نه ڏنو ويو آهي، ڇو ته قرآن ڪو به تناسب نه ٿو ڏئي؛ ڪا به حديث يا تفسيري مواد شامل نه ڪيو ويو آهي۔ / Quran alone. The obligatory alms (zakat) never receives a percentage, because the Quran gives no ratio; no hadith or tafsir material has been added.
-- **ٻولي**: سادي، صاف، اڄوڪي معياري سنڌي — اها سادي صورت جيڪا هڪ عاجز پڙهندڙ سمجهي سگهي۔ / Plain, clear, modern standard Sindhi — the simplest form a humble reader can follow.
-- **حالت**: Prepared with AI assistance from the corrected English master.
-- **مادري نظرثاني گهربل**: Translated by Robert Tilford. © 2026 Robert Tilford.
-- **پهرين ترجمي جو دعوو نه آهي**: سنڌيءَ ۾ مڪمل قرآن اڳ ئي موجود آهن۔ هي پهريون ترجمو نه آهي؛ هي رڳو قرآن وارو، سادي ٻوليءَ جو مسودو آهي۔ / Complete Sindhi Qurans already exist; this is a Quran-alone plain-language draft, not a first translation.
-- **مفت ڏنو وڃي ٿو**: هي مسودو مفت ڏنو وڃي ٿو؛ نقل، درستيون ۽ بهتر صورتون ڀليڪار آهن۔ / Freely given; copies, corrections, and better versions are welcomed.
+هن ڇاپي بابت / About this edition:
+- متن جو بنياد: رابرٽ ٽلفورڊ جي درست ڪيل انگريزي مسودي (114 سورتون / 6,236 آيتون) تان؛ عربي متن به انهيءَ مسودي تان آيت بہ آيت گڏ رکيو ويو آهي۔ / Text base: Robert Tilford's corrected English manuscript (114 surahs / 6,236 verses); the Arabic text is kept verse by verse beside it from that same manuscript.
+- طريقو: رڳو قرآن۔ زڪوات کي ڪڏهن به سيڪڙو نه ڏنو ويو آهي، ڇو ته قرآن ڪو به تناسب نه ٿو ڏئي؛ ڪا به حديث يا تفسيري مواد شامل نه ڪيو ويو آهي۔ / Quran alone. The obligatory alms (zakat) never receives a percentage, because the Quran gives no ratio; no hadith or tafsir material has been added.
+- ٻولي: سادي، صاف، اڄوڪي معياري سنڌي — اها سادي صورت جيڪا هڪ عاجز پڙهندڙ سمجهي سگهي۔ / Plain, clear, modern standard Sindhi — the simplest form a humble reader can follow.
+- حالت: Prepared with AI assistance from the corrected English master.
+- مادري نظرثاني گهربل: Translated by Robert Tilford. © 2026 Robert Tilford.
+- پهرين ترجمي جو دعوو نه آهي: سنڌيءَ ۾ مڪمل قرآن اڳ ئي موجود آهن۔ هي پهريون ترجمو نه آهي؛ هي رڳو قرآن وارو، سادي ٻوليءَ جو مسودو آهي۔ / Complete Sindhi Qurans already exist; this is a Quran-alone plain-language draft, not a first translation.
+- مفت ڏنو وڃي ٿو: هي مسودو مفت ڏنو وڃي ٿو؛ نقل، درستيون ۽ بهتر صورتون ڀليڪار آهن۔ / Freely given; copies, corrections, and better versions are welcomed.
 
 # فهرست
 
@@ -137,7 +137,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 1. الفاتحه
 
-**ٱلْفَاتِحَة** · Al-Fatihah · مڪي · 7 آيتون
+ٱلْفَاتِحَة · Al-Fatihah · مڪي · 7 آيتون
 
 *اهي ست آيتون جيڪي بار بار پڙهيون وڃن ٿيون ۽ هر نماز جي شروعات ڪن ٿيون — ساراهه، هدايت، ۽ جهانن جي پالڻهار سان هڪ عهد۔*
 
@@ -173,7 +173,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 2. البقره
 
-**ٱلْبَقَرَة** · Al-Baqarah · مدني · 286 آيتون
+ٱلْبَقَرَة · Al-Baqarah · مدني · 286 آيتون
 
 *سڀ کان ڊگهي سورت: قانون، ڪهاڻي، ۽ تخت واري آيت — هڪ اهڙي جماعت لاءِ هڪ دستور جيڪا ايمان آڻڻ سکي رهي آهي۔*
 
@@ -1329,7 +1329,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 3. آل عمران
 
-**آلِ عِمْرَان** · Aal-Imran · مدني · 200 آيتون
+آلِ عِمْرَان · Aal-Imran · مدني · 200 آيتون
 
 *عمران جو خاندان، مريم جي پيدائش، ۽ الله جي رسيءَ کي گڏجي مضبوطيءَ سان پڪڙڻ جي سڏ۔*
 
@@ -2141,7 +2141,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 4. النساء
 
-**ٱلنِّسَاء** · An-Nisa · مدني · 176 آيتون
+ٱلنِّسَاء · An-Nisa · مدني · 176 آيتون
 
 *حق، انصاف، ۽ عورتن جي عزت — هڪ باب جيڪو ڪمزورن ۽ يتيم سان واسطو رکي ٿو۔*
 
@@ -2857,7 +2857,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 5. المائده
 
-**ٱلْمَائِدَة** · Al-Ma'idah · مدني · 120 آيتون
+ٱلْمَائِدَة · Al-Ma'idah · مدني · 120 آيتون
 
 *ڦهليل دسترخوان: حلال کاڌو، قسم نڀائڻ، ۽ اهو پورو ڪرڻ جيڪو اڳين وحين شروع ڪيو هو۔*
 
@@ -3353,7 +3353,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 6. الانعام
 
-**ٱلْأَنْعَام** · Al-An'am · مڪي · 165 آيتون
+ٱلْأَنْعَام · Al-An'am · مڪي · 165 آيتون
 
 *الله جي هڪ هجڻ جي دليل بازي آسمانن، ڍورن، ۽ ابراهيم جي سچ جي ڳولا جي ذريعي۔*
 
@@ -4025,7 +4025,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 7. الاعراف
 
-**ٱلْأَعْرَاف** · Al-A'raf · مڪي · 206 آيتون
+ٱلْأَعْرَاف · Al-A'raf · مڪي · 206 آيتون
 
 *جنت ۽ باهه جي وچ ۾ بلنديون — ۽ آدم کان موسىٰ تائين نبين جو ڊگھو سلسلو۔*
 
@@ -4863,7 +4863,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 8. الانفال
 
-**ٱلْأَنْفَال** · Al-Anfal · مدني · 75 آيتون
+ٱلْأَنْفَال · Al-Anfal · مدني · 75 آيتون
 
 *غنيمت، نظم و ضبط، ۽ پهرين وڏي جنگ کان پوءِ تڪرار جي اخلاقيات۔*
 
@@ -5175,7 +5175,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 9. التوبه
 
-**ٱلتَّوْبَة** · At-Tawbah · مدني · 129 آيتون
+ٱلتَّوْبَة · At-Tawbah · مدني · 129 آيتون
 
 *بسم الله کان سواءِ توبه — منافقت، عهدن، ۽ پوئتي موٽڻ تي هڪ سخت باب۔*
 
@@ -5699,7 +5699,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 10. يونس
 
-**يُونُس** · Yunus · مڪي · 109 آيتون
+يُونُس · Yunus · مڪي · 109 آيتون
 
 *يونس ۽ اهي ماڻهو جيڪي سزا پوڻ کان اڳ ايمان آندائون — رحمت جيڪا بلڪل وقت تي پهچي ٿي۔*
 
@@ -6147,7 +6147,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 11. هود
 
-**هُود** · Hud · مڪي · 123 آيتون
+هُود · Hud · مڪي · 123 آيتون
 
 *هود ۽ تباهه ٿيل قومون: هڪ ڊيڄاريندڙ ته غرور هوا کان وڌيڪ نه ٿو هلي۔*
 
@@ -6651,7 +6651,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 12. يوسف
 
-**يُوسُف** · Yusuf · مڪي · 111 آيتون
+يُوسُف · Yusuf · مڪي · 111 آيتون
 
 *يوسف: ڪهاڻين مان سڀ کان سهڻي — جلاوطني، صبر، ۽ هڪ ميلاپ جيڪو اڳ ۾ لکيل هو۔*
 
@@ -7107,7 +7107,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 13. الرعد
 
-**ٱلرَّعْد** · Ar-Ra'd · مدني · 43 آيتون
+ٱلرَّعْد · Ar-Ra'd · مدني · 43 آيتون
 
 *گجگوڙ جيڪا الله جي ساراهه ڪري ٿي — وحي مينهن وانگر، ۽ دليون جيڪي ياد ۾ آرام ڳولين ٿيون۔*
 
@@ -7293,7 +7293,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 14. ابراهيم
 
-**إِبْرَاهِيم** · Ibrahim · مڪي · 52 آيتون
+إِبْرَاهِيم · Ibrahim · مڪي · 52 آيتون
 
 *ابراهيم جي پنهنجن ٻارن لاءِ دعا، ۽ ياد ڏياريندڙ ته شڪر تحفي کي وڌائي ٿو۔*
 
@@ -7513,7 +7513,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 15. الحجر
 
-**ٱلْحِجْر** · Al-Hijr · مڪي · 99 آيتون
+ٱلْحِجْر · Al-Hijr · مڪي · 99 آيتون
 
 *حجر جو پٿريلو شهر: پٿر وارن جي ڪهاڻيءَ ۾ ويڙهيل هڪ مختصر مڪي ڊيڄاريندڙ۔*
 
@@ -7921,7 +7921,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 16. النحل
 
-**ٱلنَّحْل** · An-Nahl · مڪي · 128 آيتون
+ٱلنَّحْل · An-Nahl · مڪي · 128 آيتون
 
 *مکڙي، ماڻيءَ جو گهر، ۽ عام دنيا ۾ نشانين جو هڪ باب۔*
 
@@ -8447,7 +8447,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 17. الاسراء
 
-**ٱلْإِسْرَاء** · Al-Isra · مڪي · 111 آيتون
+ٱلْإِسْرَاء · Al-Isra · مڪي · 111 آيتون
 
 *مقدس مسجد کان رات جو سفر — ۽ لڪيل پردي جي آيت۔*
 
@@ -8905,7 +8905,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 18. الڪهف
 
-**ٱلْكَهْف** · Al-Kahf · مڪي · 110 آيتون
+ٱلْكَهْف · Al-Kahf · مڪي · 110 آيتون
 
 *غار جا ساٿي، موسىٰ ۽ خضر، ذوالقرنين — مايوسيءَ جي خلاف ٽي ڪهاڻيون۔*
 
@@ -9357,7 +9357,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 19. مريم
 
-**مَرْيَم** · Maryam · مڪي · 98 آيتون
+مَرْيَم · Maryam · مڪي · 98 آيتون
 
 *مريم: نرميءَ جو هڪ باب، کجور جو وڻ، ۽ هڪ ٻار جيڪو پينگهي ۾ ڳالهائي ٿو۔*
 
@@ -9763,7 +9763,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 20. طه
 
-**طه** · Ta-Ha · مڪي · 135 آيتون
+طه · Ta-Ha · مڪي · 135 آيتون
 
 *طٰهٰ: موسىٰ باهه وٽ، هڪ لٺ جيڪا نانگ بڻجي ٿي، ۽ الله جيڪو سڀ ٻڌندڙ آهي۔*
 
@@ -10315,7 +10315,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 21. الانبياء
 
-**ٱلْأَنْبِيَاء** · Al-Anbiya · مڪي · 112 آيتون
+ٱلْأَنْبِيَاء · Al-Anbiya · مڪي · 112 آيتون
 
 *نبي هڪ برادريءَ طور — هر قوم ڏانهن هڪ ڊيڄاريندڙ موڪليو ويو، هر ڪهاڻي هڪ رحمت۔*
 
@@ -10775,7 +10775,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 22. الحج
 
-**ٱلْحَجّ** · Al-Hajj · مدني · 78 آيتون
+ٱلْحَجّ · Al-Hajj · مدني · 78 آيتون
 
 *حج: رسم، قرباني، ۽ هڪ خطبو ته سڀ گوشت جيئرو ڪيو ويندو۔*
 
@@ -11103,7 +11103,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 23. المؤمنون
 
-**ٱلْمُؤْمِنُون** · Al-Mu'minun · مڪي · 118 آيتون
+ٱلْمُؤْمِنُون · Al-Mu'minun · مڪي · 118 آيتون
 
 *ايمان وارا جيڪي عاجزيءَ سان هلن ٿا، پنهنجن امانتن جو خيال رکن ٿا، ۽ جنت جا وارث ٿين ٿا۔*
 
@@ -11587,7 +11587,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 24. النور
 
-**ٱلنُّور** · An-Nur · مدني · 64 آيتون
+ٱلنُّور · An-Nur · مدني · 64 آيتون
 
 *نور: الله آسمانن ۽ زمين جو نور آهي — هڪ طاق ۾ هڪ ڏيئو۔*
 
@@ -11855,7 +11855,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 25. الفرقان
 
-**ٱلْفُرْقَان** · Al-Furqan · مڪي · 77 آيتون
+ٱلْفُرْقَان · Al-Furqan · مڪي · 77 آيتون
 
 *فرق ڪندڙ جيڪو سچ کي ڪوڙ کان ڌار ڪري ٿو، ۽ اهو ٻانهو جيڪو رات جو نماز پڙهندو هو۔*
 
@@ -12177,7 +12177,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 26. الشعراء
 
-**ٱلشُّعَرَاء** · Ash-Shu'ara · مڪي · 227 آيتون
+ٱلشُّعَرَاء · Ash-Shu'ara · مڪي · 227 آيتون
 
 *شاعر ۽ فرعون جو ٻڏڻ — موسىٰ جي ڪهاڻي تفصيل سان ٻڌائي وئي۔*
 
@@ -13097,7 +13097,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 27. النمل
 
-**ٱلنَّمْل** · An-Naml · مڪي · 93 آيتون
+ٱلنَّمْل · An-Naml · مڪي · 93 آيتون
 
 *ماکيون، سليمان جي بادشاهي، ۽ هڪ هدهد جنهن هڪ راڻي لڌي جيڪا سج جي عبادت ڪندي هئي۔*
 
@@ -13483,7 +13483,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 28. القصص
 
-**ٱلْقَصَص** · Al-Qasas · مڪي · 88 آيتون
+ٱلْقَصَص · Al-Qasas · مڪي · 88 آيتون
 
 *مصر ۾ موسىٰ جون ڪهاڻيون — هڪ لٺ، هڪ ماءُ، ۽ هڪ ظالم جيڪو ڏسڻ نه چاهيندو هو۔*
 
@@ -13847,7 +13847,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 29. العنڪبوت
 
-**ٱلْعَنْكَبُوت** · Al-Ankabut · مڪي · 69 آيتون
+ٱلْعَنْكَبُوت · Al-Ankabut · مڪي · 69 آيتون
 
 *مڪڙيءَ جو گهر: سڀني گهرن مان ڪمزور ترين، ۽ انهن جو صبر جيڪي آزمايا وڃن ٿا۔*
 
@@ -14135,7 +14135,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 30. الروم
 
-**ٱلرُّوم** · Ar-Rum · مڪي · 60 آيتون
+ٱلرُّوم · Ar-Rum · مڪي · 60 آيتون
 
 *رومي هارايا — ۽ هڪ واعدو ته اهي جلد فتحمند ٿيندا۔ تاريخ ۾ هڪ نشاني۔*
 
@@ -14387,7 +14387,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 31. لقمان
 
-**لُقْمَان** · Luqman · مڪي · 34 آيتون
+لُقْمَان · Luqman · مڪي · 34 آيتون
 
 *لقمان جي پنهنجي پٽ کي نصيحت: الله سان شريڪ نه ٺهرايو، ۽ نرميءَ سان هلو۔*
 
@@ -14535,7 +14535,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 32. السجده
 
-**ٱلسَّجْدَة** · As-Sajdah · مڪي · 30 آيتون
+ٱلسَّجْدَة · As-Sajdah · مڪي · 30 آيتون
 
 *سجدو: مرحلن ۾ پيدائش، ۽ هڪ آيت جنهن جي اڳيان ايمان وارو جهڪي پوي ٿو۔*
 
@@ -14669,7 +14669,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 33. الاحزاب
 
-**ٱلْأَحْزَاب** · Al-Ahzab · مدني · 73 آيتون
+ٱلْأَحْزَاب · Al-Ahzab · مدني · 73 آيتون
 
 *خندق وٽ اتحادي — همت، نبيءَ جو گهر، ۽ هڪ جيئرو مثال۔*
 
@@ -14973,7 +14973,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 34. سبا
 
-**سَبَأ** · Saba · مڪي · 54 آيتون
+سَبَأ · Saba · مڪي · 54 آيتون
 
 *سبا جو باغ، هدهد جي خبر جيڪا ٽٽي وئي، ۽ شڪر جيڪو نعمت کي غائب ٿيڻ کان بچائي ٿو۔*
 
@@ -15201,7 +15201,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 35. فاطر
 
-**فَاطِر** · Fatir · مڪي · 45 آيتون
+فَاطِر · Fatir · مڪي · 45 آيتون
 
 *آسمانن جو پيدا ڪندڙ — پرن وارا فرشتا، ۽ ڪو به بار کڻندڙ ٻئي جو بار نه ٿو کڻي۔*
 
@@ -15393,7 +15393,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 36. يس
 
-**يس** · Ya-Sin · مڪي · 83 آيتون
+يس · Ya-Sin · مڪي · 83 آيتون
 
 *يس: قرآن جو دل — هڪ شهر، ٻه رسول، ۽ پالڻهار جي لفظ طور سلام۔*
 
@@ -15737,7 +15737,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 37. الصافات
 
-**ٱلصَّافَّات** · As-Saffat · مڪي · 182 آيتون
+ٱلصَّافَّات · As-Saffat · مڪي · 182 آيتون
 
 *صفن ۾ بيٺل: هڪ آسماني جلوس، ۽ ابراهيم ۽ قربانيءَ جي ڪهاڻي۔*
 
@@ -16477,7 +16477,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 38. ص
 
-**ص** · Sad · مڪي · 88 آيتون
+ص · Sad · مڪي · 88 آيتون
 
 *ص: دائود قاضي، سليمان شڪر ڪندڙ، ۽ هڪ ياد ڏياريندڙ ته انهن جي پيروي نه ڪريو جيڪي ڀٽڪن ٿا۔*
 
@@ -16843,7 +16843,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 39. الزمر
 
-**ٱلزُّمَر** · Az-Zumar · مڪي · 75 آيتون
+ٱلزُّمَر · Az-Zumar · مڪي · 75 آيتون
 
 *جنت ۾ ٽولن جي صورت ۾ داخل ٿيندڙ — ۽ انهن لاءِ اميد جي هڪ آيت جن ظلم ڪيو آهي۔*
 
@@ -17155,7 +17155,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 40. غافر
 
-**غَافِر** · Ghafir · مڪي · 85 آيتون
+غَافِر · Ghafir · مڪي · 85 آيتون
 
 *بخشڻ وارو: فرعون جي گهر ۾ هڪ ايمان وارو جيڪو ان وقت ڳالهايو جڏهن خاموشي وڌيڪ محفوظ هئي۔*
 
@@ -17507,7 +17507,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 41. فصلت
 
-**فُصِّلَت** · Fussilat · مڪي · 54 آيتون
+فُصِّلَت · Fussilat · مڪي · 54 آيتون
 
 *تفصيلي: نشانيون بيان ڪيل، ۽ هڪ قوم جنهن چيو ته اسان جون دليون پردن هيٺ آهن۔*
 
@@ -17737,7 +17737,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 42. الشورى
 
-**ٱلشُّورَىٰ** · Ash-Shura · مڪي · 53 آيتون
+ٱلشُّورَىٰ · Ash-Shura · مڪي · 53 آيتون
 
 *مشورو: ايمان وارن جو معاملو انهن جي وچ ۾ مشوري سان فيصلو ڪيو وڃي ٿو۔*
 
@@ -17961,7 +17961,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 43. الزخرف
 
-**ٱلزُّخْرُف** · Az-Zukhruf · مڪي · 89 آيتون
+ٱلزُّخْرُف · Az-Zukhruf · مڪي · 89 آيتون
 
 *سون جا زيور جيڪي نه ٿا رهن — ۽ قرآن صاف عربي ۾ آسان ڪيو ويو.*
 
@@ -18329,7 +18329,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 44. الدخان
 
-**ٱلدُّخَان** · Ad-Dukhan · مڪي · 59 آيتون
+ٱلدُّخَان · Ad-Dukhan · مڪي · 59 آيتون
 
 *اهو دونھون جيڪو ماڻهن کي ڍڪيندو — هڪ ڊيڄارڻ، ۽ موسىٰ هڪ ظالم ڏانهن موڪليو ويو.*
 
@@ -18577,7 +18577,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 45. الجاثيه
 
-**ٱلْجَاثِيَة** · Al-Jathiyah · مڪي · 37 آيتون
+ٱلْجَاثِيَة · Al-Jathiyah · مڪي · 37 آيتون
 
 *گوڏن تي ويٺل قومون، هر برادري پنهنجي لکت ڏانهن سڏي وئي.*
 
@@ -18737,7 +18737,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 46. الاحقاف
 
-**ٱلْأَحْقَاف** · Al-Ahqaf · مڪي · 35 آيتون
+ٱلْأَحْقَاف · Al-Ahqaf · مڪي · 35 آيتون
 
 *احقاف جا واري جا ٽڪر، ۽ هڪ پٽ جنهن چيو، ’مون کي جيئرو ٿيڻ جي تبليغ نه ڪر.’*
 
@@ -18889,7 +18889,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 47. محمد
 
-**مُحَمَّد** · Muhammad · مدني · 38 آيتون
+مُحَمَّد · Muhammad · مدني · 38 آيتون
 
 *محمد: جيڪي ايمان آڻين ٿا ۽ نيڪ ڪن ٿا، ۽ جنت ۾ واعدو ڪيل هڪ ندي.*
 
@@ -19053,7 +19053,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 48. الفتح
 
-**ٱلْفَتْح** · Al-Fath · مدني · 29 آيتون
+ٱلْفَتْح · Al-Fath · مدني · 29 آيتون
 
 *هڪ صاف فتح ڏني وئي، ۽ وڻ هيٺان هڪ واعدو جنهن الله کي راضي ڪيو.*
 
@@ -19181,7 +19181,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 49. الحجرات
 
-**ٱلْحُجُرَات** · Al-Hujurat · مدني · 18 آيتون
+ٱلْحُجُرَات · Al-Hujurat · مدني · 18 آيتون
 
 *اندروني ڪمرا: پنهنجو آواز گهٽ ڪريو، ۽ ڪنهن قوم تي ٺٺولي نه ڪريو جيڪا توهان کان بهتر ٿي سگهي ٿي.*
 
@@ -19265,7 +19265,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 50. ق
 
-**ق** · Qaf · مڪي · 45 آيتون
+ق · Qaf · مڪي · 45 آيتون
 
 *قاف: قرآن هڪ يادگيري آهي، ۽ اسين انسان کان سندس ڳچي جي رڳ کان وڌيڪ ويجها آهيون.*
 
@@ -19457,7 +19457,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 51. الذاريات
 
-**ٱلذَّارِيَات** · Adh-Dhariyat · مڪي · 60 آيتون
+ٱلذَّارِيَات · Adh-Dhariyat · مڪي · 60 آيتون
 
 *پکيڙيندڙ هوائون — انهن جو قسم جيڪي پکيڙين ٿيون، هڪ واعدو ته واعدو سچو آهي.*
 
@@ -19709,7 +19709,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 52. الطور
 
-**ٱلطُّور** · At-Tur · مڪي · 49 آيتون
+ٱلطُّور · At-Tur · مڪي · 49 آيتون
 
 *جبل: هڪ جبل، هڪ لکيل ڪتاب، ۽ اهو گهر جنهن ۾ اچ وڃ ٿئي ٿي.*
 
@@ -19917,7 +19917,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 53. النجم
 
-**ٱلنَّجْم** · An-Najm · مڪي · 62 آيتون
+ٱلنَّجْم · An-Najm · مڪي · 62 آيتون
 
 *تارو جڏهن لهي ٿو — هڪ منظر جنهن ڪوڙ نه ڳالهايو، ۽ هڪ آخري سجدو.*
 
@@ -20179,7 +20179,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 54. القمر
 
-**ٱلْقَمَر** · Al-Qamar · مڪي · 55 آيتون
+ٱلْقَمَر · Al-Qamar · مڪي · 55 آيتون
 
 *چنڊ هڪ نشاني طور ڦاٽو، ۽ ورجاءُ: پوءِ منهنجون ڊيڄارڻيون ڪيئن هيون؟*
 
@@ -20411,7 +20411,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 55. الرحمان
 
-**ٱلرَّحْمَٰن** · Ar-Rahman · مدني · 78 آيتون
+ٱلرَّحْمَٰن · Ar-Rahman · مدني · 78 آيتون
 
 *وڏي مهربان قرآن سيکاريو — توهان پنهنجي پالڻهار جي ڪهڙن نعمتن جو انڪار ڪندؤ؟*
 
@@ -20735,7 +20735,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 56. الواقعه
 
-**ٱلْوَاقِعَة** · Al-Waqi'ah · مڪي · 96 آيتون
+ٱلْوَاقِعَة · Al-Waqi'ah · مڪي · 96 آيتون
 
 *اڻٽر جنهن جو ڪو انڪار نه ٿو ڪري سگهي: ٽي جماعتون، ۽ بير وڻن ۾ هڪ آرام.*
 
@@ -21131,7 +21131,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 57. الحديد
 
-**ٱلْحَدِيد** · Al-Hadid · مدني · 29 آيتون
+ٱلْحَدِيد · Al-Hadid · مدني · 29 آيتون
 
 *لوهه، طاقت سان لاٿو ويو — ۽ هڪ نور جيڪو الله جنهن کي گهري ٿو ڏئي ٿو.*
 
@@ -21259,7 +21259,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 58. المجادله
 
-**ٱلْمُجَادِلَة** · Al-Mujadila · مدني · 22 آيتون
+ٱلْمُجَادِلَة · Al-Mujadila · مدني · 22 آيتون
 
 *اها عورت جنهن عرض ڪيو: الله ان جي ڳالهين کي ٻڌو آهي جيڪا توهان سان بحث ڪري ٿي.*
 
@@ -21359,7 +21359,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 59. الحشر
 
-**ٱلْحَشْر** · Al-Hashr · مدني · 24 آيتون
+ٱلْحَشْر · Al-Hashr · مدني · 24 آيتون
 
 *جلاوطنن جو گڏ ٿيڻ — ۽ هڪ باب جيڪو هڪ ٽٽل معاهدي جا لاڳاپا ڪٽي ڇڏيا.*
 
@@ -21467,7 +21467,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 60. الممتحنه
 
-**ٱلْمُمْتَحَنَة** · Al-Mumtahanah · مدني · 13 آيتون
+ٱلْمُمْتَحَنَة · Al-Mumtahanah · مدني · 13 آيتون
 
 *اها عورت جيڪا جانچي وئي: جڏهن ايمان واريون عورتون مهاجر ٿي اچن، سندن ايمان جي جانچ ڪريو.*
 
@@ -21531,7 +21531,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 61. الصف
 
-**ٱلصَّفّ** · As-Saff · مدني · 14 آيتون
+ٱلصَّفّ · As-Saff · مدني · 14 آيتون
 
 *هڪ صف هڪ مضبوط ڀت وانگر — توهان اهو ڇو چئو ٿا جيڪو توهان نه ٿا ڪريو؟*
 
@@ -21599,7 +21599,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 62. الجمعه
 
-**ٱلْجُمُعَة** · Al-Jumu'ah · مدني · 11 آيتون
+ٱلْجُمُعَة · Al-Jumu'ah · مدني · 11 آيتون
 
 *جمعو: جڏهن سڏ ڪيو وڃي ته واپار ڇڏيو، ۽ الله کي گهڻو ياد ڪريو.*
 
@@ -21655,7 +21655,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 63. المنافقون
 
-**ٱلْمُنَافِقُون** · Al-Munafiqun · مدني · 11 آيتون
+ٱلْمُنَافِقُون · Al-Munafiqun · مدني · 11 آيتون
 
 *اهي منافق جن چيو، ’انهن تي خرچ نه ڪريو جيڪي رسول سان آهن.‘*
 
@@ -21711,7 +21711,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 64. التغابن
 
-**ٱلتَّغَابُن** · At-Taghabun · مدني · 18 آيتون
+ٱلتَّغَابُن · At-Taghabun · مدني · 18 آيتون
 
 *باہمي نقصان ۽ فائدو ان ڏينهن جڏهن دليون کوليون وينديون.*
 
@@ -21795,7 +21795,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 65. الطلاق
 
-**ٱلطَّلَاق** · At-Talaq · مدني · 12 آيتون
+ٱلطَّلَاق · At-Talaq · مدني · 12 آيتون
 
 *عزت سان طلاق: انتظار ڪريو، گواهه بڻايو، ۽ الله جي رستي کي تڪليف نه بڻايو.*
 
@@ -21855,7 +21855,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 66. التحريم
 
-**ٱلتَّحْرِيم** · At-Tahrim · مدني · 12 آيتون
+ٱلتَّحْرِيم · At-Tahrim · مدني · 12 آيتون
 
 *منع: توهان اهو ڇو منع ڪريو ٿا جيڪو الله حلال ڪيو آهي، راضي ڪرڻ جي ڪوشش ڪندي؟*
 
@@ -21915,7 +21915,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 67. الملڪ
 
-**ٱلْمُلْك** · Al-Mulk · مڪي · 30 آيتون
+ٱلْمُلْك · Al-Mulk · مڪي · 30 آيتون
 
 *برڪت وارو آهي اهو جنهن جي هٿ ۾ بادشاهت آهي — جنهن موت ۽ زندگي پيدا ڪئي توهان کي آزمائڻ لاءِ.*
 
@@ -22047,7 +22047,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 68. القلم
 
-**ٱلْقَلَم** · Al-Qalam · مڪي · 52 آيتون
+ٱلْقَلَم · Al-Qalam · مڪي · 52 آيتون
 
 *نون. قلم جو قسم ۽ جيڪو اهي لکن ٿا — هڪ عظيم اخلاق وارو ڪردار.*
 
@@ -22267,7 +22267,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 69. الحاقه
 
-**ٱلْحَاقَّة** · Al-Haqqah · مڪي · 52 آيتون
+ٱلْحَاقَّة · Al-Haqqah · مڪي · 52 آيتون
 
 *اڻٽر حقيقت: هڪ ڏينهن زمين ۽ جبل کنيا ويندا ۽ چورا ڪيا ويندا.*
 
@@ -22487,7 +22487,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 70. المعارج
 
-**ٱلْمَعَارِج** · Al-Ma'arij · مڪي · 44 آيتون
+ٱلْمَعَارِج · Al-Ma'arij · مڪي · 44 آيتون
 
 *هڪ ڏاڪڻ جنهن تي فرشتا پنجاهه هزار سالن جي هڪ ڏينهن ۾ چڙهن ٿا.*
 
@@ -22675,7 +22675,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 71. نوح
 
-**نُوح** · Nuh · مڪي · 28 آيتون
+نُوح · Nuh · مڪي · 28 آيتون
 
 *نوح جيڪو رات ۽ ڏينهن سڏيندو رهيو، ۽ هڪ قوم جنهن پنهنجون آڱريون پنهنجن ڪنن ۾ وڌيون.*
 
@@ -22799,7 +22799,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 72. الجن
 
-**ٱلْجِنّ** · Al-Jinn · مڪي · 28 آيتون
+ٱلْجِنّ · Al-Jinn · مڪي · 28 آيتون
 
 *جنن جو هڪ ٽولو جنهن قرآن ٻڌو ۽ پنهنجي قوم ڏانهن ڊيڄاريندڙ ٿي موٽيو.*
 
@@ -22923,7 +22923,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 73. المزمل
 
-**ٱلْمُزَّمِّل** · Al-Muzzammil · مڪي · 20 آيتون
+ٱلْمُزَّمِّل · Al-Muzzammil · مڪي · 20 آيتون
 
 *اي پنهنجي چادر ۾ ويڙهيل: رات جو نماز ۾ بيهو، اڌ کان ٿورو گهٽ.*
 
@@ -23015,7 +23015,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 74. المدثر
 
-**ٱلْمُدَّثِّر** · Al-Muddaththir · مڪي · 56 آيتون
+ٱلْمُدَّثِّر · Al-Muddaththir · مڪي · 56 آيتون
 
 *اي چادر وارو: اٿو ۽ ڊيڄاريو. پنهنجي پالڻهار کي وڏو ڪريو، ۽ سڀ گندگي کان پاسو ڪريو.*
 
@@ -23251,7 +23251,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 75. القيامه
 
-**ٱلْقِيَامَة** · Al-Qiyamah · مڪي · 40 آيتون
+ٱلْقِيَامَة · Al-Qiyamah · مڪي · 40 آيتون
 
 *اهو ڏينهن انسان پاڻ جي خلاف شاهد هوندو، جيتوڻيڪ هو پنهنجا بهانا پيش ڪري.*
 
@@ -23423,7 +23423,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 76. الانسان
 
-**ٱلْإِنْسَان** · Al-Insan · مدني · 31 آيتون
+ٱلْإِنْسَان · Al-Insan · مدني · 31 آيتون
 
 *انسان جلدي ۾ پيدا ڪيو ويو — پوءِ رهنمائي ڪئي وئي، پوءِ ڏکي رستي کي چونڊڻ لاءِ ڇڏيو ويو.*
 
@@ -23559,7 +23559,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 77. المرسلات
 
-**ٱلْمُرْسَلَات** · Al-Mursalat · مڪي · 50 آيتون
+ٱلْمُرْسَلَات · Al-Mursalat · مڪي · 50 آيتون
 
 *انهن جو قسم جيڪي تسلسل سان موڪليا وڃن ٿا — هڪ ڏينهن جڏهن انهن کي ڳالهائڻ جي اجازت نه هوندي.*
 
@@ -23771,7 +23771,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 78. النبا
 
-**ٱلنَّبَأ** · An-Naba · مڪي · 40 آيتون
+ٱلنَّبَأ · An-Naba · مڪي · 40 آيتون
 
 *اهي ڪهڙي بابت پڇي رهيا آهن؟ وڏي خبر جي، جنهن بابت اهي اختلاف رکن ٿا.*
 
@@ -23943,7 +23943,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 79. النازعات
 
-**ٱلنَّازِعَات** · An-Nazi'at · مڪي · 46 آيتون
+ٱلنَّازِعَات · An-Nazi'at · مڪي · 46 آيتون
 
 *انهن جو قسم جيڪي زور سان ڪڍن ٿا، ۽ انهن جو جيڪي نرمي سان ڪڍن ٿا.*
 
@@ -24139,7 +24139,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 80. عبس
 
-**عَبَسَ** · Abasa · مڪي · 42 آيتون
+عَبَسَ · Abasa · مڪي · 42 آيتون
 
 *هن منهن گهنجيو ۽ منهن موڙيو جڏهن انڌو آيو — هڪ سبق ان بابت ته ڪير ڌيان جو حقدار آهي.*
 
@@ -24319,7 +24319,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 81. التڪوير
 
-**ٱلتَّكْوِير** · At-Takwir · مڪي · 29 آيتون
+ٱلتَّكْوِير · At-Takwir · مڪي · 29 آيتون
 
 *جڏهن سج الٽايو وڃي ۽ تارا ڪري پون، هر روح ڄاڻندو ته ان ڇا تيار ڪيو آهي.*
 
@@ -24447,7 +24447,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 82. الانفطار
 
-**ٱلْإِنْفِطَار** · Al-Infitar · مڪي · 19 آيتون
+ٱلْإِنْفِطَار · Al-Infitar · مڪي · 19 آيتون
 
 *جڏهن آسمان ڦاٽي، ۽ تارا پکڙجي وڃن، هڪ روح ڄاڻندو ته ان ڇا اڳتي موڪليو آهي.*
 
@@ -24535,7 +24535,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 83. المطففين
 
-**ٱلْمُطَفِّفِين** · Al-Mutaffifin · مڪي · 36 آيتون
+ٱلْمُطَفِّفِين · Al-Mutaffifin · مڪي · 36 آيتون
 
 *ڌوڪو ڏيندڙن لاءِ افسوس جيڪي پورو ماپ وٺن ٿا ۽ جڏهن ٻين لاءِ ماپين ٿا ته گهٽ ڏين ٿا.*
 
@@ -24691,7 +24691,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 84. الانشقاق
 
-**ٱلْإِنْشِقَاق** · Al-Inshiqaq · مڪي · 25 آيتون
+ٱلْإِنْشِقَاق · Al-Inshiqaq · مڪي · 25 آيتون
 
 *جڏهن آسمان ڦاٽي ۽ پنهنجي پالڻهار کي ٻڌي — جيئن ان کي ڪرڻ گهرجي.*
 
@@ -24805,7 +24805,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 85. البروج
 
-**ٱلْبُرُوج** · Al-Buruj · مڪي · 22 آيتون
+ٱلْبُرُوج · Al-Buruj · مڪي · 22 آيتون
 
 *برجن سان ڀريل آسمان جو قسم، ۽ هڪ واعدي ڪيل ڏينهن — کڏ وارن ماڻهن جو.*
 
@@ -24905,7 +24905,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 86. الطارق
 
-**ٱلطَّارِق** · At-Tariq · مڪي · 17 آيتون
+ٱلطَّارِق · At-Tariq · مڪي · 17 آيتون
 
 *آسمان جو قسم ۽ رات جو ايندڙ: هڪ سوراخ ڪندڙ تارو، ۽ هڪ روح جنهن جو هڪ نگهبان آهي.*
 
@@ -24985,7 +24985,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 87. الاعلى
 
-**ٱلْأَعْلَىٰ** · Al-A'la · مڪي · 19 آيتون
+ٱلْأَعْلَىٰ · Al-A'la · مڪي · 19 آيتون
 
 *پنهنجي پالڻهار جي نالي جي پاڪائي بيان ڪريو، سڀ کان بلند، جنهن پيدا ڪيو ۽ تناسب ڏنو.*
 
@@ -25073,7 +25073,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 88. الغاشيه
 
-**ٱلْغَاشِيَة** · Al-Ghashiyah · مڪي · 26 آيتون
+ٱلْغَاشِيَة · Al-Ghashiyah · مڪي · 26 آيتون
 
 *ڇا ڇانئيندڙ واقعو توهان تائين پهتو آهي؟ ان ڏينهن چهرا هيٺ جهڪيل هوندا، يا روشن.*
 
@@ -25189,7 +25189,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 89. الفجر
 
-**ٱلْفَجْر** · Al-Fajr · مڪي · 30 آيتون
+ٱلْفَجْر · Al-Fajr · مڪي · 30 آيتون
 
 *فجر جو قسم، ۽ ڏهن راتين جو، ۽ جوڙ ۽ طاق جو.*
 
@@ -25321,7 +25321,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 90. البلد
 
-**ٱلْبَلَد** · Al-Balad · مڪي · 20 آيتون
+ٱلْبَلَد · Al-Balad · مڪي · 20 آيتون
 
 *مان هن شهر جو قسم کڻان ٿو — هڪ انسان جيڪو مشقت ۾ پيدا ڪيو ويو.*
 
@@ -25413,7 +25413,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 91. الشمس
 
-**ٱلشَّمْس** · Ash-Shams · مڪي · 15 آيتون
+ٱلشَّمْس · Ash-Shams · مڪي · 15 آيتون
 
 *سج جو قسم ۽ ان جي صبح جي روشني جو، ۽ هڪ روح جو ۽ جنهن ان کي تناسب ڏنو ان جو.*
 
@@ -25485,7 +25485,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 92. الليل
 
-**ٱللَّيْل** · Al-Layl · مڪي · 21 آيتون
+ٱللَّيْل · Al-Layl · مڪي · 21 آيتون
 
 *رات جو قسم جڏهن اها ڍڪي ٿي، ۽ ڏينهن جو جڏهن اهو چمڪي ٿو — ڏيڻ ۽ پرهيزگاري جو.*
 
@@ -25581,7 +25581,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 93. الضحى
 
-**ٱلضُّحَىٰ** · Ad-Duha · مڪي · 11 آيتون
+ٱلضُّحَىٰ · Ad-Duha · مڪي · 11 آيتون
 
 *صبح جي روشني جو قسم: توهان جي پالڻهار توهان کي نه ڇڏيو آهي، نه هو ناراض آهي.*
 
@@ -25637,7 +25637,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 94. الشرح
 
-**ٱلشَّرْح** · Ash-Sharh · مڪي · 8 آيتون
+ٱلشَّرْح · Ash-Sharh · مڪي · 8 آيتون
 
 *ڇا اسين توهان جو سينو نه کوليو، ۽ اهو بار نه لاٿو جيڪو توهان جي پٺي ٽوڙي رهيو هو؟*
 
@@ -25681,7 +25681,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 95. التين
 
-**ٱلتِّين** · At-Tin · مڪي · 8 آيتون
+ٱلتِّين · At-Tin · مڪي · 8 آيتون
 
 *انجير جو قسم ۽ زيتون جو، ۽ سينا جبل جو، ۽ هن محفوظ شهر جو.*
 
@@ -25725,7 +25725,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 96. العلق
 
-**ٱلْعَلَق** · Al-Alaq · مڪي · 19 آيتون
+ٱلْعَلَق · Al-Alaq · مڪي · 19 آيتون
 
 *پڙهو، پنهنجي پالڻهار جي نالي سان جنهن پيدا ڪيو — انسان کي هڪ ڄميل ڦڙي مان پيدا ڪيو.*
 
@@ -25815,7 +25815,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 97. القدر
 
-**ٱلْقَدْر** · Al-Qadr · مڪي · 5 آيتون
+ٱلْقَدْر · Al-Qadr · مڪي · 5 آيتون
 
 *اسين ان کي قدر واري رات تي لاٿو — اها سلامتي آهي، فجر جي اڀرڻ تائين.*
 
@@ -25847,7 +25847,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 98. البينه
 
-**ٱلْبَيِّنَة** · Al-Bayyinah · مدني · 8 آيتون
+ٱلْبَيِّنَة · Al-Bayyinah · مدني · 8 آيتون
 
 *اهي جيڪي ڪتاب وارن ۽ بت پرستن مان ڪفر ڪن ٿا اهي روڪجڻ وارا نه هئا.*
 
@@ -25891,7 +25891,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 99. الزلزله
 
-**ٱلزَّلْزَلَة** · Az-Zalzalah · مدني · 8 آيتون
+ٱلزَّلْزَلَة · Az-Zalzalah · مدني · 8 آيتون
 
 *جڏهن زمين پنهنجي ڌڌڪي سان ڌڌڪائي وڃي، ۽ اها پنهنجا بار ڪڍي.*
 
@@ -25935,7 +25935,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 100. العاديات
 
-**ٱلْعَادِيَات** · Al-Adiyat · مڪي · 11 آيتون
+ٱلْعَادِيَات · Al-Adiyat · مڪي · 11 آيتون
 
 *انهن حملو ڪندڙن جو قسم جيڪي هانڦين ٿا، چڻنگون هڻن ٿا، صبح جو حملو ڪن ٿا.*
 
@@ -25991,7 +25991,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 101. القارعه
 
-**ٱلْقَارِعَة** · Al-Qari'ah · مڪي · 11 آيتون
+ٱلْقَارِعَة · Al-Qari'ah · مڪي · 11 آيتون
 
 *ڌڪ ڏيندڙ آفت: هڪ ڏينهن ماڻهو پکڙيل پروانن وانگر، جبل ڦنڊيل اون وانگر.*
 
@@ -26047,7 +26047,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 102. التڪاثر
 
-**ٱلتَّكَاثُر** · At-Takathur · مڪي · 8 آيتون
+ٱلتَّكَاثُر · At-Takathur · مڪي · 8 آيتون
 
 *دنياوي واڌاري ۾ مقابلو توهان کي غافل ڪري ٿو، جيستائين توهان قبرن جو دورو ڪريو.*
 
@@ -26091,7 +26091,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 103. العصر
 
-**ٱلْعَصْر** · Al-Asr · مڪي · 3 آيتون
+ٱلْعَصْر · Al-Asr · مڪي · 3 آيتون
 
 *وقت جو قسم، انسان نقصان ۾ آهي — سواءِ انهن جي جيڪي ايمان آڻين ٿا، ڀلائي ڪن ٿا، ۽ سچ ۽ صبر جي صلاح ڏين ٿا.*
 
@@ -26115,7 +26115,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 104. الهمزه
 
-**ٱلْهُمَزَة** · Al-Humazah · مڪي · 9 آيتون
+ٱلْهُمَزَة · Al-Humazah · مڪي · 9 آيتون
 
 *هر گلا ڪندڙ، بدنام ڪندڙ لاءِ افسوس، جيڪو مال گڏ ڪري ٿو ۽ ان کي ڳڻي ٿو.*
 
@@ -26163,7 +26163,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 105. الفيل
 
-**ٱلْفِيل** · Al-Fil · مڪي · 5 آيتون
+ٱلْفِيل · Al-Fil · مڪي · 5 آيتون
 
 *ڇا توهان نه ڏٺو ته توهان جي پالڻهار هاٿي وارن سان ڪيئن معاملو ڪيو؟*
 
@@ -26195,7 +26195,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 106. قريش
 
-**قُرَيْش** · Quraysh · مڪي · 4 آيتون
+قُرَيْش · Quraysh · مڪي · 4 آيتون
 
 *قريش جي حفاظت لاءِ — سياري ۽ اونهاري ۾ انهن جا سفر.*
 
@@ -26223,7 +26223,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 107. الماعون
 
-**ٱلْمَاعُون** · Al-Ma'un · مڪي · 7 آيتون
+ٱلْمَاعُون · Al-Ma'un · مڪي · 7 آيتون
 
 *ڇا توهان ان کي ڏٺو آهي جيڪو انصاف جو انڪار ڪري ٿو؟ اهو ئي آهي جيڪو يتيم کي ڌڪي ٿو.*
 
@@ -26263,7 +26263,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 108. الڪوثر
 
-**ٱلْكَوْثَر** · Al-Kawthar · مڪي · 3 آيتون
+ٱلْكَوْثَر · Al-Kawthar · مڪي · 3 آيتون
 
 *اسين توهان کي گهڻائي ڏني آهي — پوءِ پنهنجي پالڻهار کي نماز پڙهو ۽ قرباني ڪريو.*
 
@@ -26287,7 +26287,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 109. الڪافرون
 
-**ٱلْكَافِرُون** · Al-Kafirun · مڪي · 6 آيتون
+ٱلْكَافِرُون · Al-Kafirun · مڪي · 6 آيتون
 
 *چئو: اي ڪافرو، مان ان جي عبادت نه ٿو ڪريان جنهن جي توهان عبادت ڪريو ٿا.*
 
@@ -26323,7 +26323,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 110. النصر
 
-**ٱلنَّصْر** · An-Nasr · مدني · 3 آيتون
+ٱلنَّصْر · An-Nasr · مدني · 3 آيتون
 
 *جڏهن الله جي مدد اچي، ۽ فتح، ۽ توهان ماڻهن کي ٽولن ۾ دين ۾ داخل ٿيندي ڏسو.*
 
@@ -26347,7 +26347,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 111. المسد
 
-**ٱلْمَسَد** · Al-Masad · مڪي · 5 آيتون
+ٱلْمَسَد · Al-Masad · مڪي · 5 آيتون
 
 *شعلي جي پيءُ جا هٿ تباهه ٿين — هڪ مال وارو ماڻهو، هڪ زال جيڪا ٻارڻ کڻي ٿي.*
 
@@ -26379,7 +26379,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 112. الاخلاص
 
-**ٱلْإِخْلَاص** · Al-Ikhlas · مڪي · 4 آيتون
+ٱلْإِخْلَاص · Al-Ikhlas · مڪي · 4 آيتون
 
 *چئو: هو الله آهي، هڪ. الله، بي نياز. هو نه ڄڻي ٿو، نه هو ڄڻيو ويو.*
 
@@ -26407,7 +26407,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 113. الفلق
 
-**ٱلْفَلَق** · Al-Falaq · مڪي · 5 آيتون
+ٱلْفَلَق · Al-Falaq · مڪي · 5 آيتون
 
 *چئو: مان صبح جي پالڻهار وٽ پناهه گهران ٿو، ان جي برائي کان جيڪو هن پيدا ڪيو.*
 
@@ -26439,7 +26439,7 @@ SINDHI (سنڌي) MANUSCRIPT. A Sindhi rendering of the corrected English manusc
 
 ## 114. الناس
 
-**ٱلنَّاس** · An-Nas · مڪي · 6 آيتون
+ٱلنَّاس · An-Nas · مڪي · 6 آيتون
 
 *چئو: مان انسانذات جي پالڻهار وٽ پناهه گهران ٿو، انسانذات جي بادشاهه، انسانذات جي الله وٽ.*
 
