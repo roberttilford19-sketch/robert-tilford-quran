@@ -3,14 +3,14 @@
 ### نسخهٔ فارسی
 
 PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English manuscript by Robert Tilford.
-**دربارهٔ این نسخه / About this edition:**
-- **مبنای متن**: نسخهٔ اصلاح‌شدهٔ انگلیسیِ رابرت تیلفورد (۱۱۴ سوره / ۶٬۲۳۶ آیه)، و متن عربی از همان نسخه، آیه‌به‌آیه در کنار آن.
-- **قاعدهٔ کار**: قرآن تنها. برای زکات هیچ درصدی داده نشده است، زیرا قرآن درصدی نمی‌دهد؛ هیچ مطلب حدیثی یا تفسیری افزوده نشده است.
-- **زبان**: فارسی معیارِ روشن و ساده؛ ساده‌ترین صورت قابل‌فهم برای خوانندهٔ معمولی.
-- **وضعیت**: Translated by Robert Tilford. © 2026 Robert Tilford.
-- **کمک هوش مصنوعی**: Prepared with AI assistance from the corrected English master.
-- **ادعای نخستین ترجمه نیست**: ترجمه‌های فارسی قرآن فراوان‌اند — از برگردان‌های سده‌های میانه تا ترجمه‌های معیار امروز، مانند فولادوند و انصاری. این برگردان دیگری است با روش «قرآن تنها» به فارسی ساده، نه نخستین ترجمهٔ فارسی. / Persian Qurans already exist (medieval renderings through modern standards such as Fooladvand and Ansarian); this is a Quran-alone plain-language draft, not a first translation.
-- **رایگان پیشکش شده است**: این پیش‌نویس رایگان داده می‌شود؛ نسخه‌برداری، اصلاح و برگردان‌های بهتر پذیرفته است. / Freely given; copies, corrections, and better versions are welcomed.
+دربارهٔ این نسخه / About this edition:
+- مبنای متن: نسخهٔ اصلاح‌شدهٔ انگلیسیِ رابرت تیلفورد (۱۱۴ سوره / ۶٬۲۳۶ آیه)، و متن عربی از همان نسخه، آیه‌به‌آیه در کنار آن.
+- قاعدهٔ کار: قرآن تنها. برای زکات هیچ درصدی داده نشده است، زیرا قرآن درصدی نمی‌دهد؛ هیچ مطلب حدیثی یا تفسیری افزوده نشده است.
+- زبان: فارسی معیارِ روشن و ساده؛ ساده‌ترین صورت قابل‌فهم برای خوانندهٔ معمولی.
+- وضعیت: Translated by Robert Tilford. © 2026 Robert Tilford.
+- کمک هوش مصنوعی: Prepared with AI assistance from the corrected English master.
+- ادعای نخستین ترجمه نیست: ترجمه‌های فارسی قرآن فراوان‌اند — از برگردان‌های سده‌های میانه تا ترجمه‌های معیار امروز، مانند فولادوند و انصاری. این برگردان دیگری است با روش «قرآن تنها» به فارسی ساده، نه نخستین ترجمهٔ فارسی. / Persian Qurans already exist (medieval renderings through modern standards such as Fooladvand and Ansarian); this is a Quran-alone plain-language draft, not a first translation.
+- رایگان پیشکش شده است: این پیش‌نویس رایگان داده می‌شود؛ نسخه‌برداری، اصلاح و برگردان‌های بهتر پذیرفته است. / Freely given; copies, corrections, and better versions are welcomed.
 
 # فهرست
 
@@ -137,7 +137,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 1. فاتحه
 
-**ٱلْفَاتِحَة** · Al-Fatihah · مکی · 7 آیه
+ٱلْفَاتِحَة · Al-Fatihah · مکی · 7 آیه
 
 *هفت آیهٔ پرتکرار که هر نمازی را می‌گشاید — ستایش، راهنمایی و پیمانی با پروردگار جهانیان.*
 
@@ -173,7 +173,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 2. بقره
 
-**ٱلْبَقَرَة** · Al-Baqarah · مدنی · 286 آیه
+ٱلْبَقَرَة · Al-Baqarah · مدنی · 286 آیه
 
 *طولانی‌ترین سوره: قانون، داستان و آیهٔ کرسی — قانون اساسی جامعه‌ای که ایمان آوردن را می‌آموزد.*
 
@@ -1329,7 +1329,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 3. آل‌عمران
 
-**آلِ عِمْرَان** · Aal-Imran · مدنی · 200 آیه
+آلِ عِمْرَان · Aal-Imran · مدنی · 200 آیه
 
 *خاندان عمران، زاده شدن مریم و فراخوانی به چنگ زدن همگی به ریسمان خدا.*
 
@@ -2141,7 +2141,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 4. نساء
 
-**ٱلنِّسَاء** · An-Nisa · مدنی · 176 آیه
+ٱلنِّسَاء · An-Nisa · مدنی · 176 آیه
 
 *حقوق، عدالت و کرامت زنان — سوره‌ای دربارهٔ آسیب‌پذیران و یتیم.*
 
@@ -2857,7 +2857,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 5. مائده
 
-**ٱلْمَائِدَة** · Al-Ma'idah · مدنی · 120 آیه
+ٱلْمَائِدَة · Al-Ma'idah · مدنی · 120 آیه
 
 *سفره گسترده: خوراک حلال، وفا به سوگندها، و به کمال رساندن آنچه وحی‌های پیشین آغاز کرده بودند.*
 
@@ -3353,7 +3353,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 6. انعام
 
-**ٱلْأَنْعَام** · Al-An'am · مکی · 165 آیه
+ٱلْأَنْعَام · Al-An'am · مکی · 165 آیه
 
 *یگانگی خدا که از راه آسمان‌ها، دام‌ها، و جستجوی ابراهیم برای حقیقت استدلال شده است.*
 
@@ -4025,7 +4025,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 7. اعراف
 
-**ٱلْأَعْرَاف** · Al-A'raf · مکی · 206 آیه
+ٱلْأَعْرَاف · Al-A'raf · مکی · 206 آیه
 
 *بلندی‌ها میان بهشت و آتش — و مسیر طولانی پیامبران از آدم تا موسی.*
 
@@ -4863,7 +4863,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 8. انفال
 
-**ٱلْأَنْفَال** · Al-Anfal · مدنی · 75 آیه
+ٱلْأَنْفَال · Al-Anfal · مدنی · 75 آیه
 
 *غنیمت‌ها، انضباط و اخلاق درگیری پس از نخستین نبرد بزرگ.*
 
@@ -5175,7 +5175,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 9. توبه
 
-**ٱلتَّوْبَة** · At-Tawbah · مدنی · 129 آیه
+ٱلتَّوْبَة · At-Tawbah · مدنی · 129 آیه
 
 *توبه بدون بسمله — سوره‌ای سختگیر دربارهٔ نفاق، پیمان‌ها و بازگشت.*
 
@@ -5699,7 +5699,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 10. یونس
 
-**يُونُس** · Yunus · مکی · 109 آیه
+يُونُس · Yunus · مکی · 109 آیه
 
 *یونس و مردمی که پیش از فرود آمدن عذاب ایمان آوردند — رحمتی که درست به‌موقع می‌رسد.*
 
@@ -6147,7 +6147,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 11. هود
 
-**هُود** · Hud · مکی · 123 آیه
+هُود · Hud · مکی · 123 آیه
 
 *هود و ملت‌های ویران‌شده: هشداری که تکبر از باد دوام نمی‌آورد.*
 
@@ -6651,7 +6651,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 12. یوسف
 
-**يُوسُف** · Yusuf · مکی · 111 آیه
+يُوسُف · Yusuf · مکی · 111 آیه
 
 *یوسف: زیباترین داستان‌ها — دوری از خانه، شکیبایی، و دیداری دوباره که از پیش نوشته شده بود*
 
@@ -7107,7 +7107,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 13. رعد
 
-**ٱلرَّعْد** · Ar-Ra'd · مدنی · 43 آیه
+ٱلرَّعْد · Ar-Ra'd · مدنی · 43 آیه
 
 *رعدی که خدا را ستایش می‌کند — وحی چون باران، و دل‌هایی که در یاد خدا آرامش می‌یابند*
 
@@ -7293,7 +7293,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 14. ابراهیم
 
-**إِبْرَاهِيم** · Ibrahim · مکی · 52 آیه
+إِبْرَاهِيم · Ibrahim · مکی · 52 آیه
 
 *دعای ابراهیم برای فرزندانش، و یادآوری اینکه سپاسگزاری بخشش را افزون می‌کند*
 
@@ -7513,7 +7513,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 15. حجر
 
-**ٱلْحِجْر** · Al-Hijr · مکی · 99 آیه
+ٱلْحِجْر · Al-Hijr · مکی · 99 آیه
 
 *شهر سنگی حجر: هشداری کوتاه و مکی در دل داستان سنگ‌نشینان*
 
@@ -7921,7 +7921,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 16. نحل
 
-**ٱلنَّحْل** · An-Nahl · مکی · 128 آیه
+ٱلنَّحْل · An-Nahl · مکی · 128 آیه
 
 *زنبور، کندوی عسل، و سوره‌ای از نشانه‌ها در جهان روزمره.*
 
@@ -8447,7 +8447,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 17. اسراء
 
-**ٱلْإِسْرَاء** · Al-Isra · مکی · 111 آیه
+ٱلْإِسْرَاء · Al-Isra · مکی · 111 آیه
 
 *سفر شبانه از مسجد مقدس، و آیهٔ پردهٔ پنهان.*
 
@@ -8905,7 +8905,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 18. کهف
 
-**ٱلْكَهْف** · Al-Kahf · مکی · 110 آیه
+ٱلْكَهْف · Al-Kahf · مکی · 110 آیه
 
 *اصحاب غار، موسی و خضر، ذوالقرنین، سه داستان در برابر ناامیدی.*
 
@@ -9357,7 +9357,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 19. مریم
 
-**مَرْيَم** · Maryam · مکی · 98 آیه
+مَرْيَم · Maryam · مکی · 98 آیه
 
 *مریم: سوره‌ای از مهربانی، درخت خرما، و کودکی که در گهواره سخن می‌گوید.*
 
@@ -9763,7 +9763,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 20. طه
 
-**طه** · Ta-Ha · مکی · 135 آیه
+طه · Ta-Ha · مکی · 135 آیه
 
 *طه: موسی کنار آتش، عصایی که اژدها می‌شود، و خدایی که همه‌شنوا است.*
 
@@ -10315,7 +10315,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 21. انبیاء
 
-**ٱلْأَنْبِيَاء** · Al-Anbiya · مکی · 112 آیه
+ٱلْأَنْبِيَاء · Al-Anbiya · مکی · 112 آیه
 
 *پیامبران چون یک امت: به هر ملتی هشداردهنده‌ای فرستاده شد، و هر داستانی رحمتی است.*
 
@@ -10775,7 +10775,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 22. حج
 
-**ٱلْحَجّ** · Al-Hajj · مدنی · 78 آیه
+ٱلْحَجّ · Al-Hajj · مدنی · 78 آیه
 
 *حج: آیین، قربانی، و موعظه‌ای که همهٔ گوشت‌ها زنده خواهند شد.*
 
@@ -11103,7 +11103,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 23. مؤمنون
 
-**ٱلْمُؤْمِنُون** · Al-Mu'minun · مکی · 118 آیه
+ٱلْمُؤْمِنُون · Al-Mu'minun · مکی · 118 آیه
 
 *مؤمنانی که فروتنانه گام برمی‌دارند، امانت‌هایشان را نگه می‌دارند، و بهشت را به ارث می‌برند.*
 
@@ -11587,7 +11587,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 24. نور
 
-**ٱلنُّور** · An-Nur · مدنی · 64 آیه
+ٱلنُّور · An-Nur · مدنی · 64 آیه
 
 *نور: خدا نور آسمان‌ها و زمین است — چراغی در طاقچه‌ای.*
 
@@ -11855,7 +11855,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 25. فرقان
 
-**ٱلْفُرْقَان** · Al-Furqan · مکی · 77 آیه
+ٱلْفُرْقَان · Al-Furqan · مکی · 77 آیه
 
 *معیاری که حق را از باطل جدا می‌کند و بنده‌ای که شب نماز خواند.*
 
@@ -12177,7 +12177,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 26. شعراء
 
-**ٱلشُّعَرَاء** · Ash-Shu'ara · مکی · 227 آیه
+ٱلشُّعَرَاء · Ash-Shu'ara · مکی · 227 آیه
 
 *شاعران و غرق شدن فرعون — داستان موسی به تفصیل گفته شده است.*
 
@@ -13097,7 +13097,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 27. نمل
 
-**ٱلنَّمْل** · An-Naml · مکی · 93 آیه
+ٱلنَّمْل · An-Naml · مکی · 93 آیه
 
 *مورچه‌ها، پادشاهی سلیمان و هدهدی که ملکه‌ای را یافت که خورشید را می‌پرستید.*
 
@@ -13483,7 +13483,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 28. قصص
 
-**ٱلْقَصَص** · Al-Qasas · مکی · 88 آیه
+ٱلْقَصَص · Al-Qasas · مکی · 88 آیه
 
 *روایت‌های موسی در مصر — عصایی، مادری و ستمگری که نمی‌خواست ببیند.*
 
@@ -13847,7 +13847,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 29. عنکبوت
 
-**ٱلْعَنْكَبُوت** · Al-Ankabut · مکی · 69 آیه
+ٱلْعَنْكَبُوت · Al-Ankabut · مکی · 69 آیه
 
 *خانهٔ عنکبوت: سست‌ترین خانه‌ها، و شکیبایی آنان که آزموده می‌شوند.*
 
@@ -14135,7 +14135,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 30. روم
 
-**ٱلرُّوم** · Ar-Rum · مکی · 60 آیه
+ٱلرُّوم · Ar-Rum · مکی · 60 آیه
 
 *رومیان شکست خوردند — و وعده‌ای که به‌زودی پیروز خواهند شد. نشانه‌ای در تاریخ.*
 
@@ -14387,7 +14387,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 31. لقمان
 
-**لُقْمَان** · Luqman · مکی · 34 آیه
+لُقْمَان · Luqman · مکی · 34 آیه
 
 *اندرز لقمان به پسرش: برای خدا شریکی قرار مده، و فروتنانه راه برو.*
 
@@ -14535,7 +14535,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 32. سجده
 
-**ٱلسَّجْدَة** · As-Sajdah · مکی · 30 آیه
+ٱلسَّجْدَة · As-Sajdah · مکی · 30 آیه
 
 *سجده: آفرینش در گام‌ها، و آیه‌ای که مؤمن پیش آن به سجده می‌افتد.*
 
@@ -14669,7 +14669,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 33. احزاب
 
-**ٱلْأَحْزَاب** · Al-Ahzab · مدنی · 73 آیه
+ٱلْأَحْزَاب · Al-Ahzab · مدنی · 73 آیه
 
 *هم‌پیمانان در خندق — دلیری، خانوادهٔ پیامبر، و نمونه‌ای زنده.*
 
@@ -14973,7 +14973,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 34. سبأ
 
-**سَبَأ** · Saba · مکی · 54 آیه
+سَبَأ · Saba · مکی · 54 آیه
 
 *باغ سبا، خبری که هدهد آورد بی‌اثر شد، و سپاسی که نعمت را از نابودی نگه می‌دارد.*
 
@@ -15201,7 +15201,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 35. فاطر
 
-**فَاطِر** · Fatir · مکی · 45 آیه
+فَاطِر · Fatir · مکی · 45 آیه
 
 *آفرینندهٔ آسمان‌ها — فرشتگانی با بال‌ها، و هیچ باربری بار دیگری را برنمی‌دارد.*
 
@@ -15393,7 +15393,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 36. یس
 
-**يس** · Ya-Sin · مکی · 83 آیه
+يس · Ya-Sin · مکی · 83 آیه
 
 *یاسین: دل قرآن — شهری، دو فرستاده، و سلام به‌عنوان سخن پروردگار.*
 
@@ -15737,7 +15737,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 37. صافات
 
-**ٱلصَّافَّات** · As-Saffat · مکی · 182 آیه
+ٱلصَّافَّات · As-Saffat · مکی · 182 آیه
 
 *صف‌بستگان در ستون‌ها: دسته‌ای آسمانی، و داستان ابراهیم و قربانی.*
 
@@ -16477,7 +16477,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 38. ص
 
-**ص** · Sad · مکی · 88 آیه
+ص · Sad · مکی · 88 آیه
 
 *صاد: داوود داور، سلیمان سپاسگزار، و یادآوری که از گمراهان پیروی نکنید.*
 
@@ -16843,7 +16843,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 39. زمر
 
-**ٱلزُّمَر** · Az-Zumar · مکی · 75 آیه
+ٱلزُّمَر · Az-Zumar · مکی · 75 آیه
 
 *گروه‌هایی که گروه‌گروه به بهشت وارد می‌شوند — و آیه‌ای از امید برای کسانی که ستم کرده‌اند.*
 
@@ -17155,7 +17155,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 40. غافر
 
-**غَافِر** · Ghafir · مکی · 85 آیه
+غَافِر · Ghafir · مکی · 85 آیه
 
 *آمرزنده: مؤمنی در خانهٔ فرعون که سخن گفت چون خاموشی امن‌تر بود.*
 
@@ -17507,7 +17507,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 41. فصلت
 
-**فُصِّلَت** · Fussilat · مکی · 54 آیه
+فُصِّلَت · Fussilat · مکی · 54 آیه
 
 *با جزئیات: نشانه‌ها روشن شده‌اند، و مردمی که گفتند دل‌های ما در پوشش است.*
 
@@ -17737,7 +17737,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 42. شوری
 
-**ٱلشُّورَىٰ** · Ash-Shura · مکی · 53 آیه
+ٱلشُّورَىٰ · Ash-Shura · مکی · 53 آیه
 
 *مشورت: کار مؤمنان با رایزنی میان خودشان انجام می‌شود.*
 
@@ -17961,7 +17961,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 43. زخرف
 
-**ٱلزُّخْرُف** · Az-Zukhruf · مکی · 89 آیه
+ٱلزُّخْرُف · Az-Zukhruf · مکی · 89 آیه
 
 *زیورهای زرین که نمی‌مانند، و قرآنی که به عربی روشن آسان شده است.*
 
@@ -18329,7 +18329,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 44. دخان
 
-**ٱلدُّخَان** · Ad-Dukhan · مکی · 59 آیه
+ٱلدُّخَان · Ad-Dukhan · مکی · 59 آیه
 
 *دودی که مردم را خواهد پوشاند، هشداری، و موسی که به سوی ستمگری فرستاده شد.*
 
@@ -18577,7 +18577,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 45. جاثیه
 
-**ٱلْجَاثِيَة** · Al-Jathiyah · مکی · 37 آیه
+ٱلْجَاثِيَة · Al-Jathiyah · مکی · 37 آیه
 
 *ملت‌های به زانو درآمده، هر گروهی به سوی پرونده‌اش خوانده می‌شود.*
 
@@ -18737,7 +18737,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 46. احقاف
 
-**ٱلْأَحْقَاف** · Al-Ahqaf · مکی · 35 آیه
+ٱلْأَحْقَاف · Al-Ahqaf · مکی · 35 آیه
 
 *تپه‌های شنی احقاف، و پسری که گفت: «دربارهٔ رستاخیز به من موعظه مکن.»*
 
@@ -18889,7 +18889,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 47. محمد
 
-**مُحَمَّد** · Muhammad · مدنی · 38 آیه
+مُحَمَّد · Muhammad · مدنی · 38 آیه
 
 *محمد: آنان که ایمان می‌آورند و کار نیک می‌کنند، و رودخانه‌ای که در بهشت وعده داده شده است.*
 
@@ -19053,7 +19053,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 48. فتح
 
-**ٱلْفَتْح** · Al-Fath · مدنی · 29 آیه
+ٱلْفَتْح · Al-Fath · مدنی · 29 آیه
 
 *پیروزی آشکاری عطا شد، و بیعتی زیر آن درخت که خدا را خشنود کرد.*
 
@@ -19181,7 +19181,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 49. حجرات
 
-**ٱلْحُجُرَات** · Al-Hujurat · مدنی · 18 آیه
+ٱلْحُجُرَات · Al-Hujurat · مدنی · 18 آیه
 
 *اتاقک‌های درونی: صدایت را پایین بیاور، و مردمی را مسخره نکن که شاید از تو بهتر باشند.*
 
@@ -19265,7 +19265,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 50. ق
 
-**ق** · Qaf · مکی · 45 آیه
+ق · Qaf · مکی · 45 آیه
 
 *قاف: قرآن پندی است، و ما به انسان از رگ گردنش نزدیک‌تریم.*
 
@@ -19457,7 +19457,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 51. ذاریات
 
-**ٱلذَّارِيَات** · Adh-Dhariyat · مکی · 60 آیه
+ٱلذَّارِيَات · Adh-Dhariyat · مکی · 60 آیه
 
 *بادهای پراکنده‌کننده — سوگند به آنان که پراکنده می‌کنند، عهدی که وعده راست است.*
 
@@ -19709,7 +19709,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 52. طور
 
-**ٱلطُّور** · At-Tur · مکی · 49 آیه
+ٱلطُّور · At-Tur · مکی · 49 آیه
 
 *طور: کوهی، کتابی نوشته‌شده، و خانه‌ای که زیارت می‌شود.*
 
@@ -19917,7 +19917,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 53. نجم
 
-**ٱلنَّجْم** · An-Najm · مکی · 62 آیه
+ٱلنَّجْم · An-Najm · مکی · 62 آیه
 
 *ستاره چون فرو می‌رود — رؤیتی که دروغ نگفت، و سجده‌ای پایانی.*
 
@@ -20179,7 +20179,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 54. قمر
 
-**ٱلْقَمَر** · Al-Qamar · مکی · 55 آیه
+ٱلْقَمَر · Al-Qamar · مکی · 55 آیه
 
 *ماه به عنوان نشانه‌ای شکافت، و آن تکرارشونده: پس هشدارهای من چگونه بود؟*
 
@@ -20411,7 +20411,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 55. الرحمن
 
-**ٱلرَّحْمَٰن** · Ar-Rahman · مدنی · 78 آیه
+ٱلرَّحْمَٰن · Ar-Rahman · مدنی · 78 آیه
 
 *بخشنده قرآن را آموخت — پس کدام‌یک از نعمت‌های پروردگارتان را انکار می‌کنید؟*
 
@@ -20735,7 +20735,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 56. واقعه
 
-**ٱلْوَاقِعَة** · Al-Waqi'ah · مکی · 96 آیه
+ٱلْوَاقِعَة · Al-Waqi'ah · مکی · 96 آیه
 
 *اجتناب‌ناپذیری که هیچ‌کس نمی‌تواند انکار کند: سه گروه، و آرامشی در میان درختان سدر.*
 
@@ -21131,7 +21131,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 57. حدید
 
-**ٱلْحَدِيد** · Al-Hadid · مدنی · 29 آیه
+ٱلْحَدِيد · Al-Hadid · مدنی · 29 آیه
 
 *آهن، فرو فرستاده با نیرویی سخت، و نوری که خدا به هر که خواهد می‌بخشد.*
 
@@ -21259,7 +21259,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 58. مجادله
 
-**ٱلْمُجَادِلَة** · Al-Mujadila · مدنی · 22 آیه
+ٱلْمُجَادِلَة · Al-Mujadila · مدنی · 22 آیه
 
 *زنی که دادخواهی کرد: خدا سخنان زنی را شنید که با تو مجادله می‌کند.*
 
@@ -21359,7 +21359,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 59. حشر
 
-**ٱلْحَشْر** · Al-Hashr · مدنی · 24 آیه
+ٱلْحَشْر · Al-Hashr · مدنی · 24 آیه
 
 *گردآوری تبعیدیان، و سوره‌ای که پیوند پیمانی شکسته را برید.*
 
@@ -21467,7 +21467,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 60. ممتحنه
 
-**ٱلْمُمْتَحَنَة** · Al-Mumtahanah · مدنی · 13 آیه
+ٱلْمُمْتَحَنَة · Al-Mumtahanah · مدنی · 13 آیه
 
 *زن آزموده: چون زنان مؤمن مهاجر نزد شما آیند، ایمانشان را بیازمایید.*
 
@@ -21531,7 +21531,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 61. صف
 
-**ٱلصَّفّ** · As-Saff · مدنی · 14 آیه
+ٱلصَّفّ · As-Saff · مدنی · 14 آیه
 
 *صفی چون دیواری استوار، چرا آنچه را نمی‌کنید می‌گویید؟*
 
@@ -21599,7 +21599,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 62. جمعه
 
-**ٱلْجُمُعَة** · Al-Jumu'ah · مدنی · 11 آیه
+ٱلْجُمُعَة · Al-Jumu'ah · مدنی · 11 آیه
 
 *جمعه: چون فراخوان داده شد بازرگانی را رها کنید و خدا را بسیار یاد کنید.*
 
@@ -21655,7 +21655,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 63. منافقون
 
-**ٱلْمُنَافِقُون** · Al-Munafiqun · مدنی · 11 آیه
+ٱلْمُنَافِقُون · Al-Munafiqun · مدنی · 11 آیه
 
 *منافقانی که گفتند: بر کسانی که با فرستاده‌اند انفاق نکنید.*
 
@@ -21711,7 +21711,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 64. تغابن
 
-**ٱلتَّغَابُن** · At-Taghabun · مدنی · 18 آیه
+ٱلتَّغَابُن · At-Taghabun · مدنی · 18 آیه
 
 *زیان و سود دو سویه در روزی که دل‌ها آشکار می‌شود.*
 
@@ -21795,7 +21795,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 65. طلاق
 
-**ٱلطَّلَاق** · At-Talaq · مدنی · 12 آیه
+ٱلطَّلَاق · At-Talaq · مدنی · 12 آیه
 
 *طلاق با بزرگواری: انتظار بکشید، گواه بگیرید و راه خدا را دشوار نکنید.*
 
@@ -21855,7 +21855,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 66. تحریم
 
-**ٱلتَّحْرِيم** · At-Tahrim · مدنی · 12 آیه
+ٱلتَّحْرِيم · At-Tahrim · مدنی · 12 آیه
 
 *حرام کردن: چرا آنچه را خدا حلال کرده است برای خشنود کردن همسرانت حرام می‌کنی؟*
 
@@ -21915,7 +21915,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 67. ملک
 
-**ٱلْمُلْك** · Al-Mulk · مکی · 30 آیه
+ٱلْمُلْك · Al-Mulk · مکی · 30 آیه
 
 *فرخنده است او که فرمانروایی در دست اوست — که مرگ و زندگی را آفرید تا شما را بیازماید.*
 
@@ -22047,7 +22047,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 68. قلم
 
-**ٱلْقَلَم** · Al-Qalam · مکی · 52 آیه
+ٱلْقَلَم · Al-Qalam · مکی · 52 آیه
 
 *نون. سوگند به قلم و آنچه می‌نویسند — خویی با شکوه و بزرگ.*
 
@@ -22267,7 +22267,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 69. حاقه
 
-**ٱلْحَاقَّة** · Al-Haqqah · مکی · 52 آیه
+ٱلْحَاقَّة · Al-Haqqah · مکی · 52 آیه
 
 *واقعیت گریزناپذیر: روزی که زمین و کوه‌ها برداشته و درهم کوبیده می‌شوند.*
 
@@ -22487,7 +22487,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 70. معارج
 
-**ٱلْمَعَارِج** · Al-Ma'arij · مکی · 44 آیه
+ٱلْمَعَارِج · Al-Ma'arij · مکی · 44 آیه
 
 *نردبانی که فرشتگان در روزی پنجاه هزار ساله از آن بالا می‌روند.*
 
@@ -22675,7 +22675,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 71. نوح
 
-**نُوح** · Nuh · مکی · 28 آیه
+نُوح · Nuh · مکی · 28 آیه
 
 *نوح که شب و روز فرا خواند، و مردمی که انگشتانشان را در گوش‌هایشان گذاشتند.*
 
@@ -22799,7 +22799,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 72. جن
 
-**ٱلْجِنّ** · Al-Jinn · مکی · 28 آیه
+ٱلْجِنّ · Al-Jinn · مکی · 28 آیه
 
 *گروهی از جن که به قرآن گوش دادند و چون هشداردهندگان نزد مردمشان بازگشتند.*
 
@@ -22923,7 +22923,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 73. مزمل
 
-**ٱلْمُزَّمِّل** · Al-Muzzammil · مکی · 20 آیه
+ٱلْمُزَّمِّل · Al-Muzzammil · مکی · 20 آیه
 
 *ای در جامه پیچیده: شب نماز بگزار، اندکی کمتر از نیمه.*
 
@@ -23015,7 +23015,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 74. مدثر
 
-**ٱلْمُدَّثِّر** · Al-Muddaththir · مکی · 56 آیه
+ٱلْمُدَّثِّر · Al-Muddaththir · مکی · 56 آیه
 
 *ای جامه بر خود کشیده: برخیز و هشدار ده. پروردگارت را بزرگ دار، و از هر پلیدی دوری کن.*
 
@@ -23251,7 +23251,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 75. قیامت
 
-**ٱلْقِيَامَة** · Al-Qiyamah · مکی · 40 آیه
+ٱلْقِيَامَة · Al-Qiyamah · مکی · 40 آیه
 
 *روزی که انسان گواهی بر ضد خود خواهد بود، هر چند بهانه‌هایش را پیش آورد.*
 
@@ -23423,7 +23423,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 76. انسان
 
-**ٱلْإِنْسَان** · Al-Insan · مدنی · 31 آیه
+ٱلْإِنْسَان · Al-Insan · مدنی · 31 آیه
 
 *انسان با شتاب آفریده شد — سپس هدایت شد، سپس وانهاده شد تا راه دشوار را برگزیند.*
 
@@ -23559,7 +23559,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 77. مرسلات
 
-**ٱلْمُرْسَلَات** · Al-Mursalat · مکی · 50 آیه
+ٱلْمُرْسَلَات · Al-Mursalat · مکی · 50 آیه
 
 *سوگند به فرستاده‌شدگان پی در پی — روزی که به آنان اجازهٔ سخن گفتن داده نخواهد شد.*
 
@@ -23771,7 +23771,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 78. نبأ
 
-**ٱلنَّبَأ** · An-Naba · مکی · 40 آیه
+ٱلنَّبَأ · An-Naba · مکی · 40 آیه
 
 *دربارهٔ چه از یکدیگر می‌پرسند؟ از آن خبر بزرگ، که درباره‌اش اختلاف دارند.*
 
@@ -23943,7 +23943,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 79. نازعات
 
-**ٱلنَّازِعَات** · An-Nazi'at · مکی · 46 آیه
+ٱلنَّازِعَات · An-Nazi'at · مکی · 46 آیه
 
 *به آنان که با خشونت بیرون می‌کشند، و آنان که به‌آرامی بیرون می‌آورند.*
 
@@ -24139,7 +24139,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 80. عبس
 
-**عَبَسَ** · Abasa · مکی · 42 آیه
+عَبَسَ · Abasa · مکی · 42 آیه
 
 *او چهره در هم کشید و روی گرداند وقتی مرد نابینا آمد؛ درسی در این که چه کسی سزاوار توجه است.*
 
@@ -24319,7 +24319,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 81. تکویر
 
-**ٱلتَّكْوِير** · At-Takwir · مکی · 29 آیه
+ٱلتَّكْوِير · At-Takwir · مکی · 29 آیه
 
 *وقتی خورشید درهم پیچیده شود و ستارگان فرو ریزند، هر جانی خواهد دانست چه آماده کرده است.*
 
@@ -24447,7 +24447,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 82. انفطار
 
-**ٱلْإِنْفِطَار** · Al-Infitar · مکی · 19 آیه
+ٱلْإِنْفِطَار · Al-Infitar · مکی · 19 آیه
 
 *وقتی آسمان شکافته شود و ستارگان پراکنده گردند، هر جانی خواهد دانست چه پیش فرستاده است.*
 
@@ -24535,7 +24535,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 83. مطففین
 
-**ٱلْمُطَفِّفِين** · Al-Mutaffifin · مکی · 36 آیه
+ٱلْمُطَفِّفِين · Al-Mutaffifin · مکی · 36 آیه
 
 *وای بر کم‌فروشانی که چون برای خود می‌سنجند تمام می‌گیرند و چون برای دیگران می‌سنجند کم می‌دهند.*
 
@@ -24691,7 +24691,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 84. انشقاق
 
-**ٱلْإِنْشِقَاق** · Al-Inshiqaq · مکی · 25 آیه
+ٱلْإِنْشِقَاق · Al-Inshiqaq · مکی · 25 آیه
 
 *وقتی آسمان شکافته شود و پروردگارش را بشنود؛ چنان که باید.*
 
@@ -24805,7 +24805,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 85. بروج
 
-**ٱلْبُرُوج** · Al-Buruj · مکی · 22 آیه
+ٱلْبُرُوج · Al-Buruj · مکی · 22 آیه
 
 *به آسمان پر از برج‌ها، و روزی وعده‌داده‌شده؛ یاران گودال.*
 
@@ -24905,7 +24905,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 86. طارق
 
-**ٱلطَّارِق** · At-Tariq · مکی · 17 آیه
+ٱلطَّارِق · At-Tariq · مکی · 17 آیه
 
 *به آسمان و شب‌آینده: ستاره‌ای سوراخ‌کننده، و جانی که نگهبانی دارد.*
 
@@ -24985,7 +24985,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 87. اعلی
 
-**ٱلْأَعْلَىٰ** · Al-A'la · مکی · 19 آیه
+ٱلْأَعْلَىٰ · Al-A'la · مکی · 19 آیه
 
 *نام پروردگارت را که برتر است ستایش کن، همان که آفرید و هماهنگ کرد.*
 
@@ -25073,7 +25073,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 88. غاشیه
 
-**ٱلْغَاشِيَة** · Al-Ghashiyah · مکی · 26 آیه
+ٱلْغَاشِيَة · Al-Ghashiyah · مکی · 26 آیه
 
 *آیا آن رخداد فراگیر به تو رسیده است؟ چهره‌هایی در آن روز فروافتاده‌اند یا تابان.*
 
@@ -25189,7 +25189,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 89. فجر
 
-**ٱلْفَجْر** · Al-Fajr · مکی · 30 آیه
+ٱلْفَجْر · Al-Fajr · مکی · 30 آیه
 
 *به سپیده‌دم، و ده شب، و زوج و فرد.*
 
@@ -25321,7 +25321,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 90. بلد
 
-**ٱلْبَلَد** · Al-Balad · مکی · 20 آیه
+ٱلْبَلَد · Al-Balad · مکی · 20 آیه
 
 *سوگند به این شهر؛ انسانی در رنج آفریده شده است.*
 
@@ -25413,7 +25413,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 91. شمس
 
-**ٱلشَّمْس** · Ash-Shams · مکی · 15 آیه
+ٱلشَّمْس · Ash-Shams · مکی · 15 آیه
 
 *به خورشید و روشنایی بامدادش، و جانی و آن که آن را هماهنگ کرد.*
 
@@ -25485,7 +25485,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 92. لیل
 
-**ٱللَّيْل** · Al-Layl · مکی · 21 آیه
+ٱللَّيْل · Al-Layl · مکی · 21 آیه
 
 *به شب وقتی می‌پوشاند، و روز وقتی می‌تابد؛ بخشش و پروای خدا.*
 
@@ -25581,7 +25581,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 93. ضحی
 
-**ٱلضُّحَىٰ** · Ad-Duha · مکی · 11 آیه
+ٱلضُّحَىٰ · Ad-Duha · مکی · 11 آیه
 
 *به نور بامداد: پروردگارت تو را رها نکرده است، و ناخشنود هم نیست.*
 
@@ -25637,7 +25637,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 94. شرح
 
-**ٱلشَّرْح** · Ash-Sharh · مکی · 8 آیه
+ٱلشَّرْح · Ash-Sharh · مکی · 8 آیه
 
 *آیا سینه‌ات را نگشودیم و باری را که پشتت را می‌شکست برنداشتیم؟*
 
@@ -25681,7 +25681,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 95. تین
 
-**ٱلتِّين** · At-Tin · مکی · 8 آیه
+ٱلتِّين · At-Tin · مکی · 8 آیه
 
 *به انجیر و زیتون، و کوه سینا، و این شهر امن.*
 
@@ -25725,7 +25725,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 96. علق
 
-**ٱلْعَلَق** · Al-Alaq · مکی · 19 آیه
+ٱلْعَلَق · Al-Alaq · مکی · 19 آیه
 
 *بخوان، به نام پروردگارت که آفرید، انسان را از لخته‌ای خون آفرید.*
 
@@ -25815,7 +25815,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 97. قدر
 
-**ٱلْقَدْر** · Al-Qadr · مکی · 5 آیه
+ٱلْقَدْر · Al-Qadr · مکی · 5 آیه
 
 *آن را در شب قدر فرو فرستادیم، آن سراسر آرامش است تا برآمدن سپیده‌دم.*
 
@@ -25847,7 +25847,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 98. بینه
 
-**ٱلْبَيِّنَة** · Al-Bayyinah · مدنی · 8 آیه
+ٱلْبَيِّنَة · Al-Bayyinah · مدنی · 8 آیه
 
 *آنان که از اهل کتاب و بت‌پرستان کافر شدند، دست‌بردار نبودند.*
 
@@ -25891,7 +25891,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 99. زلزله
 
-**ٱلزَّلْزَلَة** · Az-Zalzalah · مدنی · 8 آیه
+ٱلزَّلْزَلَة · Az-Zalzalah · مدنی · 8 آیه
 
 *چون زمین با لرزه‌اش لرزیده شود و بارهایش را بیرون آورد.*
 
@@ -25935,7 +25935,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 100. عادیات
 
-**ٱلْعَادِيَات** · Al-Adiyat · مکی · 11 آیه
+ٱلْعَادِيَات · Al-Adiyat · مکی · 11 آیه
 
 *به اسب‌های تازنده که نفس‌نفس می‌زنند، جرقه می‌زنند و بامدادان یورش می‌برند.*
 
@@ -25991,7 +25991,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 101. قارعه
 
-**ٱلْقَارِعَة** · Al-Qari'ah · مکی · 11 آیه
+ٱلْقَارِعَة · Al-Qari'ah · مکی · 11 آیه
 
 *فاجعه کوبنده: روزی که مردم چون پروانه‌های پراکنده‌اند و کوه‌ها چون پشم زده‌شده.*
 
@@ -26047,7 +26047,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 102. تکاثر
 
-**ٱلتَّكَاثُر** · At-Takathur · مکی · 8 آیه
+ٱلتَّكَاثُر · At-Takathur · مکی · 8 آیه
 
 *فزون‌خواهی شما را سرگرم کرد، تا آنکه به گورها رسیدید.*
 
@@ -26091,7 +26091,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 103. عصر
 
-**ٱلْعَصْر** · Al-Asr · مکی · 3 آیه
+ٱلْعَصْر · Al-Asr · مکی · 3 آیه
 
 *به زمانه، انسان در زیان است، جز آنان که ایمان آوردند و کار نیک کردند و یکدیگر را به حق و شکیبایی سفارش کردند.*
 
@@ -26115,7 +26115,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 104. همزه
 
-**ٱلْهُمَزَة** · Al-Humazah · مکی · 9 آیه
+ٱلْهُمَزَة · Al-Humazah · مکی · 9 آیه
 
 *وای بر هر عیب‌جو و غیبت‌کننده که مال گرد می‌آورد و آن را می‌شمارد.*
 
@@ -26163,7 +26163,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 105. فیل
 
-**ٱلْفِيل** · Al-Fil · مکی · 5 آیه
+ٱلْفِيل · Al-Fil · مکی · 5 آیه
 
 *آیا ندیدی پروردگارت با یاران فیل چه کرد؟*
 
@@ -26195,7 +26195,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 106. قریش
 
-**قُرَيْش** · Quraysh · مکی · 4 آیه
+قُرَيْش · Quraysh · مکی · 4 آیه
 
 *برای امنیت قریش، سفرهایشان در زمستان و تابستان.*
 
@@ -26223,7 +26223,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 107. ماعون
 
-**ٱلْمَاعُون** · Al-Ma'un · مکی · 7 آیه
+ٱلْمَاعُون · Al-Ma'un · مکی · 7 آیه
 
 *آیا کسی را که روز داوری را انکار می‌کند دیدی؟ او همان است که یتیم را می‌راند.*
 
@@ -26263,7 +26263,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 108. کوثر
 
-**ٱلْكَوْثَر** · Al-Kawthar · مکی · 3 آیه
+ٱلْكَوْثَر · Al-Kawthar · مکی · 3 آیه
 
 *فزونی به تو بخشیدیم، پس برای پروردگارت نماز بخوان و قربانی کن.*
 
@@ -26287,7 +26287,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 109. کافرون
 
-**ٱلْكَافِرُون** · Al-Kafirun · مکی · 6 آیه
+ٱلْكَافِرُون · Al-Kafirun · مکی · 6 آیه
 
 *بگو: ای کافران، آنچه را شما می‌پرستید نمی‌پرستم.*
 
@@ -26323,7 +26323,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 110. نصر
 
-**ٱلنَّصْر** · An-Nasr · مدنی · 3 آیه
+ٱلنَّصْر · An-Nasr · مدنی · 3 آیه
 
 *چون یاری خدا و پیروزی فرا رسد و ببینی مردم گروه گروه به دین درمی‌آیند.*
 
@@ -26347,7 +26347,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 111. مسد
 
-**ٱلْمَسَد** · Al-Masad · مکی · 5 آیه
+ٱلْمَسَد · Al-Masad · مکی · 5 آیه
 
 *دستان پدر شعله نابود باد، مردی دارا و همسری هیزم‌کش.*
 
@@ -26379,7 +26379,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 112. اخلاص
 
-**ٱلْإِخْلَاص** · Al-Ikhlas · مکی · 4 آیه
+ٱلْإِخْلَاص · Al-Ikhlas · مکی · 4 آیه
 
 *بگو: او خدا یگانه است. خدا بی‌نیاز است. نه زاده است و نه زاده شده است.*
 
@@ -26407,7 +26407,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 113. فلق
 
-**ٱلْفَلَق** · Al-Falaq · مکی · 5 آیه
+ٱلْفَلَق · Al-Falaq · مکی · 5 آیه
 
 *بگو: به پروردگار سپیده‌دم پناه می‌برم، از شر آنچه آفریده است.*
 
@@ -26439,7 +26439,7 @@ PERSIAN (فارسی) MANUSCRIPT. A Persian rendering of the corrected English ma
 
 ## 114. ناس
 
-**ٱلنَّاس** · An-Nas · مکی · 6 آیه
+ٱلنَّاس · An-Nas · مکی · 6 آیه
 
 *بگو: به پروردگار مردم، پادشاه مردم، خدای مردم پناه می‌برم.*
 
