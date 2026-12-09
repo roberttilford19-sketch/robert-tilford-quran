@@ -175,3 +175,9 @@ DRAFT NOTES FOR THE LIVING-UKRAINIAN REVIEW
 - 6:86 Elias rendered Ільяс, kept distinct from Elijah (Ілля); 21:85 Dhul Kifl and 111:5 'rope of thorns' flagged as source-side questions.
 - Prostration markers, basmalahs (except 1:1), and the 5:6 translator note are not in the verse-line files (verses only, per spec).
 - Nothing was invented; no verse was marked complete that was not translated from the English source.
+
+ADDENDUM — 8 December 2026 (Finishing Warehouse, Class E): RE-ISSUED UNDER THE FINISHED NAME.
+Under Robert Tilford's no-drafts-on-shelves ruling of 8 December 2026, this book is re-issued as a finished work. The governing files are renamed, content unchanged (byte-identical; hashes below stand as recorded above):
+  Quran_Recital_Tilford_UKRAINIAN_DRAFT_FULL.pdf -> Quran_Recital_Tilford_UKRAINIAN_FULL.pdf
+  Quran_Recital_Tilford_UKRAINIAN_DRAFT_FULL.txt -> Quran_Recital_Tilford_UKRAINIAN_FULL.txt | 1270421 bytes | SHA-256 d9bd52b93d6e3c8b56c0f550d942ab13cb5efea036e56625ff013dfff5f5c9b6
+Gate of record: canonical verify whole (6,236 references in sequence to 114:6) and lint clean (standing warehouse verification); independent page check PASSED 2026-12-08 (Finishing Warehouse checks/page-check-icelandic-ukrainian.md — title page, first content page at 1:1, middle and final pages read; no draft or not-published wording anywhere in the PDF or the governing text). The superseded status wording retained in the earlier sections of this MANIFEST is history, expressly superseded first by the 2026-11-18 header above and finally by this addendum; the book's standing status is FINISHED.
