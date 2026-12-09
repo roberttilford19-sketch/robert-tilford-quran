@@ -4,14 +4,14 @@
 
 Rendered from Robert Tilford's corrected English master (the Locked English Master). Translated by Robert Tilford. © 2026 Robert Tilford.
 
-**על מהדורה זו / About this edition:**
-- **מקור**: מתוך כתב היד האנגלי המתוקן של רוברט טילפורד (Locked English Master; 114 סורות / 6,236 פסוקים); הטקסט הערבי המקורי עומד לצדו, פסוק אחר פסוק. / From Robert Tilford's corrected English master; the Arabic source stands alongside it, verse by verse.
-- **שיטה**: קוראן בלבד. לזכאת לא ניתן שום אחוז, כי הקוראן לא נתן שום אחוז; לא נוספו חדית או פרשנות. / Quran-alone method. Zakat receives no percentage, because the Quran gives none; no hadith or commentary has been added.
-- **שפה**: עברית תקנית בת זמננו, בכתב עברי ללא ניקוד, בלשון פשוטה שקורא צנוע יכול לעקוב אחריה. / Clear, contemporary standard Hebrew in unpointed Hebrew script, in plain wording a humble reader can follow.
-- **מעמד**: Translated by Robert Tilford. © 2026 Robert Tilford.
-- **סיוע AI**: Prepared with AI assistance from the corrected English master.
-- **לא תרגום ראשון**: תרגומי קוראן מלאים לעברית כבר קיימים, ובהם תרגומו של אורי רובין (2005). זה אינו תרגום ראשון; זוהי טיוטה בלשון פשוטה בשיטת קוראן בלבד. / Complete Hebrew Qurans already exist, including Uri Rubin's translation (2005); this is NOT a first translation — it is a Quran-alone plain-language draft.
-- **ניתנת חינם**: טיוטה זו ניתנת חינם; העתקים, תיקונים וגרסאות טובות יותר יתקבלו בברכה. / Freely given; copies, corrections, and better versions are welcomed.
+על מהדורה זו / About this edition:
+- מקור: מתוך כתב היד האנגלי המתוקן של רוברט טילפורד (Locked English Master; 114 סורות / 6,236 פסוקים); הטקסט הערבי המקורי עומד לצדו, פסוק אחר פסוק. / From Robert Tilford's corrected English master; the Arabic source stands alongside it, verse by verse.
+- שיטה: קוראן בלבד. לזכאת לא ניתן שום אחוז, כי הקוראן לא נתן שום אחוז; לא נוספו חדית או פרשנות. / Quran-alone method. Zakat receives no percentage, because the Quran gives none; no hadith or commentary has been added.
+- שפה: עברית תקנית בת זמננו, בכתב עברי ללא ניקוד, בלשון פשוטה שקורא צנוע יכול לעקוב אחריה. / Clear, contemporary standard Hebrew in unpointed Hebrew script, in plain wording a humble reader can follow.
+- מעמד: Translated by Robert Tilford. © 2026 Robert Tilford.
+- סיוע AI: Prepared with AI assistance from the corrected English master.
+- לא תרגום ראשון: תרגומי קוראן מלאים לעברית כבר קיימים, ובהם תרגומו של אורי רובין (2005). זה אינו תרגום ראשון; זוהי טיוטה בלשון פשוטה בשיטת קוראן בלבד. / Complete Hebrew Qurans already exist, including Uri Rubin's translation (2005); this is NOT a first translation — it is a Quran-alone plain-language draft.
+- ניתנת חינם: טיוטה זו ניתנת חינם; העתקים, תיקונים וגרסאות טובות יותר יתקבלו בברכה. / Freely given; copies, corrections, and better versions are welcomed.
 
 # תוכן העניינים
 
@@ -138,7 +138,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 1. אל-פאתיחה
 
-**ٱلْفَاتِحَة** · Al-Fatihah · מכי · 7 פסוקים
+ٱلْفَاتِحَة · Al-Fatihah · מכי · 7 פסוקים
 
 *שבעת הפסוקים הנשנים, הפותחים כל תפילה — שבח, הדרכה וברית עם הריבון של העולמות.*
 
@@ -174,7 +174,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 2. אל-בקרה
 
-**ٱلْبَقَرَة** · Al-Baqarah · מדיני · 286 פסוקים
+ٱلْبَقَرَة · Al-Baqarah · מדיני · 286 פסוקים
 
 *הפרק הארוך ביותר: חוק, סיפור ופסוק הכיסא — חוקה לקהילה הלומדת להאמין.*
 
@@ -1330,7 +1330,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 3. אל-עמראן
 
-**آلِ عِمْرَان** · Aal-Imran · מדיני · 200 פסוקים
+آلِ عِمْرَان · Aal-Imran · מדיני · 200 פסוקים
 
 *משפחת עמרם, לידת מרים, וקריאה לאחוז יחד בחבל אללה.*
 
@@ -2142,7 +2142,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 4. א-ניסאא
 
-**ٱلنِّسَاء** · An-Nisa · מדיני · 176 פסוקים
+ٱلنِّسَاء · An-Nisa · מדיני · 176 פסוקים
 
 *זכויות, צדק וכבודן של נשים — פרק העוסק בחלשים וביתום.*
 
@@ -2858,7 +2858,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 5. אל-מאידה
 
-**ٱلْمَائِدَة** · Al-Ma'idah · מדיני · 120 פסוקים
+ٱلْمَائِدَة · Al-Ma'idah · מדיני · 120 פסוקים
 
 *השולחן הערוך: מזון כשר, קיום שבועות, והשלמת מה שהחלו הגילויים הקודמים.*
 
@@ -3354,7 +3354,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 6. אל-אנעאם
 
-**ٱلْأَنْعَام** · Al-An'am · מכי · 165 פסוקים
+ٱلْأَنْعَام · Al-An'am · מכי · 165 פסוקים
 
 *אחדות אללה בטיעון דרך השמים, הבקר, וחיפושו של אברהם אחר האמת.*
 
@@ -4026,7 +4026,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 7. אל-אעראף
 
-**ٱلْأَعْرَاف** · Al-A'raf · מכי · 206 פסוקים
+ٱلْأَعْرَاف · Al-A'raf · מכי · 206 פסוקים
 
 *הגבהים שבין גן העדן ובין האש — וקשת הנביאים הארוכה מאדם עד משה.*
 
@@ -4864,7 +4864,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 8. אל-אנפאל
 
-**ٱلْأَنْفَال** · Al-Anfal · מדיני · 75 פסוקים
+ٱلْأَنْفَال · Al-Anfal · מדיני · 75 פסוקים
 
 *שלל, משמעת, ומוסר העימות אחרי הקרב הגדול הראשון.*
 
@@ -5176,7 +5176,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 9. א-תאובה
 
-**ٱلتَّوْبَة** · At-Tawbah · מדיני · 129 פסוקים
+ٱلتَّوْبَة · At-Tawbah · מדיני · 129 פסוקים
 
 *תשובה ללא בסמלה — פרק חמור על צביעות, בריתות, וחזרה בתשובה.*
 
@@ -5700,7 +5700,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 10. יונוס
 
-**يُونُس** · Yunus · מכי · 109 פסוקים
+يُونُس · Yunus · מכי · 109 פסוקים
 
 *יונה והעם שהאמין לפני שנפל העונש — רחמים המגיעים בדיוק בזמן.*
 
@@ -6148,7 +6148,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 11. הוד
 
-**هُود** · Hud · מכי · 123 פסוקים
+هُود · Hud · מכי · 123 פסוקים
 
 *הוד והאומות ההרוסות: אזהרה כי גאווה אינה מתקיימת יותר מן הרוח.*
 
@@ -6652,7 +6652,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 12. יוסוף
 
-**يُوسُف** · Yusuf · מכי · 111 פסוקים
+يُوسُف · Yusuf · מכי · 111 פסוקים
 
 *יוסף: היפה שבסיפורים — גלות, סבלנות, ואיחוד שנכתב מראש.*
 
@@ -7108,7 +7108,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 13. א-רעד
 
-**ٱلرَّعْد** · Ar-Ra'd · מדיני · 43 פסוקים
+ٱلرَّعْد · Ar-Ra'd · מדיני · 43 פסוקים
 
 *רעם המשבח את אללה — התגלות כגשם, ולבבות המוצאים מנוחה בזיכרון.*
 
@@ -7294,7 +7294,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 14. אבראהים
 
-**إِبْرَاهِيم** · Ibrahim · מכי · 52 פסוקים
+إِبْرَاهِيم · Ibrahim · מכי · 52 פסוקים
 
 *תפילת אברהם למען ילדיו, והתזכורת כי הכרת תודה מגדילה את המתנה.*
 
@@ -7514,7 +7514,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 15. אל-חיגר
 
-**ٱلْحِجْر** · Al-Hijr · מכי · 99 פסוקים
+ٱلْحِجْر · Al-Hijr · מכי · 99 פסוקים
 
 *עיר הסלע חיג׳ר: אזהרה מכה תמציתית עטופה בסיפור יושבי האבן.*
 
@@ -7922,7 +7922,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 16. א-נחל
 
-**ٱلنَّحْل** · An-Nahl · מכי · 128 פסוקים
+ٱلنَّحْل · An-Nahl · מכי · 128 פסוקים
 
 *הדבורה, הכוורת, ופרק של אותות בעולם הרגיל.*
 
@@ -8448,7 +8448,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 17. אל-אסראא
 
-**ٱلْإِسْرَاء** · Al-Isra · מכי · 111 פסוקים
+ٱلْإِسْرَاء · Al-Isra · מכי · 111 פסוקים
 
 *מסע הלילה מן המסגד הקדוש — ופסוק המחסום הנסתר.*
 
@@ -8906,7 +8906,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 18. אל-כהף
 
-**ٱلْكَهْف** · Al-Kahf · מכי · 110 פסוקים
+ٱلْكَهْف · Al-Kahf · מכי · 110 פסוקים
 
 *חברי המערה, משה וח׳ידר, ד׳ו אלקרנין — שלושה סיפורים נגד ייאוש.*
 
@@ -9358,7 +9358,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 19. מרים
 
-**مَرْيَم** · Maryam · מכי · 98 פסוקים
+مَرْيَم · Maryam · מכי · 98 פסוקים
 
 *מרים: פרק של רוך, עץ הדקל, וילד המדבר בעריסה.*
 
@@ -9764,7 +9764,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 20. טא-הא
 
-**طه** · Ta-Ha · מכי · 135 פסוקים
+طه · Ta-Ha · מכי · 135 פסוקים
 
 *טא-הא: משה ליד האש, מטה שהופך לנחש, ואללה הכול-שומע.*
 
@@ -10316,7 +10316,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 21. אל-אנביאא
 
-**ٱلْأَنْبِيَاء** · Al-Anbiya · מכי · 112 פסוקים
+ٱلْأَنْبِيَاء · Al-Anbiya · מכי · 112 פסוקים
 
 *הנביאים כקהילה אחת — לכל אומה נשלח מזהיר, לכל סיפור רחמים.*
 
@@ -10776,7 +10776,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 22. אל-חג
 
-**ٱلْحَجّ** · Al-Hajj · מדיני · 78 פסוקים
+ٱلْحَجّ · Al-Hajj · מדיני · 78 פסוקים
 
 *העלייה לרגל: פולחן, קרבן, ודרשה כי כל בשר יוקם.*
 
@@ -11104,7 +11104,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 23. אל-מואמינון
 
-**ٱلْمُؤْمِنُون** · Al-Mu'minun · מכי · 118 פסוקים
+ٱلْمُؤْمِنُون · Al-Mu'minun · מכי · 118 פסוקים
 
 *המאמינים ההולכים בענווה, שומרים את פיקדונותיהם, ויורשים את גן העדן.*
 
@@ -11588,7 +11588,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 24. א-נור
 
-**ٱلنُّور** · An-Nur · מדיני · 64 פסוקים
+ٱلنُّور · An-Nur · מדיני · 64 פסוקים
 
 *האור: אללה הוא אור השמים והארץ — מנורה בגומחה.*
 
@@ -11856,7 +11856,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 25. אל-פורקאן
 
-**ٱلْفُرْقَان** · Al-Furqan · מכי · 77 פסוקים
+ٱلْفُرْقَان · Al-Furqan · מכי · 77 פסוקים
 
 *הקריטריון המפריד בין אמת לשקר, והעבד שהתפלל בלילה.*
 
@@ -12178,7 +12178,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 26. א-שועראא
 
-**ٱلشُّعَرَاء** · Ash-Shu'ara · מכי · 227 פסוקים
+ٱلشُّعَرَاء · Ash-Shu'ara · מכי · 227 פסוקים
 
 *המשוררים וטביעתו של פרעה — סיפורו של משה מסופר באריכות.*
 
@@ -13098,7 +13098,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 27. א-נמל
 
-**ٱلنَّمْل** · An-Naml · מכי · 93 פסוקים
+ٱلنَّمْل · An-Naml · מכי · 93 פסוקים
 
 *הנמלים, ממלכתו של שלמה, ודוכיפת שמצאה מלכה שעבדה את השמש.*
 
@@ -13484,7 +13484,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 28. אל-קצץ
 
-**ٱلْقَصَص** · Al-Qasas · מכי · 88 פסוקים
+ٱلْقَصَص · Al-Qasas · מכי · 88 פסוקים
 
 *סיפורי משה במצרים — מטה, אם, ועריץ שלא רצה לראות.*
 
@@ -13848,7 +13848,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 29. אל-ענכבוט
 
-**ٱلْعَنْكَبُوت** · Al-Ankabut · מכי · 69 פסוקים
+ٱلْعَنْكَبُوت · Al-Ankabut · מכי · 69 פסוקים
 
 *בית העכביש: החלש שבמשכנות, וסבלנותם של אלה שנבחנים.*
 
@@ -14136,7 +14136,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 30. א-רום
 
-**ٱلرُّوم** · Ar-Rum · מכי · 60 פסוקים
+ٱلرُّوم · Ar-Rum · מכי · 60 פסוקים
 
 *הרומאים הובסו — והבטחה כי בקרוב הם ינצחו. אות בהיסטוריה.*
 
@@ -14388,7 +14388,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 31. לוקמאן
 
-**لُقْمَان** · Luqman · מכי · 34 פסוקים
+لُقْمَان · Luqman · מכי · 34 פסוקים
 
 *עצתו של לוקמאן לבנו: אל תייחס שותפים לאללה, והלך בצניעות.*
 
@@ -14536,7 +14536,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 32. א-סגדה
 
-**ٱلسَّجْدَة** · As-Sajdah · מכי · 30 פסוקים
+ٱلسَّجْدَة · As-Sajdah · מכי · 30 פסוקים
 
 *הסגידה: בריאה בשלבים, ופסוק שלפניו המאמין נופל.*
 
@@ -14670,7 +14670,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 33. אל-אחזאב
 
-**ٱلْأَحْزَاب** · Al-Ahzab · מדיני · 73 פסוקים
+ٱلْأَحْزَاب · Al-Ahzab · מדיני · 73 פסוקים
 
 *הקונפדרציות ליד התעלה — אומץ, בית הנביא, ודוגמה חיה.*
 
@@ -14974,7 +14974,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 34. סבא
 
-**سَبَأ** · Saba · מכי · 54 פסוקים
+سَبَأ · Saba · מכי · 54 פסוקים
 
 *גנה של שבא, חדשות הדוכיפת שבוטלו, ותודה השומרת ברכה מלהיעלם.*
 
@@ -15202,7 +15202,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 35. פאטר
 
-**فَاطِر** · Fatir · מכי · 45 פסוקים
+فَاطِر · Fatir · מכי · 45 פסוקים
 
 *בורא השמים — מלאכים עם כנפיים, ושום נושא משאות אינו נושא את משאו של אחר.*
 
@@ -15394,7 +15394,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 36. יא-סין
 
-**يس** · Ya-Sin · מכי · 83 פסוקים
+يس · Ya-Sin · מכי · 83 פסוקים
 
 *יא-סין: לבו של הקוראן — עיר, שני שליחים, ושלום כדברו של הריבון.*
 
@@ -15738,7 +15738,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 37. א-צאפאת
 
-**ٱلصَّافَّات** · As-Saffat · מכי · 182 פסוקים
+ٱلصَّافَّات · As-Saffat · מכי · 182 פסוקים
 
 *אלה המסודרים בטורים: תהלוכה שמימית, וסיפור אברהם והקרבן.*
 
@@ -16478,7 +16478,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 38. צאד
 
-**ص** · Sad · מכי · 88 פסוקים
+ص · Sad · מכי · 88 פסוקים
 
 *צאד: דוד השופט, שלמה אסיר התודה, ותזכורת לא ללכת אחר אלה שתועים.*
 
@@ -16844,7 +16844,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 39. א-זומר
 
-**ٱلزُّمَر** · Az-Zumar · מכי · 75 פסוקים
+ٱلزُّمَر · Az-Zumar · מכי · 75 פסוקים
 
 *החבורות הנכנסות לגן העדן בקבוצות — ופסוק של תקווה לאלה שעשו עוול.*
 
@@ -17156,7 +17156,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 40. עאפר
 
-**غَافِر** · Ghafir · מכי · 85 פסוקים
+غَافِر · Ghafir · מכי · 85 פסוקים
 
 *הסולח: מאמין בבית פרעה שדיבר כאשר השתיקה הייתה בטוחה יותר.*
 
@@ -17508,7 +17508,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 41. פוצלת
 
-**فُصِّلَت** · Fussilat · מכי · 54 פסוקים
+فُصِّلَت · Fussilat · מכי · 54 פסוקים
 
 *מפורט: אותות מוסברים, ועם שאמר לבותינו תחת כיסויים.*
 
@@ -17738,7 +17738,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 42. א-שורא
 
-**ٱلشُّورَىٰ** · Ash-Shura · מכי · 53 פסוקים
+ٱلشُّورَىٰ · Ash-Shura · מכי · 53 פסוקים
 
 *התייעצות: עניינם של המאמינים מוכרע ביניהם בעצה.*
 
@@ -17962,7 +17962,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 43. א-זוחרוף
 
-**ٱلزُّخْرُف** · Az-Zukhruf · מכי · 89 פסוקים
+ٱلزُّخْرُف · Az-Zukhruf · מכי · 89 פסוקים
 
 *עיטורי זהב שאינם מחזיקים — והקוראן נעשה קל בערבית ברורה.*
 
@@ -18330,7 +18330,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 44. א-דוחאן
 
-**ٱلدُّخَان** · Ad-Dukhan · מכי · 59 פסוקים
+ٱلدُّخَان · Ad-Dukhan · מכי · 59 פסוקים
 
 *העשן שיכסה את האנשים — אזהרה, ומשה נשלח אל עריץ.*
 
@@ -18578,7 +18578,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 45. אל-גאתיה
 
-**ٱلْجَاثِيَة** · Al-Jathiyah · מכי · 37 פסוקים
+ٱلْجَاثِيَة · Al-Jathiyah · מכי · 37 פסוקים
 
 *האומות הכורעות, כל קהילה נקראת אל רשומתה.*
 
@@ -18738,7 +18738,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 46. אל-אחקאף
 
-**ٱلْأَحْقَاف** · Al-Ahqaf · מכי · 35 פסוקים
+ٱلْأَحْقَاف · Al-Ahqaf · מכי · 35 פסוקים
 
 *דיונות החול של אחכאף, ובן שאמר, ‘אל תטיף לי על תחייה.’*
 
@@ -18890,7 +18890,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 47. מוחמד
 
-**مُحَمَّد** · Muhammad · מדיני · 38 פסוקים
+مُحَمَّد · Muhammad · מדיני · 38 פסוקים
 
 *מוחמד: אלה שמאמינים ועושים צדק, ונהר שהובטח בגן העדן.*
 
@@ -19054,7 +19054,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 48. אל-פתח
 
-**ٱلْفَتْح** · Al-Fath · מדיני · 29 פסוקים
+ٱلْفَتْح · Al-Fath · מדיני · 29 פסוקים
 
 *ניצחון ברור הוענק, ושבועה תחת העץ ששימחה את אללה.*
 
@@ -19182,7 +19182,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 49. אל-חוגראת
 
-**ٱلْحُجُرَات** · Al-Hujurat · מדיני · 18 פסוקים
+ٱلْحُجُرَات · Al-Hujurat · מדיני · 18 פסוקים
 
 *החדרים הפנימיים: הנמיכו את קולכם, ואל תלגלגו על עם שאולי טוב מכם.*
 
@@ -19266,7 +19266,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 50. קאף
 
-**ق** · Qaf · מכי · 45 פסוקים
+ق · Qaf · מכי · 45 פסוקים
 
 *קאף: הקוראן הוא תזכורת, ואנו קרובים לאדם יותר מווריד צווארו.*
 
@@ -19458,7 +19458,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 51. א-דאריאת
 
-**ٱلذَّارِيَات** · Adh-Dhariyat · מכי · 60 פסוקים
+ٱلذَّارِيَات · Adh-Dhariyat · מכי · 60 פסוקים
 
 *הרוחות המפזרות — באלה שמפזרות, נדר כי ההבטחה אמיתית.*
 
@@ -19710,7 +19710,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 52. א-טור
 
-**ٱلطُّور** · At-Tur · מכי · 49 פסוקים
+ٱلطُّور · At-Tur · מכי · 49 פסוקים
 
 *ההר: הר, ספר חרוט, והבית שמבקרים בו.*
 
@@ -19918,7 +19918,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 53. א-נגם
 
-**ٱلنَّجْم** · An-Najm · מכי · 62 פסוקים
+ٱلنَّجْم · An-Najm · מכי · 62 פסוקים
 
 *הכוכב כאשר הוא שוקע — חיזיון שלא שיקר, והשתחוויה אחרונה.*
 
@@ -20180,7 +20180,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 54. אל-קמר
 
-**ٱلْقَمَر** · Al-Qamar · מכי · 55 פסוקים
+ٱلْقَمَر · Al-Qamar · מכי · 55 פסוקים
 
 *הירח נבקע כאות, והפזמון: כיצד אז היו אזהרותיי?*
 
@@ -20412,7 +20412,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 55. א-רחמן
 
-**ٱلرَّحْمَٰن** · Ar-Rahman · מדיני · 78 פסוקים
+ٱلرَّحْمَٰن · Ar-Rahman · מדיני · 78 פסוקים
 
 *הנדיב לימד את הקוראן — איזו מנפלאות הריבון שלכם תכחישו?*
 
@@ -20736,7 +20736,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 56. אל-ואקעה
 
-**ٱلْوَاقِعَة** · Al-Waqi'ah · מכי · 96 פסוקים
+ٱلْوَاقِعَة · Al-Waqi'ah · מכי · 96 פסוקים
 
 *הבלתי נמנע שאיש אינו יכול להכחיש: שלוש חברות, ומנוחה בין עצי לוטוס.*
 
@@ -21132,7 +21132,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 57. אל-חדיד
 
-**ٱلْحَدِيد** · Al-Hadid · מדיני · 29 פסוקים
+ٱلْحَدِيد · Al-Hadid · מדיני · 29 פסוקים
 
 *ברזל, שהורד בעוצמה — ואור שאללה נותן למי שיחפוץ.*
 
@@ -21260,7 +21260,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 58. אל-מוגאדלה
 
-**ٱلْمُجَادِلَة** · Al-Mujadila · מדיני · 22 פסוקים
+ٱلْمُجَادِلَة · Al-Mujadila · מדיני · 22 פסוקים
 
 *האישה שהתחננה: אללה שמע את מילותיה של זו שמתווכחת אתך.*
 
@@ -21360,7 +21360,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 59. אל-חשר
 
-**ٱلْحَشْر** · Al-Hashr · מדיני · 24 פסוקים
+ٱلْحَشْر · Al-Hashr · מדיני · 24 פסוקים
 
 *אסיפת הגולים — ופרק שחתך את קשריו של הסכם שבור.*
 
@@ -21468,7 +21468,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 60. אל-מומתחנה
 
-**ٱلْمُمْتَحَنَة** · Al-Mumtahanah · מדיני · 13 פסוקים
+ٱلْمُمْتَحَنَة · Al-Mumtahanah · מדיני · 13 פסוקים
 
 *האישה שנבחנה: כאשר נשים מאמינות באות כמהגרות, בחנו את אמונתן.*
 
@@ -21532,7 +21532,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 61. א-צף
 
-**ٱلصَّفّ** · As-Saff · מדיני · 14 פסוקים
+ٱلصَّفّ · As-Saff · מדיני · 14 פסוקים
 
 *דרגה כחומה דחוסה — מדוע אתם אומרים את מה שאינכם עושים?*
 
@@ -21600,7 +21600,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 62. אל-גומועה
 
-**ٱلْجُمُعَة** · Al-Jumu'ah · מדיני · 11 פסוקים
+ٱلْجُمُعَة · Al-Jumu'ah · מדיני · 11 פסוקים
 
 *יום שישי: עזבו מסחר כאשר הקריאה נעשית, וזכרו את אללה הרבה.*
 
@@ -21656,7 +21656,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 63. אל-מונאפקון
 
-**ٱلْمُنَافِقُون** · Al-Munafiqun · מדיני · 11 פסוקים
+ٱلْمُنَافِقُون · Al-Munafiqun · מדיני · 11 פסוקים
 
 *הצבועים שאמרו, ‘אל תוציאו על אלה שאצל השליח.’*
 
@@ -21712,7 +21712,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 64. א-תעאבון
 
-**ٱلتَّغَابُن** · At-Taghabun · מדיני · 18 פסוקים
+ٱلتَّغَابُن · At-Taghabun · מדיני · 18 פסוקים
 
 *הפסד ורווח הדדיים ביום שבו לבות נפתחים.*
 
@@ -21796,7 +21796,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 65. א-טלאק
 
-**ٱلطَّلَاق** · At-Talaq · מדיני · 12 פסוקים
+ٱلطَّلَاق · At-Talaq · מדיני · 12 פסוקים
 
 *גירושין בכבוד: חכו, העידו, ואל תעשו את דרכו של אללה כבדות.*
 
@@ -21856,7 +21856,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 66. א-תחרים
 
-**ٱلتَّحْرِيم** · At-Tahrim · מדיני · 12 פסוקים
+ٱلتَّحْرِيم · At-Tahrim · מדיני · 12 פסוקים
 
 *האיסור: מדוע אתה אוסר את מה שאללה עשה חוקי, בחיפוש לרצות?*
 
@@ -21916,7 +21916,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 67. אל-מולכ
 
-**ٱلْمُلْك** · Al-Mulk · מכי · 30 פסוקים
+ٱلْمُلْك · Al-Mulk · מכי · 30 פסוקים
 
 *מבורך הוא שבידו הריבונות — שברא מוות וחיים לנסות אתכם.*
 
@@ -22048,7 +22048,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 68. אל-קלם
 
-**ٱلْقَلَم** · Al-Qalam · מכי · 52 פסוקים
+ٱلْقَلَم · Al-Qalam · מכי · 52 פסוקים
 
 *נון. בעט ובמה שהם כותבים — אופי בעל נשיאה מפוארת.*
 
@@ -22268,7 +22268,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 69. אל-חאקה
 
-**ٱلْحَاقَّة** · Al-Haqqah · מכי · 52 פסוקים
+ٱلْحَاقَّة · Al-Haqqah · מכי · 52 פסוקים
 
 *המציאות הבלתי נמנעת: יום שבו הארץ וההרים מורמים ומרוסקים.*
 
@@ -22488,7 +22488,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 70. אל-מעארג
 
-**ٱلْمَعَارِج** · Al-Ma'arij · מכי · 44 פסוקים
+ٱلْمَعَارِج · Al-Ma'arij · מכי · 44 פסוקים
 
 *מדרגה שהמלאכים עולים בה ביום של חמישים אלף שנה.*
 
@@ -22676,7 +22676,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 71. נוח
 
-**نُوح** · Nuh · מכי · 28 פסוקים
+نُوح · Nuh · מכי · 28 פסוקים
 
 *נוח שקרא בלילה וביום, ועם שהכניסו את אצבעותיהם לאוזניהם.*
 
@@ -22800,7 +22800,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 72. אל-גין
 
-**ٱلْجِنّ** · Al-Jinn · מכי · 28 פסוקים
+ٱلْجِنّ · Al-Jinn · מכי · 28 פסוקים
 
 *חברת ג'ינים שהקשיבו לקוראן ושבו כמזהירים אל עמם.*
 
@@ -22924,7 +22924,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 73. אל-מוזמיל
 
-**ٱلْمُزَّمِّل** · Al-Muzzammil · מכי · 20 פסוקים
+ٱلْمُزَّمِّل · Al-Muzzammil · מכי · 20 פסוקים
 
 *הו אתה העטוף בגלימתך: עמוד בתפילה בלילה, קצת פחות מחצי.*
 
@@ -23016,7 +23016,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 74. אל-מודתיר
 
-**ٱلْمُدَّثِّر** · Al-Muddaththir · מכי · 56 פסוקים
+ٱلْمُدَّثِّر · Al-Muddaththir · מכי · 56 פסוקים
 
 *הו אתה העטוף: קום והזהר. גדל את הריבון שלך, וסור מכל טינופת.*
 
@@ -23252,7 +23252,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 75. אל-קיאמה
 
-**ٱلْقِيَامَة** · Al-Qiyamah · מכי · 40 פסוקים
+ٱلْقِيَامَة · Al-Qiyamah · מכי · 40 פסוקים
 
 *היום שבו האדם יהיה עד נגד עצמו, אף שהוא מציע את תירוציו.*
 
@@ -23424,7 +23424,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 76. אל-אנסאן
 
-**ٱلْإِنْسَان** · Al-Insan · מדיני · 31 פסוקים
+ٱلْإِنْسَان · Al-Insan · מדיני · 31 פסוקים
 
 *האדם נברא בחפזון — אז הונחה, אז נשאר לבחור את הנתיב התלול.*
 
@@ -23560,7 +23560,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 77. אל-מורסלאת
 
-**ٱلْمُرْسَلَات** · Al-Mursalat · מכי · 50 פסוקים
+ٱلْمُرْسَلَات · Al-Mursalat · מכי · 50 פסוקים
 
 *באלה שנשלחו ברציפות — יום שבו לא יורשו לדבר.*
 
@@ -23772,7 +23772,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 78. א-נבא
 
-**ٱلنَّبَأ** · An-Naba · מכי · 40 פסוקים
+ٱلنَّبَأ · An-Naba · מכי · 40 פסוקים
 
 *על מה הם שואלים? על החדשות הגדולות, שעליהן הם חלוקים.*
 
@@ -23944,7 +23944,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 79. א-נאזעאת
 
-**ٱلنَّازِعَات** · An-Nazi'at · מכי · 46 פסוקים
+ٱلنَّازِعَات · An-Nazi'at · מכי · 46 פסוקים
 
 *באלה שמחלצים באלימות, ובאלה שמוציאים בעדינות.*
 
@@ -24140,7 +24140,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 80. עבס
 
-**عَبَسَ** · Abasa · מכי · 42 פסוקים
+عَبَسَ · Abasa · מכי · 42 פסוקים
 
 *הוא זעף ופנה הלאה כאשר האיש העיוור בא — שיעור במי שראוי לתשומת לב.*
 
@@ -24320,7 +24320,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 81. א-תכוויר
 
-**ٱلتَّكْوِير** · At-Takwir · מכי · 29 פסוקים
+ٱلتَّكْوِير · At-Takwir · מכי · 29 פסוקים
 
 *כאשר השמש מופלת והכוכבים נופלים, כל נפש תדע את מה שהיא הכינה.*
 
@@ -24448,7 +24448,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 82. אל-אנפטאר
 
-**ٱلْإِنْفِطَار** · Al-Infitar · מכי · 19 פסוקים
+ٱلْإِنْفِطَار · Al-Infitar · מכי · 19 פסוקים
 
 *כאשר השמים נבקעים, והכוכבים מפוזרים, נפש תדע את מה שהיא שלחה קדימה.*
 
@@ -24536,7 +24536,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 83. אל-מוטפפין
 
-**ٱلْمُطَفِّفِين** · Al-Mutaffifin · מכי · 36 פסוקים
+ٱلْمُطَفِّفِين · Al-Mutaffifin · מכי · 36 פסוקים
 
 *אוי למרמים שלוקחים מידה מלאה ונותנים מעט כאשר הם מודדים לאחרים.*
 
@@ -24692,7 +24692,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 84. אל-אנשקאק
 
-**ٱلْإِنْشِقَاق** · Al-Inshiqaq · מכי · 25 פסוקים
+ٱلْإِنْشِقَاق · Al-Inshiqaq · מכי · 25 פסוקים
 
 *כאשר השמים נבקעים ושומעים לריבון שלהם — כפי שחייבים.*
 
@@ -24806,7 +24806,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 85. אל-בורוג
 
-**ٱلْبُرُوج** · Al-Buruj · מכי · 22 פסוקים
+ٱلْبُرُوج · Al-Buruj · מכי · 22 פסוקים
 
 *בשמים המלאים בכוכביות, וביום שהובטח — אנשי הבור.*
 
@@ -24906,7 +24906,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 86. א-טארק
 
-**ٱلطَّارِق** · At-Tariq · מכי · 17 פסוקים
+ٱلطَّارِق · At-Tariq · מכי · 17 פסוקים
 
 *בשמים ובבא-הלילה: כוכב חודר, ונפש שיש לה שומר.*
 
@@ -24986,7 +24986,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 87. אל-אעלא
 
-**ٱلْأَعْلَىٰ** · Al-A'la · מכי · 19 פסוקים
+ٱلْأَعْلَىٰ · Al-A'la · מכי · 19 פסוקים
 
 *שבח את שמו של הריבון שלך, העליון ביותר, שברא ושיעור.*
 
@@ -25074,7 +25074,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 88. אל-עאשיה
 
-**ٱلْغَاشِيَة** · Al-Ghashiyah · מכי · 26 פסוקים
+ٱلْغَاشِيَة · Al-Ghashiyah · מכי · 26 פסוקים
 
 *האם האירוע המכריע הגיע אליך? פנים ביום ההוא יהיו מושפלים, או קורנים.*
 
@@ -25190,7 +25190,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 89. אל-פגר
 
-**ٱلْفَجْر** · Al-Fajr · מכי · 30 פסוקים
+ٱلْفَجْر · Al-Fajr · מכי · 30 פסוקים
 
 *בשחר, ובעשרת הלילות, ובזוגי וביחיד.*
 
@@ -25322,7 +25322,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 90. אל-בלד
 
-**ٱلْبَلَد** · Al-Balad · מכי · 20 פסוקים
+ٱلْبَلَد · Al-Balad · מכי · 20 פסוקים
 
 *אני נשבע בעיר זו — אדם שנברא בקושי.*
 
@@ -25414,7 +25414,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 91. א-שמס
 
-**ٱلشَّمْس** · Ash-Shams · מכי · 15 פסוקים
+ٱلشَّمْس · Ash-Shams · מכי · 15 פסוקים
 
 *בשמש ובבהירות בוקרה, ובנפש ובמה ששיעור אותה.*
 
@@ -25486,7 +25486,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 92. אל-ליל
 
-**ٱللَّيْل** · Al-Layl · מכי · 21 פסוקים
+ٱللَّيْل · Al-Layl · מכי · 21 פסוקים
 
 *בלילה כאשר הוא מכסה, וביום כאשר הוא מאיר — נתינה ומודעות לאללה.*
 
@@ -25582,7 +25582,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 93. א-צוחא
 
-**ٱلضُّحَىٰ** · Ad-Duha · מכי · 11 פסוקים
+ٱلضُّحَىٰ · Ad-Duha · מכי · 11 פסוקים
 
 *באור הבוקר: הריבון שלך לא עזב אותך, ולא הוא לא מרוצה.*
 
@@ -25638,7 +25638,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 94. א-שרח
 
-**ٱلشَّرْح** · Ash-Sharh · מכי · 8 פסוקים
+ٱلشَّرْح · Ash-Sharh · מכי · 8 פסוקים
 
 *האם לא הרחבנו את חזך, והרמנו את המשא שהיה שובר את גבך?*
 
@@ -25682,7 +25682,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 95. אל-תין
 
-**ٱلتِّين** · At-Tin · מכי · 8 פסוקים
+ٱلتِّين · At-Tin · מכי · 8 פסוקים
 
 *בתאנה ובזית, ובהר סיני, ובעיר בטוחה זו.*
 
@@ -25726,7 +25726,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 96. אל-עלק
 
-**ٱلْعَلَق** · Al-Alaq · מכי · 19 פסוקים
+ٱلْعَلَق · Al-Alaq · מכי · 19 פסוקים
 
 *קרא, בשם הריבון שלך שברא — ברא את האדם מגוש.*
 
@@ -25816,7 +25816,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 97. אל-קדר
 
-**ٱلْقَدْر** · Al-Qadr · מכי · 5 פסוקים
+ٱلْقَدْر · Al-Qadr · מכי · 5 פסוקים
 
 *שלחנו אותו בליל הגזירה — שלום הוא, עד עליית השחר.*
 
@@ -25848,7 +25848,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 98. אל-ביינה
 
-**ٱلْبَيِّنَة** · Al-Bayyinah · מדיני · 8 פסוקים
+ٱلْبَيِّنَة · Al-Bayyinah · מדיני · 8 פסוקים
 
 *אלה שמכחישים בקרב אנשי הספר ועובדי האלילים לא היו לחדול.*
 
@@ -25892,7 +25892,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 99. א-זלזלה
 
-**ٱلزَّلْزَلَة** · Az-Zalzalah · מדיני · 8 פסוקים
+ٱلزَّلْزَلَة · Az-Zalzalah · מדיני · 8 פסוקים
 
 *כאשר הארץ מזדעזעת בזעזועה, והיא מוציאה את משאותיה.*
 
@@ -25936,7 +25936,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 100. אל-עאדיאת
 
-**ٱلْعَادِيَات** · Al-Adiyat · מכי · 11 פסוקים
+ٱلْعَادِيَات · Al-Adiyat · מכי · 11 פסוקים
 
 *ברצים שמתנשפים, מכים ניצוצות, פושטים בשחר.*
 
@@ -25992,7 +25992,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 101. אל-קארעה
 
-**ٱلْقَارِعَة** · Al-Qari'ah · מכי · 11 פסוקים
+ٱلْقَارِعَة · Al-Qari'ah · מכי · 11 פסוקים
 
 *האסון המכה: יום שבו אנשים כעשים מפוזרים, הרים כצמר מנופח.*
 
@@ -26048,7 +26048,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 102. א-תכאתור
 
-**ٱلتَّكَاثُر** · At-Takathur · מכי · 8 פסוקים
+ٱلتَّكَاثُر · At-Takathur · מכי · 8 פסוקים
 
 *יריבות בגידול עולמי מסיחה אתכם, עד שתבקרו בקברים.*
 
@@ -26092,7 +26092,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 103. אל-עצר
 
-**ٱلْعَصْر** · Al-Asr · מכי · 3 פסוקים
+ٱلْعَصْر · Al-Asr · מכי · 3 פסוקים
 
 *בזמן, האדם בהפסד — מלבד אלה שמאמינים, עושים צדק, ומייעצים אמת וסבלנות.*
 
@@ -26116,7 +26116,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 104. אל-הומזה
 
-**ٱلْهُمَزَة** · Al-Humazah · מכי · 9 פסוקים
+ٱلْهُمَزَة · Al-Humazah · מכי · 9 פסוקים
 
 *אוי לכל מוציא דיבה, משמיץ, שאוסף עושר וסופר אותו.*
 
@@ -26164,7 +26164,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 105. אל-פיל
 
-**ٱلْفِيل** · Al-Fil · מכי · 5 פסוקים
+ٱلْفِيل · Al-Fil · מכי · 5 פסוקים
 
 *האם לא ראית כיצד הריבון שלך נהג בחברי הפיל?*
 
@@ -26196,7 +26196,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 106. קורייש
 
-**قُرَيْش** · Quraysh · מכי · 4 פסוקים
+قُرَيْش · Quraysh · מכי · 4 פסוקים
 
 *לביטחונו של קורייש — מסעותיהם בחורף ובקיץ.*
 
@@ -26224,7 +26224,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 107. אל-מאעון
 
-**ٱلْمَاعُون** · Al-Ma'un · מכי · 7 פסוקים
+ٱلْمَاعُون · Al-Ma'un · מכי · 7 פסוקים
 
 *האם ראית את מי שמכחיש את הדין? הוא שדוחף את היתום.*
 
@@ -26264,7 +26264,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 108. אל-כאותר
 
-**ٱلْكَوْثَر** · Al-Kawthar · מכי · 3 פסוקים
+ٱلْكَوْثَر · Al-Kawthar · מכי · 3 פסוקים
 
 *נתנו לך שפע — אז התפלל אל הריבון שלך והקרב.*
 
@@ -26288,7 +26288,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 109. אל-כאפרון
 
-**ٱلْكَافِرُون** · Al-Kafirun · מכי · 6 פסוקים
+ٱلْكَافِرُون · Al-Kafirun · מכי · 6 פסוקים
 
 *אמור: הו מכחישים, איני עובד את מה שאתם עובדים.*
 
@@ -26324,7 +26324,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 110. א-נצר
 
-**ٱلنَّصْر** · An-Nasr · מדיני · 3 פסוקים
+ٱلنَّصْر · An-Nasr · מדיני · 3 פסוקים
 
 *כאשר עזרתו של אללה באה, וניצחון, ואתה רואה אנשים נכנסים אל הדת בהמונים.*
 
@@ -26348,7 +26348,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 111. אל-מסד
 
-**ٱلْمَسَد** · Al-Masad · מכי · 5 פסוקים
+ٱلْمَسَد · Al-Masad · מכי · 5 פסוקים
 
 *יאבדו ידיו של אבי הלהבה — איש בעל עושר, אישה שנושאת עצי הסקה.*
 
@@ -26380,7 +26380,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 112. אל-אחלאץ
 
-**ٱلْإِخْلَاص** · Al-Ikhlas · מכי · 4 פסוקים
+ٱلْإِخْلَاص · Al-Ikhlas · מכי · 4 פסוקים
 
 *אמור: הוא אללה, אחד. אללה, המוחלט. הוא אינו מוליד, ולא הוא נולד.*
 
@@ -26408,7 +26408,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 113. אל-פלק
 
-**ٱلْفَلَق** · Al-Falaq · מכי · 5 פסוקים
+ٱلْفَلَق · Al-Falaq · מכי · 5 פסוקים
 
 *אמור: אני מחפש מקלט בריבון השחר, מרעו של מה שהוא ברא.*
 
@@ -26440,7 +26440,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 114. א-נאס
 
-**ٱلنَّاس** · An-Nas · מכי · 6 פסוקים
+ٱلنَّاس · An-Nas · מכי · 6 פסוקים
 
 *אמור: אני מחפש מקלט בריבון האנושות, מלך האנושות, אללה של האנושות.*
 
