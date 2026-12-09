@@ -1,7 +1,7 @@
 # Ayah Companion
 
-**Kernewek
-**A Cornish Translation of the Meaning of the Quran**
+Kernewek
+A Cornish Translation of the Meaning of the Quran
 
 *Lyver skrif rag daskewsel — treylys dhyworth lyver skrif Sowsnek ewn Robert Tilford. Heb dyllans.*
 Translated by Robert Tilford. © 2026 Robert Tilford.
@@ -12,7 +12,7 @@ Translated by Robert Tilford. © 2026 Robert Tilford.
 
 ## 1. An Igeros
 
-**ٱلْفَاتِحَة** · Al-Fatihah · a Vekka · 7 gwersow
+ٱلْفَاتِحَة · Al-Fatihah · a Vekka · 7 gwersow
 
 *Seyth gwers a leverir pub prys a iger pub pysadow — gordhyans, lewyans, ha kevambos gans Arloedh an Bys.*
 
@@ -48,7 +48,7 @@ Translated by Robert Tilford. © 2026 Robert Tilford.
 
 ## 2. An Vugh
 
-**ٱلْبَقَرَة** · Al-Baqarah · a Vedina · 286 gwersow
+ٱلْبَقَرَة · Al-Baqarah · a Vedina · 286 gwersow
 
 *An hirra chaptra: lagha, hwedhel, ha Gwers an Tron — bunreydh rag kemmynieth ow tyski grysi.*
 
@@ -1204,7 +1204,7 @@ Translated by Robert Tilford. © 2026 Robert Tilford.
 
 ## 3. An Teylu a Imran
 
-**آلِ عِمْرَان** · Aal-Imran · a Vedina · 200 gwersow
+آلِ عِمْرَان · Aal-Imran · a Vedina · 200 gwersow
 
 *Teylu Imran, genedh Maria, ha galow dhe synsi fast war-barth dhe lovan Duw.*
 
@@ -2016,7 +2016,7 @@ Translated by Robert Tilford. © 2026 Robert Tilford.
 
 ## 4. An Benenes
 
-**ٱلنِّسَاء** · An-Nisa · a Vedina · 176 gwersow
+ٱلنِّسَاء · An-Nisa · a Vedina · 176 gwersow
 
 *Gwir, ewnder, ha dignita an benenes — chaptra a-dro dhe'n re wann ha'n emgewas.*
 
@@ -2732,7 +2732,7 @@ Translated by Robert Tilford. © 2026 Robert Tilford.
 
 ## 5. An Voes
 
-**ٱلْمَائِدَة** · Al-Ma'idah · a Vedina · 120 gwersow
+ٱلْمَائِدَة · Al-Ma'idah · a Vedina · 120 gwersow
 
 *An voes ledrys: boos laghel, gwitha tyow, ha gorfenna an pyth a dhallathas an diskwedhyansow a-varr.*
 
@@ -3228,7 +3228,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 6. An Chatel
 
-**ٱلْأَنْعَام** · Al-An'am · a Vekka · 165 gwersow
+ٱلْأَنْعَام · Al-An'am · a Vekka · 165 gwersow
 
 *Undotedh Duw argyrys dre an nevow, an chatel, ha hwilas Abraham rag an Gwir.*
 
@@ -3900,7 +3900,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 7. An Ugheldiryow
 
-**ٱلْأَعْرَاف** · Al-A'raf · a Vekka · 206 gwersow
+ٱلْأَعْرَاف · Al-A'raf · a Vekka · 206 gwersow
 
 *An ugheldiryow ynter Baradhis ha'n Tan — ha hwedhel hir an profusi, a Adam bys Moyses.*
 
@@ -4738,7 +4738,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 8. Preydh Bresel
 
-**ٱلْأَنْفَال** · Al-Anfal · a Vedina · 75 gwersow
+ٱلْأَنْفَال · Al-Anfal · a Vedina · 75 gwersow
 
 *Preydh, dyskyplyn, ha maner an omladh wosa an kensa batal bras.*
 
@@ -5050,7 +5050,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 9. An Edrek
 
-**ٱلتَّوْبَة** · At-Tawbah · a Vedina · 129 gwersow
+ٱلتَّوْبَة · At-Tawbah · a Vedina · 129 gwersow
 
 *Edrek heb basmala — chaptra cales a-dro dhe'n gowskysi, kevambosow, ha treylya arta.*
 
@@ -5574,7 +5574,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 10. Jona
 
-**يُونُس** · Yunus · a Vekka · 109 gwersow
+يُونُس · Yunus · a Vekka · 109 gwersow
 
 *Jona ha'n bobel a grysis kyns kodha an pynans — trugare a dheu yn prys.*
 
@@ -6022,7 +6022,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 11. Hud
 
-**هُود** · Hud · a Vekka · 123 gwersow
+هُود · Hud · a Vekka · 123 gwersow
 
 *Hud ha'n kenedhlow distruys: warn na wra othni pesya moy es an gwyns.*
 
@@ -6526,7 +6526,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 12. Josep
 
-**يُوسُف** · Yusuf · a Vekka · 111 gwersow
+يُوسُف · Yusuf · a Vekka · 111 gwersow
 
 *Josep: an tekka hwedhel — divroans, perthyans, hag omjunya skrifys a-rag.*
 
@@ -6982,7 +6982,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 13. An Taran
 
-**ٱلرَّعْد** · Ar-Ra'd · a Vedina · 43 gwersow
+ٱلرَّعْد · Ar-Ra'd · a Vedina · 43 gwersow
 
 *Taran a wordh Duw — diskwedhyans avel glaw, ha kolonnow a gavs powes yn kov.*
 
@@ -7168,7 +7168,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 14. Abraham
 
-**إِبْرَاهِيم** · Ibrahim · a Vekka · 52 gwersow
+إِبْرَاهِيم · Ibrahim · a Vekka · 52 gwersow
 
 *Pysadow Abraham rag y fleghes, ha'n kovheans bos gras ow leshe an ro.*
 
@@ -7388,7 +7388,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 15. An Dhinas Garrek
 
-**ٱلْحِجْر** · Al-Hijr · a Vekka · 99 gwersow
+ٱلْحِجْر · Al-Hijr · a Vekka · 99 gwersow
 
 *Dinas garrek Hijr: warn a Vekka berr, yn hwedhel an dus a drig yn meyn.*
 
@@ -7796,7 +7796,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 16. An Wenen
 
-**ٱلنَّحْل** · An-Nahl · a Vekka · 128 gwersow
+ٱلنَّحْل · An-Nahl · a Vekka · 128 gwersow
 
 *An wenen, an dil mel, ha chaptra a arwodhow y'n bys kemmyn.*
 
@@ -8322,7 +8322,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 17. An Vyaj Nos
 
-**ٱلْإِسْرَاء** · Al-Isra · a Vekka · 111 gwersow
+ٱلْإِسْرَاء · Al-Isra · a Vekka · 111 gwersow
 
 *An vyaj nos dhyworth an Mosque Sans — ha gwers an barr cuthys.*
 
@@ -8780,7 +8780,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 18. An Ogov
 
-**ٱلْكَهْف** · Al-Kahf · a Vekka · 110 gwersow
+ٱلْكَهْف · Al-Kahf · a Vekka · 110 gwersow
 
 *Kowetha an ogov, Moyses ha Khidr, Dhul-Qarnayn — teyr hwedhel erbyn disleveryans.*
 
@@ -9232,7 +9232,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 19. Maria
 
-**مَرْيَم** · Maryam · a Vekka · 98 gwersow
+مَرْيَم · Maryam · a Vekka · 98 gwersow
 
 *Maria: chaptra a dusoni, an wedhen balm, hag an flogh a gews y'n kavell.*
 
@@ -9638,7 +9638,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 20. Ta-Ha
 
-**طه** · Ta-Ha · a Vekka · 135 gwersow
+طه · Ta-Ha · a Vekka · 135 gwersow
 
 *Ta-Ha: Moyses orth an tan, lath a dheu ha bos sarf, ha Duw an Oll-glewas.*
 
@@ -10190,7 +10190,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 21. An Profusi
 
-**ٱلْأَنْبِيَاء** · Al-Anbiya · a Vekka · 112 gwersow
+ٱلْأَنْبِيَاء · Al-Anbiya · a Vekka · 112 gwersow
 
 *An profusi avel unn gemmynieth — pub kenedhel a dhannvonas gwarder, pub hwedhel a drugare.*
 
@@ -10650,7 +10650,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 22. An Bereghnas
 
-**ٱلْحَجّ** · Al-Hajj · a Vedina · 78 gwersow
+ٱلْحَجّ · Al-Hajj · a Vedina · 78 gwersow
 
 *An bereghnas: rytu, aberth, ha pregeth bos oll an kig dhe sevel arta.*
 
@@ -10978,7 +10978,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 23. An Grysysi
 
-**ٱلْمُؤْمِنُون** · Al-Mu'minun · a Vekka · 118 gwersow
+ٱلْمُؤْمِنُون · Al-Mu'minun · a Vekka · 118 gwersow
 
 *An grysysi a gerdh yn uvel, a with aga fydhyansow, hag a eret Baradhis.*
 
@@ -11462,7 +11462,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 24. An Golow
 
-**ٱلنُّور** · An-Nur · a Vedina · 64 gwersow
+ٱلنُّور · An-Nur · a Vedina · 64 gwersow
 
 *An golow: Duw yw Golow an nevow ha'n nor — lamp yn cilfach.*
 
@@ -11730,7 +11730,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 25. An Diberth
 
-**ٱلْفُرْقَان** · Al-Furqan · a Vekka · 77 gwersow
+ٱلْفُرْقَان · Al-Furqan · a Vekka · 77 gwersow
 
 *An diberth a dideber an gwir dhyworth an gow, ha'n gwas a bysis y'n nos.*
 
@@ -12052,7 +12052,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 26. An Berdh
 
-**ٱلشُّعَرَاء** · Ash-Shu'ara · a Vekka · 227 gwersow
+ٱلشُّعَرَاء · Ash-Shu'ara · a Vekka · 227 gwersow
 
 *An berdh ha bodhhyans Faraon — hwedhel Moyses leverys yn hir.*
 
@@ -12972,7 +12972,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 27. An Moryon
 
-**ٱلنَّمْل** · An-Naml · a Vekka · 93 gwersow
+ٱلنَّمْل · An-Naml · a Vekka · 93 gwersow
 
 *An moryon, gwlaskor Solomon, ha'n gogak a gavas myghternes a wordha an howl.*
 
@@ -13358,7 +13358,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 28. An Hwedhlow
 
-**ٱلْقَصَص** · Al-Qasas · a Vekka · 88 gwersow
+ٱلْقَصَص · Al-Qasas · a Vekka · 88 gwersow
 
 *Hwedhlow Moyses yn Ejyp — lath, mamm, ha tyran nag o vynna gweles.*
 
@@ -13722,7 +13722,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 29. An Kevnis
 
-**ٱلْعَنْكَبُوت** · Al-Ankabut · a Vekka · 69 gwersow
+ٱلْعَنْكَبُوت · Al-Ankabut · a Vekka · 69 gwersow
 
 *Chy an kevnis: an wanna a drehevyans, ha perthyans an re usy ow bos provys.*
 
@@ -14010,7 +14010,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 30. An Romanyon
 
-**ٱلرُّوم** · Ar-Rum · a Vekka · 60 gwersow
+ٱلرُّوم · Ar-Rum · a Vekka · 60 gwersow
 
 *An Romanyon fethys — hag adhow bos i ow mos dhe fetha prest. Arwodh y'n istori.*
 
@@ -14262,7 +14262,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 31. Luqman
 
-**لُقْمَان** · Luqman · a Vekka · 34 gwersow
+لُقْمَان · Luqman · a Vekka · 34 gwersow
 
 *Cusul Luqman dhe y vab: na worr cowetha dhe Dhuw, ha kerdh yn uvel.*
 
@@ -14410,7 +14410,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 32. An Pleg
 
-**ٱلسَّجْدَة** · As-Sajdah · a Vekka · 30 gwersow
+ٱلسَّجْدَة · As-Sajdah · a Vekka · 30 gwersow
 
 *An pleg: gwruthyl y'n graddow, ha gwers a-rag an huni yma an grysyas ow codha dhe'n dor.*
 
@@ -14544,7 +14544,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 33. An Geskevysi
 
-**ٱلْأَحْزَاب** · Al-Ahzab · a Vedina · 73 gwersow
+ٱلْأَحْزَاب · Al-Ahzab · a Vedina · 73 gwersow
 
 *An geskevysi orth an kleudh — calonder, teylu an Profus, hag ensampel vew.*
 
@@ -14848,7 +14848,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 34. Sheba
 
-**سَبَأ** · Saba · a Vekka · 54 gwersow
+سَبَأ · Saba · a Vekka · 54 gwersow
 
 *Lowarth Sheba, nowodhow an gogak hag o dyswrys, ha grasyans hag a with benneth dhyworth mos dhe goll.*
 
@@ -15076,7 +15076,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 35. An Dallether
 
-**فَاطِر** · Fatir · a Vekka · 45 gwersow
+فَاطِر · Fatir · a Vekka · 45 gwersow
 
 *Dallether an nevow — eledh gans eskelli, ha ny dheg den vyth poos den aral.*
 
@@ -15268,7 +15268,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 36. Ya-Sin
 
-**يس** · Ya-Sin · a Vekka · 83 gwersow
+يس · Ya-Sin · a Vekka · 83 gwersow
 
 *Ya-Sin: colon an Koran — dinas, dew gannas, ha cres avel ger an Arloedh.*
 
@@ -15612,7 +15612,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 37. An Re Renkys yn Kolovenow
 
-**ٱلصَّافَّات** · As-Saffat · a Vekka · 182 gwersow
+ٱلصَّافَّات · As-Saffat · a Vekka · 182 gwersow
 
 *An re renkys yn kolovenow: prosesyon an nev, ha hwedhel Abraham ha'n aberth.*
 
@@ -16352,7 +16352,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 38. Sad
 
-**ص** · Sad · a Vekka · 88 gwersow
+ص · Sad · a Vekka · 88 gwersow
 
 *Sad: David an breusyas, Solomon ow ry gras, ha kovheans na hol an re usy ow strai.*
 
@@ -16718,7 +16718,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 39. An Torfow
 
-**ٱلزُّمَر** · Az-Zumar · a Vekka · 75 gwersow
+ٱلزُّمَر · Az-Zumar · a Vekka · 75 gwersow
 
 *An torfow owth entra Baradhis yn bagasow — ha gwers a govenek rag an re re wrug drog.*
 
@@ -17030,7 +17030,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 40. An Gevanyas
 
-**غَافِر** · Ghafir · a Vekka · 85 gwersow
+غَافِر · Ghafir · a Vekka · 85 gwersow
 
 *An gevanyas: grysyas yn chy Faraon a gewsis pan o tawes salowha.*
 
@@ -17382,7 +17382,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 41. Detaylys
 
-**فُصِّلَت** · Fussilat · a Vekka · 54 gwersow
+فُصِّلَت · Fussilat · a Vekka · 54 gwersow
 
 *Detaylys: arwodhow displegys, ha bobel a leveris yma aga kolonnow yn-dann godhasow.*
 
@@ -17612,7 +17612,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 42. An Cusul
 
-**ٱلشُّورَىٰ** · Ash-Shura · a Vekka · 53 gwersow
+ٱلشُّورَىٰ · Ash-Shura · a Vekka · 53 gwersow
 
 *Cusul: negys an grysysi yw dyghtys yn aga mysk dre gusul.*
 
@@ -17836,7 +17836,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 43. An Taklow Owr
 
-**ٱلزُّخْرُف** · Az-Zukhruf · a Vekka · 89 gwersow
+ٱلزُّخْرُف · Az-Zukhruf · a Vekka · 89 gwersow
 
 *Taklow owr nag yw parhaus — ha'n Koran gwrys es yn Arabek cler.*
 
@@ -18204,7 +18204,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 44. An Mog
 
-**ٱلدُّخَان** · Ad-Dukhan · a Vekka · 59 gwersow
+ٱلدُّخَان · Ad-Dukhan · a Vekka · 59 gwersow
 
 *An mog a wra cudha an bobel — warn, ha Moyses dannvenys dhe dyran.*
 
@@ -18452,7 +18452,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 45. An Penn-lynyow
 
-**ٱلْجَاثِيَة** · Al-Jathiyah · a Vekka · 37 gwersow
+ٱلْجَاثِيَة · Al-Jathiyah · a Vekka · 37 gwersow
 
 *An kenedhlow ow penn-lynna, pub kemmynieth gelwys dhe hy lyver.*
 
@@ -18612,7 +18612,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 46. An Torr-Tewesow
 
-**ٱلْأَحْقَاف** · Al-Ahqaf · a Vekka · 35 gwersow
+ٱلْأَحْقَاف · Al-Ahqaf · a Vekka · 35 gwersow
 
 *Torr-tewesow Ahqaf, ha mab a leveris, 'Na bregeth dhym a dhasserghyans.'*
 
@@ -18764,7 +18764,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 47. Muhammad
 
-**مُحَمَّد** · Muhammad · a Vedina · 38 gwersow
+مُحَمَّد · Muhammad · a Vedina · 38 gwersow
 
 *Muhammad: an re a grys hag a wra an gwir, hag avon adhewys yn Baradhis.*
 
@@ -18928,7 +18928,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 48. An Trygh
 
-**ٱلْفَتْح** · Al-Fath · a Vedina · 29 gwersow
+ٱلْفَتْح · Al-Fath · a Vedina · 29 gwersow
 
 *Trygh cler res, hag adhow yn-dann an wedhen a lowenhas Duw.*
 
@@ -19056,7 +19056,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 49. An Stevelow
 
-**ٱلْحُجُرَات** · Al-Hujurat · a Vedina · 18 gwersow
+ٱلْحُجُرَات · Al-Hujurat · a Vedina · 18 gwersow
 
 *An stevelow a-berveth: iselhe dha lev, ha na wra goap a vobel a yll bos gwell es ty.*
 
@@ -19140,7 +19140,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 50. Qaf
 
-**ق** · Qaf · a Vekka · 45 gwersow
+ق · Qaf · a Vekka · 45 gwersow
 
 *Qaf: an Koran yw kovheans, ha ny yw nes dhe dhen es an wythien y'n goler.*
 
@@ -19332,7 +19332,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 51. An Gwynsow Dre
 
-**ٱلذَّارِيَات** · Adh-Dhariyat · a Vekka · 60 gwersow
+ٱلذَّارِيَات · Adh-Dhariyat · a Vekka · 60 gwersow
 
 *An gwynsow dre — dre an re a skattr, low bos an adhow gwir.*
 
@@ -19584,7 +19584,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 52. An Menedh
 
-**ٱلطُّور** · At-Tur · a Vekka · 49 gwersow
+ٱلطُّور · At-Tur · a Vekka · 49 gwersow
 
 *An menedh: menedh, lyver skrifys, ha'n chy vysytyes.*
 
@@ -19792,7 +19792,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 53. An Steren
 
-**ٱلنَّجْم** · An-Najm · a Vekka · 62 gwersow
+ٱلنَّجْم · An-Najm · a Vekka · 62 gwersow
 
 *An steren pan sedh — gwelesigeth nag o gow, ha pleg dewetha.*
 
@@ -20054,7 +20054,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 54. An Loer
 
-**ٱلْقَمَر** · Al-Qamar · a Vekka · 55 gwersow
+ٱلْقَمَر · Al-Qamar · a Vekka · 55 gwersow
 
 *An loer rannys avel arwodh — fatell o ow warnow?*
 
@@ -20286,7 +20286,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 55. An Da
 
-**ٱلرَّحْمَٰن** · Ar-Rahman · a Vedina · 78 gwersow
+ٱلرَّحْمَٰن · Ar-Rahman · a Vedina · 78 gwersow
 
 *An Da a dhyskas an Koran — py eus grasow dha Arloedh a wre'why godhevel?*
 
@@ -20610,7 +20610,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 56. An Ansodhadow
 
-**ٱلْوَاقِعَة** · Al-Waqi'ah · a Vekka · 96 gwersow
+ٱلْوَاقِعَة · Al-Waqi'ah · a Vekka · 96 gwersow
 
 *An Ansodhadow na all den vyth godhevel: teyr ganas, ha powes yn-mysk gwedh sidr.*
 
@@ -21006,7 +21006,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 57. An Horn
 
-**ٱلْحَدِيد** · Al-Hadid · a Vedina · 29 gwersow
+ٱلْحَدِيد · Al-Hadid · a Vedina · 29 gwersow
 
 *Horn, dannvenys gans galloes — ha golow a re Duw dhe neb a vynno.*
 
@@ -21134,7 +21134,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 58. An Benyn Pledya
 
-**ٱلْمُجَادِلَة** · Al-Mujadila · a Vedina · 22 gwersow
+ٱلْمُجَادِلَة · Al-Mujadila · a Vedina · 22 gwersow
 
 *An venyn a bledyas: Duw re glewys geryow an huni a dhisput genowgh.*
 
@@ -21234,7 +21234,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 59. An Dhivroans
 
-**ٱلْحَشْر** · Al-Hashr · a Vedina · 24 gwersow
+ٱلْحَشْر · Al-Hashr · a Vedina · 24 gwersow
 
 *Kuntelles an dhivroys — ha pennagenn a dorras teylow treuslys torrys.*
 
@@ -21342,7 +21342,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 60. An Huni Hwithrys
 
-**ٱلْمُمْتَحَنَة** · Al-Mumtahanah · a Vedina · 13 gwersow
+ٱلْمُمْتَحَنَة · Al-Mumtahanah · a Vedina · 13 gwersow
 
 *An venyn hwithrys: pan dheu benynes krysysi avel divroysi, hwithrewgh aga fydh.*
 
@@ -21406,7 +21406,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 61. An Goloven
 
-**ٱلصَّفّ** · As-Saff · a Vedina · 14 gwersow
+ٱلصَّفّ · As-Saff · a Vedina · 14 gwersow
 
 *Renk avel fos tynn — prag a leverowgh an pyth na wrewgh?*
 
@@ -21474,7 +21474,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 62. An Kuntelles
 
-**ٱلْجُمُعَة** · Al-Jumu'ah · a Vedina · 11 gwersow
+ٱلْجُمُعَة · Al-Jumu'ah · a Vedina · 11 gwersow
 
 *Dy'Gwener: gas kenwerth pan vo an galw gwrys, ha perth kov a Dhuw yn fenowgh.*
 
@@ -21530,7 +21530,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 63. An Gowskysi
 
-**ٱلْمُنَافِقُون** · Al-Munafiqun · a Vedina · 11 gwersow
+ٱلْمُنَافِقُون · Al-Munafiqun · a Vedina · 11 gwersow
 
 *An gowskysi a leveris, 'Na dhispettowgh war an re yw gans an Kannas.'*
 
@@ -21586,7 +21586,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 64. An Koll Kemmyn
 
-**ٱلتَّغَابُن** · At-Taghabun · a Vedina · 18 gwersow
+ٱلتَّغَابُن · At-Taghabun · a Vedina · 18 gwersow
 
 *Koll kemmyn ha gwayn kemmyn yn dydh pan vo kolonn gorris y'n golow.*
 
@@ -21670,7 +21670,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 65. An Divors
 
-**ٱلطَّلَاق** · At-Talaq · a Vedina · 12 gwersow
+ٱلطَّلَاق · At-Talaq · a Vedina · 12 gwersow
 
 *Divors gans dignita: gortos, dustuni, ha na wra fordh Duw dhe vos kales.*
 
@@ -21730,7 +21730,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 66. An Difen
 
-**ٱلتَّحْرِيم** · At-Tahrim · a Vedina · 12 gwersow
+ٱلتَّحْرِيم · At-Tahrim · a Vedina · 12 gwersow
 
 *An difen: prag a dhifenowgh an pyth re wrug Duw laghel, ow hwilas plesya?*
 
@@ -21790,7 +21790,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 67. An Sovereneth
 
-**ٱلْمُلْك** · Al-Mulk · a Vekka · 30 gwersow
+ٱلْمُلْك · Al-Mulk · a Vekka · 30 gwersow
 
 *Bennigys yw an Huni yn esa leuv yma an vyghterneth — a wrug mernans ha bewnans dhe'gas prouvya.*
 
@@ -21922,7 +21922,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 68. An Bluv
 
-**ٱلْقَلَم** · Al-Qalam · a Vekka · 52 gwersow
+ٱلْقَلَم · Al-Qalam · a Vekka · 52 gwersow
 
 *Nun. Dre'n bluv ha'n pyth a skrifons — karakter a dhegyans marthys.*
 
@@ -22142,7 +22142,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 69. An Gwir Ansodhadow
 
-**ٱلْحَاقَّة** · Al-Haqqah · a Vekka · 52 gwersow
+ٱلْحَاقَّة · Al-Haqqah · a Vekka · 52 gwersow
 
 *An gwir ansodhadow: dydh y fydh an nor ha'n menedhyow drehevys ha malys.*
 
@@ -22362,7 +22362,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 70. Hynsyow an Pynans
 
-**ٱلْمَعَارِج** · Al-Ma'arij · a Vekka · 44 gwersow
+ٱلْمَعَارِج · Al-Ma'arij · a Vekka · 44 gwersow
 
 *Gris an eledh yn pyn yn dydh a hanter-cans mil bledhen.*
 
@@ -22550,7 +22550,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 71. Noe
 
-**نُوح** · Nuh · a Vekka · 28 gwersow
+نُوح · Nuh · a Vekka · 28 gwersow
 
 *Noe a elwis nos ha dydh, ha bobel a worras aga bysyes yn aga divskoarn.*
 
@@ -22674,7 +22674,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 72. An Jinn
 
-**ٱلْجِنّ** · Al-Jinn · a Vekka · 28 gwersow
+ٱلْجِنّ · Al-Jinn · a Vekka · 28 gwersow
 
 *Bagas a jinn a glewas an Koran hag a dhehwelis avel gwarder dhe aga bobel.*
 
@@ -22798,7 +22798,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 73. An Huni Kelhys
 
-**ٱلْمُزَّمِّل** · Al-Muzzammil · a Vekka · 20 gwersow
+ٱلْمُزَّمِّل · Al-Muzzammil · a Vekka · 20 gwersow
 
 *A ty kelhys yn dha vantel: sav yn pysadow y'n nos, tam le es hanter.*
 
@@ -22890,7 +22890,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 74. An Huni Mantellys
 
-**ٱلْمُدَّثِّر** · Al-Muddaththir · a Vekka · 56 gwersow
+ٱلْمُدَّثِّر · Al-Muddaththir · a Vekka · 56 gwersow
 
 *A ty mantellys: sav ha gwarnya. Meurhe dha Arloedh, ha scodh oll vrynti.*
 
@@ -23126,7 +23126,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 75. An Dasserghyans
 
-**ٱلْقِيَامَة** · Al-Qiyamah · a Vekka · 40 gwersow
+ٱلْقِيَامَة · Al-Qiyamah · a Vekka · 40 gwersow
 
 *An dydh y fydh den dustuni er y bynn y honan, kyn fo y eskysow.*
 
@@ -23298,7 +23298,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 76. Den
 
-**ٱلْإِنْسَان** · Al-Insan · a Vedina · 31 gwersow
+ٱلْإِنْسَان · Al-Insan · a Vedina · 31 gwersow
 
 *Den a veu gwrys yn uskis — ena lewys, ena gesys dhe dhewis an hyns serth.*
 
@@ -23434,7 +23434,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 77. An Re Dannvenys
 
-**ٱلْمُرْسَلَات** · Al-Mursalat · a Vekka · 50 gwersow
+ٱلْمُرْسَلَات · Al-Mursalat · a Vekka · 50 gwersow
 
 *Dre an re dannvenys an eyl wosa y gila — dydh pan na vydhons gesys dhe gewsel.*
 
@@ -23646,7 +23646,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 78. An Nowodhow Bras
 
-**ٱلنَّبَأ** · An-Naba · a Vekka · 40 gwersow
+ٱلنَّبَأ · An-Naba · a Vekka · 40 gwersow
 
 *A-barth py ymons i ow covyn? A-dro dhe'n nowodhow bras a-barth dhodho ymons i ow strivya.*
 
@@ -23818,7 +23818,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 79. An Re a Den yn Mes
 
-**ٱلنَّازِعَات** · An-Nazi'at · a Vekka · 46 gwersow
+ٱلنَّازِعَات · An-Nazi'at · a Vekka · 46 gwersow
 
 *Dre an re a den yn mes yn gres, ha'n re a den yn mes yn es.*
 
@@ -24014,7 +24014,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 80. Ev a Frouthas
 
-**عَبَسَ** · Abasa · a Vekka · 42 gwersow
+عَبَسَ · Abasa · a Vekka · 42 gwersow
 
 *Ev a frouthas ha treylya dhe-ves pan dheuth an dall — dyscans a-barth dhe biw y talvia cows.*
 
@@ -24194,7 +24194,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 81. An Treylyans
 
-**ٱلتَّكْوِير** · At-Takwir · a Vekka · 29 gwersow
+ٱلتَّكْوِير · At-Takwir · a Vekka · 29 gwersow
 
 *Pan vo an howl treylys ha'n steyr ow codha, pub enev a wodhvydh an pyth re bareusis.*
 
@@ -24322,7 +24322,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 82. An Follt
 
-**ٱلْإِنْفِطَار** · Al-Infitar · a Vekka · 19 gwersow
+ٱلْإِنْفِطَار · Al-Infitar · a Vekka · 19 gwersow
 
 *Pan vo an ebron follt, ha'n steyr skattrys, enev a wodhvydh an pyth re dhannvonas a-rag.*
 
@@ -24410,7 +24410,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 83. An Defrowdysi
 
-**ٱلْمُطَفِّفِين** · Al-Mutaffifin · a Vekka · 36 gwersow
+ٱلْمُطَفِّفِين · Al-Mutaffifin · a Vekka · 36 gwersow
 
 *Gwa dhe'n defrowdysi a gemer musur lenwys hag a re berr pan vusurons rag re erel.*
 
@@ -24566,7 +24566,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 84. An Igerans
 
-**ٱلْإِنْشِقَاق** · Al-Inshiqaq · a Vekka · 25 gwersow
+ٱلْإِنْشِقَاق · Al-Inshiqaq · a Vekka · 25 gwersow
 
 *Pan vo an ebron igor ha clewes y Arloedh — avel y tal.*
 
@@ -24680,7 +24680,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 85. An Kuntellow Steyr
 
-**ٱلْبُرُوج** · Al-Buruj · a Vekka · 22 gwersow
+ٱلْبُرُوج · Al-Buruj · a Vekka · 22 gwersow
 
 *Dre an ebron lenwys a guntellow steyr, ha dydh adhewys — pobel an pytt.*
 
@@ -24780,7 +24780,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 86. An Devedhyas Nos
 
-**ٱلطَّارِق** · At-Tariq · a Vekka · 17 gwersow
+ٱلطَّارِق · At-Tariq · a Vekka · 17 gwersow
 
 *Dre an ebron ha'n devedhyas nos: steren drelys, hag enev gans gwithyas.*
 
@@ -24860,7 +24860,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 87. An Ughella
 
-**ٱلْأَعْلَىٰ** · Al-A'la · a Vekka · 19 gwersow
+ٱلْأَعْلَىٰ · Al-A'la · a Vekka · 19 gwersow
 
 *Meurhe hanow dha Arloedh, an Ughella, neb a wrug ha pareusis.*
 
@@ -24948,7 +24948,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 88. An Orghydhyans
 
-**ٱلْغَاشِيَة** · Al-Ghashiyah · a Vekka · 26 gwersow
+ٱلْغَاشِيَة · Al-Ghashiyah · a Vekka · 26 gwersow
 
 *A dheuth an hwarvos orghydhys dhis? Enibow an dydh-na a vydh isel, po splann.*
 
@@ -25064,7 +25064,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 89. An Myttin
 
-**ٱلْفَجْر** · Al-Fajr · a Vekka · 30 gwersow
+ٱلْفَجْر · Al-Fajr · a Vekka · 30 gwersow
 
 *Dre an myttin, ha'n deg nos, ha'n par ha'n anbar.*
 
@@ -25196,7 +25196,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 90. An Dhinas
 
-**ٱلْبَلَد** · Al-Balad · a Vekka · 20 gwersow
+ٱلْبَلَد · Al-Balad · a Vekka · 20 gwersow
 
 *My a le war an dhinas-ma — den gwrys yn calester.*
 
@@ -25288,7 +25288,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 91. An Howl
 
-**ٱلشَّمْس** · Ash-Shams · a Vekka · 15 gwersow
+ٱلشَّمْس · Ash-Shams · a Vekka · 15 gwersow
 
 *Dre an howl ha'y splannder myttin, hag enev ha'n pyth a'n pareusis.*
 
@@ -25360,7 +25360,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 92. An Nos
 
-**ٱللَّيْل** · Al-Layl · a Vekka · 21 gwersow
+ٱللَّيْل · Al-Layl · a Vekka · 21 gwersow
 
 *Dre an nos pan gudh, ha'n dydh pan splann — ri ha dowt a Dhuw.*
 
@@ -25456,7 +25456,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 93. Golow an Myttin
 
-**ٱلضُّحَىٰ** · Ad-Duha · a Vekka · 11 gwersow
+ٱلضُّحَىٰ · Ad-Duha · a Vekka · 11 gwersow
 
 *Dre olow an myttin: ny wrug dha Arloedh dha asa, na nyns yw ev displsys.*
 
@@ -25512,7 +25512,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 94. An Lesans
 
-**ٱلشَّرْح** · Ash-Sharh · a Vekka · 8 gwersow
+ٱلشَّرْح · Ash-Sharh · a Vekka · 8 gwersow
 
 *A ny wrussyn lesa dha vrest, ha drehevel an poos esa ow terri dha geyn?*
 
@@ -25556,7 +25556,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 95. An Vygys
 
-**ٱلتِّين** · At-Tin · a Vekka · 8 gwersow
+ٱلتِّين · At-Tin · a Vekka · 8 gwersow
 
 *Dre an vygys ha'n olew, ha Menedh Sinai, ha'n dhinas salow-ma.*
 
@@ -25600,7 +25600,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 96. An Teyl
 
-**ٱلْعَلَق** · Al-Alaq · a Vekka · 19 gwersow
+ٱلْعَلَق · Al-Alaq · a Vekka · 19 gwersow
 
 *Red, yn hanow dha Arloedh neb a wrug — a wrug den dhyworth teyl.*
 
@@ -25690,7 +25690,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 97. An Decret
 
-**ٱلْقَدْر** · Al-Qadr · a Vekka · 5 gwersow
+ٱلْقَدْر · Al-Qadr · a Vekka · 5 gwersow
 
 *Ny a'n dannvonas y'n Nos Decret — cres yw, bys sevel an myttin.*
 
@@ -25722,7 +25722,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 98. An Prov Cler
 
-**ٱلْبَيِّنَة** · Al-Bayyinah · a Vedina · 8 gwersow
+ٱلْبَيِّنَة · Al-Bayyinah · a Vedina · 8 gwersow
 
 *An dhigrysysi yn mysk pobel an Lyver ha'n re a wordh an imajys ny vedha i ow hedhi.*
 
@@ -25766,7 +25766,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 99. An Dorlens
 
-**ٱلزَّلْزَلَة** · Az-Zalzalah · a Vedina · 8 gwersow
+ٱلزَّلْزَلَة · Az-Zalzalah · a Vedina · 8 gwersow
 
 *Pan vo an nor grysys gans hy grys, ha hy ow tri yn mes hy foosow.*
 
@@ -25810,7 +25810,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 100. An Mergh Bresel
 
-**ٱلْعَادِيَات** · Al-Adiyat · a Vekka · 11 gwersow
+ٱلْعَادِيَات · Al-Adiyat · a Vekka · 11 gwersow
 
 *Dre an mergh bresel ow pantha, ow tewlel ethennow tan, owth omsettya y'n myttin.*
 
@@ -25866,7 +25866,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 101. An Towl Trwm
 
-**ٱلْقَارِعَة** · Al-Qari'ah · a Vekka · 11 gwersow
+ٱلْقَارِعَة · Al-Qari'ah · a Vekka · 11 gwersow
 
 *An towl trwm: dydh y fydh tus avel tykynnow skattrys, menedhyow avel gwlân cribys.*
 
@@ -25922,7 +25922,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 102. An Kesstrif
 
-**ٱلتَّكَاثُر** · At-Takathur · a Vekka · 8 gwersow
+ٱلتَّكَاثُر · At-Takathur · a Vekka · 8 gwersow
 
 *Kesstrif yn cregyans bysek a's tenn dhe-ves, bys y hwrewgh vysytya an bedhow.*
 
@@ -25966,7 +25966,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 103. An Dydh ow Codha
 
-**ٱلْعَصْر** · Al-Asr · a Vekka · 3 gwersow
+ٱلْعَصْر · Al-Asr · a Vekka · 3 gwersow
 
 *Dre an termyn, den yw yn koll — saw an re a grys, a wra an gwir, hag a gusul an gwir ha perthyans.*
 
@@ -25990,7 +25990,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 104. An Dralamor
 
-**ٱلْهُمَزَة** · Al-Humazah · a Vekka · 9 gwersow
+ٱلْهُمَزَة · Al-Humazah · a Vekka · 9 gwersow
 
 *Gwa dhe bub kevrinyas, dralamor, a guntell rychys ha'y niver.*
 
@@ -26038,7 +26038,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 105. An Olifans
 
-**ٱلْفِيل** · Al-Fil · a Vekka · 5 gwersow
+ٱلْفِيل · Al-Fil · a Vekka · 5 gwersow
 
 *A ny welsys fatell wrug dha Arloedh dhe gowetha an olifans?*
 
@@ -26070,7 +26070,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 106. Quraysh
 
-**قُرَيْش** · Quraysh · a Vekka · 4 gwersow
+قُرَيْش · Quraysh · a Vekka · 4 gwersow
 
 *Rag sawder Quraysh — aga vyajyow y'n gwav ha'n hav.*
 
@@ -26098,7 +26098,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 107. An Gweres Kentrevek
 
-**ٱلْمَاعُون** · Al-Ma'un · a Vekka · 7 gwersow
+ٱلْمَاعُون · Al-Ma'un · a Vekka · 7 gwersow
 
 *A welsys an huni a nahas an Varn? Ev yw an huni a herdh dhe-ves an emgewas.*
 
@@ -26138,7 +26138,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 108. An Palster
 
-**ٱلْكَوْثَر** · Al-Kawthar · a Vekka · 3 gwersow
+ٱلْكَوْثَر · Al-Kawthar · a Vekka · 3 gwersow
 
 *Ny re ros palster dhis — ytho pys dhe dha Arloedh hag offra aberth.*
 
@@ -26162,7 +26162,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 109. An Dhigrysysi
 
-**ٱلْكَافِرُون** · Al-Kafirun · a Vekka · 6 gwersow
+ٱلْكَافِرُون · Al-Kafirun · a Vekka · 6 gwersow
 
 *Lavyr: A dhigrysysi, ny wrav vy gordhya an pyth a wordhowgh.*
 
@@ -26198,7 +26198,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 110. An Gweres
 
-**ٱلنَّصْر** · An-Nasr · a Vedina · 3 gwersow
+ٱلنَّصْر · An-Nasr · a Vedina · 3 gwersow
 
 *Pan dheu gweres Duw, ha trygh, ha ty ow gweles tus owth entra an kryjyans yn torfow.*
 
@@ -26222,7 +26222,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 111. An Fiber Balm
 
-**ٱلْمَسَد** · Al-Masad · a Vekka · 5 gwersow
+ٱلْمَسَد · Al-Masad · a Vekka · 5 gwersow
 
 *Bedhes koll diwleuv tas an flam — den a rychys, gwreg a dheg keunow tan.*
 
@@ -26254,7 +26254,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 112. An Burneth
 
-**ٱلْإِخْلَاص** · Al-Ikhlas · a Vekka · 4 gwersow
+ٱلْإِخْلَاص · Al-Ikhlas · a Vekka · 4 gwersow
 
 *Lavyr: Ev yw Duw, Unn. Duw, an Absolut. Ny engynth ev, na nyns yw ev engenys.*
 
@@ -26282,7 +26282,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 113. An Torrdydh
 
-**ٱلْفَلَق** · Al-Falaq · a Vekka · 5 gwersow
+ٱلْفَلَق · Al-Falaq · a Vekka · 5 gwersow
 
 *Lavyr: My a hwil skeus yn Arloedh an torrdydh, dhyworth drog an pyth a wrug.*
 
@@ -26314,7 +26314,7 @@ Mar kwrowgh bos yn stat a anlanheth, glanhewgh agas honan. Mar kwrowgh bos klav,
 
 ## 114. Tus
 
-**ٱلنَّاس** · An-Nas · a Vekka · 6 gwersow
+ٱلنَّاس · An-Nas · a Vekka · 6 gwersow
 
 *Lavyr: My a hwil skeus yn Arloedh an dus, Myghtern an dus, Duw an dus.*
 
