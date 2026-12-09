@@ -4,14 +4,14 @@
 
 Rendered from Robert Tilford's corrected English master (the Locked English Master). Translated by Robert Tilford. © 2026 Robert Tilford.
 
-**د دې نسخې په اړه / About this edition:**
-- **سرچینه**: د رابرټ ټیلفورډ له سم شوي انګلیسي اصل څخه (Locked English Master؛ ۱۱۴ سورتونه / ۶۲۳۶ آیتونه)؛ عربي اصل یې آیت په آیت ورسره ولاړ دی. / From Robert Tilford's corrected English master; the Arabic source stands alongside it, verse by verse.
-- **لاره**: یوازې قرآن. زکات ته هېڅ سلنه نه ورکول کېږي، ځکه قرآن هېڅ سلنه نه ده ورکړې؛ هېڅ حدیث یا تفسیر نه دی ور زیات شوی. / Quran-alone method. Zakat receives no percentage, because the Quran gives none; no hadith or commentary has been added.
-- **ژبه**: معیاري پښتو په خپل فارسي-عربي ليکدود کې، په ساده ژبه چې عادي لوستونکی یې تعقیبولای شي. / Standard Pashto in its Perso-Arabic script, in plain wording a humble reader can follow.
-- **حالت**: Translated by Robert Tilford. © 2026 Robert Tilford.
-- **د AI مرسته**: Prepared with AI assistance from the corrected English master.
-- **لومړۍ ژباړه نه ده**: بشپړې پښتو قرآن ژباړې له پخوا څخه شته. دا لومړۍ ژباړه نه ده؛ دا د قرآن-یوازې لارې ساده-ژبې مسوده ده. / Complete Pashto Qurans already exist; this is NOT a first translation — it is a Quran-alone plain-language draft.
-- **وړیا ورکړل شوې**: دا مسوده وړیا ورکړل شوې؛ کاپيانې، سمونې او ښې نسخې ښه راغلاست دي. / Freely given; copies, corrections, and better versions are welcomed.
+د دې نسخې په اړه / About this edition:
+- سرچینه: د رابرټ ټیلفورډ له سم شوي انګلیسي اصل څخه (Locked English Master؛ ۱۱۴ سورتونه / ۶۲۳۶ آیتونه)؛ عربي اصل یې آیت په آیت ورسره ولاړ دی. / From Robert Tilford's corrected English master; the Arabic source stands alongside it, verse by verse.
+- لاره: یوازې قرآن. زکات ته هېڅ سلنه نه ورکول کېږي، ځکه قرآن هېڅ سلنه نه ده ورکړې؛ هېڅ حدیث یا تفسیر نه دی ور زیات شوی. / Quran-alone method. Zakat receives no percentage, because the Quran gives none; no hadith or commentary has been added.
+- ژبه: معیاري پښتو په خپل فارسي-عربي ليکدود کې، په ساده ژبه چې عادي لوستونکی یې تعقیبولای شي. / Standard Pashto in its Perso-Arabic script, in plain wording a humble reader can follow.
+- حالت: Translated by Robert Tilford. © 2026 Robert Tilford.
+- د AI مرسته: Prepared with AI assistance from the corrected English master.
+- لومړۍ ژباړه نه ده: بشپړې پښتو قرآن ژباړې له پخوا څخه شته. دا لومړۍ ژباړه نه ده؛ دا د قرآن-یوازې لارې ساده-ژبې مسوده ده. / Complete Pashto Qurans already exist; this is NOT a first translation — it is a Quran-alone plain-language draft.
+- وړیا ورکړل شوې: دا مسوده وړیا ورکړل شوې؛ کاپيانې، سمونې او ښې نسخې ښه راغلاست دي. / Freely given; copies, corrections, and better versions are welcomed.
 
 # منځپانګه
 
@@ -138,7 +138,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 1. ٱلْفَاتِحَة
 
-**ٱلْفَاتِحَة** · Al-Fatihah · مکي · 7 آیتونه
+ٱلْفَاتِحَة · Al-Fatihah · مکي · 7 آیتونه
 
 *هغه اووه تکرارېدونکي آیتونه چې هر لمونځ پرانیزي — ستاینه، لارښوونه، او د نړیو له رب سره تړون.*
 
@@ -174,7 +174,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 2. ٱلْبَقَرَة
 
-**ٱلْبَقَرَة** · Al-Baqarah · مدني · 286 آیتونه
+ٱلْبَقَرَة · Al-Baqarah · مدني · 286 آیتونه
 
 *تر ټولو اوږد سورت: قانون، کیسه، او د عرش آیت — د هغې ټولنې لپاره اساسي قانون چې ایمان زده کوي.*
 
@@ -1330,7 +1330,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 3. آلِ عِمْرَان
 
-**آلِ عِمْرَان** · Aal-Imran · مدني · 200 آیتونه
+آلِ عِمْرَان · Aal-Imran · مدني · 200 آیتونه
 
 *د عمران کورنۍ، د مریم زیږون، او د الله د رسۍ په کلکه نیولو غوښتنه.*
 
@@ -2142,7 +2142,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 4. ٱلنِّسَاء
 
-**ٱلنِّسَاء** · An-Nisa · مدني · 176 آیتونه
+ٱلنِّسَاء · An-Nisa · مدني · 176 آیتونه
 
 *حقونه، عدالت، او د ښځو وقار — یو سورت چې د کمزورو او یتیمانو په اړه اندېښمن دی.*
 
@@ -2858,7 +2858,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 5. ٱلْمَائِدَة
 
-**ٱلْمَائِدَة** · Al-Ma'idah · مدني · 120 آیتونه
+ٱلْمَائِدَة · Al-Ma'idah · مدني · 120 آیتونه
 
 *خپور شوی دسترخوان: حلال خواړه، د سوګندونو ساتل، او د هغه څه بشپړول چې مخکې وحیو پیل کړي وو.*
 
@@ -3354,7 +3354,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 6. ٱلْأَنْعَام
 
-**ٱلْأَنْعَام** · Al-An'am · مکي · 165 آیتونه
+ٱلْأَنْعَام · Al-An'am · مکي · 165 آیتونه
 
 *د الله یووالی د اسمانونو، څارویو، او د ابراهیم د رښتیني په لټه کې استدلال شوی دی.*
 
@@ -4026,7 +4026,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 7. ٱلْأَعْرَاف
 
-**ٱلْأَعْرَاف** · Al-A'raf · مکي · 206 آیتونه
+ٱلْأَعْرَاف · Al-A'raf · مکي · 206 آیتونه
 
 *د جنت او اور تر منځ لوړې څوکې — او له آدم څخه تر موسی پورې د پیغمبرانو اوږد بهیر.*
 
@@ -4864,7 +4864,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 8. ٱلْأَنْفَال
 
-**ٱلْأَنْفَال** · Al-Anfal · مدني · 75 آیتونه
+ٱلْأَنْفَال · Al-Anfal · مدني · 75 آیتونه
 
 *غنیمتونه، نظم، او د لومړۍ لویې جګړې وروسته د شخړې اخلاق.*
 
@@ -5176,7 +5176,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 9. ٱلتَّوْبَة
 
-**ٱلتَّوْبَة** · At-Tawbah · مدني · 129 آیتونه
+ٱلتَّوْبَة · At-Tawbah · مدني · 129 آیتونه
 
 *له بسم الله پرته توبه — د منافقانو، تړونونو، او بېرته ګرځېدو په اړه یو سخت سورت.*
 
@@ -5700,7 +5700,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 10. يُونُس
 
-**يُونُس** · Yunus · مکي · 109 آیتونه
+يُونُس · Yunus · مکي · 109 آیتونه
 
 *یونس او هغه خلک چې مخکې له هغه ایمان یې راوړ چې عذاب راغلو — رحم چې په وخت کې راځي.*
 
@@ -6148,7 +6148,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 11. هُود
 
-**هُود** · Hud · مکي · 123 آیتونه
+هُود · Hud · مکي · 123 آیتونه
 
 *هود او وران شوي قومونه: یو خبرداری چې غرور د باد پر وړاندې نه پاتې کېږي.*
 
@@ -6652,7 +6652,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 12. يُوسُف
 
-**يُوسُف** · Yusuf · مکي · 111 آیتونه
+يُوسُف · Yusuf · مکي · 111 آیتونه
 
 *یوسف: تر ټولو ښکلې کیسه — جلاوطني، صبر، او یو بیا یوځای کېدل چې له مخکې لیکل شوی و.*
 
@@ -7108,7 +7108,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 13. ٱلرَّعْد
 
-**ٱلرَّعْد** · Ar-Ra'd · مدني · 43 آیتونه
+ٱلرَّعْد · Ar-Ra'd · مدني · 43 آیتونه
 
 *تندر چې د الله ستاینه کوي — وحي د باران په څېر، او زړونه چې په یادونه کې آرام مومي.*
 
@@ -7294,7 +7294,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 14. إِبْرَاهِيم
 
-**إِبْرَاهِيم** · Ibrahim · مکي · 52 آیتونه
+إِبْرَاهِيم · Ibrahim · مکي · 52 آیتونه
 
 *د ابراهیم دعا د هغه د اولادونو لپاره، او یادونه چې شکر ډالۍ زیاتوي.*
 
@@ -7514,7 +7514,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 15. ٱلْحِجْر
 
-**ٱلْحِجْر** · Al-Hijr · مکي · 99 آیتونه
+ٱلْحِجْر · Al-Hijr · مکي · 99 آیتونه
 
 *د حجر ډبره ښار: یو لنډ مکي خبرداری چې د ډبره اوسېدونکو په کیسه کې نغښتی دی.*
 
@@ -7922,7 +7922,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 16. ٱلنَّحْل
 
-**ٱلنَّحْل** · An-Nahl · مکي · 128 آیتونه
+ٱلنَّحْل · An-Nahl · مکي · 128 آیتونه
 
 *شات، د شاتو ګومبز، او د نښو یو څپرکی په عادي نړۍ کې.*
 
@@ -8448,7 +8448,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 17. ٱلْإِسْرَاء
 
-**ٱلْإِسْرَاء** · Al-Isra · مکي · 111 آیتونه
+ٱلْإِسْرَاء · Al-Isra · مکي · 111 آیتونه
 
 *د مقدس جومات څخه د شپې سفر — او د پټ خنډ آیت.*
 
@@ -8906,7 +8906,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 18. ٱلْكَهْف
 
-**ٱلْكَهْف** · Al-Kahf · مکي · 110 آیتونه
+ٱلْكَهْف · Al-Kahf · مکي · 110 آیتونه
 
 *د غار ملګري، موسی او خضر، ذوالقرنین — درې کیسې د ناهیلیتوب پر وړاندې.*
 
@@ -9358,7 +9358,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 19. مَرْيَم
 
-**مَرْيَم** · Maryam · مکي · 98 آیتونه
+مَرْيَم · Maryam · مکي · 98 آیتونه
 
 *مریم: د نرمۍ یو څپرکی، د خرماو ونه، او یو ماشوم چې په زانګو کې خبرې کوي.*
 
@@ -9764,7 +9764,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 20. طه
 
-**طه** · Ta-Ha · مکي · 135 آیتونه
+طه · Ta-Ha · مکي · 135 آیتونه
 
 *طه: موسی په اور کې، یوه امسا چې مار کېږي، او الله چې ټول اورېدونکی دی.*
 
@@ -10316,7 +10316,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 21. ٱلْأَنْبِيَاء
 
-**ٱلْأَنْبِيَاء** · Al-Anbiya · مکي · 112 آیتونه
+ٱلْأَنْبِيَاء · Al-Anbiya · مکي · 112 آیتونه
 
 *پیغمبران د یوې ټولنې په توګه — هر ملت ته یو خبرداری ورکوونکی لېږل شوی دی، هره کیسه یو رحمت.*
 
@@ -10776,7 +10776,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 22. ٱلْحَجّ
 
-**ٱلْحَجّ** · Al-Hajj · مدني · 78 آیتونه
+ٱلْحَجّ · Al-Hajj · مدني · 78 آیتونه
 
 *حج: مراسم، قرباني، او یو خطبه چې ټول غوښه به راپورته شي.*
 
@@ -11104,7 +11104,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 23. ٱلْمُؤْمِنُون
 
-**ٱلْمُؤْمِنُون** · Al-Mu'minun · مکي · 118 آیتونه
+ٱلْمُؤْمِنُون · Al-Mu'minun · مکي · 118 آیتونه
 
 *هغه مؤمنان چې په عاجزۍ ګرځي، خپل امانتونه ساتي، او جنت وارث کوي.*
 
@@ -11588,7 +11588,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 24. ٱلنُّور
 
-**ٱلنُّور** · An-Nur · مدني · 64 آیتونه
+ٱلنُّور · An-Nur · مدني · 64 آیتونه
 
 *رڼا: الله د اسمانونو او ځمکې رڼا ده — په یوه نېشه کې یو څراغ.*
 
@@ -11856,7 +11856,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 25. ٱلْفُرْقَان
 
-**ٱلْفُرْقَان** · Al-Furqan · مکي · 77 آیتونه
+ٱلْفُرْقَان · Al-Furqan · مکي · 77 آیتونه
 
 *هغه معیار چې حق له باطل څخه جلا کوي، او هغه بنده چې د شپې لمونځ کاوه.*
 
@@ -12178,7 +12178,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 26. ٱلشُّعَرَاء
 
-**ٱلشُّعَرَاء** · Ash-Shu'ara · مکي · 227 آیتونه
+ٱلشُّعَرَاء · Ash-Shu'ara · مکي · 227 آیتونه
 
 *شاعران او د فرعون غرقېدل — د موسی کیسه په اوږده توګه ویل شوې ده.*
 
@@ -13098,7 +13098,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 27. ٱلنَّمْل
 
-**ٱلنَّمْل** · An-Naml · مکي · 93 آیتونه
+ٱلنَّمْل · An-Naml · مکي · 93 آیتونه
 
 *مېږیان، د سلیمان پاچاهي، او یو هدهد چې یوه ملکه یې وموندله چې لمر ته یې عبادت کاوه.*
 
@@ -13484,7 +13484,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 28. ٱلْقَصَص
 
-**ٱلْقَصَص** · Al-Qasas · مکي · 88 آیتونه
+ٱلْقَصَص · Al-Qasas · مکي · 88 آیتونه
 
 *په مصر کې د موسی بیانات — یوه امسا، یوه مور، او یو ظالم چې نه لیدل.*
 
@@ -13848,7 +13848,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 29. ٱلْعَنْكَبُوت
 
-**ٱلْعَنْكَبُوت** · Al-Ankabut · مکي · 69 آیتونه
+ٱلْعَنْكَبُوت · Al-Ankabut · مکي · 69 آیتونه
 
 *د غڼي کور: تر ټولو کمزوری کور، او د هغو کسانو صبر چې ازمېل کېږي.*
 
@@ -14136,7 +14136,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 30. ٱلرُّوم
 
-**ٱلرُّوم** · Ar-Rum · مکي · 60 آیتونه
+ٱلرُّوم · Ar-Rum · مکي · 60 آیتونه
 
 *رومیان ماتې وخوړه — او یوه ژمنه چې دوی به ژر بریالي شي. په تاریخ کې یوه نښه.*
 
@@ -14388,7 +14388,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 31. لُقْمَان
 
-**لُقْمَان** · Luqman · مکي · 34 آیتونه
+لُقْمَان · Luqman · مکي · 34 آیتونه
 
 *خپل زوی ته د لقمان نصیحت: الله ته شریکان مه ټاکئ، او په تواضع سره وګرځئ.*
 
@@ -14536,7 +14536,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 32. ٱلسَّجْدَة
 
-**ٱلسَّجْدَة** · As-Sajdah · مکي · 30 آیتونه
+ٱلسَّجْدَة · As-Sajdah · مکي · 30 آیتونه
 
 *سجده: په پړاوونو کې پیدایښت، او یو آیت چې مؤمن د هغه په وړاندې راپرځېږي.*
 
@@ -14670,7 +14670,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 33. ٱلْأَحْزَاب
 
-**ٱلْأَحْزَاب** · Al-Ahzab · مدني · 73 آیتونه
+ٱلْأَحْزَاب · Al-Ahzab · مدني · 73 آیتونه
 
 *په خندق کې کنفدراسیون — زړورتیا، د پېغمبر کورنۍ، او یو ژوندی مثال.*
 
@@ -14974,7 +14974,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 34. سَبَأ
 
-**سَبَأ** · Saba · مکي · 54 آیتونه
+سَبَأ · Saba · مکي · 54 آیتونه
 
 *د سبا باغ، د هدهد خبر له منځه لاړ، او شکر چې نعمت له ورکېدو څخه ساتي.*
 
@@ -15202,7 +15202,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 35. فَاطِر
 
-**فَاطِر** · Fatir · مکي · 45 آیتونه
+فَاطِر · Fatir · مکي · 45 آیتونه
 
 *د اسمانونو پیداکوونکی — پرښتې په وزرونو سره، او هېڅ بار وړونکی د بل بار نه وړي.*
 
@@ -15394,7 +15394,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 36. يس
 
-**يس** · Ya-Sin · مکي · 83 آیتونه
+يس · Ya-Sin · مکي · 83 آیتونه
 
 *یا سین: د قرآن زړه — یو ښار، دوه رسولان، او سوله د رب د خبرې په توګه.*
 
@@ -15738,7 +15738,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 37. ٱلصَّافَّات
 
-**ٱلصَّافَّات** · As-Saffat · مکي · 182 آیتونه
+ٱلصَّافَّات · As-Saffat · مکي · 182 آیتونه
 
 *هغه کسان چې په قطارونو کې ولاړ دي: یوه اسماني ډله، او د ابراهیم او قربانۍ کیسه.*
 
@@ -16478,7 +16478,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 38. ص
 
-**ص** · Sad · مکي · 88 آیتونه
+ص · Sad · مکي · 88 آیتونه
 
 *صاد: داود قاضي، سلیمان شکر کوونکی، او یوه یادونه چې ګمراهان تعقیب نه کړئ.*
 
@@ -16844,7 +16844,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 39. ٱلزُّمَر
 
-**ٱلزُّمَر** · Az-Zumar · مکي · 75 آیتونه
+ٱلزُّمَر · Az-Zumar · مکي · 75 آیتونه
 
 *ډلې ډلې جنت ته ننوځي — او د هغو کسانو لپاره د هیلې یو آیت چې ظلم یې کړی دی.*
 
@@ -17156,7 +17156,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 40. غَافِر
 
-**غَافِر** · Ghafir · مکي · 85 آیتونه
+غَافِر · Ghafir · مکي · 85 آیتونه
 
 *بخښونکی: د فرعون په کور کې یو مؤمن چې هغه وخت یې خبرې وکړې چې چوپتیا خوندي وه.*
 
@@ -17508,7 +17508,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 41. فُصِّلَت
 
-**فُصِّلَت** · Fussilat · مکي · 54 آیتونه
+فُصِّلَت · Fussilat · مکي · 54 آیتونه
 
 *تفصیل شوی: نښې تشریح شوې، او یو خلک چې ویل یې زموږ زړونه تر پوښونو لاندې دي.*
 
@@ -17738,7 +17738,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 42. ٱلشُّورَىٰ
 
-**ٱلشُّورَىٰ** · Ash-Shura · مکي · 53 آیتونه
+ٱلشُّورَىٰ · Ash-Shura · مکي · 53 آیتونه
 
 *مشوره: د مؤمنانو خبره د دوی په منځ کې په مشورې سره پرېکړه کېږي.*
 
@@ -17962,7 +17962,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 43. ٱلزُّخْرُف
 
-**ٱلزُّخْرُف** · Az-Zukhruf · مکي · 89 آیتونه
+ٱلزُّخْرُف · Az-Zukhruf · مکي · 89 آیتونه
 
 *د سرو زرو زیورات چې نه پاتې کېږي — او قرآن په روښانه عربي کې اسانه شوی دی.*
 
@@ -18330,7 +18330,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 44. ٱلدُّخَان
 
-**ٱلدُّخَان** · Ad-Dukhan · مکي · 59 آیتونه
+ٱلدُّخَان · Ad-Dukhan · مکي · 59 آیتونه
 
 *هغه لوګی چې خلک به پوښي — یو خبرداری، او موسی یوه ظالم ته واستول شو.*
 
@@ -18578,7 +18578,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 45. ٱلْجَاثِيَة
 
-**ٱلْجَاثِيَة** · Al-Jathiyah · مکي · 37 آیتونه
+ٱلْجَاثِيَة · Al-Jathiyah · مکي · 37 آیتونه
 
 *په زنګونو ناست ملتونه، هره ټولنه خپل ریکارډ ته بلل شوې ده.*
 
@@ -18738,7 +18738,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 46. ٱلْأَحْقَاف
 
-**ٱلْأَحْقَاف** · Al-Ahqaf · مکي · 35 آیتونه
+ٱلْأَحْقَاف · Al-Ahqaf · مکي · 35 آیتونه
 
 *د احقاف شګې ډنډونه، او یو زوی چې ویې ویل، ‘ما ته د قیامت په اړه تبلیغ مه کوئ.’*
 
@@ -18890,7 +18890,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 47. مُحَمَّد
 
-**مُحَمَّد** · Muhammad · مدني · 38 آیتونه
+مُحَمَّد · Muhammad · مدني · 38 آیتونه
 
 *محمد: هغه کسان چې ایمان راوړي او سم عمل کوي، او په جنت کې یوه ژمنه شوې سیند.*
 
@@ -19054,7 +19054,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 48. ٱلْفَتْح
 
-**ٱلْفَتْح** · Al-Fath · مدني · 29 آیتونه
+ٱلْفَتْح · Al-Fath · مدني · 29 آیتونه
 
 *یوه روښانه بریا ورکړل شوه، او تر ونې لاندې یوه ژمنه چې الله پرې خوشاله شو.*
 
@@ -19182,7 +19182,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 49. ٱلْحُجُرَات
 
-**ٱلْحُجُرَات** · Al-Hujurat · مدني · 18 آیتونه
+ٱلْحُجُرَات · Al-Hujurat · مدني · 18 آیتونه
 
 *داخلي کوټې: خپل غږ ټیټ کړئ، او په هغه خلکو ملنډې مه وهئ چې کېدای شي له تاسو څخه غوره وي.*
 
@@ -19266,7 +19266,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 50. ق
 
-**ق** · Qaf · مکي · 45 آیتونه
+ق · Qaf · مکي · 45 آیتونه
 
 *قاف: قرآن یوه یادونه ده، او موږ انسان ته د هغه د ستوني رګ څخه نږدې یو.*
 
@@ -19458,7 +19458,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 51. ٱلذَّارِيَات
 
-**ٱلذَّارِيَات** · Adh-Dhariyat · مکي · 60 آیتونه
+ٱلذَّارِيَات · Adh-Dhariyat · مکي · 60 آیتونه
 
 *خپرېدونکي بادونه — د هغو کسانو په واسطه چې خپروي، یو قسم چې ژمنه رښتیا ده.*
 
@@ -19710,7 +19710,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 52. ٱلطُّور
 
-**ٱلطُّور** · At-Tur · مکي · 49 آیتونه
+ٱلطُّور · At-Tur · مکي · 49 آیتونه
 
 *غر: یو غر، یو لیکل شوی کتاب، او هغه کور چې لیدل کېږي.*
 
@@ -19918,7 +19918,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 53. ٱلنَّجْم
 
-**ٱلنَّجْم** · An-Najm · مکي · 62 آیتونه
+ٱلنَّجْم · An-Najm · مکي · 62 آیتونه
 
 *ستوری کله چې لویږي — یو لید چې دروغ یې ونه ویل، او یوه وروستۍ سجده.*
 
@@ -20180,7 +20180,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 54. ٱلْقَمَر
 
-**ٱلْقَمَر** · Al-Qamar · مکي · 55 آیتونه
+ٱلْقَمَر · Al-Qamar · مکي · 55 آیتونه
 
 *سپوږمۍ د یوې نښې په توګه وچاودېده، او تکرار: نو زما خبرداری څنګه وو؟*
 
@@ -20412,7 +20412,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 55. ٱلرَّحْمَٰن
 
-**ٱلرَّحْمَٰن** · Ar-Rahman · مدني · 78 آیتونه
+ٱلرَّحْمَٰن · Ar-Rahman · مدني · 78 آیتونه
 
 *مهربان قرآن ور زده کړ — تاسو به د خپل رب له کومو نعمتونو څخه انکار وکړئ؟*
 
@@ -20736,7 +20736,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 56. ٱلْوَاقِعَة
 
-**ٱلْوَاقِعَة** · Al-Waqi'ah · مکي · 96 آیتونه
+ٱلْوَاقِعَة · Al-Waqi'ah · مکي · 96 آیتونه
 
 *ناگزیر چې هېڅوک ترې انکار نه شي کولی: درې ډلې، او د سدرې ونو په منځ کې ارام.*
 
@@ -21132,7 +21132,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 57. ٱلْحَدِيد
 
-**ٱلْحَدِيد** · Al-Hadid · مدني · 29 آیتونه
+ٱلْحَدِيد · Al-Hadid · مدني · 29 آیتونه
 
 *اوسپنه، په ځواک سره را ښکته شوې — او یوه رڼا چې الله هغه چا ته ورکوي چې وغواړي.*
 
@@ -21260,7 +21260,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 58. ٱلْمُجَادِلَة
 
-**ٱلْمُجَادِلَة** · Al-Mujadila · مدني · 22 آیتونه
+ٱلْمُجَادِلَة · Al-Mujadila · مدني · 22 آیتونه
 
 *هغه ښځه چې عریضه یې وکړه: الله د هغې خبرې اورېدلي دي چې له تاسو سره شخړه کوي.*
 
@@ -21360,7 +21360,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 59. ٱلْحَشْر
 
-**ٱلْحَشْر** · Al-Hashr · مدني · 24 آیتونه
+ٱلْحَشْر · Al-Hashr · مدني · 24 آیتونه
 
 *د جلاوطنو راټولېدل — او یو څپرکی چې د یوه مات شوي تړون اړیکې یې پرې کړې.*
 
@@ -21468,7 +21468,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 60. ٱلْمُمْتَحَنَة
 
-**ٱلْمُمْتَحَنَة** · Al-Mumtahanah · مدني · 13 آیتونه
+ٱلْمُمْتَحَنَة · Al-Mumtahanah · مدني · 13 آیتونه
 
 *ازمويل شوې ښځه: کله چې مؤمنې ښځې د کډوالو په توګه راشي، د دوی ایمان وازمایئ.*
 
@@ -21532,7 +21532,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 61. ٱلصَّفّ
 
-**ٱلصَّفّ** · As-Saff · مدني · 14 آیتونه
+ٱلصَّفّ · As-Saff · مدني · 14 آیتونه
 
 *یو صف لکه یو کلک دېوال — ولې تاسو هغه څه وایئ چې نه کوئ؟*
 
@@ -21600,7 +21600,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 62. ٱلْجُمُعَة
 
-**ٱلْجُمُعَة** · Al-Jumu'ah · مدني · 11 آیتونه
+ٱلْجُمُعَة · Al-Jumu'ah · مدني · 11 آیتونه
 
 *جمعه: کله چې اواز وشي سوداګري پرېږدئ، او الله ډېر یاد کړئ.*
 
@@ -21656,7 +21656,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 63. ٱلْمُنَافِقُون
 
-**ٱلْمُنَافِقُون** · Al-Munafiqun · مدني · 11 آیتونه
+ٱلْمُنَافِقُون · Al-Munafiqun · مدني · 11 آیتونه
 
 *هغه منافقان چې ویې ویل، ‘په هغو کسانو مه لګوئ چې له رسول سره دي.’*
 
@@ -21712,7 +21712,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 64. ٱلتَّغَابُن
 
-**ٱلتَّغَابُن** · At-Taghabun · مدني · 18 آیتونه
+ٱلتَّغَابُن · At-Taghabun · مدني · 18 آیتونه
 
 *دوه اړخیز تاوان او ګټه په هغه ورځ چې زړونه خلاص شي.*
 
@@ -21796,7 +21796,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 65. ٱلطَّلَاق
 
-**ٱلطَّلَاق** · At-Talaq · مدني · 12 آیتونه
+ٱلطَّلَاق · At-Talaq · مدني · 12 آیتونه
 
 *په وقار سره طلاق: انتظار وکړئ، شاهدي ورکړئ، او د الله لاره سخته مه کوئ.*
 
@@ -21856,7 +21856,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 66. ٱلتَّحْرِيم
 
-**ٱلتَّحْرِيم** · At-Tahrim · مدني · 12 آیتونه
+ٱلتَّحْرِيم · At-Tahrim · مدني · 12 آیتونه
 
 *منع کېدل: ولې تاسو هغه څه منع کوئ چې الله حلال کړي دي، د خوشالۍ په لټه؟*
 
@@ -21916,7 +21916,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 67. ٱلْمُلْك
 
-**ٱلْمُلْك** · Al-Mulk · مکي · 30 آیتونه
+ٱلْمُلْك · Al-Mulk · مکي · 30 آیتونه
 
 *مبارک هغه چې په لاس کې یې بادشاهي ده — چې مرګ او ژوند یې پیدا کړل تر څو تاسو وازمایي.*
 
@@ -22048,7 +22048,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 68. ٱلْقَلَم
 
-**ٱلْقَلَم** · Al-Qalam · مکي · 52 آیتونه
+ٱلْقَلَم · Al-Qalam · مکي · 52 آیتونه
 
 *نون. په قلم او هغه څه چې دوی لیکي — د لوی برداشت یو شخصیت.*
 
@@ -22268,7 +22268,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 69. ٱلْحَاقَّة
 
-**ٱلْحَاقَّة** · Al-Haqqah · مکي · 52 آیتونه
+ٱلْحَاقَّة · Al-Haqqah · مکي · 52 آیتونه
 
 *ناگزیر حقیقت: یوه ورځ ځمکه او غرونه پورته شي او مات شي.*
 
@@ -22488,7 +22488,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 70. ٱلْمَعَارِج
 
-**ٱلْمَعَارِج** · Al-Ma'arij · مکي · 44 آیتونه
+ٱلْمَعَارِج · Al-Ma'arij · مکي · 44 آیتونه
 
 *یوه زینه چې پرښتې په هغه د پنځوس زرو کلونو په ورځ پورته کېږي.*
 
@@ -22676,7 +22676,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 71. نُوح
 
-**نُوح** · Nuh · مکي · 28 آیتونه
+نُوح · Nuh · مکي · 28 آیتونه
 
 *نوح چې شپه او ورځ یې بلنه ورکړه، او یو قوم چې خپلې ګوتې یې په خپلو غوږونو کې کېښودې.*
 
@@ -22800,7 +22800,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 72. ٱلْجِنّ
 
-**ٱلْجِنّ** · Al-Jinn · مکي · 28 آیتونه
+ٱلْجِنّ · Al-Jinn · مکي · 28 آیتونه
 
 *د جنو یوه ډله چې قرآن یې واورېد او خپلو خلکو ته د خبرداری ورکوونکو په توګه بېرته لاړه.*
 
@@ -22924,7 +22924,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 73. ٱلْمُزَّمِّل
 
-**ٱلْمُزَّمِّل** · Al-Muzzammil · مکي · 20 آیتونه
+ٱلْمُزَّمِّل · Al-Muzzammil · مکي · 20 آیتونه
 
 *ای په خپل پوښ کې نغښتيه: د شپې په لمونځ کې ودریږه، له نیمایي څخه لږ لږ.*
 
@@ -23016,7 +23016,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 74. ٱلْمُدَّثِّر
 
-**ٱلْمُدَّثِّر** · Al-Muddaththir · مکي · 56 آیتونه
+ٱلْمُدَّثِّر · Al-Muddaththir · مکي · 56 آیتونه
 
 *ای په پوښ کې نغښتيه: پورته شه او خبرداری ورکړه. خپل رب لوی کړئ، او له ټولو ناپاکیو څخه ډډه وکړئ.*
 
@@ -23252,7 +23252,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 75. ٱلْقِيَامَة
 
-**ٱلْقِيَامَة** · Al-Qiyamah · مکي · 40 آیتونه
+ٱلْقِيَامَة · Al-Qiyamah · مکي · 40 آیتونه
 
 *هغه ورځ چې انسان به د ځان په ضد شاهد وي، که څه هم هغه خپل عذرونه وړاندې کړي.*
 
@@ -23424,7 +23424,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 76. ٱلْإِنْسَان
 
-**ٱلْإِنْسَان** · Al-Insan · مدني · 31 آیتونه
+ٱلْإِنْسَان · Al-Insan · مدني · 31 آیتونه
 
 *انسان په بېړه کې پیدا شو — بیا هدایت شو، بیا د سختې لارې غوره کولو ته پرېښودل شو.*
 
@@ -23560,7 +23560,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 77. ٱلْمُرْسَلَات
 
-**ٱلْمُرْسَلَات** · Al-Mursalat · مکي · 50 آیتونه
+ٱلْمُرْسَلَات · Al-Mursalat · مکي · 50 آیتونه
 
 *د هغو په واسطه چې په پرله پسې توګه استول شوي دي — یوه ورځ چې دوی ته به د خبرو اجازه ورنه کړل شي.*
 
@@ -23772,7 +23772,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 78. ٱلنَّبَأ
 
-**ٱلنَّبَأ** · An-Naba · مکي · 40 آیتونه
+ٱلنَّبَأ · An-Naba · مکي · 40 آیتونه
 
 *د څه په اړه دوی پوښتنه کوي؟ د لوی خبر په اړه، چې دوی په هغه کې اختلاف کوي.*
 
@@ -23944,7 +23944,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 79. ٱلنَّازِعَات
 
-**ٱلنَّازِعَات** · An-Nazi'at · مکي · 46 آیتونه
+ٱلنَّازِعَات · An-Nazi'at · مکي · 46 آیتونه
 
 *د هغو په واسطه چې په زور سره راولي، او هغه چې په نرمۍ سره راولي.*
 
@@ -24140,7 +24140,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 80. عَبَسَ
 
-**عَبَسَ** · Abasa · مکي · 42 آیتونه
+عَبَسَ · Abasa · مکي · 42 آیتونه
 
 *هغه مخ تریو کړ او مخ یې واړاوه کله چې ړوند سړی راغی — یو درس چې څوک د پاملرنې وړ دی.*
 
@@ -24320,7 +24320,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 81. ٱلتَّكْوِير
 
-**ٱلتَّكْوِير** · At-Takwir · مکي · 29 آیتونه
+ٱلتَّكْوِير · At-Takwir · مکي · 29 آیتونه
 
 *کله چې لمر وغورځول شي او ستوري را ولویږي، هر روح به پوه شي چې هغه څه چمتو کړي دي.*
 
@@ -24448,7 +24448,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 82. ٱلْإِنْفِطَار
 
-**ٱلْإِنْفِطَار** · Al-Infitar · مکي · 19 آیتونه
+ٱلْإِنْفِطَار · Al-Infitar · مکي · 19 آیتونه
 
 *کله چې اسمان وټوټه شي، او ستوري وشیندل شي، یو روح به پوه شي چې هغه څه مخکې استولي دي.*
 
@@ -24536,7 +24536,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 83. ٱلْمُطَفِّفِين
 
-**ٱلْمُطَفِّفِين** · Al-Mutaffifin · مکي · 36 آیتونه
+ٱلْمُطَفِّفِين · Al-Mutaffifin · مکي · 36 آیتونه
 
 *دروغجنو ته افسوس چې بشپړه اندازه اخلي او لنډ ورکوي کله چې دوی د نورو لپاره اندازه کوي.*
 
@@ -24692,7 +24692,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 84. ٱلْإِنْشِقَاق
 
-**ٱلْإِنْشِقَاق** · Al-Inshiqaq · مکي · 25 آیتونه
+ٱلْإِنْشِقَاق · Al-Inshiqaq · مکي · 25 آیتونه
 
 *کله چې اسمان وچاودېږي او خپل رب واوري — لکه څنګه چې هغه باید وکړي.*
 
@@ -24806,7 +24806,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 85. ٱلْبُرُوج
 
-**ٱلْبُرُوج** · Al-Buruj · مکي · 22 آیتونه
+ٱلْبُرُوج · Al-Buruj · مکي · 22 آیتونه
 
 *د برجو څخه ډک اسمان، او یوه وعده شوې ورځ — د کندې خلک.*
 
@@ -24906,7 +24906,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 86. ٱلطَّارِق
 
-**ٱلطَّارِق** · At-Tariq · مکي · 17 آیتونه
+ٱلطَّارِق · At-Tariq · مکي · 17 آیتونه
 
 *په اسمان او د شپې راتلوونکي: یو سوری کوونکی ستوری، او یو روح چې ساتونکی لري.*
 
@@ -24986,7 +24986,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 87. ٱلْأَعْلَىٰ
 
-**ٱلْأَعْلَىٰ** · Al-A'la · مکي · 19 آیتونه
+ٱلْأَعْلَىٰ · Al-A'la · مکي · 19 آیتونه
 
 *د خپل رب، تر ټولو لوړ، نوم وستایئ، چې پیدا یې کړل او تناسب یې ورکړ.*
 
@@ -25074,7 +25074,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 88. ٱلْغَاشِيَة
 
-**ٱلْغَاشِيَة** · Al-Ghashiyah · مکي · 26 آیتونه
+ٱلْغَاشِيَة · Al-Ghashiyah · مکي · 26 آیتونه
 
 *ایا برلاسې پېښه تاسو ته رسېدلې ده؟ هغه ورځ مخونه به ښکته وي، یا روښانه.*
 
@@ -25190,7 +25190,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 89. ٱلْفَجْر
 
-**ٱلْفَجْر** · Al-Fajr · مکي · 30 آیتونه
+ٱلْفَجْر · Al-Fajr · مکي · 30 آیتونه
 
 *په سهار، او په لسو شپو، او په جفت او طاق.*
 
@@ -25322,7 +25322,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 90. ٱلْبَلَد
 
-**ٱلْبَلَد** · Al-Balad · مکي · 20 آیتونه
+ٱلْبَلَد · Al-Balad · مکي · 20 آیتونه
 
 *زه په دې ښار قسم خورم — یو انسان چې په سخته کې پیدا شوی دی.*
 
@@ -25414,7 +25414,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 91. ٱلشَّمْس
 
-**ٱلشَّمْس** · Ash-Shams · مکي · 15 آیتونه
+ٱلشَّمْس · Ash-Shams · مکي · 15 آیتونه
 
 *په لمر او د هغه د سهار ځلا، او یو روح او هغه څه چې هغه ته یې تناسب ورکړ.*
 
@@ -25486,7 +25486,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 92. ٱللَّيْل
 
-**ٱللَّيْل** · Al-Layl · مکي · 21 آیتونه
+ٱللَّيْل · Al-Layl · مکي · 21 آیتونه
 
 *په شپې کله چې هغه پوښي، او په ورځ کله چې هغه ځلېږي — ورکول او د الله شعور.*
 
@@ -25582,7 +25582,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 93. ٱلضُّحَىٰ
 
-**ٱلضُّحَىٰ** · Ad-Duha · مکي · 11 آیتونه
+ٱلضُّحَىٰ · Ad-Duha · مکي · 11 آیتونه
 
 *په سهار رڼا: ستاسو رب تاسو نه یاست پرېښي، او نه هغه ناراضه دی.*
 
@@ -25638,7 +25638,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 94. ٱلشَّرْح
 
-**ٱلشَّرْح** · Ash-Sharh · مکي · 8 آیتونه
+ٱلشَّرْح · Ash-Sharh · مکي · 8 آیتونه
 
 *ایا موږ ستاسو سینه پراخه نه کړه، او هغه بار مو پورته کړ چې ستاسو ملا یې ماتوله؟*
 
@@ -25682,7 +25682,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 95. ٱلتِّين
 
-**ٱلتِّين** · At-Tin · مکي · 8 آیتونه
+ٱلتِّين · At-Tin · مکي · 8 آیتونه
 
 *په انځر او زیتون، او د سینا غره، او دې خوندي ښار.*
 
@@ -25726,7 +25726,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 96. ٱلْعَلَق
 
-**ٱلْعَلَق** · Al-Alaq · مکي · 19 آیتونه
+ٱلْعَلَق · Al-Alaq · مکي · 19 آیتونه
 
 *ولوله، د خپل رب په نوم چې پیدا یې کړل — انسان یې له یوې ګوټې څخه پیدا کړ.*
 
@@ -25816,7 +25816,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 97. ٱلْقَدْر
 
-**ٱلْقَدْر** · Al-Qadr · مکي · 5 آیتونه
+ٱلْقَدْر · Al-Qadr · مکي · 5 آیتونه
 
 *موږ هغه د قدر په شپه را ښکته کړ — هغه سلامتیا ده، تر سهار ختلو پورې.*
 
@@ -25848,7 +25848,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 98. ٱلْبَيِّنَة
 
-**ٱلْبَيِّنَة** · Al-Bayyinah · مدني · 8 آیتونه
+ٱلْبَيِّنَة · Al-Bayyinah · مدني · 8 آیتونه
 
 *هغه کسان چې د کتاب له خلکو او مشرکانو څخه کفر کوي د درېدو نه وو.*
 
@@ -25892,7 +25892,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 99. ٱلزَّلْزَلَة
 
-**ٱلزَّلْزَلَة** · Az-Zalzalah · مدني · 8 آیتونه
+ٱلزَّلْزَلَة · Az-Zalzalah · مدني · 8 آیتونه
 
 *کله چې ځمکه په خپله لړزه ولړزول شي، او هغه خپل بارونه راولي.*
 
@@ -25936,7 +25936,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 100. ٱلْعَادِيَات
 
-**ٱلْعَادِيَات** · Al-Adiyat · مکي · 11 آیتونه
+ٱلْعَادِيَات · Al-Adiyat · مکي · 11 آیتونه
 
 *د هغو چارجرانو په واسطه چې ساه اخلي، چمکونه وهي، په سهار برید کوي.*
 
@@ -25992,7 +25992,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 101. ٱلْقَارِعَة
 
-**ٱلْقَارِعَة** · Al-Qari'ah · مکي · 11 آیتونه
+ٱلْقَارِعَة · Al-Qari'ah · مکي · 11 آیتونه
 
 *وهونکی ناورین: یوه ورځ چې خلک د ویشل شویو پتنګانو په څېر دي، غرونه د وښل شوې وړۍ په څېر.*
 
@@ -26048,7 +26048,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 102. ٱلتَّكَاثُر
 
-**ٱلتَّكَاثُر** · At-Takathur · مکي · 8 آیتونه
+ٱلتَّكَاثُر · At-Takathur · مکي · 8 آیتونه
 
 *په دنیوي زیاتو کې سیالي تاسو بوختوي، تر هغه چې تاسو قبرونو ته ورشئ.*
 
@@ -26092,7 +26092,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 103. ٱلْعَصْر
 
-**ٱلْعَصْر** · Al-Asr · مکي · 3 آیتونه
+ٱلْعَصْر · Al-Asr · مکي · 3 آیتونه
 
 *په وخت، انسان په تاوان کې دی — پرته له هغو کسانو څخه چې ایمان راوړي، سم کار کوي، او حق او صبر ته نصیحت کوي.*
 
@@ -26116,7 +26116,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 104. ٱلْهُمَزَة
 
-**ٱلْهُمَزَة** · Al-Humazah · مکي · 9 آیتونه
+ٱلْهُمَزَة · Al-Humazah · مکي · 9 آیتونه
 
 *هر شا خبرې کوونکي، بدنام کوونکي ته افسوس، چې شتمني راټولوي او شمېري یې.*
 
@@ -26164,7 +26164,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 105. ٱلْفِيل
 
-**ٱلْفِيل** · Al-Fil · مکي · 5 آیتونه
+ٱلْفِيل · Al-Fil · مکي · 5 آیتونه
 
 *ایا تاسو نه دي لیدلي چې ستاسو رب د فیل له ملګرو سره څنګه چلند وکړ؟*
 
@@ -26196,7 +26196,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 106. قُرَيْش
 
-**قُرَيْش** · Quraysh · مکي · 4 آیتونه
+قُرَيْش · Quraysh · مکي · 4 آیتونه
 
 *د قریشو د امنیت لپاره — د دوی سفرونه په ژمي او اوړي کې.*
 
@@ -26224,7 +26224,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 107. ٱلْمَاعُون
 
-**ٱلْمَاعُون** · Al-Ma'un · مکي · 7 آیتونه
+ٱلْمَاعُون · Al-Ma'un · مکي · 7 آیتونه
 
 *ایا تاسو هغه څوک لیدلی دی چې قضاوت ردوي؟ دا هغه دی چې یتیم لېرې کوي.*
 
@@ -26264,7 +26264,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 108. ٱلْكَوْثَر
 
-**ٱلْكَوْثَر** · Al-Kawthar · مکي · 3 آیتونه
+ٱلْكَوْثَر · Al-Kawthar · مکي · 3 آیتونه
 
 *موږ تاسو ته پرېماني درکړې ده — نو خپل رب ته لمونځ وکړئ او قرباني وکړئ.*
 
@@ -26288,7 +26288,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 109. ٱلْكَافِرُون
 
-**ٱلْكَافِرُون** · Al-Kafirun · مکي · 6 آیتونه
+ٱلْكَافِرُون · Al-Kafirun · مکي · 6 آیتونه
 
 *ووایه: ای کافرانو، زه هغه څه نه عبادت کوم چې تاسو یې عبادت کوئ.*
 
@@ -26324,7 +26324,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 110. ٱلنَّصْر
 
-**ٱلنَّصْر** · An-Nasr · مدني · 3 آیتونه
+ٱلنَّصْر · An-Nasr · مدني · 3 آیتونه
 
 *کله چې د الله مرسته راشي، او بریا، او تاسو خلک وینئ چې په ډلو کې دین ته ننوځي.*
 
@@ -26348,7 +26348,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 111. ٱلْمَسَد
 
-**ٱلْمَسَد** · Al-Masad · مکي · 5 آیتونه
+ٱلْمَسَد · Al-Masad · مکي · 5 آیتونه
 
 *د لمبې د پلار لاسونه دې هلاک شي — یو شتمن سړی، یوه ښځه چې لرګي وړي.*
 
@@ -26380,7 +26380,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 112. ٱلْإِخْلَاص
 
-**ٱلْإِخْلَاص** · Al-Ikhlas · مکي · 4 آیتونه
+ٱلْإِخْلَاص · Al-Ikhlas · مکي · 4 آیتونه
 
 *ووایه: هغه الله دی، یو. الله، مطلق. هغه نه زیږوي، او نه هغه زیږول شوی دی.*
 
@@ -26408,7 +26408,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 113. ٱلْفَلَق
 
-**ٱلْفَلَق** · Al-Falaq · مکي · 5 آیتونه
+ٱلْفَلَق · Al-Falaq · مکي · 5 آیتونه
 
 *ووایه: زه د سهار په رب کې پناه اخلم، د هغه څه له بدۍ څخه چې هغه پیدا کړل.*
 
@@ -26440,7 +26440,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 ## 114. ٱلنَّاس
 
-**ٱلنَّاس** · An-Nas · مکي · 6 آیتونه
+ٱلنَّاس · An-Nas · مکي · 6 آیتونه
 
 *ووایه: زه د انسانیت په رب کې پناه اخلم، د انسانیت پاچا، د انسانیت الله.*
 
