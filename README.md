@@ -2,7 +2,7 @@
 
 **By Robert Tilford (Hays, Kansas).**
 
-The complete published Ayah Companion Quran translation collection: the Quran-alone English source — 114 chapters, 6,236 verses, audited and corrected — and 33 daughter translations made from it. Every translation in this collection was published and byte-verified on the author's archive.org shelf before being gathered here.
+The Ayah Companion Quran translation collection, gathered here by its author: the Quran-alone English source — 114 chapters, 6,236 verses, audited and corrected — and the daughter translations made from it. These translations stand as the author's own published works, by his ruling of 18 November 2026. The release record is stated plainly, in the same breath: of the 235 books carried through the release run of 4 December 2026, 196 were released and byte-verified on the author's archive.org shelf before being gathered here; 39 were held back pending their checks, and 9 more rode no release batch as named exceptions. The held and exception books stand in this collection as manuscripts, and no release-verified status is claimed for them.
 
 ## The 34 translations
 
@@ -43,7 +43,7 @@ The complete published Ayah Companion Quran translation collection: the Quran-al
 | 33 | Vietnamese | [translations/vietnamese/](translations/vietnamese/) | `ayah-companion-tilford-vietnamese-manuscript` |
 | 34 | Welsh (Cymraeg, dedicated to Dr. Laura Jones) | [translations/welsh/](translations/welsh/) | `ayah-companion-tilford-welsh-manuscript` |
 
-Each folder holds the files as published on archive.org: the manuscript (Markdown), the print PDF, and where published, the observations and manifest files.
+Each folder holds the book's files as they stand: the manuscript (Markdown), the print PDF, and, where published, the observations and manifest files.
 
 ## Rights
 
