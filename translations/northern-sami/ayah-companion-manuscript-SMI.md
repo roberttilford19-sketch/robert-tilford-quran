@@ -1,13 +1,13 @@
 # Ayah Companion
 
-**Davvisámegiel jorgalus Koraanas
+Davvisámegiel jorgalus Koraanas
 *Translated from Robert Tilford's corrected English manuscript. Translated by Robert Tilford. © 2026 Robert Tilford.*
 
 ---
 
 ## 1. Rahpan
 
-**ٱلْفَاتِحَة** · Al-Fatihah · Mekka · 7 vázza
+ٱلْفَاتِحَة · Al-Fatihah · Mekka · 7 vázza
 
 *Čieža geardduhuvvon vázza mat rahpet juohke rohkosa — rámmádus, bagadeapmi ja lohpádus máilmmiid Hearráin.*
 
@@ -43,7 +43,7 @@
 
 ## 2. Vuoksa
 
-**ٱلْبَقَرَة** · Al-Baqarah · Medina · 286 vázza
+ٱلْبَقَرَة · Al-Baqarah · Medina · 286 vázza
 
 *Guhkimus kapihttal: láhka, muitalusat ja Truovnnu vázza — vuođđoláhka servodahkii mii oahppá jáhkkit.*
 
@@ -1197,7 +1197,7 @@
 
 ## 3. Imrana bearraš
 
-**آلِ عِمْرَان** · Aal-Imran · Medina · 200 vázza
+آلِ عِمْرَان · Aal-Imran · Medina · 200 vázza
 
 *Imrana bearraš, Marija riegádeapmi ja bovdehus doallat seaguhuvvon oktasaš Ipmila láidnui.*
 
@@ -2006,7 +2006,7 @@
 يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱصْبِرُوا۟ وَصَابِرُوا۟ وَرَابِطُوا۟ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُفْلِحُونَ
 
 ## 4. Nissonat
-**ٱلنِّسَاء** · An-Nisa · medinalaš · 176 vearsat
+ٱلنِّسَاء · An-Nisa · medinalaš · 176 vearsat
 
 *Rievttit, vuoiggalašvuohta ja nissoniid árvu — kapihttal mii gieđahallá heajuid ja oarbásiid.*
 
@@ -2720,7 +2720,7 @@
 
 ---
 ## 5. Beavdi
-**ٱلْمَائِدَة** · Al-Ma'idah · medinalaš · 120 vearsat
+ٱلْمَائِدَة · Al-Ma'idah · medinalaš · 120 vearsat
 
 *Soahpamušat, lobálaš borramušat ja vuoiggalašvuohta — kapihttal mii gieđahallá Ipmila lágaid olbmuide.*
 
@@ -3212,7 +3212,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ---
 ## 6. Šibit
-**ٱلْأَنْعَام** · Al-An'am · mekkalaš · 165 vearsat
+ٱلْأَنْعَام · Al-An'am · mekkalaš · 165 vearsat
 
 *Ipmila fápmu ja vuoiggalašvuohta — kapihttal mii gieđahallá Ipmila mearkkaid ja áirasiid sániid.*
 
@@ -3884,7 +3884,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 7. Bajildagat
 
-**ٱلْأَعْرَاف** · Bajildagat · Mekkas · 206 vázza
+ٱلْأَعْرَاف · Bajildagat · Mekkas · 206 vázza
 
 *Bajildagat Gárdina ja Dolla gaskkas — ja profehtaid guhkes ráidu Ádamis Mosesii rádjai.*
 
@@ -4720,7 +4720,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 8. Soađisáalis
 
-**ٱلْأَنْفَال** · Soađisáalis · Medinas · 75 vázza
+ٱلْأَنْفَال · Soađisáalis · Medinas · 75 vázza
 
 *Sáalis, discipilna ja soađi vuoigatvuohta vuosttaš stuorra soađi maŋŋel.*
 
@@ -5030,7 +5030,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 9. Máhccan
 
-**ٱلتَّوْبَة** · Máhccan · Medinas · 129 vázza
+ٱلتَّوْبَة · Máhccan · Medinas · 129 vázza
 
 *Máhccan basmala haga — garra kapihttal biehttaleami, soahpamušaid ja ruovttoluotta máhcama birra.*
 
@@ -5552,7 +5552,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 10. Jonas
 
-**يُونُس** · Jonas · Mekkas · 109 vázza
+يُونُس · Jonas · Mekkas · 109 vázza
 
 *Jonas ja álbmot gii jákkii ovdal go ránggáštus gahčai — árpmu mii boahtá áigái.*
 
@@ -5998,7 +5998,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 11. Hud
 
-**هُود** · Hud · Mekkalaš · 123 cealkaga
+هُود · Hud · Mekkalaš · 123 cealkaga
 
 *Hud ja duššaduvvon álbmogat: váruheapmi ahte allavuohta ii leat guhkit go biegga.*
 
@@ -6502,7 +6502,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 12. Josef
 
-**يُوسُف** · Yusuf · Mekkalaš · 111 cealkaga
+يُوسُف · Yusuf · Mekkalaš · 111 cealkaga
 
 *Josef: čáppamus muitalusain — eretolmmošvuohta, gierdin, ja ođđaseapmi mii lei čállojuvvon ovdal.*
 
@@ -6958,7 +6958,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 13. Dillit
 
-**ٱلرَّعْد** · Ar-Ra'd · Medinalaš · 43 cealkaga
+ٱلرَّعْد · Ar-Ra'd · Medinalaš · 43 cealkaga
 
 *Dillit mii rámida Ipmil — almmustahttin nugo arvi, ja vaimmu mat gávdnet dorvvastaga muittuheamis.*
 
@@ -7144,7 +7144,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 14. Abraham
 
-**إِبْرَاهِيم** · Ibrahim · Mekkalaš · 52 cealkaga
+إِبْرَاهِيم · Ibrahim · Mekkalaš · 52 cealkaga
 
 *Abrahama rohkos su mánáid ovddas, ja muittuheapmi ahte giitevašvuohta lasiha attáldaga.*
 
@@ -7364,7 +7364,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 15. Geađgeávnnas
 
-**ٱلْحِجْر** · Al-Hijr · Mekkalaš · 99 cealkaga
+ٱلْحِجْر · Al-Hijr · Mekkalaš · 99 cealkaga
 
 *Hijra geađgegávpot: čoahkis mekkalaš váruheapmi geađgeássiid muitalusain.*
 
@@ -7772,7 +7772,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 16. Meaddu
 
-**ٱلنَّحْل** · An-Nahl · Mekkalaš · 128 cealkaga
+ٱلنَّحْل · An-Nahl · Mekkalaš · 128 cealkaga
 
 *Meaddu, hunajat, ja kapihtal mearkkain dábálaš máilmmis.*
 
@@ -8298,7 +8298,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 17. Ija mátki
 
-**ٱلْإِسْرَاء** · Al-Isra · Mekkalaš · 111 vearssa
+ٱلْإِسْرَاء · Al-Isra · Mekkalaš · 111 vearssa
 
 *Ija mátki Bassi moskas — ja vearssa čiehkás esttema birra.*
 
@@ -8753,7 +8753,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 18. Gohppi
 
-**ٱلْكَهْف** · Al-Kahf · Mekkalaš · 110 vearssa
+ٱلْكَهْف · Al-Kahf · Mekkalaš · 110 vearssa
 
 *Gohpi olbmot, Moses ja Khidr, Dhul-Qarnayn — golbma muitalusa doaivvomeahttunvuođa vuostá.*
 
@@ -9204,7 +9204,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 19. Maria
 
-**مَرْيَم** · Maryam · Mekkalaš · 98 vearssa
+مَرْيَم · Maryam · Mekkalaš · 98 vearssa
 
 *Maria: kapittel váibmoláđisvuođa birra, pálmmamuora, ja máná gii sárdnu mánnávuoddus.*
 
@@ -9608,7 +9608,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 20. Ta-Ha
 
-**طه** · Ta-Ha · Mekkalaš · 135 vearssa
+طه · Ta-Ha · Mekkalaš · 135 vearssa
 
 *Ta-Ha: Moses dollas, ceahppi mii šaddá guovllun, ja Ipmil gii lea Buotgullevaš.*
 
@@ -10159,7 +10159,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 21. Profehtat
 
-**ٱلْأَنْبِيَاء** · Al-Anbiya · Mekkalaš · 112 vearssa
+ٱلْأَنْبِيَاء · Al-Anbiya · Mekkalaš · 112 vearssa
 
 *Profehtat ovtta álbmotin — juohke álbmogii lea sáddejuvvon várraheaddji, juohke muitalus lea árbmu.*
 
@@ -10619,7 +10619,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 22. Bassevázzin
 
-**ٱلْحَجّ** · Al-Hajj · Medinalaš · 78 vearssa
+ٱلْحَجّ · Al-Hajj · Medinalaš · 78 vearssa
 
 *Bassevázzin: báhppaortnet, oaffaruššan ja sárni ahte buot lihkki čuožžiluvvo.*
 
@@ -10945,7 +10945,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 23. Jáhkkit
 
-**ٱلْمُؤْمِنُون** · Al-Mu'minun · Mekkalaš · 118 vearssa
+ٱلْمُؤْمِنُون · Al-Mu'minun · Mekkalaš · 118 vearssa
 
 *Jáhkkit geat vázet vuollegaččat, geat doallat lobiheami ja máhcet paradiissa árbin.*
 
@@ -11429,7 +11429,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 24. Čuovga
 
-**ٱلنُّور** · An-Nur · Medinan · 64 verses · An-Nur · Medinalaš · 64 vearssa
+ٱلنُّور · An-Nur · Medinan · 64 verses · An-Nur · Medinalaš · 64 vearssa
 
 *Čuovga: Ipmil lea albmáiid ja eatnama čuovga — lámpá nišas.*
 
@@ -11695,7 +11695,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 25. Earáhus
 
-**ٱلْفُرْقَان** · Al-Furqan · Meccan · 77 verses · Al-Furqan · Mekkalaš · 77 vearssa
+ٱلْفُرْقَان · Al-Furqan · Meccan · 77 verses · Al-Furqan · Mekkalaš · 77 vearssa
 
 *Earáhus mii sierra duođa giellagis, ja bálvaleaddji gii rohkadii ijas.*
 
@@ -12014,7 +12014,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 26. Diktárat
 
-**ٱلشُّعَرَاء** · Ash-Shu'ara · Meccan · 227 verses · Ash-Shu'ara · Mekkalaš · 227 vearssa
+ٱلشُّعَرَاء · Ash-Shu'ara · Meccan · 227 verses · Ash-Shu'ara · Mekkalaš · 227 vearssa
 
 *Diktárat ja Farao vujideapmi — Moses muitalus muitaluvvon guhkes.*
 
@@ -12932,7 +12932,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 27. Skábbežat
 
-**ٱلنَّمْل** · An-Naml · Mekkas · 93 vázza
+ٱلنَّمْل · An-Naml · Mekkas · 93 vázza
 
 *Skábbežat, Salomo gonagasvuohta, ja hudhud-loddi mii gávnnai dronnet gii bálvai beaivváža.*
 
@@ -13316,7 +13316,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 ---
 ## 28. Muitalusat
 
-**ٱلْقَصَص** · Al-Qasas · Mekkas · 88 vázza
+ٱلْقَصَص · Al-Qasas · Mekkas · 88 vázza
 
 *Muitalusat Mosesa birra Egyptas — vádjos, eadni, ja tyránna gii ii háliidan oaidnit.*
 
@@ -13680,7 +13680,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 29. Hámahákši
 
-**الْعَنْكَبُوت** · Al-Ankabut · Meccan · 69 verses
+الْعَنْكَبُوت · Al-Ankabut · Meccan · 69 verses
 
 *Hámahákši viesu: heajumus orrunviesuid, ja gierdavaččaid gierdevašvuohta geat geahččaluvvojit.*
 
@@ -13968,7 +13968,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 30. Romalaččat
 
-**ٱلرُّوم** · Ar-Rum · Meccan · 60 verses
+ٱلرُّوم · Ar-Rum · Meccan · 60 verses
 
 *Romalaččat vuoitohallojuvvo — ja lohpidan ahte sii vuoitibehtet fargga. Mearkka historjjás.*
 
@@ -14220,7 +14220,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 31. Luqman
 
-**لُقْمَان** · Luqman · Meccan · 34 verses
+لُقْمَان · Luqman · Meccan · 34 verses
 
 *Luqmana ráđđit su bárdnái: ale oassálastte Ipmila lusa, ja váccal vuoiŋŋa.*
 
@@ -14368,7 +14368,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 32. Njuolggan
 
-**ٱلسَّجْدَة** · As-Sajdah · Meccan · 30 verses
+ٱلسَّجْدَة · As-Sajdah · Meccan · 30 verses
 
 *Njuolggan: sivdnideapmi lávkkiin, ja vázza man ovddas oskkolaš njuolggá.*
 
@@ -14499,7 +14499,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 33. Lihtut
 
-**ٱلْأَحْزَاب** · Al-Ahzab · Medinas · 73 vázza
+ٱلْأَحْزَاب · Al-Ahzab · Medinas · 73 vázza
 
 *Lihtut johkagettiinis — roahkkasvuohta, Profehta bearaš, ja ealli ovdamielas.*
 
@@ -14801,7 +14801,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 34. Saba
 
-**سَبَأ** · Saba · Mekkas · 54 vázza
+سَبَأ · Saba · Mekkas · 54 vázza
 
 *Saba: David ja Salomo; Sabaiid guokte gárddi; ja váruhus sin várás geat hilgot.*
 
@@ -15027,7 +15027,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 35. Álggáheaddji
 
-**فَاطِر** · Fatir · Mekkalaš · 45 cealkaga
+فَاطِر · Fatir · Mekkalaš · 45 cealkaga
 
 *Álggáheaddji — albmi; eŋŋelat soajáiguin, ja ii oktage gátte nuppi nođi.*
 
@@ -15219,7 +15219,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 36. Ya-Sin
 
-**يس** · Ya-Sin · Mekkalaš · 83 cealkaga
+يس · Ya-Sin · Mekkalaš · 83 cealkaga
 
 *Ya-Sin: Qu'ana váibmu — gávpot, guokte áirasa, ja raffi Hearrá sátnin.*
 
@@ -15563,7 +15563,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 37. Ráiddut
 
-**ٱلصَّافَّات** · As-Saffat · Mekkalaš · 182 cealkaga
+ٱلصَّافَّات · As-Saffat · Mekkalaš · 182 cealkaga
 
 *Ráiddus čohkkán eŋŋelat, ja muitalus Abrahama ja oaffara birra.*
 
@@ -16303,7 +16303,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 38. Sad
 
-**ص** · Sad · Mekkalaš · 88 cealkaga
+ص · Sad · Mekkalaš · 88 cealkaga
 
 *Sad: David duopmostalli, giitevaš Salomo, ja muitodan: ale čuovo daid geat leat massán geainnus.*
 
@@ -16669,7 +16669,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 39. Joavkkut
 
-**ٱلزُّمَر** · Az-Zumar · Mekkalaš · 75 cealkaga
+ٱلزُّمَر · Az-Zumar · Mekkalaš · 75 cealkaga
 
 *Joavkkut mannet paradiisii — ja cealkka doaivvu daid várás geat leat dahkan bahá.*
 
@@ -16981,7 +16981,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 40. Ándagassiaddi
 
-**غَافِر** · Ghafir · Mekkas · 85 vázza
+غَافِر · Ghafir · Mekkas · 85 vázza
 
 *Ándagassiaddi: oskkolaš farao viesus gii sárdnui go jaska lei dorvvolaš.*
 
@@ -17331,7 +17331,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 41. Čilgejuvvon
 
-**فُصِّلَت** · Fussilat · Mekkas · 54 vázza
+فُصِّلَت · Fussilat · Mekkas · 54 vázza
 
 *Čilgejuvvon: mearkkat čilgejuvvojit, ja álbmot gii dajai: min váimmut leat gokčamiid vuolde.*
 
@@ -17558,7 +17558,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 42. Ráđđádallan
 
-**ٱلشُّورَىٰ** · Ash-Shura · Mekkas · 53 vázza
+ٱلشُّورَىٰ · Ash-Shura · Mekkas · 53 vázza
 
 *Ráđđádallan: oskkolaččaid ášši mearriduvvo sin gaskkas ráđđádallamiin.*
 
@@ -17782,7 +17782,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 43. Goldečielggasvuođat
 
-**ٱلزُّخْرُف** · Az-Zukhruf · Mekkas · 89 vázza
+ٱلزُّخْرُف · Az-Zukhruf · Mekkas · 89 vázza
 
 *Čielggasvuođat maid golddain čielgá — ja Koraana maid dahkko álkis čielgas arábiagillii.*
 
@@ -18148,7 +18148,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 44. Suova
 
-**ٱلدُّخَان** · Ad-Dukhan · Mekkas · 59 vázza
+ٱلدُّخَان · Ad-Dukhan · Mekkas · 59 vázza
 
 *Suova mii gokčá olbmuid — várreheapmi, ja Moses vuolggahuvvui tyrannii.*
 
@@ -18396,7 +18396,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 45. Čierruma
 
-**ٱلْجَاثِيَة** · Al-Jathiyah · Mekkas · 37 vázza
+ٱلْجَاثِيَة · Al-Jathiyah · Mekkas · 37 vázza
 
 *Buot čearddat čierrujit — juohke álbmot rávkkojuvvo su girjái.*
 
@@ -18556,7 +18556,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 46. Sátti čuoigagat
 
-**ٱلْأَحْقَاف** · Al-Ahqaf · Mekkas · 35 vázza
+ٱلْأَحْقَاف · Al-Ahqaf · Mekkas · 35 vázza
 
 *Čuoigagat Ahqafis — ja bártni gii cealkki čuožžileami.*
 
@@ -18708,7 +18708,7 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ## 47. Muhammad
 
-**مُحَمَّد** · Muhammad · Medinas · 38 vázza
+مُحَمَّد · Muhammad · Medinas · 38 vázza
 
 *Sii geat jáhket ja dahket rámisvuođa — ja johka mii lohpiduvvo Gárdinas.*
 
@@ -18870,16 +18870,9 @@ Jos dii lehpet buhtismeahttun dilis, bassibehtet iežadet. Jos dii lehpet buohcc
 
 ---
 
-# Northern Sami draft — surahs 48–56
-
-Redo of a failed range. First-ever Northern Sami (Davvisámegiella) draft for
-these surahs. Written directly from the source manuscript; Arabic copied
-byte-identical from the source file. Plain, simple wording, per the
-humble-peasant rule.
-
 ## 48. Vuoitu
 
-**ٱلْفَتْح** · Al-Fath · Medinas · 29 vázza
+ٱلْفَتْح · Al-Fath · Medinas · 29 vázza
 
 *Čielggas vuoitu addojuvvon, ja lohpádus muora vuolde mii lei Ipmilii mielas.*
 
@@ -19006,7 +18999,7 @@ humble-peasant rule.
 ---
 ## 49. Lanjat
 
-**ٱلْحُجُرَات** · Al-Hujurat · Medinas · 18 vázza
+ٱلْحُجُرَات · Al-Hujurat · Medinas · 18 vázza
 
 *Siskká lanjat: unnidit jiena, ja ehpet bilkidit olbmuid geat sáhttet leat buorebut go dii.*
 
@@ -19089,7 +19082,7 @@ humble-peasant rule.
 ---
 ## 50. Qáf
 
-**ق** · Qaf · Mekkas · 45 vázza
+ق · Qaf · Mekkas · 45 vázza
 
 *Qáf: Koraana lea muitto, ja Mii leat olbmui lagabut go su čoddaga suona.*
 
@@ -19280,7 +19273,7 @@ humble-peasant rule.
 ---
 ## 51. Hávihahtti biekkat
 
-**ٱلذَّارِيَات** · Adh-Dhariyat · Mekkas · 60 vázza
+ٱلذَّارِيَات · Adh-Dhariyat · Mekkas · 60 vázza
 
 *Hávihahtti biekkat — hávihahttiid nammii, lohpádus ahte lohpiduvvon lea duohta.*
 
@@ -19531,7 +19524,7 @@ humble-peasant rule.
 ---
 ## 52. Várri
 
-**ٱلطُّور** · At-Tur · Mekkas · 49 vázza
+ٱلطُّور · At-Tur · Mekkas · 49 vázza
 
 *Várri: várri, čállojuvvon girji, ja viesu gos olbmot fitnet.*
 
@@ -19738,7 +19731,7 @@ humble-peasant rule.
 ---
 ## 53. Násti
 
-**ٱلنَّجْم** · An-Najm · Mekkas · 62 vázza
+ٱلنَّجْم · An-Najm · Mekkas · 62 vázza
 
 *Násti go dat vuolgá — oaidnu mii ii gielat, ja loahppabargadat.*
 
@@ -19998,7 +19991,7 @@ humble-peasant rule.
 ---
 ## 54. Mánnu
 
-**ٱلْقَمَر** · Al-Qamar · Mekkas · 55 vázza
+ٱلْقَمَر · Al-Qamar · Mekkas · 55 vázza
 
 *Mánnu juohkánii mearkkan, ja jietna: mo ledje mu várrehusat?*
 
@@ -20229,7 +20222,7 @@ humble-peasant rule.
 ---
 ## 55. Buorredahkki
 
-**ٱلرَّحْمَٰن** · Ar-Rahman · Medinas · 78 vázza
+ٱلرَّحْمَٰن · Ar-Rahman · Medinas · 78 vázza
 
 *Buorredahkki oahpahii Koraana — gii Hearrát imaštallan áššiid dii bielddit?*
 
@@ -20551,7 +20544,7 @@ humble-peasant rule.
 
 ## 56. Boahttevaš
 
-**ٱلْوَاقِعَة** · Al-Waqi'ah · Mekkas · 96 vázza
+ٱلْوَاقِعَة · Al-Waqi'ah · Mekkas · 96 vázza
 
 *Dat boahttevaš man ii sáhte bielddut: golbma joavkku, ja vuoiŋŋastan sidrmuoraid gaskkas.*
 
@@ -20945,7 +20938,7 @@ humble-peasant rule.
 
 ## 57. Rávdi
 
-**ٱلْحَدِيد** · Al-Hadid · Medinas · 29 vázza
+ٱلْحَدِيد · Al-Hadid · Medinas · 29 vázza
 
 *Rávdi, vuolggaheaddjon fápmuin — ja čuovga maid Ipmil addá geasa son háliida.*
 
@@ -21071,7 +21064,7 @@ humble-peasant rule.
 
 ## 58. Riidaleaddji
 
-**ٱلْمُجَادِلَة** · Al-Mujadila · Medinas · 22 vázza
+ٱلْمُجَادِلَة · Al-Mujadila · Medinas · 22 vázza
 
 *Nisson gii anihii: Ipmil lea gullan nissona sániid gii riidala dinguin.*
 
@@ -21169,7 +21162,7 @@ humble-peasant rule.
 
 ## 59. Vuolggaheapmi
 
-**ٱلْحَشْر** · Al-Hashr · Medinas · 24 vázza
+ٱلْحَشْر · Al-Hashr · Medinas · 24 vázza
 
 *Vuolggaheddjiid čoahkkin — ja kapihtal mii čuhppii rihkkon soahpamuša.*
 
@@ -21276,7 +21269,7 @@ humble-peasant rule.
 
 ## 60. Geahččaluvvon
 
-**ٱلْمُمْتَحَنَة** · Al-Mumtahanah · Medinas · 13 vázza
+ٱلْمُمْتَحَنَة · Al-Mumtahanah · Medinas · 13 vázza
 
 *Nisson gii geahččaluvvo: go jáhkkis nissonat bohtet báhtareaddjin, geahččal sin jáhku.*
 
@@ -21339,7 +21332,7 @@ humble-peasant rule.
 
 ## 61. Ráidu
 
-**ٱلصَّفّ** · As-Saff · Medinas · 14 vázza
+ٱلصَّفّ · As-Saff · Medinas · 14 vázza
 
 *Ráidu dego čavggaduvvon seainni — manin dii dadjabehtet maid dii ehpet daga?*
 
@@ -21406,7 +21399,7 @@ humble-peasant rule.
 
 ## 62. Čoahkkin
 
-**ٱلْجُمُعَة** · Al-Jumu'ah · Medinas · 11 vázza
+ٱلْجُمُعَة · Al-Jumu'ah · Medinas · 11 vázza
 
 *Bearjadat: guođđe gávppi go bovdehus dahkkojuvvo, ja muitte Ipmila dávjá.*
 
@@ -21460,7 +21453,7 @@ humble-peasant rule.
 
 ## 63. Munafihkat
 
-**ٱلْمُنَافِقُون** · Al-Munafiqun · Medinas · 11 vázza
+ٱلْمُنَافِقُون · Al-Munafiqun · Medinas · 11 vázza
 
 *Munafihkat geat dadje: «Alet geavat daidda geat leat áirasain.»*
 
@@ -21514,7 +21507,7 @@ humble-peasant rule.
 
 ## 64. Nubbi nuppi billaheapmi
 
-**ٱلتَّغَابُن** · At-Taghabun · Medinas · 18 vázza
+ٱلتَّغَابُن · At-Taghabun · Medinas · 18 vázza
 
 *Nubbi nuppi billaheapmi ja vuoitin dan beaivvi go váimmut čielggaduvvojit.*
 
@@ -21596,7 +21589,7 @@ humble-peasant rule.
 
 ## 65. Eroheapmi
 
-**ٱلطَّلَاق** · At-Talaq · Medinas · 12 vázza
+ٱلطَّلَاق · At-Talaq · Medinas · 12 vázza
 
 *Eroheapmi gudnin: vuordde, duođašte, ja ale daga Ipmila geainnus váttisin.*
 
@@ -21654,7 +21647,7 @@ humble-peasant rule.
 
 ## 66. Gielddus
 
-**ٱلتَّحْرِيم** · At-Tahrim · Medinas · 12 vázza
+ٱلتَّحْرِيم · At-Tahrim · Medinas · 12 vázza
 
 *Gielddus: manin don gielddat dan maid Ipmil lea lagaš dahkán, go don ohcat miela?*
 
@@ -21712,7 +21705,7 @@ humble-peasant rule.
 
 ## 67. Hálddašeapmi
 
-**ٱلْمُلْك** · Al-Mulk · Mekkas · 30 vázza
+ٱلْمُلْك · Al-Mulk · Mekkas · 30 vázza
 
 *Buressuvvon son gean gieđas lea gonagasvuohta — gii ráhkadii jápmima ja eallima vai geahččala din.*
 
@@ -21842,7 +21835,7 @@ humble-peasant rule.
 
 ## 68. Beanna
 
-**ٱلْقَلَم** · Al-Qalam · Mekkas · 52 vázza
+ٱلْقَلَم · Al-Qalam · Mekkas · 52 vázza
 
 *Nun. Beanna ja dat maid sii čállet — beavvi stuorra luondu.*
 
@@ -22060,7 +22053,7 @@ humble-peasant rule.
 
 ## 69. Boahttevaš duohtavuohta
 
-**ٱلْحَاقَّة** · Al-Haqqah · Mekkas · 52 vázza
+ٱلْحَاقَّة · Al-Haqqah · Mekkas · 52 vázza
 
 *Boahttevaš duohtavuohta: beaivi go eana ja várit bajiduvvojit ja duššaduvvojit.*
 
@@ -22280,7 +22273,7 @@ humble-peasant rule.
 
 ## 70. Bajásgeainnut
 
-**ٱلْمَعَارِج** · Al-Ma'arij · Mekkas · 44 vázza
+ٱلْمَعَارِج · Al-Ma'arij · Mekkas · 44 vázza
 
 *Bajásgeaidnu man eŋgelat bajidit beaivvis man guhkkodat lea vihttalogi duhát jahki.*
 
@@ -22466,7 +22459,7 @@ humble-peasant rule.
 
 ## 71. Noa
 
-**نُوح** · Nuh · Mekkas · 28 vázza
+نُوح · Nuh · Mekkas · 28 vázza
 
 *Noa gii čurvvui idja ja beaivi, ja álbmot gii bidjii suorbmaid bealljiideaset.*
 
@@ -22589,7 +22582,7 @@ humble-peasant rule.
 
 ## 72. Jinnat
 
-**ٱلْجِنّ** · Al-Jinn · Mekkas · 28 vázza
+ٱلْجِنّ · Al-Jinn · Mekkas · 28 vázza
 
 *Joavku jinnain geat gulle Koraana ja máhcce várrodeaddjin álbmogisdeaset.*
 
@@ -22711,7 +22704,7 @@ humble-peasant rule.
 
 ## 73. Biktasan
 
-**ٱلْمُزَّمِّل** · Al-Muzzammil · Mekkas · 20 vázza
+ٱلْمُزَّمِّل · Al-Muzzammil · Mekkas · 20 vázza
 
 *Don gii leat biktasan: čuožžá ija rohkadallat, unnit go bealle.*
 
@@ -22801,7 +22794,7 @@ humble-peasant rule.
 
 ## 74. Njáhcan
 
-**ٱلْمُدَّثِّر** · Al-Muddaththir · Mekkas · 56 vázza
+ٱلْمُدَّثِّر · Al-Muddaththir · Mekkas · 56 vázza
 
 *Don gii leat njáhcan: bajásčuožžá ja varuh; stuorid Hearrád, ja hilgo buot skihppariid.*
 
@@ -23035,7 +23028,7 @@ humble-peasant rule.
 
 ## 75. Čuožžilan
 
-**ٱلْقِيَامَة** · Al-Qiyamah · Meccan · 40 vázza
+ٱلْقِيَامَة · Al-Qiyamah · Meccan · 40 vázza
 
 *Beaivi goas olmmoš lea duođaštusaddi iežas vuostá, vaikko son buvttá iežas bealuštusaid.*
 
@@ -23205,7 +23198,7 @@ humble-peasant rule.
 
 ## 76. Olmmoš
 
-**ٱلْإِنْسَان** · Al-Insan · Medinan · 31 vázza
+ٱلْإِنْسَان · Al-Insan · Medinan · 31 vázza
 
 *Olmmoš lea ráhkaduvvon fargga — de bagaduvvon, de guođđuvvon válljet geainnu mii lea jalla.*
 
@@ -23339,7 +23332,7 @@ humble-peasant rule.
 
 ## 77. Vuolggahuvvon
 
-**ٱلْمُرْسَلَات** · Al-Mursalat · Meccan · 50 vázza
+ٱلْمُرْسَلَات · Al-Mursalat · Meccan · 50 vázza
 
 *Daid bokte geat leat vuolggahuvvon nubbi nuppi maŋŋái — beaivi goas sii eai beasa sárdnut.*
 
@@ -23549,7 +23542,7 @@ humble-peasant rule.
 
 ## 78. Stuorra sáhka
 
-**ٱلنَّبَأ** · An-Naba · Meccan · 40 vázza
+ٱلنَّبَأ · An-Naba · Meccan · 40 vázza
 
 *Maid birra sii jearahit? Stuorra sága birra, man birra sii eai leat seamma mielas.*
 
@@ -23719,7 +23712,7 @@ humble-peasant rule.
 
 ## 79. Geassetti
 
-**ٱلنَّازِعَات** · An-Nazi'at · Meccan · 46 vázza
+ٱلنَّازِعَات · An-Nazi'at · Meccan · 46 vázza
 
 *Daid bokte geat geasset garrasit, ja daid bokte geat geasset láđđasit.*
 
@@ -23913,7 +23906,7 @@ humble-peasant rule.
 
 ## 80. Son rumpestii
 
-**عَبَسَ** · Abasa · Meccan · 42 vázza
+عَبَسَ · Abasa · Meccan · 42 vázza
 
 *Son rumpestii ja jorggii eret, go čalbmehis bođii — oahpahus das geasa galgá fuomášit.*
 
@@ -24091,7 +24084,7 @@ humble-peasant rule.
 
 ## 81. Jorran
 
-**ٱلتَّكْوِير** · At-Takwir · Meccan · 29 vázza
+ٱلتَّكْوِير · At-Takwir · Meccan · 29 vázza
 
 *Goas beaivváš jorrojuvvo ja násttit gahččet, juohke vuoigŋa diehtá maid dat lea válmmaštallan.*
 
@@ -24217,7 +24210,7 @@ humble-peasant rule.
 
 ## 82. Gaskkamassii
 
-**ٱلْإِنْفِطَار** · Al-Infitar · Meccan · 19 vázza
+ٱلْإِنْفِطَار · Al-Infitar · Meccan · 19 vázza
 
 *Goas albmi gaskkamassii, ja násttit hávdájuvvojit, vuoigŋa diehtá maid dat lea ovddidan.*
 
@@ -24303,7 +24296,7 @@ humble-peasant rule.
 
 ## 83. Váiledeaddjit
 
-**ٱلْمُطَفِّفِين** · Al-Mutaffifin · Meccan · 36 vázza
+ٱلْمُطَفِّفِين · Al-Mutaffifin · Meccan · 36 vázza
 
 *Voi váiledeaddjiide geat váldet dievva mihtu ja addet váile goas sii mihtidit earáide.*
 
@@ -24457,7 +24450,7 @@ humble-peasant rule.
 
 ## 84. Gaskkamuvvon
 
-**ٱلْإِنْشِقَاق** · Al-Inshiqaq · Meccan · 25 vázza
+ٱلْإِنْشِقَاق · Al-Inshiqaq · Meccan · 25 vázza
 
 *Goas albmi gaskkamuvvo ja gullá iežas Hearrá — nu go galgá.*
 
@@ -24569,7 +24562,7 @@ humble-peasant rule.
 
 ## 85. Nástestállut
 
-**ٱلْبُرُوج** · Al-Buruj · Meccan · 22 vázza
+ٱلْبُرُوج · Al-Buruj · Meccan · 22 vázza
 
 *Albmi bokte mii lea dievva nástestáluiguin, ja lohpiduvvon beaivi — gohpe olbmot.*
 
@@ -24667,7 +24660,7 @@ humble-peasant rule.
 
 ## 86. Ijašboahtteaddji
 
-**ٱلطَّارِق** · At-Tariq · Meccan · 17 vázza
+ٱلطَّارِق · At-Tariq · Meccan · 17 vázza
 
 *Albmi bokte ja ijašboahtteaddji: násti mii čuovgá čađa, ja vuoigŋa mas lea várjejeaddji.*
 
@@ -24745,7 +24738,7 @@ humble-peasant rule.
 
 ## 87. Alimus
 
-**ٱلْأَعْلَىٰ** · Al-A'la · Meccan · 19 vázza
+ٱلْأَعْلَىٰ · Al-A'la · Meccan · 19 vázza
 
 *Gudnejahtti du Hearrá namma, Alimusa, gii ráhkadii ja dahkii vuoigat.*
 
@@ -24831,7 +24824,7 @@ humble-peasant rule.
 
 ## 88. Oađđáldahtti
 
-**ٱلْغَاشِيَة** · Al-Ghashiyah · Meccan · 26 vázza
+ٱلْغَاشِيَة · Al-Ghashiyah · Meccan · 26 vázza
 
 *Lea go du lusa boahtán sáhka man oađđáldahttá? Ámadadjut dan beaivvi leat vuolás, dahje čuovggas.*
 
@@ -24945,7 +24938,7 @@ humble-peasant rule.
 
 ## 89. Iđitskierru
 
-**ٱلْفَجْر** · Al-Fajr · Meccan · 30 vázza
+ٱلْفَجْر · Al-Fajr · Meccan · 30 vázza
 
 *Iđitskierru bokte, ja logi ija bokte, ja vuoiŋŋasa ja gaskasa bokte.*
 
@@ -25075,7 +25068,7 @@ humble-peasant rule.
 
 ## 90. Gávpot
 
-**ٱلْبَلَد** · Al-Balad · Mekkas · 20 vázza
+ٱلْبَلَد · Al-Balad · Mekkas · 20 vázza
 
 *Mun vuordnun dán gávpoga — olmmoš ráhkaduvvui váivvis.*
 
@@ -25167,7 +25160,7 @@ humble-peasant rule.
 
 ## 91. Beaivváš
 
-**ٱلشَّمْس** · Ash-Shams · Mekkas · 15 vázza
+ٱلشَّمْس · Ash-Shams · Mekkas · 15 vázza
 
 *Beaivváža ja su iđitčuovgga birra — ja sielu ja su gii lea ráhkadan dan.*
 
@@ -25239,7 +25232,7 @@ humble-peasant rule.
 
 ## 92. Idja
 
-**ٱللَّيْل** · Al-Layl · Mekkas · 21 vázza
+ٱللَّيْل · Al-Layl · Mekkas · 21 vázza
 
 *Ija birra go dat govčča, ja beaivvi birra go dat čájeha — addin ja Ipmilii oskkáldat.*
 
@@ -25335,7 +25328,7 @@ humble-peasant rule.
 
 ## 93. Iđitčuovga
 
-**ٱلضُّحَىٰ** · Ad-Duha · Mekkas · 11 vázza
+ٱلضُّحَىٰ · Ad-Duha · Mekkas · 11 vázza
 
 *Iđitčuovgga birra: Hearrát ii leat hilgun du, ii ge leat duštan du.*
 
@@ -25391,7 +25384,7 @@ humble-peasant rule.
 
 ## 94. Rahpaseapmi
 
-**ٱلشَّرْح** · Ash-Sharh · Mekkas · 8 vázza
+ٱلشَّرْح · Ash-Sharh · Mekkas · 8 vázza
 
 *Iigo mii leat rahpasan du váimmu, ja lokten du noađi mii čuovai du čielggi?*
 
@@ -25435,7 +25428,7 @@ humble-peasant rule.
 
 ## 95. Fikon
 
-**ٱلتِّين** · At-Tin · Mekkas · 8 vázza
+ٱلتِّين · At-Tin · Mekkas · 8 vázza
 
 *Fikona ja oliva birra, ja Sinai vári birra, ja dán dorvvo gávpoga birra.*
 
@@ -25479,7 +25472,7 @@ humble-peasant rule.
 
 ## 96. Varra čoahkkin
 
-**ٱلْعَلَق** · Al-Alaq · Mekkas · 19 vázza
+ٱلْعَلَق · Al-Alaq · Mekkas · 19 vázza
 
 *Loga Hearrád nammii gii ráhkadii — ráhkadii olmmoža varra čoahkkimis.*
 
@@ -25567,7 +25560,7 @@ humble-peasant rule.
 
 ## 97. Mearrádus
 
-**ٱلْقَدْر** · Al-Qadr · Mekkas · 5 vázza
+ٱلْقَدْر · Al-Qadr · Mekkas · 5 vázza
 
 *Mii vuolggaheddiimet dan Mearrádusa ijas — ráfi dat lea, gitta iđit boahtimii.*
 
@@ -25599,7 +25592,7 @@ humble-peasant rule.
 
 ## 98. Čielggas duohtasteapmi
 
-**ٱلْبَيِّنَة** · Al-Bayyinah · Medinas · 8 vázza
+ٱلْبَيِّنَة · Al-Bayyinah · Medinas · 8 vázza
 
 *Sii geat eai jáhke Girjji olbmuid ja eará ipmmiliid bálvaleaddjiid gaskkas eai lean heaitin.*
 
@@ -25643,7 +25636,7 @@ humble-peasant rule.
 
 ## 99. Doarggastat
 
-**ٱلزَّلْزَلَة** · Az-Zalzalah · Medinas · 8 vázza
+ٱلزَّلْزَلَة · Az-Zalzalah · Medinas · 8 vázza
 
 *Go eana doarggastuvvo su doarggastemiin, ja son buktá ovdan su noađđiid.*
 
@@ -25687,7 +25680,7 @@ humble-peasant rule.
 
 ## 100. Viehkaheašttat
 
-**ٱلْعَادِيَات** · Al-Adiyat · Mekkas · 11 vázza
+ٱلْعَادِيَات · Al-Adiyat · Mekkas · 11 vázza
 
 *Viehkaheašttaid birra mat huohcat, cahkkehit gneisat, ja bivdit iđedis.*
 
@@ -25743,7 +25736,7 @@ humble-peasant rule.
 
 ## 101. Bávččaheaddji
 
-**ٱلْقَارِعَة** · Al-Qari'ah · Mekkas · 11 vázza
+ٱلْقَارِعَة · Al-Qari'ah · Mekkas · 11 vázza
 
 *Bávččaheaddji: beaivi go olbmot leat dego bieđgan lihttit, ja várit dego kárddan vulla.*
 
@@ -25799,7 +25792,7 @@ humble-peasant rule.
 
 ## 102. Lassáneami gilvu
 
-**ٱلتَّكَاثُر** · At-Takathur · Mekkas · 8 vázza
+ٱلتَّكَاثُر · At-Takathur · Mekkas · 8 vázza
 
 *Lassáneami gilvu behttáha din, gitta go dii mannet hávddiide.*
 
@@ -25841,7 +25834,7 @@ humble-peasant rule.
 
 ## 103. Áigi
 
-**ٱلْعَصْر** · Al-Asr · Mekkas · 3 vázza
+ٱلْعَصْر · Al-Asr · Mekkas · 3 vázza
 
 *Áiggis, olmmoš lea manuidis — eret sii geat jáhket, dahket buori, ja rávvejit nuppiide duohtavuhtii ja gierdavašvuhtii.*
 
@@ -25863,7 +25856,7 @@ humble-peasant rule.
 
 ## 104. Hástaleaddji
 
-**ٱلْهُمَزَة** · Al-Humazah · Mekkas · 9 vázza
+ٱلْهُمَزَة · Al-Humazah · Mekkas · 9 vázza
 
 *Vehki juohke hástaleaddjái gii čoaggá opmodaga ja logá dan.*
 
@@ -25909,7 +25902,7 @@ humble-peasant rule.
 
 ## 105. Elefánta
 
-**ٱلْفِيل** · Al-Fil · Mekkas · 5 vázza
+ٱلْفِيل · Al-Fil · Mekkas · 5 vázza
 
 *Iitgo oaidnán mo Hearrá barggai elefánta olbmuiguin?*
 
@@ -25939,7 +25932,7 @@ humble-peasant rule.
 
 ## 106. Kureiš
 
-**قُرَيْش** · Quraysh · Mekkas · 4 vázza
+قُرَيْش · Quraysh · Mekkas · 4 vázza
 
 *Kureiš dorvvasvuođa várás — sin mátkkit dálvvis ja geassis.*
 
@@ -25965,7 +25958,7 @@ humble-peasant rule.
 
 ## 107. Bálddasveahkki
 
-**ٱلْمَاعُون** · Al-Ma'un · Mekkas · 7 vázza
+ٱلْمَاعُون · Al-Ma'un · Mekkas · 7 vázza
 
 *Oaidnátgo son gii bieldá osku? Dat lea son gii bágge oarbása eret.*
 
@@ -26003,7 +25996,7 @@ humble-peasant rule.
 
 ## 108. Vuovdi
 
-**ٱلْكَوْثَر** · Al-Kawthar · Mekkas · 3 vázza
+ٱلْكَوْثَر · Al-Kawthar · Mekkas · 3 vázza
 
 *Mii leat addán dutnje vuovddi — nu rohkadala Hearrád ja uhrut.*
 
@@ -26025,7 +26018,7 @@ humble-peasant rule.
 
 ## 109. Eahpeoskkolaččat
 
-**ٱلْكَافِرُون** · Al-Kafirun · Mekkas · 6 vázza
+ٱلْكَافِرُون · Al-Kafirun · Mekkas · 6 vázza
 
 *Daja: Voi dii geat eahpedahkibehtet, in palvvale dan maid dii palvvalabehtet.*
 
@@ -26059,7 +26052,7 @@ humble-peasant rule.
 
 ## 110. Veahkki
 
-**ٱلنَّصْر** · An-Nasr · Medinas · 3 vázza
+ٱلنَّصْر · An-Nasr · Medinas · 3 vázza
 
 *Go Ipmila veahkki boahtá, ja vuoitin, ja oainát olbmuid mannat oskui joavkkuin.*
 
@@ -26081,7 +26074,7 @@ humble-peasant rule.
 
 ## 111. Palmmičuohka
 
-**ٱلْمَسَد** · Al-Masad · Mekkas · 5 vázza
+ٱلْمَسَد · Al-Masad · Mekkas · 5 vázza
 
 *Vuollán leat liehkká áhči gieđat — opmodat olmmái, nisson gii guoddá muoraid.*
 
@@ -26111,7 +26104,7 @@ humble-peasant rule.
 
 ## 112. Duohtavuohta
 
-**ٱلْإِخْلَاص** · Al-Ikhlas · Mekkas · 4 vázza
+ٱلْإِخْلَاص · Al-Ikhlas · Mekkas · 4 vázza
 
 *Daja: Son lea Ipmil, Okta. Ipmil, Buot. Son ii leat riegádahttán, ige lea riegádahuvvon.*
 
@@ -26137,7 +26130,7 @@ humble-peasant rule.
 
 ## 113. Iđit
 
-**ٱلْفَلَق** · Al-Falaq · Mekkas · 5 vázza
+ٱلْفَلَق · Al-Falaq · Mekkas · 5 vázza
 
 *Daja: Mun ohcan suoji iđiida Hearrá luhtte, bahás maid son lea ráhkadan.*
 
@@ -26167,7 +26160,7 @@ humble-peasant rule.
 
 ## 114. Olbmot
 
-**ٱلنَّاس** · An-Nas · Mekkas · 6 vázza
+ٱلنَّاس · An-Nas · Mekkas · 6 vázza
 
 *Daja: Mun ohcan suoji olbmuid Hearrá luhtte, olbmuid Gonagasa, olbmuid Ipmila.*
 
