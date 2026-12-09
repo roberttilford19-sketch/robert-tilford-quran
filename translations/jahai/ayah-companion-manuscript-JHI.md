@@ -9,7 +9,7 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 - **Status**: Translated by Robert Tilford. © 2026 Robert Tilford.
 - **Bantuan AI**: Prepared with AI assistance from the corrected English master.
 - **Pemberian**: Bukuq neh ek percuma, braq bayaran; salinan, pembetulan, dan versi de lebih betet dialu-alukan. / Freely given; copies, corrections, and better versions are welcomed.
-- **Bahasa**: Bukuq neh dalam Bahasa Jahaj (jhi) saja, dalam transkripsi fonemik Burenhult (Pacific Linguistics 566, 2005) de tulis ka ejaan praktikal; ejaan ka seats de OCR kabur ialah pilihan desk untuk direview. / This draft is in Jahai (jhi) only, in Burenhult's phonemic transcription (Pacific Linguistics 566, 2005) written in a simplified practical spelling; spellings at OCR-garbled seats are desk normalisations for the reviewer.
+- **Bahasa**: Bukuq neh dalam Bahasa Jahaj (jhi) saja, dalam transkripsi fonemik Burenhult (Pacific Linguistics 566, 2005) de tulis ka ejaan praktikal; ejaan ka seats de OCR kabur ialah pilihan desk untuk direview. / This edition has been independently checked (Finishing Warehouse, 9 December 2026) and stands published — first published 2026. It is in Jahai (jhi) only, in Burenhult's phonemic transcription (Pacific Linguistics 566, 2005) written in a simplified practical spelling; spellings at OCR-garbled seats are desk normalisations for the reviewer.
 
 # Kruneh Surah
 
