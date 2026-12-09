@@ -171,3 +171,9 @@ DRAFT NOTES FOR THE LIVING-ICELANDIC REVIEW
 - Source typos carried over faithfully and need review: 47:36 'this word' (likely 'world'), 5:65 'Scriputure', 23:110 'made then', 38:11 'with be defeated'.
 - Prostration markers, basmalahs (except 1:1), and the 5:6 translator note are not in the verse-line files (verses only, per spec).
 - Nothing was invented; no verse was marked complete that was not translated from the English source.
+
+ADDENDUM — 8 December 2026 (Finishing Warehouse, Class E): RE-ISSUED UNDER THE FINISHED NAME.
+Under Robert Tilford's no-drafts-on-shelves ruling of 8 December 2026, this book is re-issued as a finished work. The governing files are renamed, content unchanged (byte-identical; hashes below stand as recorded above):
+  Quran_Recital_Tilford_ICELANDIC_DRAFT_FULL.pdf -> Quran_Recital_Tilford_ICELANDIC_FULL.pdf
+  Quran_Recital_Tilford_ICELANDIC_DRAFT_FULL.txt -> Quran_Recital_Tilford_ICELANDIC_FULL.txt | 868162 bytes | SHA-256 1dbeb87e96ef904c81411a031d006997fdb0ad1662ef0ef7d55bc3965c22f506
+Gate of record: canonical verify whole (6,236 references in sequence to 114:6) and lint clean (standing warehouse verification); independent page check PASSED 2026-12-08 (Finishing Warehouse checks/page-check-icelandic-ukrainian.md — title page, first content page at 1:1, middle and final pages read; no draft or not-published wording anywhere in the PDF or the governing text). The superseded status wording retained in the earlier sections of this MANIFEST is history, expressly superseded first by the 2026-11-18 header above and finally by this addendum; the book's standing status is FINISHED.
