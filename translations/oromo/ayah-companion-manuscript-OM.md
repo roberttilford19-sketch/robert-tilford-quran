@@ -1362,7 +1362,9 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 هُوَ ٱلَّذِى يُصَوِّرُكُمْ فِى ٱلْأَرْحَامِ كَيْفَ يَشَآءُ ۚ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ
 
-**3:7** Inni Isa Kitaaba siif buusee dha. Aayatoota isaa keessaa garii murteessaa dha; isaan bu'uura Kitaabaa ti, warri biraa immoo ifa hin taane. Warri onnee isaanii keessa jallinni jiru garuu, kutaa ifa hin taane hordofu, gadi-bu'uu barbaadaa fi hiika baasuuf yaalaa. Garuu hiika isaa homtuu hin beeku, Waaqaa fi warra beekumsa keessatti gadi fagoo dhaabbatan malee; isaan, “Isa amanne; hundumtuu Rabbii keenya irraa,” jedhu. Garuu homtuu hin yaadatu, warra hubannoo qabaniin malee.
+**3:7** Inni Isa Kitaaba siif buusee dha. Aayatoota isaa keessaa garii murteessaa dha; isaan bu'uura Kitaabaa ti, warri biraa immoo ifa hin taane. Warri onnee isaanii keessa jallinni jiru garuu, kutaa ifa hin taane hordofu, jeequmsa barbaadaa fi hiika baasuuf yaalaa. Garuu hiika isaa homtuu hin beeku, Waaqaa fi warra beekumsa keessatti gadi fagoo dhaabbatan malee; isaan, “Isa amanne; hundumtuu Rabbii keenya irraa,” jedhu. Garuu homtuu hin yaadatu, warra hubannoo qabaniin malee.
+
+*[Dubbiin gariin «Waaqaan malee» booda dhaabbata — hiika isaa homtuu hin beeku, Waaqaa fi warra beekumsa keessatti gadi fagoo dhaabbatan malee; isaan, «Isa amanne» jedhu qofa. Dubbiin asitti maxxanfame hima sana akka itti fufu ni dhiisa.]*
 
 هُوَ ٱلَّذِىٓ أَنزَلَ عَلَيْكَ ٱلْكِتَٰبَ مِنْهُ ءَايَٰتٌۭ مُّحْكَمَٰتٌ هُنَّ أُمُّ ٱلْكِتَٰبِ وَأُخَرُ مُتَشَٰبِهَٰتٌۭ ۖ فَأَمَّا ٱلَّذِينَ فِى قُلُوبِهِمْ زَيْغٌۭ فَيَتَّبِعُونَ مَا تَشَٰبَهَ مِنْهُ ٱبْتِغَآءَ ٱلْفِتْنَةِ وَٱبْتِغَآءَ تَأْوِيلِهِۦ ۗ وَمَا يَعْلَمُ تَأْوِيلَهُۥٓ إِلَّا ٱللَّهُ ۗ وَٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ يَقُولُونَ ءَامَنَّا بِهِۦ كُلٌّۭ مِّنْ عِندِ رَبِّنَا ۗ وَمَا يَذَّكَّرُ إِلَّآ أُو۟لُوا۟ ٱلْأَلْبَٰبِ
 

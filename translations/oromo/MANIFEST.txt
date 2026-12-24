@@ -1,18 +1,88 @@
-MANIFEST — Ayah Companion Oromo
+BATCH 2 3:7 ERRATA RE-LAND — 2026-12-24
+Ruled by Robert Tilford on 2026-12-23 (the 3:7 errata overlay; Batch 2 apply) and released for re-landing by his go-word of 2026-12-24. At 3:7 the text now reads with "jeequmsa" in place of "gadi-bu'uu" (seeking discord — the Arabic is ibtigha'a l-fitna; "descent" was a corruption carried through the pre-fix English master, corrected there by the same ruling), and the pause-mark bracket note stands after 3:7. Nothing else changed: the landing manuscript is the prior governing file, identical on the live shelf and in the lane folder (2250557 bytes, SHA-256 9ab93aababdbc4bbea9ac4923821225151475eb4be186610690ae2e87fbb2c21) with exactly the 3:7 change applied — gated by byte-exact reconstruction against that generation; 6,236 verses invariant.
 
-Shelved 2026-11-14 on Robert Tilford's authorization of 2026-11-14 ("get them all on the shelf as quickly as possible" — his word on the live call, 2026-11-14 ~05:12 CST).
-Tier 2 of the Q-1 Quran Gap campaign — lane CLOSED 2026-11-13 (campaign record: ~/workspace/quran-gap/TIER2-RUN-2026-11-13.md).
-Built from the Locked English Master (the corrected manuscript) only.
+GOVERNING FILE (live shelf, updated by this header): ayah-companion-manuscript-OM.md | 2250802 bytes | SHA-256 434743203ab05100306379bdbcaa79d9a6f908a343b6da3f8c0649ef7f918766
 
-Status: a complete rendering of the Quran in Oromo — all 6,236 verses, the
-whole book, nothing left out — with the Arabic text alongside. No
-first-translation claim is made. Verse-marker re-count at shelving (shelving
-run, 2026-11-14): 6,236 of 6,236 markers, first 1:1, last 114:6. Lane
-verification of record: Desk verify PASS; independent checker PASS WITH FLAGS,
-resolved by fenced repair. The full lane record (build report, verification
-and checker records, flags) stands in the workspace lane folder
-~/workspace/ayah-oromo/, unrepaired.
+BOOK PDF (rebuilt from the governing manuscript, 2026-12-24): Ayah_Companion_Tilford_Oromo_Manuscript.pdf | 11938179 bytes | SHA-256 6cbee505fd3de73f1a11f22d62b6033c0317416eb2fab4226596f3c37efb68b9 | 751 pages, A4, Noto Serif / Noto Naskh Arabic; pdftotext verse-reference count exactly 6,236 of 6,236, 0 missing, 0 extra; the 3:7 change and the bracket note are present in the PDF text; tail read at 114:6.
+
+ARCHIVE.ORG: item ayah-companion-tilford-oromo-manuscript — the replacement manuscript + book PDF + VERSION-NOTE-v1.2-3-7-fix.txt + this MANIFEST stand prepared in the desk's deposit package (~/workspace/ayah-oromo/reland-2026-12-24/) in the state READY-FOR-KEYS: no key feed was available to the run that prepared them, so no deposit was made by it. The desk runs the staged deposit as a single pass on Robert's fresh paste (runner: ~/workspace/.tools/ia-deposit-reland-2026-12-24.py). The item's metadata is not touched by the deposit.
+
+This header SUPERSEDES the governing-file statements below it; the older text is retained unchanged as the prior record.
+
+---
+AYAH COMPANION — OROMO (OM) MANUSCRIPT
+========================================================
+Item: Ayah Companion — Oromo Manuscript
+Title: Hiikkaa Afaan Oromoo (Ayah Companion)
+Creator: Robert Tilford (translator of the corrected English master); Oromo rendering prepared with AI assistance
+Date: 2026-11-13
+Language: Oromo (om), Afaan Oromoo in Qubee (Latin) script
 Translated by Robert Tilford. © 2026 Robert Tilford.
+RESTORATION NOTE — 2026-11-18: this lane manifest's head record lines (Status,
+Completeness, Text rule, and Claim boundary) were over-consumed by the
+gate-removal processor on 2026-11-18, and the lane original's exact wording is
+not recoverable. The lane's record facts, as documented in its shelving-copy
+manifest, are: No first-translation claim is made. Verse-marker re-count at
+shelving (shelving run, 2026-11-14): 6,236 of 6,236 markers, first 1:1, last
+114:6. Lane verification of record: Desk verify PASS; independent checker PASS
+WITH FLAGS, resolved by fenced repair. The full lane record (build report,
+verification and checker records, flags) stands in the workspace lane folder
+~/workspace/ayah-oromo/, unrepaired. The gate status itself was removed under
+Robert Tilford's ruling of 2026-11-18.
 
-Files:
-  2250557  9ab93aababdbc4bbea9ac4923821225151475eb4be186610690ae2e87fbb2c21  ayah-companion-manuscript-OM.md
+FILES
+-----
+ayah-companion-manuscript-OM.md (manuscript markdown): 2,250,557 bytes
+  SHA-256 9ab93aababdbc4bbea9ac4923821225151475eb4be186610690ae2e87fbb2c21
+STYLEGUIDE-OM.md (house rules for the Oromo rendering): 46,197 bytes
+  SHA-256 6016afcf80f3496ef15277645d2cbfcb4a8e4ea26d27ccdc27d230a14805ae32
+BUILD-REPORT-OM.md (production record: opener, finisher passes 1–6 and assembly): 92,006 bytes
+  SHA-256 42977b2d9b77b9c854768995f322c75546a9da6104b8429633a471c4c6929e66
+work/titles-om.json (Oromo surah titles): 2,200 bytes
+  SHA-256 dfbb0b00505d2133e701bd498ae8d69d518900f80f5a3eb42bfc350c349d0470
+work/flags-om-R1.txt (per-range reviewer flags): 9,785 bytes
+  SHA-256 1c3c6f2d2710d35a8b49bddb23c15007d2cf4fac459afb69e4ca930e36f49bb1
+work/flags-om-R2.txt: 13,764 bytes
+  SHA-256 5c4de8eed6cbf6a90cbf7fc5d14eecd2754bb7a5ebe652bf5bdd9d5b5788582b
+work/flags-om-R3.txt: 9,373 bytes
+  SHA-256 1fa86d124695123e36b50b41c2472a0a559b040c92f627c4ebbe1b0b5727e581
+work/flags-om-R4.txt: 12,427 bytes
+  SHA-256 16176aebab5a6966a91b669d60dd66464019351d2eca6672cc2eda1c1327012d
+work/flags-om-R5.txt: 9,202 bytes
+  SHA-256 2156fbbad7b8a5cf60ef5a8616d2f92bdaa0048c6b1b0f33d5395ee4be24899b
+work/flags-om-R6.txt: 8,731 bytes
+  SHA-256 b7ae444abfe128dbd94992f783baf12c0be00a5b5e556b78ab0ba562e8b934ac
+work/flags-om-R7.txt: 8,088 bytes
+  SHA-256 79fc15d25125d3fb7b39379ffe0a695c7cde947c073c60466c4b9c88e66e4349
+work/flags-om-R8.txt: 7,003 bytes
+  SHA-256 a05d1876b92d0a3d8e91db26839eaec2c6770094ad47fa1f8488a81ce9ce7d3d
+work/flags-om-R9.txt: 6,373 bytes
+  SHA-256 8e1b2919652f5a8913a977be9db812b29875a171ff0b3b6ba9c8f3b861ccd016
+work/flags-om-R10.txt: 5,691 bytes
+  SHA-256 99038b5c66d70262011a49482c866c9c441fc7ee5a3694964d2ae47af248b471
+work/flags-om-R11.txt: 6,062 bytes
+  SHA-256 20637f83b31afd5423ab6da715f3b46cecb3a011da7a4bec2c5b2ff0f48db3bc
+work/flags-om-R12.txt: 5,984 bytes
+  SHA-256 08d09eb0e166a81e5be1df8ea832f55b7601cdc5dc46da52eb7518a3e5e4bd97
+work/flags-om-R13.txt: 6,357 bytes
+  SHA-256 9b5c5603c1fc7093c5a7d8f1c79db99fade8a9bd46186e9e1325daf3d0135e72
+
+VERIFICATION (2026-11-13)
+-------------------------
+verify.py verdict: PASS (true) on every field (full verdict in work/verification-om.json, recorded verbatim in BUILD-REPORT-OM.md). 114 surah headers in order; exactly 6,236 verses; per-surah counts match meta.json and the corrected English master; continuity verified in every surah.
+Arabic: 6,462 runs in the Oromo file, identical to the master segment (6,462) and to the meta-derived expectation.
+Prostration markers: 15/15 placed, matching the master.
+5:6 readability note present in Oromo. Slice checks: 6,236 verse lines, 0 reference mismatches, 0 paragraph-marker mismatches. 0 "%" in slices and in the manuscript; 0 Arabic-script characters and 0 third-script characters in any Oromo slot; 0 standing English sentences/phrases; invisible/format characters 0.
+Keyed-word censuses across the whole draft (verse lines of the slices only — intro lines, surah heads, basmalah frames and front matter not counted): Zakaa = 13 (its 13 keyed tokens, nowhere else); Sadaqaa = 36 tokens at 33 refs (its keyed slots, nowhere else); Gooftaa = 1 (1:4 only); egduu stem = 10 (the guide's 10 counted Master slots, nowhere else). Per-verse stem censuses exact: Waaq stem = "God" (2,732 verse-side, exactly the master's verse-side "God" count), waaq = lowercase god/gods (114), Rabb stem = "Lord" (969).
+Basmalah: fixed frame rendering "Maqaa Waaqaatiin, Araaraa Hundaa, Araaraa Addaa"; Surah 9 carries no frame; the verse-embedded basmalah at 27:30 is rendered in the same fixed form and flagged in work/flags-om-R7.txt.
+
+SOURCE
+------
+Corrected English master (not modified): ~/workspace/ayah-audit/corrected/ayah-companion-manuscript.md, MD5 4b22d70eb565d2bbe026f3a4cde490b8 (re-verified at assembly time). Arabic lines validated against the master's extraction. English master untouched. The draft was built only from the lane's work/en/ slices extracted from the Locked English Master; no tilfordized copy was used at any point.
+
+NOTES
+-----
+- Open item carried on the record: Elisha at 38:48 is deliberately UNSETTLED — the guide's candidate, the master's printed form "Elisha" carried unchanged, stands in the draft and is flagged open in work/flags-om-R9.txt for the native reviewer's ruling #8. Ezekieel stands at the same verse per the guide.
+- Rule-A seams carried as printed and flagged: 68:44–45, 70:40, 86:16, 92:14 (see the per-range flags files).
+- INTRO discrepancies carried as given and flagged, never harmonised: 76:INTRO, 93:INTRO, 94:INTRO, 107:INTRO (see the per-range flags files).
+- Fully offline. This item was not published, uploaded, shelved, posted, emailed, or gifted anywhere; native Oromo review is the required next gate, and the independent checker is a separate mission that has not been run.
