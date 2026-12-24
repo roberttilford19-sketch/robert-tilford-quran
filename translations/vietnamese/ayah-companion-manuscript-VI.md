@@ -1361,7 +1361,9 @@ VIETNAMESE (TIẾNG VIỆT) MANUSCRIPT. A Vietnamese rendering of the corrected 
 
 هُوَ ٱلَّذِى يُصَوِّرُكُمْ فِى ٱلْأَرْحَامِ كَيْفَ يَشَآءُ ۚ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ
 
-**3:7** Chính Ngài là Đấng đã mặc khải Quyển Sách cho ngươi. Một số câu kinh của nó là dứt khoát; chúng là nền tảng của Quyển Sách, và những câu khác là không cụ thể. Còn những kẻ trong trái tim có sự lệch lạc, họ đi theo phần không cụ thể, tìm kiếm sự sa ngã, và tìm cách rút ra một sự giải thích. Nhưng không ai biết sự giải thích của nó trừ Allah và những người vững chắc trong kiến thức nói: “Chúng tôi tin vào nó; tất cả đều từ Đấng Chúa Tể của chúng tôi.” Nhưng không ai nhớ lại trừ những người có sự hiểu biết.
+**3:7** Chính Ngài là Đấng đã mặc khải Quyển Sách cho ngươi. Một số câu kinh của nó là dứt khoát; chúng là nền tảng của Quyển Sách, và những câu khác là không cụ thể. Còn những kẻ trong trái tim có sự lệch lạc, họ đi theo phần không cụ thể, tìm kiếm sự bất hòa, và tìm cách rút ra một sự giải thích. Nhưng không ai biết sự giải thích của nó trừ Allah và những người vững chắc trong kiến thức nói: “Chúng tôi tin vào nó; tất cả đều từ Đấng Chúa Tể của chúng tôi.” Nhưng không ai nhớ lại trừ những người có sự hiểu biết.
+
+*[Một số cách đọc dừng lại sau «trừ Allah» — không ai biết sự giải thích của nó trừ Allah, và những người vững chắc trong kiến thức chỉ nói, «Chúng tôi tin vào nó.» Cách đọc in ở đây để câu văn tiếp tục.]*
 
 هُوَ ٱلَّذِىٓ أَنزَلَ عَلَيْكَ ٱلْكِتَٰبَ مِنْهُ ءَايَٰتٌۭ مُّحْكَمَٰتٌ هُنَّ أُمُّ ٱلْكِتَٰبِ وَأُخَرُ مُتَشَٰبِهَٰتٌۭ ۖ فَأَمَّا ٱلَّذِينَ فِى قُلُوبِهِمْ زَيْغٌۭ فَيَتَّبِعُونَ مَا تَشَٰبَهَ مِنْهُ ٱبْتِغَآءَ ٱلْفِتْنَةِ وَٱبْتِغَآءَ تَأْوِيلِهِۦ ۗ وَمَا يَعْلَمُ تَأْوِيلَهُۥٓ إِلَّا ٱللَّهُ ۗ وَٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ يَقُولُونَ ءَامَنَّا بِهِۦ كُلٌّۭ مِّنْ عِندِ رَبِّنَا ۗ وَمَا يَذَّكَّرُ إِلَّآ أُو۟لُوا۟ ٱلْأَلْبَٰبِ
 
