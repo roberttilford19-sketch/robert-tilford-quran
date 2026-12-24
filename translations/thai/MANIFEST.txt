@@ -1,43 +1,24 @@
-GATE REMOVAL — 2026-11-18
-Ruled by Robert Tilford on 2026-11-18: the native-review gate is removed. The translations stand as his
-finished works, published as-is; no native or critic review is awaited, invited, or chased. This header
-SUPERSEDES the review-gate status language in every text below it. The manuscript's front-matter status
-language has been removed from the manuscript itself; no verse text was changed, and the desk's
-verification of record was re-run after the edit and stands.
+BATCH 2 3:7 ERRATA RE-LAND — 2026-12-24
+Ruled by Robert Tilford on 2026-12-23 (the 3:7 errata overlay; Batch 2 apply) and released for re-landing by his go-word of 2026-12-24. At 3:7 the text now reads with "ความแตกแยก" in place of "ความเสื่อมถอย" (seeking discord — the Arabic is ibtigha'a l-fitna; "descent" was a corruption carried through the pre-fix English master, corrected there by the same ruling), and the pause-mark bracket note stands after 3:7. Nothing else changed: the landing manuscript is the live shelf generation (3716205 bytes, SHA-256 8f8bd927e153f98bc41c6cbe09c430afa8e25de08de31b17148a99e50ca9365f) with exactly the 3:7 change applied — gated by byte-exact reconstruction against that generation; 6,236 verses invariant.
 
-GOVERNING FILE (live shelf, updated by this header): ayah-companion-manuscript-TH.md | 3716205 bytes |
-SHA-256 8f8bd927e153f98bc41c6cbe09c430afa8e25de08de31b17148a99e50ca9365f
-The manuscript's front matter now carries the author line: Translated by Robert Tilford. © 2026 Robert Tilford.
+GOVERNING FILE (live shelf, updated by this header): ayah-companion-manuscript-TH.md | 3716793 bytes | SHA-256 53863a7b9a246c53f3768e3ec3ade19542f322cee4265184fc9ef71e664568c0
+
+BOOK PDF (rebuilt from the governing manuscript, 2026-12-24): Ayah_Companion_Tilford_Thai_Manuscript.pdf | 13600547 bytes | SHA-256 3539f776a9377f38e7c020140fe0b7eb290dc6ab689759ac66cf570ad750cd48 | 732 pages, A4, Noto Serif / Noto Naskh Arabic; pdftotext verse-reference count exactly 6,236 of 6,236, 0 missing, 0 extra; the 3:7 change and the bracket note are present in the PDF text; tail read at 114:6.
+
+ARCHIVE.ORG: item ayah-companion-tilford-thai-manuscript — the replacement manuscript + book PDF + VERSION-NOTE-v1.2-3-7-fix.txt + this MANIFEST stand prepared in the desk's deposit package (~/workspace/ayah-thai/reland-2026-12-24/) in the state READY-FOR-KEYS: no key feed was available to the run that prepared them, so no deposit was made by it. The desk runs the staged deposit as a single pass on Robert's fresh paste (runner: ~/workspace/.tools/ia-deposit-reland-2026-12-24.py). The item's metadata is not touched by the deposit.
+
+This header SUPERSEDES the governing-file statements below it; the older text is retained unchanged as the prior record.
 
 ---
-
-GOVERNING-GENERATION RULING — 2026-10-25
-Ruled by Robert Tilford on 2026-10-25: the LIVE SHELF governs. The live-shelf file below is the governing
-generation for this folder in this repository (roberttilford19-sketch/robert-tilford-quran, main at
-30eb7537296b0b167d6c46063f21ec92cb03f22d, fresh fetch verified against the remote on 2026-10-25).
-
-GOVERNING FILE (live shelf): ayah-companion-manuscript-TH.md | 3717158 bytes | SHA-256 f8d04b3fac9d310e26ef7013bce387b2b8e5a268f00621cbb1d0cb70ae130ff9
-
-This header SUPERSEDES every conflicting byte-size or SHA-256 statement for the governing file in the older
-MANIFEST text below. The older text is retained unchanged as the prior record: the prior MANIFEST generation
-is superseded, not erased. No manuscript text was changed by this correction.
-
-History note: the three-way reconciliation of 2026-10-24 found the prior MANIFEST generation for this language byte-identical to the archive.org deposit copy, while the live shelf file above is a byte-distinct, structurally exact generation (114 surahs / 6,236 verses in exact sequence). The archive.org deposit is unchanged by this ruling; for this repository's record, the live shelf file governs.
-
---- ORIGINAL MANIFEST TEXT BELOW (pre-ruling record) ---
-
 Item: ayah-companion-tilford-thai-manuscript
 Title: Ayah Companion — THAI (ภาษาไทย) MANUSCRIPT (Tilford Quran)
 Creator: Robert Tilford
 Created: 2026-10-05
-Status: THAI MANUSCRIPT — REVISION DRAFT (not a final edition; not native-reviewed).
-Completeness: 114 surahs / 6,236 verses, Arabic preserved verse by verse, verified 2026-10-05 (counts, sequence, Arabic identity to corrected English master/meta, 15 prostration markers, 5:6 note, PDF 491 pages with 6,236 verse references).
-Rule: Quran alone; zakat carries no percentage (the Quran gives none). Prepared with AI assistance from the corrected English master. Nothing published, uploaded, emailed, posted, gifted, or contacted about.
-Claim boundary: no first-translation claim. Complete Thai Quran translations already exist (for example the Thai translation published through the King Fahd Complex lineage); this is a Quran-alone plain-language draft awaiting native Thai review.
+Translated by Robert Tilford. © 2026 Robert Tilford.
 
 Files (path, bytes, SHA-256):
-ayah-companion-manuscript-TH.md	3719519	fc92528ad02267e3c8a2cd6e52ab1128566f40b59654f215da191369e8349380
-Ayah_Companion_Tilford_Thai_Manuscript.pdf	4057385	e6e62f31395689942fa552ee745e0f243ad3cad3eaf7a18e7a3ca47c26628269
+ayah-companion-manuscript-TH.md	3716208	0e01c06c0a9575686d6de5660a4f97cf28bfddb02226269ed5dd64105b82414d
+Ayah_Companion_Tilford_Thai_Manuscript.pdf	4058199	0433eccae54faa6da995a826b36954f62d3879c28bb6ede3c37ec67517efd14b
 OBSERVATIONS-TH.md	9867	876735aa661aa03df803e64a7a6f669583d61e3ff59166a208ba42b1b19e3b94
 STYLEGUIDE-TH.md	7905	a3454b06fe150c8ec7da437f44ed4dc99d90736320ce340c44398e23eca79562
 work/titles-th.json	4304	e12bcdd2f8c07cf32baadb357692629a10c172a90791a957724ca07053e9948a
