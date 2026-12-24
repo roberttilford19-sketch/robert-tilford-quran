@@ -1362,6 +1362,8 @@ Una traduzione contemporanea del Corano in italiano, edizione del manoscritto in
 
 **3:7** È Lui che ti ha rivelato il Libro. Alcuni dei suoi versetti sono definitivi; sono il fondamento del Libro, e altri sono non specifici. Quanto a coloro nei cui cuori c'è deviazione, seguono la parte non specifica, cercando la discordia, e cercando di derivarne un'interpretazione. Ma nessuno conosce la sua interpretazione tranne Dio e coloro fermamente radicati nella conoscenza dicono: «Crediamo in esso; tutto è dal nostro Signore». Ma nessuno ricorda tranne coloro con intelligenza.
 
+*[Alcune letture si fermano dopo «tranne Dio» — nessuno conosce la sua interpretazione tranne Dio, e coloro che sono fermamente radicati nella conoscenza dicono soltanto: «Crediamo in esso». La lettura stampata qui lascia proseguire la frase.]*
+
 هُوَ ٱلَّذِىٓ أَنزَلَ عَلَيْكَ ٱلْكِتَٰبَ مِنْهُ ءَايَٰتٌۭ مُّحْكَمَٰتٌ هُنَّ أُمُّ ٱلْكِتَٰبِ وَأُخَرُ مُتَشَٰبِهَٰتٌۭ ۖ فَأَمَّا ٱلَّذِينَ فِى قُلُوبِهِمْ زَيْغٌۭ فَيَتَّبِعُونَ مَا تَشَٰبَهَ مِنْهُ ٱبْتِغَآءَ ٱلْفِتْنَةِ وَٱبْتِغَآءَ تَأْوِيلِهِۦ ۗ وَمَا يَعْلَمُ تَأْوِيلَهُۥٓ إِلَّا ٱللَّهُ ۗ وَٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ يَقُولُونَ ءَامَنَّا بِهِۦ كُلٌّۭ مِّنْ عِندِ رَبِّنَا ۗ وَمَا يَذَّكَّرُ إِلَّآ أُو۟لُوا۟ ٱلْأَلْبَٰبِ
 
 **3:8** «Nostro Signore, non far deviare i nostri cuori dopo che ci hai guidato, e concedici misericordia dalla Tua presenza; Tu sei il Donatore».

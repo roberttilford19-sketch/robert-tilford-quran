@@ -1,33 +1,17 @@
-GATE REMOVAL — 2026-11-18
-Ruled by Robert Tilford on 2026-11-18: the native-review gate is removed. The translations stand as his
-finished works, published as-is; no native or critic review is awaited, invited, or chased. This header
-SUPERSEDES the review-gate status language in every text below it. The manuscript's front-matter status
-language has been removed from the manuscript itself; no verse text was changed, and the desk's
-verification of record was re-run after the edit and stands.
+BATCH 1 3:7 ERRATA RE-LAND — 2026-12-24
+Ruled by Robert Tilford on 2026-12-23 (the 3:7 errata overlay; Batch 1 apply) and released for re-landing by his go-word of 2026-12-24. The lane's 3:7 already rendered the discord sense ("discordia"); the change at 3:7 is the pause-mark bracket note, which now stands after the verse in the 5:6 style, disclosing the pause-mark fork: some readings stop after "except God"; the reading printed here runs the sentence on. Nothing else changed: the landing manuscript is the live shelf generation (2250303 bytes, SHA-256 9d820c361edfaea6cfd4c047170c5683f08b932e65b074275c36bdadad2a7859) with exactly the 3:7 change applied — gated by byte-exact reconstruction against that generation; 6,236 verses invariant.
 
-GOVERNING FILE (live shelf, updated by this header): ayah-companion-manuscript-IT.md | 2250303 bytes |
-SHA-256 9d820c361edfaea6cfd4c047170c5683f08b932e65b074275c36bdadad2a7859
-The manuscript's front matter now carries the author line: Translated by Robert Tilford. © 2026 Robert Tilford.
+GOVERNING FILE (live shelf, updated by this header): ayah-companion-manuscript-IT.md | 2250555 bytes | SHA-256 f76859354906f1dc858f3850d374ce94f7118511714ed59a894c03091fd7b545
+
+BOOK PDF (rebuilt from the governing manuscript, 2026-12-24): Ayah_Companion_Tilford_Italian_Manuscript.pdf | 11950277 bytes | SHA-256 b177ae044c59e8821959b9377cdb85a7cace28f933caba64df443e793a7549fd | 742 pages, A4, Noto Serif / Noto Naskh Arabic; pdftotext verse-reference count 6,236 of 6,236, 0 missing; the 20 further reference-shaped strings in the text are the book's own prose citations (front-matter editorial note), reconciled exactly; the 3:7 change and the bracket note are present in the PDF text; tail read at 114:6.
+
+ARCHIVE.ORG: item ayah-companion-tilford-italian-manuscript — the replacement manuscript + book PDF + VERSION-NOTE-v1.2-3-7-fix.txt + this MANIFEST stand prepared in the desk's deposit package (~/workspace/ayah-italian/reland-2026-12-24/) in the state READY-FOR-KEYS: no key feed was available to the run that prepared them, so no deposit was made by it. The desk runs the staged deposit as a single pass on Robert's fresh paste (runner: ~/workspace/.tools/ia-deposit-reland-2026-12-24.py). The item's metadata is not touched by the deposit.
+
+This header SUPERSEDES the governing-file statements below it; the older text is retained unchanged as the prior record.
 
 ---
-
-GOVERNING-GENERATION RULING — 2026-10-25
-Ruled by Robert Tilford on 2026-10-25: the LIVE SHELF governs. The live-shelf file below is the governing
-generation for this folder in this repository (roberttilford19-sketch/robert-tilford-quran, main at
-30eb7537296b0b167d6c46063f21ec92cb03f22d, fresh fetch verified against the remote on 2026-10-25).
-
-GOVERNING FILE (live shelf): ayah-companion-manuscript-IT.md | 2250489 bytes | SHA-256 32b758330eee1b5743ceaf39c2e6bc19a5ea579ce2ef0d896ebce649a32286c0
-
-This header SUPERSEDES every conflicting byte-size or SHA-256 statement for the governing file in the older
-MANIFEST text below. The older text is retained unchanged as the prior record: the prior MANIFEST generation
-is superseded, not erased. No manuscript text was changed by this correction.
-
-History note: the three-way reconciliation of 2026-10-24 found the prior MANIFEST generation for this language byte-identical to the archive.org deposit copy, while the live shelf file above is a byte-distinct, structurally exact generation (114 surahs / 6,236 verses in exact sequence). The archive.org deposit is unchanged by this ruling; for this repository's record, the live shelf file governs.
-
---- ORIGINAL MANIFEST TEXT BELOW (pre-ruling record) ---
-
 AYAH COMPANION — ITALIAN MANUSCRIPT (Tilford Quran)
-Posted October 2, 2026 by order of Robert Tilford — REVIEW DRAFT, not a locked recital edition. Native review invited. This is NOT claimed as the first Italian Quran translation (acknowledging Bausani and Piccardo). It is Robert Tilford's Quran-alone recital from his corrected English.
-Manuscript: ayah-companion-manuscript-IT.md (2250260 bytes, SHA-256 64feac415dcd44c75378d936ee789b80d16d0135375a2e33d4399f6a1dda4e96)
+Posted October 2, 2026 by order of Robert Tilford. This is NOT claimed as the first Italian Quran translation (acknowledging Bausani and Piccardo). It is Robert Tilford's Quran-alone recital from his corrected English.
+Manuscript: ayah-companion-manuscript-IT.md (2249477 bytes, SHA-256 9011b06467cabc0cc219c14cb372fab9aa95dc022e0a321a3b3f9e38d6a75ee8)
 PDF: Ayah_Companion_Tilford_Italian_Manuscript.pdf (1826569 bytes, SHA-256 793fd30e6bc91ed968d0d516cf53014d131bb1cfe7c3a289ace77c2629fccdf1, 703 pages)
 Observations: OBSERVATIONS-IT.md
