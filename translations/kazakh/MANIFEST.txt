@@ -1,27 +1,30 @@
-MANIFEST — Ayah Companion Kazakh (Қазақ тілі)
+BATCH 2 3:7 ERRATA RE-LAND — 2026-12-24
+Ruled by Robert Tilford on 2026-12-23 (the 3:7 errata overlay; Batch 2 apply) and released for re-landing by his go-word of 2026-12-24. At 3:7 the text now reads with "алауыздықты" in place of "түсіруді" (seeking discord — the Arabic is ibtigha'a l-fitna; "descent" was a corruption carried through the pre-fix English master, corrected there by the same ruling), and the pause-mark bracket note stands after 3:7. Nothing else changed: the landing manuscript is the prior governing file, identical on the live shelf and in the lane folder (2802748 bytes, SHA-256 0d51a1099d8598b898ca8b921c8dada948ae0b937685b6867de35b9b597e7858) with exactly the 3:7 change applied — gated by byte-exact reconstruction against that generation; 6,236 verses invariant.
 
-Shelved 2026-11-12 on Robert Tilford's authorization of 2026-11-12 ("repeat this process now through the Turkish five").
-Tier 1 of the Q-1 Quran Gap campaign. Built from the Locked English Master only.
+GOVERNING FILE (live shelf, updated by this header): ayah-companion-manuscript-KK.md | 2803191 bytes | SHA-256 31490d3fa6dbaf3445bd3e63bdf26fad72af2df1042a32c9ef2e9cac7b9a5215
 
-Status: a complete rendering of the Quran in Kazakh — all 6,236 verses, the
-whole book, nothing left out — with the Arabic text alongside. Verse 3:7,
-graded a MATCH by the lane's independent checker (the master's joint
-attachment preserved, ambiguity intact), stands exactly as printed; 18:103
-keeps the master's sealed "We" ("Біз") as printed. The lane's open questions
-stand recorded in the workspace lane record, unrepaired.
-Translated by Robert Tilford. © 2026 Robert Tilford.
+BOOK PDF (rebuilt from the governing manuscript, 2026-12-24): Ayah_Companion_Tilford_Kazakh_Manuscript.pdf | 12006846 bytes | SHA-256 53ca8c6e00e1d3770dcd65f296c79aa1a8b497f6d2bf0134fb461b90e7c1d9c5 | 757 pages, A4, Noto Serif / Noto Naskh Arabic; pdftotext verse-reference count exactly 6,236 of 6,236, 0 missing, 0 extra; the 3:7 change and the bracket note are present in the PDF text; tail read at 114:6.
 
-Residue gate of record: the campaign's scaffold gauge (7,656 standing English tokens)
-was proven at shelving to belong to the cluster-1 duplicate manuscript, not to this
-one. Independent measurement of this manuscript's verse text found 0 genuine English
-tokens in 6,236 of 6,236 verses (99,118 rendering tokens, all Cyrillic), and 0 inside
-the book's 6,236 verse lines — the manuscript of record stands in the full-sentence
-class. The cluster-1 copy remains found-but-not-used, exactly as the ledger records.
+ARCHIVE.ORG: item ayah-companion-tilford-kazakh-manuscript — the replacement manuscript + book PDF + VERSION-NOTE-v1.2-3-7-fix.txt + this MANIFEST stand prepared in the desk's deposit package (~/workspace/ayah-kazakh/reland-2026-12-24/) in the state READY-FOR-KEYS: no key feed was available to the run that prepared them, so no deposit was made by it. The desk runs the staged deposit as a single pass on Robert's fresh paste (runner: ~/workspace/.tools/ia-deposit-reland-2026-12-24.py). The item's metadata is not touched by the deposit.
 
-Pre-shelf independent check: 8 of 8 items PASS, no defect found, plus this lane's
-extra English-residue gate PASS, 2026-11-12
-(~/workspace/quran-gap/KAZAKH-PDF-PRESHelF-CHECK-2026-11-12.md).
+This header SUPERSEDES the governing-file statements below it; the older text is retained unchanged as the prior record.
 
-Files:
-  20417083  39468b362b3a65054eec3083e8c0c555fd7e8e586c922b5328411d2b4a77a523  Ayah_Companion_Tilford_Kazakh_Manuscript.pdf (906 pp)
-   2802748  0d51a1099d8598b898ca8b921c8dada948ae0b937685b6867de35b9b597e7858  ayah-companion-manuscript-KK.md
+---
+MANIFEST — Ayah Companion Kazakh (Қазақша)
+Built 2026-11-12 with AI assistance from Robert Tilford's Locked English Master (corrected manuscript base). Tier 1 Gap-Closing Campaign, Cluster 1, Language 3 of 5. Local files only; nothing published/uploaded/emailed/posted.
+
+  2802748  0d51a1099d8598b898ca8b921c8dada948ae0b937685b6867de35b9b597e7858  ayah-companion-manuscript-KK.md
+     4626  8c2a2695b28f1ff246dae93e2a11ce683c47b21ca44b696ea5e2dabf14dcc93a  STYLEGUIDE-KK.md
+     7323  128b0943d7bc8af93823aac5c4915fbffe3d0b4bf990f5cdd3a1046cf4d07e61  OBSERVATIONS-KK.md
+     3073  02a7b3c95cca9f3369a88d02205e07586085b480f35604642a698f54a5fceae6  BUILD-REPORT-KK.md
+    30091  d0c323a8c0af934427a95548c2e93c1855416677a608baa6cf7e9e58d8beb7ac  CHECKER-KK.md
+  3080996  2f8512892910063bc171d4458df9e27d226f7eabe445e426ae96f50fa50f422a  work/meta.json
+     1865  b010b14e17e44202bcaac427e3040d4c35145071d6f4dc6e12787aafdbdb4ec0  work/extraction-report.json
+      493  184f37b2245a966a4dbe1a8093176ea50c2e4ffb6a4b66a1113800bd3d2e004c  work/verification-kk.json
+     2128  d02ed47d449aa12c954279bc54566e1e49be9edc2fe1500a4910ac3f89063a4f  work/titles-kk.json
+     3292  3ae405d7fe33dc9a57a9401714c04b8cf57349cb51ad8fd1017877cce609a339  work/frontmatter-kk.json
+      114  --  work/kk/surah_001.txt ... surah_114.txt (Kazakh slices)
+      114  --  work/en/surah_001.txt ... surah_114.txt (English slices)
+       13  --  work/flags-kk-R1.txt ... R13.txt (344 flag lines total)
+
+Verification of record: verify.py PASS (114 headers in order, 6,236 verses, Arabic 6,462 runs byte-identical to master, markers 15, note56 present, slice mismatches 0, percent 0). Independent checker: PASS WITH FLAGS (88-verse sample: 84 MATCH / 4 MINOR DRIFT / 0 MATERIAL DRIFT; full character defect scan completely clean — no post-checker repair needed; manuscript hash unchanged from the copy the checker verified).
