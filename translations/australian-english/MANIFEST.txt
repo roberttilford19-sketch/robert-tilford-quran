@@ -1,3 +1,15 @@
+BATCH 1 3:7 ERRATA RE-LAND — 2026-12-24
+Ruled by Robert Tilford on 2026-12-23 (the 3:7 errata overlay; Batch 1 apply) and released for re-landing by his go-word of 2026-12-24. At 3:7 the text now reads with "seeking discord" in place of "seeking descent" (seeking discord — the Arabic is ibtigha'a l-fitna; "descent" was a corruption carried through the pre-fix English master, corrected there by the same ruling), and the pause-mark bracket note stands after 3:7. Nothing else changed: the landing manuscript is the live shelf generation (848004 bytes, SHA-256 6934686c2450b0cf292f79ff188b167a82f32a7ac77f5686bdf3681be67fb052) with exactly the 3:7 change applied — gated by byte-exact reconstruction against that generation; 6,236 verses invariant.
+
+GOVERNING FILE (live shelf, updated by this header): ayah-companion-manuscript-AU.md | 848207 bytes | SHA-256 b434f6af4377af13ffffb06de538d5a2ca8a36c0d71fa8f7a5dbb2a49638e2a1
+
+BOOK PDF (rebuilt from the governing manuscript, 2026-12-24): Ayah_Companion_Tilford_Australian_English_Manuscript.pdf | 4789613 bytes | SHA-256 3a41d9d1fb4c2e307c10f322c9135974be8b215e5629aaad0082978594d747b6 | 377 pages, A4, Noto Serif / Noto Naskh Arabic; pdftotext verse-reference count exactly 6,236 of 6,236, 0 missing, 0 extra; the 3:7 change and the bracket note are present in the PDF text; tail read at 114:6.
+
+ARCHIVE.ORG: item ayah-companion-tilford-australian-english-manuscript — the replacement manuscript + book PDF + VERSION-NOTE-v1.2-3-7-fix.txt + this MANIFEST stand prepared in the desk's deposit package (~/workspace/ayah-australian-english/reland-2026-12-24/) in the state READY-FOR-KEYS: no key feed was available to the run that prepared them, so no deposit was made by it. The desk runs the staged deposit as a single pass on Robert's fresh paste (runner: ~/workspace/.tools/ia-deposit-reland-2026-12-24.py). The item's metadata is not touched by the deposit.
+
+This header SUPERSEDES the governing-file statements below it; the older text is retained unchanged as the prior record.
+
+---
 MANIFEST — Ayah Companion Australian English (Dialect Edition)
 
 Shelved 2026-11-22 as the first book of the English Dialects wave,
