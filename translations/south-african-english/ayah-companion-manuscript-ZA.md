@@ -624,7 +624,9 @@ Translated by Robert Tilford
 
 **3:6**  It is He who forms you in the wombs as He wills. There is no god except He, the Almighty, the Wise.
 
-**3:7**  It is He who revealed to you the Book. Some of its verses are definitive; they are the foundation of the Book, and others are unspecific. As for those in whose hearts is deviation, they follow the unspecific part, seeking descent, and seeking to derive an interpretation. But none knows its interpretation except God and those firmly rooted in knowledge say, “We believe in it; all is from our Lord.” But none recollects except those with understanding.
+**3:7**  It is He who revealed to you the Book. Some of its verses are definitive; they are the foundation of the Book, and others are unspecific. As for those in whose hearts is deviation, they follow the unspecific part, seeking discord, and seeking to derive an interpretation. But none knows its interpretation except God and those firmly rooted in knowledge say, “We believe in it; all is from our Lord.” But none recollects except those with understanding.
+
+*[Some readings stop after "except God" — none knows its interpretation except God, and those firmly rooted in knowledge say only, "We believe in it." The reading printed here runs the sentence on.]*
 
 **3:8**  “Our Lord, do not cause our hearts to swerve after You have guided us, and bestow on us mercy from Your presence; You are the Giver.”
 

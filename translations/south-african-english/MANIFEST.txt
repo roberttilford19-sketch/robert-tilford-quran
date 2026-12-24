@@ -1,3 +1,15 @@
+BATCH 1 3:7 ERRATA RE-LAND — 2026-12-24
+Ruled by Robert Tilford on 2026-12-23 (the 3:7 errata overlay; Batch 1 apply) and released for re-landing by his go-word of 2026-12-24. At 3:7 the text now reads with "seeking discord" in place of "seeking descent" (seeking discord — the Arabic is ibtigha'a l-fitna; "descent" was a corruption carried through the pre-fix English master, corrected there by the same ruling), and the pause-mark bracket note stands after 3:7. Nothing else changed: the landing manuscript is the live shelf generation (848278 bytes, SHA-256 663eceb895d31c1253c1e1548178872e39c947906e8b86ef35387a57c5c33629) with exactly the 3:7 change applied — gated by byte-exact reconstruction against that generation; 6,236 verses invariant.
+
+GOVERNING FILE (live shelf, updated by this header): ayah-companion-manuscript-ZA.md | 848481 bytes | SHA-256 2575ef001428e81676a908e437af1e6c9775437691de9cfe95d956ecc2a53bbb
+
+BOOK PDF (rebuilt from the governing manuscript, 2026-12-24): Ayah_Companion_Tilford_South_African_English_Manuscript.pdf | 4789639 bytes | SHA-256 336fd25427c588b1739a1f63961aa838480c93b0ad04fbd9119886af52820155 | 377 pages, A4, Noto Serif / Noto Naskh Arabic; pdftotext verse-reference count exactly 6,236 of 6,236, 0 missing, 0 extra; the 3:7 change and the bracket note are present in the PDF text; tail read at 114:6.
+
+ARCHIVE.ORG: item ayah-companion-tilford-south-african-english-manuscript — the replacement manuscript + book PDF + VERSION-NOTE-v1.2-3-7-fix.txt + this MANIFEST stand prepared in the desk's deposit package (~/workspace/ayah-south-african-english/reland-2026-12-24/) in the state READY-FOR-KEYS: no key feed was available to the run that prepared them, so no deposit was made by it. The desk runs the staged deposit as a single pass on Robert's fresh paste (runner: ~/workspace/.tools/ia-deposit-reland-2026-12-24.py). The item's metadata is not touched by the deposit.
+
+This header SUPERSEDES the governing-file statements below it; the older text is retained unchanged as the prior record.
+
+---
 MANIFEST — Ayah Companion South African English (Dialect Edition)
 
 Shelved 2026-11-22 as the second book of the English Dialects wave,
