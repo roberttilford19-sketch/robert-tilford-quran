@@ -1246,6 +1246,8 @@ May this scaffold serve the living language.
 
 **3:7**  He is the one who sent down to you the Kitab. Some of its verses are definitive — they are the foundation of the Kitab — and others are unspecific. As for those with deviation in their hearts, they follow the unspecific part, seeking discord, and seeking its interpretation. But none knows its interpretation except Allah. And those firm in knowledge say, "We believe in it; all is from our Rabb." But none remembers except those with understanding.
 
+*[Some readings stop after "except Allah" — none knows its interpretation except Allah, and those firm in knowledge say only, "We believe in it." The reading printed here runs the sentence on.]*
+
 هُوَ ٱلَّذِىٓ أَنزَلَ عَلَيْكَ ٱلْكِتَٰبَ مِنْهُ ءَايَٰتٌۭ مُّحْكَمَٰتٌ هُنَّ أُمُّ ٱلْكِتَٰبِ وَأُخَرُ مُتَشَٰبِهَٰتٌۭ ۖ فَأَمَّا ٱلَّذِينَ فِى قُلُوبِهِمْ زَيْغٌۭ فَيَتَّبِعُونَ مَا تَشَٰبَهَ مِنْهُ ٱبْتِغَآءَ ٱلْفِتْنَةِ وَٱبْتِغَآءَ تَأْوِيلِهِۦ ۗ وَمَا يَعْلَمُ تَأْوِيلَهُۥٓ إِلَّا ٱللَّهُ ۗ وَٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ يَقُولُونَ ءَامَنَّا بِهِۦ كُلٌّۭ مِّنْ عِندِ رَبِّنَا ۗ وَمَا يَذَّكَّرُ إِلَّآ أُو۟لُوا۟ ٱلْأَلْبَٰبِ
 
 **3:8**  "Our Rabb, do not let our hearts swerve after You have guided us. Give us rahmah from Your presence. You are the Giver."
