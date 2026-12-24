@@ -1362,7 +1362,9 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 هُوَ ٱلَّذِى يُصَوِّرُكُمْ فِى ٱلْأَرْحَامِ كَيْفَ يَشَآءُ ۚ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ
 
-**3:7** Ipse est qui Librum tibi revelavit. Quidam versuum eius definitivi sunt; fundamentum Libri sunt, et alii non specifici sunt. Quod ad eos in quorum cordibus deviatio est, partem non specificam sequuntur, descensum quaerentes, et interpretationem derivare quaerentes. Sed nemo interpretationem eius scit nisi Deus et qui in scientia firme radicati sunt dicunt: “In eum credimus; omne a Domino nostro est.” Sed nemo recolit nisi qui intellegentiam habent.
+**3:7** Ipse est qui Librum tibi revelavit. Quidam versuum eius definitivi sunt; fundamentum Libri sunt, et alii non specifici sunt. Quod ad eos in quorum cordibus deviatio est, partem non specificam sequuntur, discordiam quaerentes, et interpretationem derivare quaerentes. Sed nemo interpretationem eius scit nisi Deus et qui in scientia firme radicati sunt dicunt: “In eum credimus; omne a Domino nostro est.” Sed nemo recolit nisi qui intellegentiam habent.
+
+*[Nonnullae lectiones post «nisi Deus» subsistunt — nemo interpretationem eius scit nisi Deus, et qui in scientia firme radicati sunt dicunt tantum: «In eum credimus.» Lectio hic impressa sententiam currere sinit.]*
 
 هُوَ ٱلَّذِىٓ أَنزَلَ عَلَيْكَ ٱلْكِتَٰبَ مِنْهُ ءَايَٰتٌۭ مُّحْكَمَٰتٌ هُنَّ أُمُّ ٱلْكِتَٰبِ وَأُخَرُ مُتَشَٰبِهَٰتٌۭ ۖ فَأَمَّا ٱلَّذِينَ فِى قُلُوبِهِمْ زَيْغٌۭ فَيَتَّبِعُونَ مَا تَشَٰبَهَ مِنْهُ ٱبْتِغَآءَ ٱلْفِتْنَةِ وَٱبْتِغَآءَ تَأْوِيلِهِۦ ۗ وَمَا يَعْلَمُ تَأْوِيلَهُۥٓ إِلَّا ٱللَّهُ ۗ وَٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ يَقُولُونَ ءَامَنَّا بِهِۦ كُلٌّۭ مِّنْ عِندِ رَبِّنَا ۗ وَمَا يَذَّكَّرُ إِلَّآ أُو۟لُوا۟ ٱلْأَلْبَٰبِ
 
