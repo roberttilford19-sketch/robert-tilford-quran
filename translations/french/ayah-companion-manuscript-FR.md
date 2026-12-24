@@ -1362,6 +1362,8 @@ Une traduction contemporaine du Coran en français, édition du manuscrit anglai
 
 **3:7** C'est Lui qui t'a révélé le Livre. Certains de ses versets sont définitifs ; ils sont le fondement du Livre, et d'autres sont non spécifiques. Quant à ceux dans le cœur desquels il y a une déviation, ils suivent la partie non spécifique, cherchant la dissension, et cherchant à en tirer une interprétation. Mais nul ne connaît son interprétation sauf Dieu et ceux qui sont fermement enracinés dans la connaissance disent : « Nous y croyons ; tout vient de notre Seigneur. » Mais nul ne se rappelle sauf ceux qui ont de la compréhension.
 
+*[Certaines lectures s’arrêtent après « sauf Dieu » — nul ne connaît son interprétation sauf Dieu, et ceux qui sont fermement enracinés dans la connaissance disent seulement : « Nous y croyons. » La lecture imprimée ici laisse la phrase se poursuivre.]*
+
 هُوَ ٱلَّذِىٓ أَنزَلَ عَلَيْكَ ٱلْكِتَٰبَ مِنْهُ ءَايَٰتٌۭ مُّحْكَمَٰتٌ هُنَّ أُمُّ ٱلْكِتَٰبِ وَأُخَرُ مُتَشَٰبِهَٰتٌۭ ۖ فَأَمَّا ٱلَّذِينَ فِى قُلُوبِهِمْ زَيْغٌۭ فَيَتَّبِعُونَ مَا تَشَٰبَهَ مِنْهُ ٱبْتِغَآءَ ٱلْفِتْنَةِ وَٱبْتِغَآءَ تَأْوِيلِهِۦ ۗ وَمَا يَعْلَمُ تَأْوِيلَهُۥٓ إِلَّا ٱللَّهُ ۗ وَٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ يَقُولُونَ ءَامَنَّا بِهِۦ كُلٌّۭ مِّنْ عِندِ رَبِّنَا ۗ وَمَا يَذَّكَّرُ إِلَّآ أُو۟لُوا۟ ٱلْأَلْبَٰبِ
 
 **3:8** « Notre Seigneur, ne fais pas dévier nos cœurs après que Tu nous as guidés, et accorde-nous une miséricorde de Ta présence ; Tu es le Donneur. »
