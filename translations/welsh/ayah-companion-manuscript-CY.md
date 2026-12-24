@@ -1381,7 +1381,9 @@ Translated by Robert Tilford. © 2026 Robert Tilford.
 
 هُوَ ٱلَّذِى يُصَوِّرُكُمْ فِى ٱلْأَرْحَامِ كَيْفَ يَشَآءُ ۚ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ
 
-**3:7**  Ef yw'r hwn a ddatguddiodd i ti y Llyfr. Mae rhai o'i adnodau yn bendant; nhw yw sylfaen y Llyfr, ac eraill yn amhenodol. O ran y rhai y mae gwyriad yn eu calonnau, maent yn dilyn y rhan amhenodol, yn ceisio disgyniad, ac yn ceisio deillio dehongliad. Ond nid oes neb yn gwybod ei ddehongliad ond Allah a'r rhai sydd wedi eu gwreiddio'n gadarn mewn gwybodaeth sy'n dweud, "Rydym yn credu ynddo; mae'r cyfan oddi wrth ein Harglwydd." Ond nid oes neb yn cofio ond y rhai â deall.
+**3:7**  Ef yw'r hwn a ddatguddiodd i ti y Llyfr. Mae rhai o'i adnodau yn bendant; nhw yw sylfaen y Llyfr, ac eraill yn amhenodol. O ran y rhai y mae gwyriad yn eu calonnau, maent yn dilyn y rhan amhenodol, yn ceisio anghydfod, ac yn ceisio deillio dehongliad. Ond nid oes neb yn gwybod ei ddehongliad ond Allah a'r rhai sydd wedi eu gwreiddio'n gadarn mewn gwybodaeth sy'n dweud, "Rydym yn credu ynddo; mae'r cyfan oddi wrth ein Harglwydd." Ond nid oes neb yn cofio ond y rhai â deall.
+
+*[Mae rhai darlleniadau yn stopio ar ôl «ond Allah» — nid oes neb yn gwybod ei ddehongliad ond Allah, ac mae’r rhai sydd wedi eu gwreiddio’n gadarn mewn gwybodaeth yn dweud yn unig, «Rydym yn credu ynddo.» Mae’r darlleniad a argraffir yma yn gadael i’r frawddeg redeg ymlaen.]*
 
 هُوَ ٱلَّذِىٓ أَنزَلَ عَلَيْكَ ٱلْكِتَٰبَ مِنْهُ ءَايَٰتٌۭ مُّحْكَمَٰتٌ هُنَّ أُمُّ ٱلْكِتَٰبِ وَأُخَرُ مُتَشَٰبِهَٰتٌۭ ۖ فَأَمَّا ٱلَّذِينَ فِى قُلُوبِهِمْ زَيْغٌۭ فَيَتَّبِعُونَ مَا تَشَٰبَهَ مِنْهُ ٱبْتِغَآءَ ٱلْفِتْنَةِ وَٱبْتِغَآءَ تَأْوِيلِهِۦ ۗ وَمَا يَعْلَمُ تَأْوِيلَهُۥٓ إِلَّا ٱللَّهُ ۗ وَٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ يَقُولُونَ ءَامَنَّا بِهِۦ كُلٌّۭ مِّنْ عِندِ رَبِّنَا ۗ وَمَا يَذَّكَّرُ إِلَّآ أُو۟لُوا۟ ٱلْأَلْبَٰبِ
 

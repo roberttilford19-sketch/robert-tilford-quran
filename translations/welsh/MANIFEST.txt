@@ -1,3 +1,16 @@
+WELSH 3:7 ERRATA RE-LAND — 2026-12-23
+Ruled by Robert Tilford on 2026-12-23 ("Re-land Welsh first, alone; hold the other 13 until Welsh verifies live"): the 3:7 errata overlay is applied to the Welsh edition. At 3:7 the text now reads "yn ceisio anghydfod" (seeking discord — the lane's own word, from its 2:176) in place of "yn ceisio disgyniad", and the pause-mark bracket note stands after 3:7 in the 5:6 style. Nothing else changed: diff-verified against the prior governing file — only the 3:7 line and the added note line differ; 6,236 verses invariant; the legitimate "disgyniad" at 53:13 (another descent) is untouched.
+
+GOVERNING FILE (live shelf, updated by this header): ayah-companion-manuscript-CY.md | 2250193 bytes | SHA-256 91f093ac71ffa2092ba5ef36d6f38f31babc2d4a82c7ef708590c0c42caf5c2b
+
+BOOK PDF (rebuilt from the governing manuscript, 2026-12-23): Ayah_Companion_Tilford_Welsh_Manuscript.pdf | 12091457 bytes | SHA-256 ba281e14090d89aa3244be5eb4672aa8146c403113ff7db64088508e49aca0a6 | 752 pages, A4, Noto Serif / Noto Naskh Arabic; pdftotext verse-reference count exactly 6,236 of 6,236 (the measure of record from the 2026-10-05 manifest); title page, dedication, Surah 1 and Surah 2 pages visually inspected — ŵ/ŷ render correctly, Arabic shaped.
+
+ARCHIVE.ORG: item ayah-companion-tilford-welsh-manuscript still carries the 2026-10-12 generation (manuscript SHA-256 46127280…) at the time of this header; the replacement manuscript + PDF + VERSION-NOTE-v1.2-3-7-fix.txt are prepared in the desk's deposit package (~/workspace/ayah-welsh/reland-2026-12-23/) and wait on Robert's key paste. When that leg runs, this header's governing file becomes the deposit file as well.
+
+This header SUPERSEDES the governing-file statements below it; the older text is retained unchanged as the prior record.
+
+---
+
 GATE REMOVAL — 2026-11-18
 Ruled by Robert Tilford on 2026-11-18: the native-review gate is removed. The translations stand as his
 finished works, published as-is; no native or critic review is awaited, invited, or chased. This header
