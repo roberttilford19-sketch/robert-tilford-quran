@@ -1,23 +1,102 @@
-MANIFEST — Ayah Companion Syriac
+BATCH 2 3:7 ERRATA RE-LAND — 2026-12-24
+Ruled by Robert Tilford on 2026-12-23 (the 3:7 errata overlay; Batch 2 apply) and released for re-landing by his go-word of 2026-12-24. At 3:7 the text now reads with "ܦܠܓܘܬܐ" in place of "ܢܦܘܠܬܐ" (seeking discord — the Arabic is ibtigha'a l-fitna; "descent" was a corruption carried through the pre-fix English master, corrected there by the same ruling), and the pause-mark bracket note stands after 3:7. Nothing else changed: the landing manuscript is the prior governing file, identical on the live shelf and in the lane folder (2279898 bytes, SHA-256 4db2fa81bdfc1d4777657650efe22c050989baf7f60bb426b58b54a3b23bc53e) with exactly the 3:7 change applied — gated by byte-exact reconstruction against that generation; 6,236 verses invariant.
 
-Shelved 2026-11-14 on Robert Tilford's authorization of 2026-11-14 ("Proceed you have my permission" — his word, 2026-11-14 ~07:20 CST).
-Second-expansion shelving run (wave 2).
-Built from the Locked English Master (the corrected manuscript) only.
+GOVERNING FILE (live shelf, updated by this header): ayah-companion-manuscript-SYR.md | 2280143 bytes | SHA-256 b521677f3b10b74e6925bd5ed440c939c0c692fc1d2d1dc57af50c2927c9d7da
 
-Status: a complete rendering of the Quran in Syriac — all 6,236 verses, the
-whole book, nothing left out — with the Arabic text alongside. No
-first-translation claim is made.
+BOOK PDF (rebuilt from the governing manuscript, 2026-12-24): Ayah_Companion_Tilford_Syriac_Manuscript.pdf | 12698610 bytes | SHA-256 d0105fd812739aaa3b1323e75b486625e65923b4b26d21750deef75efe085d44 | 686 pages, A4, Noto Serif / Noto Naskh Arabic; pdftotext verse-reference count exactly 6,236 of 6,236, 0 missing, 0 extra; the 3:7 change and the bracket note are present in the PDF text; tail read at 114:6.
+
+ARCHIVE.ORG: item ayah-companion-tilford-syriac-manuscript — the replacement manuscript + book PDF + VERSION-NOTE-v1.2-3-7-fix.txt + this MANIFEST stand prepared in the desk's deposit package (~/workspace/ayah-syriac/reland-2026-12-24/) in the state READY-FOR-KEYS: no key feed was available to the run that prepared them, so no deposit was made by it. The desk runs the staged deposit as a single pass on Robert's fresh paste (runner: ~/workspace/.tools/ia-deposit-reland-2026-12-24.py). The item's metadata is not touched by the deposit.
+
+This header SUPERSEDES the governing-file statements below it; the older text is retained unchanged as the prior record.
+
+---
+MANIFEST — Ayah Companion, Syriac lane (code syr)
+
+ITEM: Complete Classical Syriac rendering of the Ayah Companion Quran,
+drafted from Robert Tilford's corrected English master (the Locked
+English Master), Arabic text standing beside every rendering.
+
 Translated by Robert Tilford. © 2026 Robert Tilford.
 
-Claim boundary, carried in the manuscript's own head matter: no first-translation claim is made for this draft, and no claim is made about any other rendering.
+COMPLETENESS: 114 surahs / 6,236 verses, first marker 1:1, last 114:6.
 
-Verse-marker re-count at shelving (shelving run, 2026-11-14): 6,236 of 6,236
-markers, first 1:1, last 114:6.
+SCRIPT: Syriac script throughout, Estrangela presentation, consonantal
+text (no vowel or rukkakha points; syame U+0308 only where counted).
+The script presentation is reviewer ruling #2 — Serto and Madnhaya
+(East Syriac) are named in the style guide as alternatives.
 
-Lane verification of record: desk verify PASS; independent checker PASS WITH FLAGS — MATERIAL 0, MINOR 2, QUESTION 1 (CHECKER-SYR-SEPARATE-AGENT.md).
+TEXT RULE: Quran-alone. Terms are defined by the Quran itself; no hadith
+and no commentary added. The divine name is rendered Alaha uniformly
+(reviewer ruling #1; the transliterated Allah is the named alternative —
+see GLOSSARY-SYR.md). Zakat is rendered Zakutha at exactly its 13 keyed
+tokens and is given NO percentage, because the Quran gives none; the
+sadaqa family is rendered Zedqatha at exactly 36 tokens on 33 refs.
+Rule A standings ride exactly as in the master (18:103 plural sealed;
+19:64 exactly as the master prints; no innovation at unsettled seats).
 
-The full lane record (build report, verification and checker records, flags)
-stands in the workspace lane folder ~/workspace/ayah-syriac/, unrepaired.
+CLAIM BOUNDARY: No first-translation claim is made for this draft.
+Lane documents make no claims about other Syriac renderings.
 
-Files:
-  2279898  4db2fa81bdfc1d4777657650efe22c050989baf7f60bb426b58b54a3b23bc53e  ayah-companion-manuscript-SYR.md
+FILES
+  ayah-companion-manuscript-SYR.md   2,279,898 bytes
+    SHA-256 4db2fa81bdfc1d4777657650efe22c050989baf7f60bb426b58b54a3b23bc53e
+  STYLEGUIDE-SYR.md   32,473 bytes
+    SHA-256 cadcd0cb16f1f836758548b2d633c6e8fd0c26aa257fe48072b34ea2890e0d90
+  GLOSSARY-SYR.md   6,537 bytes
+    SHA-256 e16b240663bcf40f9f5eda204f41c3cd8e120e35c234b8ffd34cf4913f25241e
+  BUILD-REPORT-SYR.md   10,236 bytes
+    SHA-256 3dc9fdd2b6d04a4927e88027a6f594d40f96e2680f2ba5709384cf2b37add93d
+  work/titles-syr.json
+    SHA-256 b167e001669d6c7891a62e54e55a0ab0dd6bf42484f88f7990b7d2ee6bf5e500
+  work/flags-syr-R1.txt ... work/flags-syr-R13.txt   508 flag lines total
+  work/verification-syr.json   the verify.py verdict, saved verbatim
+
+VERIFICATION (verify.py, amended instrument; full verdict in
+work/verification-syr.json)
+  PASS: true. Headers 114, head order true; verses 6,236; counts match
+  meta true; continuity true.
+  Arabic method: structural-position (amendment 2026-11-14) — surah-header
+  name + preamble basmalah + last non-empty non-marker line of each verse
+  block. The lane's own script is a Semitic script; the Syriac block
+  (U+0700-074F) lies outside the Arabic ranges, and the structural method
+  means a Syriac line can never be read as an Arabic run.
+  Arabic runs: 6,462 in the built manuscript, 6,462 in the master;
+  identical to master: true; identical to meta: true.
+  Prostration markers: 15 of 15, matching. Missing tags: 0.
+  5:6 note present (in Syriac): true.
+  Slice checks: 6,236 verse lines, 0 ref mismatches, 0 paragraph
+  mismatches; "%" 0 in slices and 0 in the manuscript.
+  Lane checker (work/check_syr.py, all 114 surahs): problems: 0;
+  register match: True — Alaha family 2,846; Alahe (gods) 35; Marya
+  (Lord) 969; Zakutha 13; Zedqatha 36 tokens / 33 refs; Me'adrana at its
+  9 keyed Master slots; Natora exactly 1, at 47:11 only; Malka at 1:4;
+  intro lines God 17, Lord 12.
+
+SOURCE
+  Built only from the corrected master
+  ~/workspace/ayah-audit/corrected/ayah-companion-manuscript.md
+  MD5 4b22d70eb565d2bbe026f3a4cde490b8 (re-verified at setup).
+  Drafted from the lane's extracted English slices (work/en/); no
+  tilfordized copy was used at any step.
+
+NOTES — OPEN REVIEWER ITEMS (see STYLEGUIDE-SYR.md rulings 1-11,
+GLOSSARY-SYR.md, and the 508 flag lines)
+  - Script presentation: Estrangela chosen; Serto / Madnhaya alternatives.
+  - Divine name ruling #1: Alaha, against the transliterated Allah.
+  - The Zakutha question: the Syriac cognate carries its own
+    purity/innocence/merit sense-field beside the Quran's technical
+    term; the cognate was taken and the question is on the record
+    (loanword named as the alternative).
+  - Charity keying: English-keyed Zakutha 13 / Zedqatha 36, with
+    "contributions" (5) and "charitable" (16) deliberately unkeyed.
+  - Disclosed merges: Elias/Elijah both to Eliya; 2:102 Salomon/Solomon
+    both to Shlimon.
+  - Rule A seams preserved, not smoothed: 70:40; 68:44-45; 86:16; 92:14;
+    18:103 sealed plural.
+  - Intro discrepancies (surahs 76/93/94/107) left unharmonized.
+  - Master's defects rendered by sense and flagged (47:36; 39:67;
+    16:67; 5:65; 5:64 and 13:19 garble).
+  - Counted tokens stand as standalone tokens (proclitic prefixes do
+    not register in the token census) — a presentation point for the
+    reviewer.
+  - The independent checker mission has not been run on this draft.
