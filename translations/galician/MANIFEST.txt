@@ -1,3 +1,15 @@
+BATCH 2 3:7 ERRATA RE-LAND — 2026-12-24
+Ruled by Robert Tilford on 2026-12-23 (the 3:7 errata overlay; Batch 2 apply) and released for re-landing by his go-word of 2026-12-24. At 3:7 the text now reads with "envolvedor" in place of "baixa" (seeking discord — the Arabic is ibtigha'a l-fitna; "descent" was a corruption carried through the pre-fix English master, corrected there by the same ruling), and the pause-mark bracket note stands after 3:7. Nothing else changed: the landing manuscript is the live shelf generation (829514 bytes, SHA-256 5e9b4aa1470f021e065e7255941657ca36a653e9e6db9c096efd35b39faf6916) with exactly the 3:7 change applied — gated by byte-exact reconstruction against that generation; 6,236 verses invariant.
+
+GOVERNING FILE (live shelf, updated by this header): ayah-companion-manuscript-GLG.md | 829768 bytes | SHA-256 57b21b467c5257ffe6fb290b25ffbf22c61d5f61d4852d7f9c86b77c03bac0b4
+
+BOOK PDF (rebuilt from the governing manuscript, 2026-12-24): Ayah_Companion_Tilford_Galician_Manuscript.pdf | 4902162 bytes | SHA-256 563b3d709e6f5a8c8fa9be6b91607a4a2579a502679323bb60e80e82978c9fd6 | 359 pages, A4, Noto Serif / Noto Naskh Arabic; pdftotext verse-reference count 6,236 of 6,236, 0 missing; the 20 further reference-shaped strings in the text are the book's own prose citations (front-matter editorial note), reconciled exactly; the 3:7 change and the bracket note are present in the PDF text; tail read at 114:6.
+
+ARCHIVE.ORG: item ayah-companion-tilford-galician-manuscript — the replacement manuscript + book PDF + VERSION-NOTE-v1.2-3-7-fix.txt + this MANIFEST stand prepared in the desk's deposit package (~/workspace/ayah-galician/reland-2026-12-24/) in the state READY-FOR-KEYS: no key feed was available to the run that prepared them, so no deposit was made by it. The desk runs the staged deposit as a single pass on Robert's fresh paste (runner: ~/workspace/.tools/ia-deposit-reland-2026-12-24.py). The item's metadata is not touched by the deposit.
+
+This header SUPERSEDES the governing-file statements below it; the older text is retained unchanged as the prior record.
+
+---
 MANIFEST — galician/ shelf folder, landed 2026-11-30
 
 BUILD-REPORT-GLG-2026-11-30.md  7258 bytes  00f29d93eabafd4055a1cb99dd3d241ebb87197fb1c9d316659e5360c6d2a853

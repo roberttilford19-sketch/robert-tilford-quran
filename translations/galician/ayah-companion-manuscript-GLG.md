@@ -672,7 +672,9 @@ beneficent adjective at all.
 
 **3:6** el el quen haber ti en madre tan el querer aló non Deus menos el todopoderoso sabedor.
 
-**3:7** el el quen reflectir a ti libro uns de seu veso despechar eles fundación de libro e concretar ⟦GAP: unspecific⟧ tan por esas en cuxo corazóns desviación eles perseguir ⟦GAP: unspecific⟧ departir eche baixa e eche a derivar interpretación menos ⟦GAP: none⟧ saber seu interpretación menos Deus e esas rexo raíz en saber dicir nós entender en el todo de noso señor menos ⟦GAP: none⟧ recordar menos esas con comprensivo.
+**3:7** el el quen reflectir a ti libro uns de seu veso despechar eles fundación de libro e concretar ⟦GAP: unspecific⟧ tan por esas en cuxo corazóns desviación eles perseguir ⟦GAP: unspecific⟧ departir eche envolvedor e eche a derivar interpretación menos ⟦GAP: none⟧ saber seu interpretación menos Deus e esas rexo raíz en saber dicir nós entender en el todo de noso señor menos ⟦GAP: none⟧ recordar menos esas con comprensivo.
+
+*[Algunhas lecturas detéñense despois de «excepto Deus» — ninguén coñece a súa interpretación excepto Deus, e os que están firmemente enraizados no coñecemento din só: «Cremos nel». A lectura impresa aquí deixa continuar a frase.]*
 
 **3:8** noso señor non causa noso corazóns a ⟦GAP: swerve⟧ pus ti guiado nós e conferir sobre nós misericordia de voso presenza ti dar.
 
