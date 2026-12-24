@@ -1,3 +1,15 @@
+BATCH 2 3:7 ERRATA RE-LAND — 2026-12-24
+Ruled by Robert Tilford on 2026-12-23 (the 3:7 errata overlay; Batch 2 apply) and released for re-landing by his go-word of 2026-12-24. At 3:7 the text now reads with "путмс явома" in place of "тумс алу" (seeking discord — the Arabic is ibtigha'a l-fitna; "descent" was a corruption carried through the pre-fix English master, corrected there by the same ruling), and the pause-mark bracket note stands after 3:7. Nothing else changed: the landing manuscript is the prior governing file, identical on the live shelf and in the lane folder (1392976 bytes, SHA-256 6a24a1b94e53fcef714ffa9aa120ea95a7bc990a12d2b13ca860325c0c9c1667) with exactly the 3:7 change applied — gated by byte-exact reconstruction against that generation; 6,236 verses invariant.
+
+GOVERNING FILE (live shelf, updated by this header): ayah-companion-manuscript-MDF.md | 1393385 bytes | SHA-256 69adac1a074c784bec214178a9ba96be03bd389a1f335fd9ca1e6ab81f8ace22
+
+BOOK PDF (rebuilt from the governing manuscript, 2026-12-24): Ayah_Companion_Tilford_Moksha_Manuscript.pdf | 3414397 bytes | SHA-256 b8bc44e945d6f3131b387de9de0c76e2bfab0bda84e0a7686077be58f76a58c9 | 400 pages, A4, Noto Serif / Noto Naskh Arabic; verse-line count exactly 6,236 of 6,236 in the PDF text layer; the 3:7 change and the bracket note are present in the PDF text; tail read at 114:6.
+
+ARCHIVE.ORG: item ayah-companion-tilford-moksha-manuscript — the replacement manuscript + book PDF + VERSION-NOTE-v1.2-3-7-fix.txt + this MANIFEST stand prepared in the desk's deposit package (~/workspace/ayah-moksha/reland-2026-12-24/) in the state READY-FOR-KEYS: no key feed was available to the run that prepared them, so no deposit was made by it. The desk runs the staged deposit as a single pass on Robert's fresh paste (runner: ~/workspace/.tools/ia-deposit-reland-2026-12-24.py). The item's metadata is not touched by the deposit.
+
+This header SUPERSEDES the governing-file statements below it; the older text is retained unchanged as the prior record.
+
+---
 33b911130ea62224c7d44e377f056008771be58188ff099ce04da687776e311e  ATTESTATION-AUDIT-2026-11-27.md
 3ab3c7967baefefbccc2ab943183ea3393c4895db0d522a9f22c3468fcff5783  BUILD-SPEC.md
 5a84246950a6fc5c34a9a29298a28f2dd196a0880577a465c85f839a715f79ae  CHECKER-REPORT-INDEPENDENT-2026-11-28.md
