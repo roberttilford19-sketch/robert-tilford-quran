@@ -1363,6 +1363,8 @@ DUTCH (NEDERLANDS) MANUSCRIPT. A Dutch rendering of the corrected English manusc
 
 **3:7** Hij is het die het Boek aan jou heeft geopenbaard. Sommige verzen ervan zijn definitief; zij zijn de grondslag van het Boek, en andere zijn onbepaald. Wat betreft hen in wier harten afwijking is: zij volgen het onbepaalde deel, om verdeeldheid te zoeken en om er een uitleg aan te ontlenen. Maar niemand kent de uitleg ervan behalve Allah, en zij die stevig in kennis geworteld zijn zeggen: “Wij geloven erin; alles komt van onze Heer.” Maar niemand herinnert het zich behalve wie begrip heeft.
 
+*[Sommige lezingen stoppen na «behalve God» — niemand kent de uitleg ervan behalve God, en zij die stevig in kennis geworteld zijn zeggen alleen: «Wij geloven erin.» De hier gedrukte lezing laat de zin doorlopen.]*
+
 هُوَ ٱلَّذِىٓ أَنزَلَ عَلَيْكَ ٱلْكِتَٰبَ مِنْهُ ءَايَٰتٌۭ مُّحْكَمَٰتٌ هُنَّ أُمُّ ٱلْكِتَٰبِ وَأُخَرُ مُتَشَٰبِهَٰتٌۭ ۖ فَأَمَّا ٱلَّذِينَ فِى قُلُوبِهِمْ زَيْغٌۭ فَيَتَّبِعُونَ مَا تَشَٰبَهَ مِنْهُ ٱبْتِغَآءَ ٱلْفِتْنَةِ وَٱبْتِغَآءَ تَأْوِيلِهِۦ ۗ وَمَا يَعْلَمُ تَأْوِيلَهُۥٓ إِلَّا ٱللَّهُ ۗ وَٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ يَقُولُونَ ءَامَنَّا بِهِۦ كُلٌّۭ مِّنْ عِندِ رَبِّنَا ۗ وَمَا يَذَّكَّرُ إِلَّآ أُو۟لُوا۟ ٱلْأَلْبَٰبِ
 
 **3:8** “Onze Heer, laat onze harten niet afdwalen nadat U ons hebt geleid, en schenk ons barmhartigheid uit Uw aanwezigheid; U bent de Gever.”
