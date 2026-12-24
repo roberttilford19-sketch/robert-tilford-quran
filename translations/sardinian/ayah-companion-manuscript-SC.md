@@ -1234,7 +1234,9 @@ Translated by Robert Tilford. © 2026 Robert Tilford.
 
 هُوَ ٱلَّذِى يُصَوِّرُكُمْ فِى ٱلْأَرْحَامِ كَيْفَ يَشَآءُ ۚ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ
 
-**3:7**  Est Issu chie at reveladu a tie su Libru. Calicunu de sos versos suos sunt definitivos; issos sunt su fundamentu de su Libru, e àteros sunt non ispetzìficos. Pro cuddos in sos cales coros b'est deviatzione, sighint sa parte non ispetzìfica, chirchende sa discesa, e chirchende de derivare un'interpretatzione. Ma perunu ischit s'interpretatzione sua si non Deus e cuddos firmes in s'ischimentu narant: «Creimus in issu; totu est dae su Segnore nostru». Ma perunu regordat si non cuddos cun cumprendimentu.
+**3:7**  Est Issu chie at reveladu a tie su Libru. Calicunu de sos versos suos sunt definitivos; issos sunt su fundamentu de su Libru, e àteros sunt non ispetzìficos. Pro cuddos in sos cales coros b'est deviatzione, sighint sa parte non ispetzìfica, chirchende sa discòrdia, e chirchende de derivare un'interpretatzione. Ma perunu ischit s'interpretatzione sua si non Deus e cuddos firmes in s'ischimentu narant: «Creimus in issu; totu est dae su Segnore nostru». Ma perunu regordat si non cuddos cun cumprendimentu.
+
+*[Calicuna lettura si firmat a pustis de «si non Deus» — perunu ischit s’interpretatzione sua si non Deus, e cuddos firmes in s’ischimentu narant solu: «Creimus in issu.» Sa lettura istampada inoghe lassat sa frase sighire.]*
 
 هُوَ ٱلَّذِىٓ أَنزَلَ عَلَيْكَ ٱلْكِتَٰبَ مِنْهُ ءَايَٰتٌۭ مُّحْكَمَٰتٌ هُنَّ أُمُّ ٱلْكِتَٰبِ وَأُخَرُ مُتَشَٰبِهَٰتٌۭ ۖ فَأَمَّا ٱلَّذِينَ فِى قُلُوبِهِمْ زَيْغٌۭ فَيَتَّبِعُونَ مَا تَشَٰبَهَ مِنْهُ ٱبْتِغَآءَ ٱلْفِتْنَةِ وَٱبْتِغَآءَ تَأْوِيلِهِۦ ۗ وَمَا يَعْلَمُ تَأْوِيلَهُۥٓ إِلَّا ٱللَّهُ ۗ وَٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ يَقُولُونَ ءَامَنَّا بِهِۦ كُلٌّۭ مِّنْ عِندِ رَبِّنَا ۗ وَمَا يَذَّكَّرُ إِلَّآ أُو۟لُوا۟ ٱلْأَلْبَٰبِ
 
