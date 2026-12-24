@@ -1,3 +1,15 @@
+BATCH 2 3:7 ERRATA RE-LAND — 2026-12-24
+Ruled by Robert Tilford on 2026-12-23 (the 3:7 errata overlay; Batch 2 apply) and released for re-landing by his go-word of 2026-12-24. At 3:7 the text now reads with "discordie" in place of "discese" (seeking discord — the Arabic is ibtigha'a l-fitna; "descent" was a corruption carried through the pre-fix English master, corrected there by the same ruling), and the pause-mark bracket note stands after 3:7. Nothing else changed: the landing manuscript is the live shelf generation (849535 bytes, SHA-256 9e4b054256896841a369fa8ad5d9901b8a65c31f78e434eef4006b389aa235ed) with exactly the 3:7 change applied — gated by byte-exact reconstruction against that generation; 6,236 verses invariant.
+
+GOVERNING FILE (live shelf, updated by this header): ayah-companion-manuscript-FUR.md | 849769 bytes | SHA-256 6bd025c21be28a4c1f694df41269c17fc498dbba58b2060133208926fb3e3560
+
+BOOK PDF (rebuilt from the governing manuscript, 2026-12-24): Ayah_Companion_Tilford_Friulian_Manuscript.pdf | 3384340 bytes | SHA-256 0c497d9e0d2d5fdf8980f28662aa0bf8cb7846e822942d86d4ae1cdb6c1e0ed8 | 365 pages, A4, Noto Serif / Noto Naskh Arabic; verse-line count exactly 6,236 of 6,236 in the PDF text layer; the 3:7 change and the bracket note are present in the PDF text; tail read at 114:6.
+
+ARCHIVE.ORG: item ayah-companion-tilford-friulian-manuscript — the replacement manuscript + book PDF + VERSION-NOTE-v1.2-3-7-fix.txt + this MANIFEST stand prepared in the desk's deposit package (~/workspace/ayah-friulian/reland-2026-12-24/) in the state READY-FOR-KEYS: no key feed was available to the run that prepared them, so no deposit was made by it. The desk runs the staged deposit as a single pass on Robert's fresh paste (runner: ~/workspace/.tools/ia-deposit-reland-2026-12-24.py). The item's metadata is not touched by the deposit.
+
+This header SUPERSEDES the governing-file statements below it; the older text is retained unchanged as the prior record.
+
+---
 MANIFEST — Ayah Companion Friulian
 
 Built 2026-11-27 on Robert Tilford's ruling (main chat, 2026-11-27

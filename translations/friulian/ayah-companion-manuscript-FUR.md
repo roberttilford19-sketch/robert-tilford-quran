@@ -384,7 +384,8 @@ Tal non di Diu, il Plen di misericordie, il Misericordiôs.
 4. Prime, come vuide pe umanitât; e Lui al à mandât jù il Criteri. Chei che a àn dineât i segns di Diu a varan un cjastì fuart. Diu al è Potent, bon di cjapâ vendete.
 5. Nuie nol è platât a Diu, su la tiere o tal cîl.
 6. Al è Lui che us forme tai ventris come che Lui al vûl. Nol è nissun diu fûr che Lui, il Potent, il Savi.
-7. Al è Lui che ti à mandât jù il Libri. Cualchidun dai siei viers a son definitîfs; lôr a son la fondazion dal Libri, e altris no son specifics. Par chei che tai lôr cûrs al è deviâ, lôr a van daûr de part no specifiche, cirint discese, e cirint di gjavâ une interpretazion. Ma nissun nol sa la sô interpretazion fûr che Diu e chei fuarts te cognossince a dîsin: «Nô o crodìn in jê; dut al è dal nestri Signôr». Ma nissun si ricuarde fûr che chei cun comprension.
+7. Al è Lui che ti à mandât jù il Libri. Cualchidun dai siei viers a son definitîfs; lôr a son la fondazion dal Libri, e altris no son specifics. Par chei che tai lôr cûrs al è deviâ, lôr a van daûr de part no specifiche, cirint discordie, e cirint di gjavâ une interpretazion. Ma nissun nol sa la sô interpretazion fûr che Diu e chei fuarts te cognossince a dîsin: «Nô o crodìn in jê; dut al è dal nestri Signôr». Ma nissun si ricuarde fûr che chei cun comprension.
+*[Cualchi leture si ferme dopo « fûr che Diu » — nissun nol sa la sô interpretazion fûr che Diu, e chei fuarts te cognossince a dîsin dome: « Nô o crodìn in jê. » La leture stampade chi e lasse la frase lâ indevant.]*
 8. «Nestri Signôr, no fâ che i nestris cûrs si voltin dopo che Tu nus âs vuidâts, e danus misericordie de tô presince; Tu tu sês Chel che al Dâ».
 9. «Nestri Signôr, Tu tu metarâs dongje la int par un Dì dulà che nol è dubi». Diu nol romparà mai la sô promesse.
 10. Par chei che no crodin, ni la lôr ricjece ni i lôr fruts no ur judaran nuie cuintri di Diu. Chei a saran nudriment pal Fûc.
