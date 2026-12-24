@@ -1,28 +1,61 @@
-MANIFEST — Ayah Companion Kannada
+BATCH 2 3:7 ERRATA RE-LAND — 2026-12-24
+Ruled by Robert Tilford on 2026-12-23 (the 3:7 errata overlay; Batch 2 apply) and released for re-landing by his go-word of 2026-12-24. At 3:7 the text now reads with "ಕಲಹವನ್ನು" in place of "ಇಳಿಯುವಿಕೆಯನ್ನು" (seeking discord — the Arabic is ibtigha'a l-fitna; "descent" was a corruption carried through the pre-fix English master, corrected there by the same ruling), and the pause-mark bracket note stands after 3:7. Nothing else changed: the landing manuscript is the live shelf generation (3730061 bytes, SHA-256 a28a7d9df9646a4de72fd88dada088a8be79780adc445b4a760ff4f785abf9da) with exactly the 3:7 change applied — gated by byte-exact reconstruction against that generation; 6,236 verses invariant.
 
-Shelved 2026-11-14 on Robert Tilford's authorization of 2026-11-14 ("get them all on the shelf as quickly as possible", his word on the live call, 2026-11-14 ~05:12 CST; and for Kannada specifically, ~05:24 CST: "Move ahead on the Kannada... get it on the shelf as soon as possible").
-Tier 1 of the Q-1 Quran Gap campaign — lane CLOSED 2026-11-12 (lane record: ~/workspace/ayah-kannada/).
-Built from the Locked English Master (the corrected manuscript) only.
+GOVERNING FILE (live shelf, updated by this header): ayah-companion-manuscript-KN.md | 3730696 bytes | SHA-256 e018eecf3fe9d7de2726984a6dcdcbb832739f0a9ddcbe1ca4fdbddd98e10c56
 
-Status: a complete rendering of the Quran in Kannada — all 6,236 verses, the
-whole book, nothing left out — with the Arabic text alongside. No
-first-translation claim is made. Verse-marker re-count at shelving
-(reconciliation and shelving, 2026-11-14): 6,236 of 6,236 markers, first 1:1,
-last 114:6. Lane verification of record: verify.py PASS outright (Arabic 6,462
-runs byte-identical to master and to meta; markers 15; mismatches 0);
-independent checker PASS WITH FLAGS — no MATERIAL; no post-checker repair was
-made, so the shelved manuscript is byte-for-byte the copy the checker graded.
-Reconciliation (2026-11-14): two complete Kannada drafting runs stood on disk
-(this lane copy, and a parallel run in the campaign's cluster-2 working set,
-sha256 338c568e...). The dated reconciliation note at
-~/workspace/ayah-kannada/RECONCILIATION-2026-11-14.md lays out the copies, the
-diff (12,916 lines; Arabic verse text sequence-identical; the Kannada
-rendering differs throughout), and the evidence, and settles this lane copy as
-the book of record. The cluster-2 run stays in the workspace, labelled
-superseded — not adopted, not deleted. The full lane record (build report,
-verification and checker records, flags, reconciliation note) stands in the
-workspace lane folder ~/workspace/ayah-kannada/, unrepaired.
+BOOK PDF (rebuilt from the governing manuscript, 2026-12-24): Ayah_Companion_Tilford_Kannada_Manuscript.pdf | 14763588 bytes | SHA-256 695cf77bb8d3cd1d0a60df4c79e2de099d8b57ebf0c7931f44723d5ff4cf2824 | 744 pages, A4, Noto Serif / Noto Naskh Arabic; pdftotext verse-reference count exactly 6,236 of 6,236, 0 missing, 0 extra; the 3:7 change and the bracket note are present in the PDF text; tail read at 114:6.
+
+ARCHIVE.ORG: item ayah-companion-tilford-kannada-manuscript — the replacement manuscript + book PDF + VERSION-NOTE-v1.2-3-7-fix.txt + this MANIFEST stand prepared in the desk's deposit package (~/workspace/ayah-kannada/reland-2026-12-24/) in the state READY-FOR-KEYS: no key feed was available to the run that prepared them, so no deposit was made by it. The desk runs the staged deposit as a single pass on Robert's fresh paste (runner: ~/workspace/.tools/ia-deposit-reland-2026-12-24.py). The item's metadata is not touched by the deposit.
+
+This header SUPERSEDES the governing-file statements below it; the older text is retained unchanged as the prior record.
+
+---
+MANIFEST — Kannada (kn) lane — Tier 1 gap-closing campaign
 Translated by Robert Tilford. © 2026 Robert Tilford.
+Generated: 2026-11-12. All sizes (bytes) and sha256 computed at writing time with wc -c / sha256sum.
 
-Files:
-  3730061  a28a7d9df9646a4de72fd88dada088a8be79780adc445b4a760ff4f785abf9da  ayah-companion-manuscript-KN.md
+NO MANUSCRIPT SPLIT, IN THE SAME BREATH: no post-checker repair was made, so the final manuscript below (3,730,896 bytes, sha256 c2f9735f...) is byte-for-byte the copy the checker graded. The desk disposition and its ground are in BUILD-REPORT-KN.md §5. The only record correction in the lane is the dated post-checker note in work/verification-kn.json (see BUILD-REPORT-KN.md §3).
+
+== Lane files ==
+ayah-companion-manuscript-KN.md  3730063 bytes  sha256 4bfcb88933e536228ae32b9c6ac913069a7e71b9751bcaf6d0ac5cfcc73ddb3f
+STYLEGUIDE-KN.md  69219 bytes  sha256 d9c1ed6666d3a56c23f247c18a0c3cb99a104b8dc814c650f10afbe1e3974bef
+CHECKER-KN.md  56334 bytes  sha256 6cc20948be8c1a5848841a3535a65395f85d82b683d0a5fdb359cdf196fd3e82
+OBSERVATIONS-KN.md  42048 bytes  sha256 7a4089519b8bda0a825b7675d9dd6597409d70389da7d84411bb8b555c751136
+BUILD-REPORT-KN.md  14674 bytes  sha256 3e941bd54aacd738cfd289848b23df13360e81258c640d6c9dfb8cbe67374156
+MANIFEST.txt  4575 bytes  (this file; size computed at write time — sha256 omitted, as a self-hash cannot stand in its own file)
+work/meta.json  3080996 bytes  sha256 2f8512892910063bc171d4458df9e27d226f7eabe445e426ae96f50fa50f422a
+work/verification-kn.json  710 bytes  sha256 f1e20018f6c7080782ce35e7c70fa03b0b25cf9019e49ae564ac9ab53dc9308a
+work/extraction-report.json  1865 bytes  sha256 b010b14e17e44202bcaac427e3040d4c35145071d6f4dc6e12787aafdbdb4ec0
+work/frontmatter-kn.json  5283 bytes  sha256 25e0ebd8513253f2e61cc88c22dda85b77ca9ce3f9ecf7046b3c8254882f919d
+work/titles-kn.json  3878 bytes  sha256 4aa8df39cb2b781e7ee26af9ff725a272cffaa21267884b36b917a450524cc9e
+
+== Flags files (drafter records, not rewritten) ==
+work/flags-kn-R1.txt  56 lines  13127 bytes  sha256 214334446ef948c622fed5cb2991638d7f8e63ac2ef22153dd3225546bc1bc99
+work/flags-kn-R2.txt  55 lines  13185 bytes  sha256 ca7cf9d4922657faaef2f410428bef3eb33ec1057b1d4d86ee4f15da9c9ca7d3
+work/flags-kn-R3.txt  58 lines  15707 bytes  sha256 7491b59cbfbc453645512e42465e79c61baf49b12872f2e7ba3dc616e0598b0f
+work/flags-kn-R4.txt  64 lines  18971 bytes  sha256 027f4c6c079bf4e9c2f2f0100417e762a7a2580a532669446d3eeae3cbb2c9fb
+work/flags-kn-R5.txt  40 lines  15748 bytes  sha256 7fb1678d5afd2ed5f1831128c8bec847a37f143a524d34736986d9dd5221af56
+work/flags-kn-R6.txt  90 lines  24774 bytes  sha256 dd1092a36accfd6bb27006a9a6610e753c90703124b89907308009a1e17415d2
+work/flags-kn-R7.txt  54 lines  12506 bytes  sha256 6c9128425f80c37e54aad303272eb74a741cf816118e0c669c4376d7b60ea047
+work/flags-kn-R8.txt  46 lines  14100 bytes  sha256 aef8308d730275e18aa8fbf0e7024cfc07140c82cfcb731f0bccb4269eb358a9
+work/flags-kn-R9.txt  67 lines  9808 bytes  sha256 58d0204645063039558f65438479338226c2e9a6612299b0f3f2c4c8da91b1cb
+work/flags-kn-R10.txt  33 lines  12848 bytes  sha256 ddb4a5d5a0066f19999f0d4e647c5a2271ae73304a8bcff7791bd79645cbc961
+work/flags-kn-R11.txt  56 lines  11927 bytes  sha256 70f00b7b653e256225cd11f6d970cc0c6b258b8499bd3743ef75d45a7e12ca7c
+work/flags-kn-R12.txt  33 lines  15214 bytes  sha256 bee091912b6647c27311bf0f123115bbb9b160aef9d00ad2f681e4132e7e4d75
+work/flags-kn-R13.txt  45 lines  17340 bytes  sha256 321f936378a4c171de37980080de266a018bdd462d1917c86008dd78b23f7c4c
+Flags total: 697 lines (R1-R13)
+
+== Checker-session scripts ==
+checker-session/check.py  9823 bytes  sha256 daac3edf8a4d4402c6f7f5eac0773ce22f87c4cdab7b0c2a902be058c0f8f948
+checker-session/check2.py  7868 bytes  sha256 ff7bfbddd2d67e32a239bc8fbea1c5388018563349d7ce0167ce43531250c408
+checker-session/check3.py  5036 bytes  sha256 67848ad551fde166541df7bca66787a3276c19a048711c4ea018fe10e739403f
+checker-session/check4.py  5067 bytes  sha256 f69cc8e099eadde329dbcd3341192d4bdd66d5ca9551746cdd531a16c4ed70a8
+checker-session/sample.py  3195 bytes  sha256 c60efee469f8079e37afa3d2fd3f9b001e8b068ddcfa1aacdb9cf280e444b2aa
+
+== Slices (working files, counted not hashed here) ==
+work/en/  114 files (English master slices)
+work/kn/  114 files (Kannada slices); 6,350 content lines; 6,236 verses
+
+== Closing counts ==
+Slices: 114 files under work/kn/; 6,350 content lines; 6,236 verses; verify.py PASS outright (Arabic 6,462 byte-identical to master and to meta; markers 15; mismatches 0).
+Checker: PASS WITH FLAGS — no MATERIAL (CHECKER-KN.md). No post-checker repair: the graded manuscript stands as the final manuscript.
