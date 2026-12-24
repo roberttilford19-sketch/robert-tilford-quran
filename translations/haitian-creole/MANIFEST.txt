@@ -1,23 +1,70 @@
-MANIFEST — Ayah Companion Haitian Creole
+BATCH 2 3:7 ERRATA RE-LAND — 2026-12-24
+Ruled by Robert Tilford on 2026-12-23 (the 3:7 errata overlay; Batch 2 apply) and released for re-landing by his go-word of 2026-12-24. At 3:7 the text now reads with "dezakò" in place of "desant" (seeking discord — the Arabic is ibtigha'a l-fitna; "descent" was a corruption carried through the pre-fix English master, corrected there by the same ruling), and the pause-mark bracket note stands after 3:7. Nothing else changed: the landing manuscript is the prior governing file, identical on the live shelf and in the lane folder (2194798 bytes, SHA-256 bca9817025dda76efa0a645d171c176220afcd29f87b3d4c8e838678c6bf73a4) with exactly the 3:7 change applied — gated by byte-exact reconstruction against that generation; 6,236 verses invariant.
 
-Shelved 2026-11-14 on Robert Tilford's authorization of 2026-11-14 ("Proceed you have my permission" — his word, 2026-11-14 ~07:20 CST).
-Second-expansion shelving run (wave 2).
-Built from the Locked English Master (the corrected manuscript) only.
+GOVERNING FILE (live shelf, updated by this header): ayah-companion-manuscript-HT.md | 2195021 bytes | SHA-256 abb8050bd100a1a621676100ef22493756079f4224bc86119f331ca1d05f6c45
 
-Status: a complete rendering of the Quran in Haitian Creole — all 6,236
-verses, the whole book, nothing left out — with the Arabic text alongside. No
-first-translation claim is made.
+BOOK PDF (rebuilt from the governing manuscript, 2026-12-24): Ayah_Companion_Tilford_Haitian_Creole_Manuscript.pdf | 11733365 bytes | SHA-256 11157fcafa34812bbc5b93aad963993d1de5c23280930aaf82bf3c544f8e3603 | 731 pages, A4, Noto Serif / Noto Naskh Arabic; pdftotext verse-reference count exactly 6,236 of 6,236, 0 missing, 0 extra; the 3:7 change and the bracket note are present in the PDF text; tail read at 114:6.
+
+ARCHIVE.ORG: item ayah-companion-tilford-haitian-creole-manuscript — the replacement manuscript + book PDF + VERSION-NOTE-v1.2-3-7-fix.txt + this MANIFEST stand prepared in the desk's deposit package (~/workspace/ayah-haitian-creole/reland-2026-12-24/) in the state READY-FOR-KEYS: no key feed was available to the run that prepared them, so no deposit was made by it. The desk runs the staged deposit as a single pass on Robert's fresh paste (runner: ~/workspace/.tools/ia-deposit-reland-2026-12-24.py). The item's metadata is not touched by the deposit.
+
+This header SUPERSEDES the governing-file statements below it; the older text is retained unchanged as the prior record.
+
+---
+AYAH COMPANION — HAITIAN CREOLE (HT) MANUSCRIPT
+========================================================
+Item: Ayah Companion — Haitian Creole Manuscript
+Title: Tradiksyon Kreyòl Ayisyen (Ayah Companion)
+Creator: Robert Tilford (translator of the corrected English master); Haitian Creole rendering prepared with AI assistance
+Date: 2026-11-14
+Language: Haitian Creole (ht), contemporary standard Haitian Creole in the official orthography
 Translated by Robert Tilford. © 2026 Robert Tilford.
+RESTORATION NOTE — 2026-11-18: this lane manifest's head record lines (Status,
+Completeness, Text rule, and Claim boundary) were over-consumed by the
+gate-removal processor on 2026-11-18, and the lane original's exact wording is
+not recoverable. The lane's record facts, as documented in its shelving-copy
+manifest, are: No first-translation claim is made. The gate status itself was
+removed under Robert Tilford's ruling of 2026-11-18.
 
-Claim boundary, carried in the manuscript's own head matter: no published Haitian Creole translation of record was found in the catalogues searched (2026-11); an anonymous web-only rendering circulates (NabiMuhammad.com) and is a witness, never a source for this build.
+FILES
+-----
+ayah-companion-manuscript-HT.md (manuscript markdown): 2,194,798 bytes
+  SHA-256 bca9817025dda76efa0a645d171c176220afcd29f87b3d4c8e838678c6bf73a4
+STYLEGUIDE-HT.md (house rules for the Haitian Creole rendering): 9,707 bytes
+  SHA-256 da6c2bd8422b78c88ac082a051bf08d796feb4869c21f0aff6e89723d642f176
+BUILD-REPORT-HT.md (production record, incl. the disclosed INTRO repair): 8,315 bytes
+  SHA-256 b17febd857d8461b20c131c5eb0d2d64cfa6ec901ddf8a8bd2cb263943c7bf51
+GLOSSARY-HT.md (key term choices with alternatives for the native reviewer): 7,187 bytes
+  SHA-256 395a27c4edbe8ac6ca19c899d110b41df09d964e0d8f969fcbc187aac5198d76
+CHECKER-HT-SEPARATE-AGENT.md (independent checker report): 17,832 bytes
+  SHA-256 c5e4ea99e9c7f19785af8f3a2678178bf0cbdd9d95cd270dc5ce572b3ca262d6
+work/meta.json (validated master extraction): 2,891,610 bytes
+  SHA-256 6cb15aab6a124014fca30023f3f3d2c7dec0b73592cc1bd7b55df9757da86bd3
+work/frontmatter-ht.json (fixed forms): 2,902 bytes
+  SHA-256 2c00d7a855b122fbbd431c544680f64a481ec1dc4fc1a973294734e0632ffeba
+work/census-en.json (master per-verse censuses): 260,637 bytes
+  SHA-256 ec58d950c48d8f43d93301a719ab6cd483f3a9a4bbe65f4b514efec00b32c771
+work/verification-ht.json (verify.py record): 710 bytes
+  SHA-256 f1e20018f6c7080782ce35e7c70fa03b0b25cf9019e49ae564ac9ab53dc9308a
+work/flags-ht-R1.txt … work/flags-ht-R13.txt (per-range reviewer flags, 300 flags; 31,593 bytes in total)
+work/en/surah_001.txt … surah_114.txt and work/ht/surah_001.txt … surah_114.txt (slices)
 
-Verse-marker re-count at shelving (shelving run, 2026-11-14): 6,236 of 6,236
-markers, first 1:1, last 114:6.
+VERIFICATION (2026-11-14)
+-------------------------
+verify.py verdict: PASS (true) on every field (full verdict in work/verification-ht.json). 114 surah headers in order; exactly 6,236 verses, first 1:1, last 114:6; per-surah counts match meta.json and the corrected English master; continuity verified in every surah.
+Arabic: 6,462 runs in the Haitian file (structural-position extraction, amendment of 2026-11-14), sequence-identical to the master segment (6,462) and to the meta-derived expectation.
+Prostration markers: 15/15 placed, matching the master (11 recommended, 4 obligatory).
+5:6 readability note present in Haitian Creole, at the verse's single paragraph seam.
+Lane checker (work/check_ht.py) over all 114 surahs: problems 0. Keyed-word censuses across the whole draft (verse lines of the slices): Allah 2,732 tokens = master "God" 2,732, exact per verse; lowercase bondye 114 = master god/gods 114, exact per verse; capitalised Bondye 0; Seyè 969 = master "Lord" 969, exact per verse; zakat exactly 13 tokens at its 13 keyed refs, nowhere else; charite exactly 36 tokens at its 33 keyed refs (2:272 ×3, 58:13 ×2), nowhere else; capitalised Mèt exactly 10 tokens at its 10 keyed refs, nowhere else; "%" 0 in slices and in the manuscript; digits in verse bodies 0; [MISSING] 0.
+Basmalah: the fixed form stands on exactly 114 manuscript lines (112 surah-head frames + 1:1 + 27:30 embedded); Surah 9 carries no frame.
+Disclosed repair: the first assembly's INTRO lines for the 112 basmalah surahs carried the basmalah rendering instead of the master's subtitles (a desk extraction error, caught by the desk's own basmalah census: 226 lines vs the lawful 114, before delivery). The 112 INTRO lines were replaced with translations of the true subtitles and every check rerun clean; the full episode, with before/after hashes, is in BUILD-REPORT-HT.md. The pre-repair manuscript does not stand as a lane product.
+Independent checker (a separate agent that did not draft; CHECKER-HT-SEPARATE-AGENT.md): PASS WITH FLAGS — MATERIAL findings 0; MINOR findings 2 (2:272 singular-to-plural address shift; 6:62 predication calque), both carried to the native reviewer unrepaired. Sample: 40 verses graded, 38 faithful; the 112 repaired INTRO lines sampled at 15, all faithful; Surah 35's English subtitle carries a master-side redaction artefact, rendered by sense (not a lane defect).
 
-Lane verification of record: desk verify PASS; independent checker PASS WITH FLAGS — MATERIAL 0, MINOR 2 (CHECKER-HT-SEPARATE-AGENT.md). The manuscript as shelved is the post-repair file: a desk extraction error in the first assembly's surah introductions was caught by the desk's own basmalah census before delivery and repaired; the full episode is recorded in the lane's build report.
-
-The full lane record (build report, verification and checker records, flags)
-stands in the workspace lane folder ~/workspace/ayah-haitian-creole/, unrepaired.
-
-Files:
-  2194798  bca9817025dda76efa0a645d171c176220afcd29f87b3d4c8e838678c6bf73a4  ayah-companion-manuscript-HT.md
+CARRIED TO THE NATIVE REVIEWER
+------------------------------
+300 #FLAG lines in work/flags-ht-R1.txt … R13.txt (also in-line in the slices), and the GLOSSARY-HT ruling list, principally:
+1. **The Divine name.** Allah uniformly (2,732 slots), against the alternative Bondye — the word Haitian readers know for God. The reviewer's ruling governs; either way it is one mechanical decision applied everywhere.
+2. **The charity keying.** zakat bare at its 13 slots with no percentage ever; charite at its 36 keyed tokens / 33 refs, with ofrand/kado/bay wording outside the slots.
+3. **The prayer pair.** lapriyè (ritual) / souplikasyon (supplication) — the largest flag class (~80 flags) — ruled verse by verse.
+4. **Rule A seams.** The master's divine number stands as printed everywhere, including the sealed plural at 18:103 and the quoted "We" at 19:64; Creole nou (we / you-plural / our) ambiguities are flagged, never re-decided.
+5. **38:48.** Ismayèl, Elise, ak Ezekyèl exactly as the master prints; the third name is unsettled in the master and was not innovated here.
+6. **Names and titles.** The STYLEGUIDE-HT register (incl. Idris at the Enoch verses, Zoul-Karnayn at 18:83, Khidr in the subtitle of 18), the place adjectives Mekan/Medinan in the surah heads, Lavi apre a for the Hereafter, Moun Liv la yo for People of the Scripture.

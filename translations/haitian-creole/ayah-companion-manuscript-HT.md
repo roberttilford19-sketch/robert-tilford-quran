@@ -1361,7 +1361,9 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 هُوَ ٱلَّذِى يُصَوِّرُكُمْ فِى ٱلْأَرْحَامِ كَيْفَ يَشَآءُ ۚ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ
 
-**3:7**  Se Li menm ki te revele ba ou Liv la. Kèk nan vèsè li yo definitif; yo se fondasyon Liv la, epi lòt yo pa espesifik. Pou moun ki gen devyasyon nan kè yo, yo suiv pati ki pa espesifik la, y ap chèche desant, epi y ap chèche tire yon entèpretasyon. Men pèsonn pa konnen entèpretasyon li eksepte Allah epi moun ki byen anrasinen nan konesans yo di, “Nou kwè ladan li; tout soti nan Seyè nou.” Men pèsonn pa sonje eksepte moun ki gen konpreyansyon yo.
+**3:7**  Se Li menm ki te revele ba ou Liv la. Kèk nan vèsè li yo definitif; yo se fondasyon Liv la, epi lòt yo pa espesifik. Pou moun ki gen devyasyon nan kè yo, yo suiv pati ki pa espesifik la, y ap chèche dezakò, epi y ap chèche tire yon entèpretasyon. Men pèsonn pa konnen entèpretasyon li eksepte Allah epi moun ki byen anrasinen nan konesans yo di, “Nou kwè ladan li; tout soti nan Seyè nou.” Men pèsonn pa sonje eksepte moun ki gen konpreyansyon yo.
+
+*[Kèk lekti rete apre «eksepte Allah» — pèsonn pa konnen entèpretasyon li eksepte Allah, epi moun ki byen anrasinen nan konesans yo di sèlman, «Nou kwè ladan li.» Lekti ki enprime la a kite fraz la kontinye.]*
 
 هُوَ ٱلَّذِىٓ أَنزَلَ عَلَيْكَ ٱلْكِتَٰبَ مِنْهُ ءَايَٰتٌۭ مُّحْكَمَٰتٌ هُنَّ أُمُّ ٱلْكِتَٰبِ وَأُخَرُ مُتَشَٰبِهَٰتٌۭ ۖ فَأَمَّا ٱلَّذِينَ فِى قُلُوبِهِمْ زَيْغٌۭ فَيَتَّبِعُونَ مَا تَشَٰبَهَ مِنْهُ ٱبْتِغَآءَ ٱلْفِتْنَةِ وَٱبْتِغَآءَ تَأْوِيلِهِۦ ۗ وَمَا يَعْلَمُ تَأْوِيلَهُۥٓ إِلَّا ٱللَّهُ ۗ وَٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ يَقُولُونَ ءَامَنَّا بِهِۦ كُلٌّۭ مِّنْ عِندِ رَبِّنَا ۗ وَمَا يَذَّكَّرُ إِلَّآ أُو۟لُوا۟ ٱلْأَلْبَٰبِ
 
