@@ -1361,6 +1361,8 @@ Uma tradução contemporânea do Alcorão em português brasileiro, edição do 
 
 **3:7** É Ele quem revelou a você o Livro. Alguns dos seus versículos são definitivos; eles são a fundação do Livro, e outros são não específicos. Quanto aos que têm desvio nos corações, eles seguem a parte não específica, buscando discórdia, e buscando tirar uma interpretação. Mas ninguém sabe a sua interpretação, exceto Deus, e os que estão firmemente enraizados no conhecimento dizem: "Cremos nele; tudo vem do nosso Senhor." Mas ninguém se lembra, exceto os que têm entendimento.
 
+*[Algumas leituras param depois de «exceto Deus» — ninguém sabe a sua interpretação, exceto Deus, e os que estão firmemente enraizados no conhecimento dizem apenas: «Cremos nele». A leitura impressa aqui deixa a frase continuar.]*
+
 هُوَ ٱلَّذِىٓ أَنزَلَ عَلَيْكَ ٱلْكِتَٰبَ مِنْهُ ءَايَٰتٌۭ مُّحْكَمَٰتٌ هُنَّ أُمُّ ٱلْكِتَٰبِ وَأُخَرُ مُتَشَٰبِهَٰتٌۭ ۖ فَأَمَّا ٱلَّذِينَ فِى قُلُوبِهِمْ زَيْغٌۭ فَيَتَّبِعُونَ مَا تَشَٰبَهَ مِنْهُ ٱبْتِغَآءَ ٱلْفِتْنَةِ وَٱبْتِغَآءَ تَأْوِيلِهِۦ ۗ وَمَا يَعْلَمُ تَأْوِيلَهُۥٓ إِلَّا ٱللَّهُ ۗ وَٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ يَقُولُونَ ءَامَنَّا بِهِۦ كُلٌّۭ مِّنْ عِندِ رَبِّنَا ۗ وَمَا يَذَّكَّرُ إِلَّآ أُو۟لُوا۟ ٱلْأَلْبَٰبِ
 
 **3:8** "Senhor nosso, não faça os nossos corações desviarem depois que Você nos guiou, e conceda-nos misericórdia da Sua presença; Você é o Doador."
