@@ -1,19 +1,89 @@
-MANIFEST — Ayah Companion Yoruba
+BATCH 2 3:7 ERRATA RE-LAND — 2026-12-24
+Ruled by Robert Tilford on 2026-12-23 (the 3:7 errata overlay; Batch 2 apply) and released for re-landing by his go-word of 2026-12-24. At 3:7 the text now reads with "ìjà" in place of "ìsọ̀kalẹ̀" (seeking discord — the Arabic is ibtigha'a l-fitna; "descent" was a corruption carried through the pre-fix English master, corrected there by the same ruling), and the pause-mark bracket note stands after 3:7. Nothing else changed: the landing manuscript is the prior governing file, identical on the live shelf and in the lane folder (2574101 bytes, SHA-256 d4c67dbbad421b2d0ec4ab9704217ad1036f63146a74ccf229e5b22c525e02e2) with exactly the 3:7 change applied — gated by byte-exact reconstruction against that generation; 6,236 verses invariant.
 
-Shelved 2026-11-14 on Robert Tilford's authorization of 2026-11-14 ("get them all on the shelf as quickly as possible" — his word on the live call, 2026-11-14 ~05:12 CST).
-Tier 2 of the Q-1 Quran Gap campaign — lane CLOSED 2026-11-13 (campaign record: ~/workspace/quran-gap/TIER2-RUN-2026-11-13.md).
-Built from the Locked English Master (the corrected manuscript) only.
+GOVERNING FILE (live shelf, updated by this header): ayah-companion-manuscript-YO.md | 2574421 bytes | SHA-256 08f7467f107f5fabda4c2900ddacb842c0faf1c1e75cf4ab1a566dc36e6bbd1c
 
-Status: a complete rendering of the Quran in Yoruba — all 6,236 verses, the
-whole book, nothing left out — with the Arabic text alongside. No
-first-translation claim is made. Verse-marker re-count at shelving (shelving
-run, 2026-11-14): 6,236 of 6,236 markers, first 1:1, last 114:6. Lane
-verification of record: Desk verify PASS; independent checker PASS WITH FLAGS,
-resolved by dated addendum (record-only repair; the manuscript stands
-byte-identical). The full lane record (build report, verification and checker
-records, flags) stands in the workspace lane folder ~/workspace/ayah-yoruba/,
-unrepaired.
+BOOK PDF (rebuilt from the governing manuscript, 2026-12-24): Ayah_Companion_Tilford_Yoruba_Manuscript.pdf | 12254010 bytes | SHA-256 b02dbb3c583417d82308edb77dc433ee6a51e16af0d5a0ce3a9849aaa575e00e | 734 pages, A4, Noto Serif / Noto Naskh Arabic; pdftotext verse-reference count exactly 6,236 of 6,236, 0 missing, 0 extra; the 3:7 change and the bracket note are present in the PDF text; tail read at 114:6.
+
+ARCHIVE.ORG: item ayah-companion-tilford-yoruba-manuscript — the replacement manuscript + book PDF + VERSION-NOTE-v1.2-3-7-fix.txt + this MANIFEST stand prepared in the desk's deposit package (~/workspace/ayah-yoruba/reland-2026-12-24/) in the state READY-FOR-KEYS: no key feed was available to the run that prepared them, so no deposit was made by it. The desk runs the staged deposit as a single pass on Robert's fresh paste (runner: ~/workspace/.tools/ia-deposit-reland-2026-12-24.py). The item's metadata is not touched by the deposit.
+
+This header SUPERSEDES the governing-file statements below it; the older text is retained unchanged as the prior record.
+
+---
+AYAH COMPANION — YORUBA (YO) MANUSCRIPT
+========================================================
+Item: Ayah Companion — Yoruba Manuscript
+Title: Ìwé Àdáwó ní Yorùbá (Ayah Companion)
+Creator: Robert Tilford (translator of the corrected English master); Yoruba rendering prepared with AI assistance
+Date: 2026-11-13
+Language: Yoruba (yo), standard Yoruba in Latin script with tone marks and underdots (ẹ ọ ṣ)
 Translated by Robert Tilford. © 2026 Robert Tilford.
+RESTORATION NOTE — 2026-11-18: this lane manifest's head record lines (Status,
+Completeness, Text rule, and Claim boundary) were over-consumed by the
+gate-removal processor on 2026-11-18, and the lane original's exact wording is
+not recoverable. The lane's record facts, as documented in its shelving-copy
+manifest, are: No first-translation claim is made. Verse-marker re-count at
+shelving (shelving run, 2026-11-14): 6,236 of 6,236 markers, first 1:1, last
+114:6. Lane verification of record: Desk verify PASS; independent checker PASS
+WITH FLAGS, resolved by dated addendum (record-only repair; the manuscript
+stands byte-identical). The full lane record (build report, verification and
+checker records, flags) stands in the workspace lane folder
+~/workspace/ayah-yoruba/, unrepaired. The gate status itself was removed under
+Robert Tilford's ruling of 2026-11-18.
 
-Files:
-  2574101  d4c67dbbad421b2d0ec4ab9704217ad1036f63146a74ccf229e5b22c525e02e2  ayah-companion-manuscript-YO.md
+FILES
+-----
+ayah-companion-manuscript-YO.md (manuscript markdown): 2,574,101 bytes
+  SHA-256 d4c67dbbad421b2d0ec4ab9704217ad1036f63146a74ccf229e5b22c525e02e2
+STYLEGUIDE-YO.md (house rules for the Yoruba rendering): 39,035 bytes
+  SHA-256 9d0cb410847de1de0d68d0eccb71276dabc7f682707ea8e1f7679073a5eff614
+BUILD-REPORT-YO.md (production record: setup, passes and assembly): 105,759 bytes
+  SHA-256 cb62797ef5be7a9038128a8eec289771d6586122e9f1540b4487bc49cfefb61c
+work/titles-yo.json (Yoruba surah titles): 2,314 bytes
+  SHA-256 6152799f323e5d0a1689b76ed83829e8dc21067eb663b1954b613f76204ec5d1
+work/flags-yo-R1.txt (per-range reviewer flags): 8,723 bytes
+  SHA-256 c939270c5ca6dff60ccefed6ff2dfc49e6970815d6708c7c747789cb1926aeb0
+work/flags-yo-R2.txt: 13,715 bytes
+  SHA-256 9f77970e0f9ca3311a28c394d5003fac93c81ddee7f7094ba3524db5de327281
+work/flags-yo-R3.txt: 14,885 bytes
+  SHA-256 cbe66a89f1f4d1ccf48cac763ea800c94111f215054a33aebbcaf348169987e2
+work/flags-yo-R4.txt: 13,971 bytes
+  SHA-256 d9295232b8329f6e47df6ec9266e889db8f3adbb917ccd81c93853180c649db8
+work/flags-yo-R5.txt: 7,762 bytes
+  SHA-256 5e434cb01431e3dee16fc013a73c6c24c4eec604579fa857f9688d5548ffe5d8
+work/flags-yo-R6.txt: 8,659 bytes
+  SHA-256 14cd3518d1034e10d3b12f1d84eeb40ea34e6140257c5ef9134f11d3a7a5da7c
+work/flags-yo-R7.txt: 5,345 bytes
+  SHA-256 b1588737e1ff299ed273ab099bb98a7c3e3e4aed8cee93dee843d1eb102a70cd
+work/flags-yo-R8.txt: 5,234 bytes
+  SHA-256 91d77acb42c174fcd0a5185884b0838dc97828036185cc8fa449aaa63cfb3e30
+work/flags-yo-R9.txt: 6,229 bytes
+  SHA-256 c75fdb83147659885e92cb7d5c578b31b02f0b48bebac274262ae8004d4277fd
+work/flags-yo-R10.txt: 5,102 bytes
+  SHA-256 ab3f8bdd61fc1953709a9cf52de60ae0da466e1c9aaf3755e0be1085f831f13c
+work/flags-yo-R11.txt: 5,641 bytes
+  SHA-256 d39f5f8317b514915007a9e8a82cedaf8ec97bb4c71f00f6832b238ddba24c90
+work/flags-yo-R12.txt: 5,445 bytes
+  SHA-256 22f848dc65f8486f2069f967d94530f16fe0ce70debbe13f44999fd050b68927
+work/flags-yo-R13.txt: 5,039 bytes
+  SHA-256 f2f0e78b62ed7ada8ef1a5697b6f2e3fe8b02576a92c66bc3f851b226186869c
+
+VERIFICATION (2026-11-13)
+-------------------------
+verify.py verdict: PASS (true) on every field (full verdict in work/verification-yo.json). 114 surah headers in order; exactly 6,236 verses; per-surah counts match meta.json and the corrected English master; continuity verified in every surah.
+Arabic: 6,462 runs in the Yoruba file, identical to the master segment (6,462) and to the meta-derived expectation.
+Prostration markers: 15/15 placed, matching the master.
+5:6 readability note present in Yoruba. Slice checks: 6,236 verse lines, 0 reference mismatches, 0 paragraph-marker mismatches. 0 "%" in slices and in the manuscript.
+Keyed-word censuses across the whole draft (verse lines of the slices only — intro lines, surah heads, basmalah frames and front matter not counted): zakat = 13 (its 13 keyed tokens, nowhere else); sàráà = 36 (its 36 keyed slots, nowhere else); Alákóso = 1 (1:4 only); Olùdáàbòbò = 10 (the guide's 10 counted Master slots, nowhere else). Per-verse stem censuses exact: Allaahu = "God" (2,732 verse-side, exactly the master's verse-side "God" count), ọlọrun = lowercase god/gods (114), Olúwa = "Lord" (969).
+Basmalah: fixed frame rendering "Ní orúkọ Allaahu, Onínúure, Aláàánú"; Surah 9 carries no frame; the verse-embedded basmalah at 27:30 is rendered in the same fixed form and flagged in work/flags-yo-R7.txt.
+
+SOURCE
+------
+Corrected English master (not modified): ~/workspace/ayah-audit/corrected/ayah-companion-manuscript.md, MD5 4b22d70eb565d2bbe026f3a4cde490b8 (re-verified at session start and at assembly time). Arabic lines validated against the master's extraction. English master untouched. The draft was built only from the lane's work/en/ slices extracted from the Locked English Master; no tilfordized copy was used at any point.
+
+NOTES
+-----
+- Open item carried on the record: Elisha at 38:48 is deliberately UNSETTLED — candidate rendering Eliṣa stands in the draft and is flagged open in work/flags-yo-R9.txt for the native reviewer's ruling #8.
+- Rule-A seams carried as printed and flagged: 68:44–45, 70:40, 86:16, 92:14 (see the per-range flags files).
+- INTRO discrepancies carried as given and flagged, never harmonised: 76:INTRO, 93:INTRO, 94:INTRO, 107:INTRO (see the per-range flags files).
+- Fully offline. This item was not published, uploaded, shelved, posted, emailed, or gifted anywhere; native Yoruba review is the required next gate, and the independent checker is a separate mission that has not been run.

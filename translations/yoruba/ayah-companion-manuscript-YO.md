@@ -1362,7 +1362,9 @@ Rendered from Robert Tilford's corrected English master (the Locked English Mast
 
 هُوَ ٱلَّذِى يُصَوِّرُكُمْ فِى ٱلْأَرْحَامِ كَيْفَ يَشَآءُ ۚ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ
 
-**3:7** Òun ni Ó sọ Ìwé náà kalẹ̀ fún ọ. Díẹ̀ lára àwọn ẹsẹ rẹ̀ jẹ́ tí ó ṣe kedere; àwọn ni ìpìlẹ̀ Ìwé náà, àwọn mìíràn sì jẹ́ tí kò ṣe kedere. Ní ti àwọn tí ìyípadà wà nínú ọkàn wọn, wọ́n ń tẹ̀lé apá tí kò ṣe kedere, ní wíwá ìsọ̀kalẹ̀, àti ní wíwá láti mú ìtumọ̀ jáde. Ṣùgbọ́n kò sí ẹni tí ó mọ ìtumọ̀ rẹ̀ bí kò ṣe Allaahu àti àwọn tí wọ́n fìdí múlẹ̀ ṣinṣin nínú ìmọ̀ tí wọ́n sọ pé, “Àwa gbàgbọ́ nínú rẹ̀; gbogbo rẹ̀ wá láti ọ̀dọ̀ Olúwa wa.” Ṣùgbọ́n kò sí ẹni tí ó rántí bí kò ṣe àwọn tí wọ́n ní òye.
+**3:7** Òun ni Ó sọ Ìwé náà kalẹ̀ fún ọ. Díẹ̀ lára àwọn ẹsẹ rẹ̀ jẹ́ tí ó ṣe kedere; àwọn ni ìpìlẹ̀ Ìwé náà, àwọn mìíràn sì jẹ́ tí kò ṣe kedere. Ní ti àwọn tí ìyípadà wà nínú ọkàn wọn, wọ́n ń tẹ̀lé apá tí kò ṣe kedere, ní wíwá ìjà, àti ní wíwá láti mú ìtumọ̀ jáde. Ṣùgbọ́n kò sí ẹni tí ó mọ ìtumọ̀ rẹ̀ bí kò ṣe Allaahu àti àwọn tí wọ́n fìdí múlẹ̀ ṣinṣin nínú ìmọ̀ tí wọ́n sọ pé, “Àwa gbàgbọ́ nínú rẹ̀; gbogbo rẹ̀ wá láti ọ̀dọ̀ Olúwa wa.” Ṣùgbọ́n kò sí ẹni tí ó rántí bí kò ṣe àwọn tí wọ́n ní òye.
+
+*[Àwọn kíkà kan dúró lẹ́yìn «bí kò ṣe Allaahu» — kò sí ẹni tí ó mọ ìtumọ̀ rẹ̀ bí kò ṣe Allaahu, àwọn tí wọ́n fìdí múlẹ̀ ṣinṣin nínú ìmọ̀ sì sọ pé, «Àwa gbàgbọ́ nínú rẹ̀» nìkan. Kíkà tí a tẹ̀ jáde níbí jẹ́ kí gbólóhùn náà máa lọ.]*
 
 هُوَ ٱلَّذِىٓ أَنزَلَ عَلَيْكَ ٱلْكِتَٰبَ مِنْهُ ءَايَٰتٌۭ مُّحْكَمَٰتٌ هُنَّ أُمُّ ٱلْكِتَٰبِ وَأُخَرُ مُتَشَٰبِهَٰتٌۭ ۖ فَأَمَّا ٱلَّذِينَ فِى قُلُوبِهِمْ زَيْغٌۭ فَيَتَّبِعُونَ مَا تَشَٰبَهَ مِنْهُ ٱبْتِغَآءَ ٱلْفِتْنَةِ وَٱبْتِغَآءَ تَأْوِيلِهِۦ ۗ وَمَا يَعْلَمُ تَأْوِيلَهُۥٓ إِلَّا ٱللَّهُ ۗ وَٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ يَقُولُونَ ءَامَنَّا بِهِۦ كُلٌّۭ مِّنْ عِندِ رَبِّنَا ۗ وَمَا يَذَّكَّرُ إِلَّآ أُو۟لُوا۟ ٱلْأَلْبَٰبِ
 
