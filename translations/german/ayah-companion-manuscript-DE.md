@@ -1362,6 +1362,8 @@ Eine zeitgenössische deutsche Übersetzung des Korans, Ausgabe des korrigierten
 
 **3:7** Er ist es, der dir das Buch offenbart hat. Einige seiner Verse sind eindeutig; sie sind die Grundlage des Buches, und andere sind uneindeutig. Was diejenigen angeht, in deren Herzen Abweichung ist, sie folgen dem uneindeutigen Teil und suchen Zwietracht und suchen eine Deutung abzuleiten. Aber niemand kennt seine Deutung außer Gott, und diejenigen, die fest im Wissen verwurzelt sind, sagen: „Wir glauben daran; alles ist von unserem Herrn.“ Aber niemand gedenkt dessen außer denen mit Verstand.
 
+*[Manche Lesarten halten nach „außer Gott“ inne — niemand kennt seine Deutung außer Gott, und die fest im Wissen Verwurzelten sagen nur: „Wir glauben daran.“ Die hier gedruckte Lesart lässt den Satz weiterlaufen.]*
+
 هُوَ ٱلَّذِىٓ أَنزَلَ عَلَيْكَ ٱلْكِتَٰبَ مِنْهُ ءَايَٰتٌۭ مُّحْكَمَٰتٌ هُنَّ أُمُّ ٱلْكِتَٰبِ وَأُخَرُ مُتَشَٰبِهَٰتٌۭ ۖ فَأَمَّا ٱلَّذِينَ فِى قُلُوبِهِمْ زَيْغٌۭ فَيَتَّبِعُونَ مَا تَشَٰبَهَ مِنْهُ ٱبْتِغَآءَ ٱلْفِتْنَةِ وَٱبْتِغَآءَ تَأْوِيلِهِۦ ۗ وَمَا يَعْلَمُ تَأْوِيلَهُۥٓ إِلَّا ٱللَّهُ ۗ وَٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ يَقُولُونَ ءَامَنَّا بِهِۦ كُلٌّۭ مِّنْ عِندِ رَبِّنَا ۗ وَمَا يَذَّكَّرُ إِلَّآ أُو۟لُوا۟ ٱلْأَلْبَٰبِ
 
 **3:8** „Unser Herr, lass unsere Herzen nicht abweichen, nachdem Du uns geführt hast, und gewähre uns Barmherzigkeit aus Deiner Gegenwart; Du bist der Geber.“
