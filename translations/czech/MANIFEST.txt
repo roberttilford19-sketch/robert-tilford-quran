@@ -1,0 +1,13 @@
+CZECH FIRST LANDING — 2026-12-23
+Ruled by Robert Tilford on 2026-12-23 ("I give my word let's do it"): the Czech Ayah Companion lands. Built from the corrected English master v1.1 (the ruled 3:7 errata overlay included); desk audit PASS WITH FIXES (all 17 fixes applied); Gemini's tandem second-reader check complete, concordant to the byte; the three shelf-wide rulings (1A, 2A with its extension, 3A) and the full rulings sheet executed and closed by Robert's approval 2026-12-23 19:25; front matter settled under his native-review ruling of the same evening (releases are not held for private native reviewers; the book goes out openly, with the invitation inside it and co-contributor credit for adopted corrections).
+
+GOVERNING FILE (live shelf, landed by this header): ayah-companion-manuscript-CS.md | 2202091 bytes | SHA-256 f73b617a911c2b3630f57fc31e9ba7f37546629aea0d7693de27f2bded80f4b2
+Pre-landing working state: 2,202,155 bytes | SHA-256 0da8f0700c53febfc8cab4db138d86908733816c62eb6ae1c91e7a5480fde14b — the landing copy differs from it in the front matter only (lines 3, 5, 11: the DRAFT stamp removed, the status lines in their published form); the body is byte-identical, diff-verified at the desk. The working manuscript in the lane folder keeps its DRAFT state.
+
+BOOK PDF (built from the governing manuscript, 2026-12-23): Ayah_Companion_Tilford_Czech_Manuscript.pdf | 11777608 bytes | SHA-256 93179057477b9e57893ef14c3cbd4b87875d35775ddcd54eff41f2c50a5c7a64 | 718 pages, A4, Noto Serif / Noto Naskh Arabic; pdftotext verse-reference count exactly 6,236 of 6,236, 0 missing, 0 extra (the measure of record); tail read at 114:6; title page, contents, and Surah 1 pages visually inspected — Czech diacritics correct, Arabic shaped.
+
+VERIFICATION OF THE GOVERNING MANUSCRIPT: 6,236 verses · 114 surah headers in order · 6,462 Arabic runs identical to the master · 15 prostration markers · both ruled bracket notes (3:7, 5:6) present · sequence continuous, nothing missing.
+
+OPEN QUESTIONS RIDING IN THE BOOK (Robert's ruling: they ride as invitations to readers, not holds on release): CS-11 (9:30 — Ezra or Ezdráš, the name's Czech form left to a native ear); CS-12 (2:199 — the coined superlative Nejodpouštějící: stand, or take the periphrastic form?).
+
+ARCHIVE.ORG: new item ayah-companion-tilford-czech-manuscript — the deposit package is staged at the desk in this folder (manuscript, book PDF, VERSION-NOTE, MANIFEST, DEPOSIT-NOTE); the deposit itself waits on Robert's fresh key paste. The identifier read as available on the archive.org metadata endpoint on 2026-12-23 (empty metadata; the creating PUT is the final test).
