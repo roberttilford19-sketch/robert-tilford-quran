@@ -1361,7 +1361,9 @@ BAVARIAN (BOARISCH) MANUSCRIPT. A Boarisch rendering of the corrected English ma
 
 هُوَ ٱلَّذِى يُصَوِّرُكُمْ فِى ٱلْأَرْحَامِ كَيْفَ يَشَآءُ ۚ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ
 
-**3:7** Ea is, dea dir s Buach offenbart hod. Manche seiner Verse san endgültig; se san s Fundament vom Buach, und andere san unspezifisch. Was aba de oght, in deren Herzen Abweichung is, se folgen am unspezifischen Teil, auf da Suche nach Abstieg und auf da Suche nach oana Interpretation. Owa neamd kennt seine Interpretation außer Allah, und de, de fest im Wissen verwurzelt san, sagn: „Mia glaubn dro; ois is vo unserem Herrn.“ Owa neamd erinnert si außer de mit Verstand.
+**3:7** Ea is, dea dir s Buach offenbart hod. Manche seiner Verse san endgültig; se san s Fundament vom Buach, und andere san unspezifisch. Was aba de oght, in deren Herzen Abweichung is, se folgen am unspezifischen Teil, auf da Suche nach Zwietracht und auf da Suche nach oana Interpretation. Owa neamd kennt seine Interpretation außer Allah, und de, de fest im Wissen verwurzelt san, sagn: „Mia glaubn dro; ois is vo unserem Herrn.“ Owa neamd erinnert si außer de mit Verstand.
+
+*[Manche Lesunga bleibn noch „außer Allah" stehn — neamd kennt seine Interpretation außer Allah, und de, de fest im Wissen verwurzelt san, sagn nua: „Mia glaubn dro." De Lesung, de do druckt is, losst an Satz weidalaufn.]*
 
 هُوَ ٱلَّذِىٓ أَنزَلَ عَلَيْكَ ٱلْكِتَٰبَ مِنْهُ ءَايَٰتٌۭ مُّحْكَمَٰتٌ هُنَّ أُمُّ ٱلْكِتَٰبِ وَأُخَرُ مُتَشَٰبِهَٰتٌۭ ۖ فَأَمَّا ٱلَّذِينَ فِى قُلُوبِهِمْ زَيْغٌۭ فَيَتَّبِعُونَ مَا تَشَٰبَهَ مِنْهُ ٱبْتِغَآءَ ٱلْفِتْنَةِ وَٱبْتِغَآءَ تَأْوِيلِهِۦ ۗ وَمَا يَعْلَمُ تَأْوِيلَهُۥٓ إِلَّا ٱللَّهُ ۗ وَٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ يَقُولُونَ ءَامَنَّا بِهِۦ كُلٌّۭ مِّنْ عِندِ رَبِّنَا ۗ وَمَا يَذَّكَّرُ إِلَّآ أُو۟لُوا۟ ٱلْأَلْبَٰبِ
 

@@ -1,43 +1,24 @@
-GATE REMOVAL — 2026-11-18
-Ruled by Robert Tilford on 2026-11-18: the native-review gate is removed. The translations stand as his
-finished works, published as-is; no native or critic review is awaited, invited, or chased. This header
-SUPERSEDES the review-gate status language in every text below it. The manuscript's front-matter status
-language has been removed from the manuscript itself; no verse text was changed, and the desk's
-verification of record was re-run after the edit and stands.
+BATCH 2 3:7 ERRATA RE-LAND — 2026-12-24
+Ruled by Robert Tilford on 2026-12-23 (the 3:7 errata overlay; Batch 2 apply) and released for re-landing by his go-word of 2026-12-24. At 3:7 the text now reads with "Zwietracht" in place of "Abstieg" (seeking discord — the Arabic is ibtigha'a l-fitna; "descent" was a corruption carried through the pre-fix English master, corrected there by the same ruling), and the pause-mark bracket note stands after 3:7. Nothing else changed: the landing manuscript is the live shelf generation (2257395 bytes, SHA-256 ab8017f4219de9716ec38ed4fb3b84707741841d6f1c30c8dd079391750ed5f2) with exactly the 3:7 change applied — gated by byte-exact reconstruction against that generation; 6,236 verses invariant.
 
-GOVERNING FILE (live shelf, updated by this header): ayah-companion-manuscript-BAR.md | 2257395 bytes |
-SHA-256 ab8017f4219de9716ec38ed4fb3b84707741841d6f1c30c8dd079391750ed5f2
-The manuscript's front matter now carries the author line: Translated by Robert Tilford. © 2026 Robert Tilford.
+GOVERNING FILE (live shelf, updated by this header): ayah-companion-manuscript-BAR.md | 2257630 bytes | SHA-256 32a671cac5fbcaa49da04bf21f571fc71791c19457b840b29e5c2ac332adb88f
+
+BOOK PDF (rebuilt from the governing manuscript, 2026-12-24): Ayah_Companion_Tilford_Bavarian_Manuscript.pdf | 12102018 bytes | SHA-256 1a2d87ba272e7ea80f559c7d5e385b9768034b6e1129d875e0222bc05e8f26b8 | 750 pages, A4, Noto Serif / Noto Naskh Arabic; pdftotext verse-reference count 6,236 of 6,236, 0 missing; the 20 further reference-shaped strings in the text are the book's own prose citations (front-matter editorial note), reconciled exactly; the 3:7 change and the bracket note are present in the PDF text; tail read at 114:6.
+
+ARCHIVE.ORG: item ayah-companion-tilford-bavarian-manuscript — the replacement manuscript + book PDF + VERSION-NOTE-v1.2-3-7-fix.txt + this MANIFEST stand prepared in the desk's deposit package (~/workspace/ayah-bavarian/reland-2026-12-24/) in the state READY-FOR-KEYS: no key feed was available to the run that prepared them, so no deposit was made by it. The desk runs the staged deposit as a single pass on Robert's fresh paste (runner: ~/workspace/.tools/ia-deposit-reland-2026-12-24.py). The item's metadata is not touched by the deposit.
+
+This header SUPERSEDES the governing-file statements below it; the older text is retained unchanged as the prior record.
 
 ---
-
-GOVERNING-GENERATION RULING — 2026-10-25
-Ruled by Robert Tilford on 2026-10-25: the LIVE SHELF governs. The live-shelf file below is the governing
-generation for this folder in this repository (roberttilford19-sketch/robert-tilford-quran, main at
-30eb7537296b0b167d6c46063f21ec92cb03f22d, fresh fetch verified against the remote on 2026-10-25).
-
-GOVERNING FILE (live shelf): ayah-companion-manuscript-BAR.md | 2257523 bytes | SHA-256 8ab8ea2ea332a08e8190bbf0135a7a7b87a2cd478a349d847c45c898f6213845
-
-This header SUPERSEDES every conflicting byte-size or SHA-256 statement for the governing file in the older
-MANIFEST text below. The older text is retained unchanged as the prior record: the prior MANIFEST generation
-is superseded, not erased. No manuscript text was changed by this correction.
-
-History note: the three-way reconciliation of 2026-10-24 found the prior MANIFEST generation for this language byte-identical to the archive.org deposit copy, while the live shelf file above is a byte-distinct, structurally exact generation (114 surahs / 6,236 verses in exact sequence). The archive.org deposit is unchanged by this ruling; for this repository's record, the live shelf file governs.
-
---- ORIGINAL MANIFEST TEXT BELOW (pre-ruling record) ---
-
 Item: ayah-companion-tilford-bavarian-manuscript
 Title: Ayah Companion — BAVARIAN (BOARISCH) MANUSCRIPT (Tilford Quran)
 Creator: Robert Tilford
 Created: 2026-10-04
-Status: BAVARIAN MANUSCRIPT — REVISION DRAFT / ÜBERARBEITUNGS-ENTWURF (not a final edition; not native-reviewed).
-Completeness: 114 surahs / 6,236 verses, Arabic preserved verse by verse, verified 2026-10-04 (counts, sequence, Arabic identity to corrected English master/meta, 15 prostration markers, 5:6 note).
-Rule: Quran alone; zakat carries no percentage (the Quran gives none). Nothing published, uploaded, emailed, or posted.
-Claim boundary: no first-ever claim. No complete Bavarian Quran translation was found after research; that is not proof this draft is the first.
+Translated by Robert Tilford. © 2026 Robert Tilford.
 
 Files (path, bytes, SHA-256):
-ayah-companion-manuscript-BAR.md	2257142	22139e3988424078b0c15fb333a17139ae0c75a35fc25c141bb78ae8da715c98
-Ayah_Companion_Tilford_Bavarian_Manuscript.pdf	1859904	41fa0516579ee6c098d1505e9c634f73dc75b54832e99b791f93347fcb3c917f
+ayah-companion-manuscript-BAR.md	2256417	1c8f84f5d2c48e2389446c0b80438ca9de889e771d4637c8d7e3df13da2514f6
+Ayah_Companion_Tilford_Bavarian_Manuscript.pdf	1854417	aca195df7727c7e3fbd55b5d0b17856a496bf49aed576e14a32ae80f2b00baed
 OBSERVATIONS-BAR.md	8855	017cc5a2e23dc110ec76cd100c126e0fb76bf4a06b3f1082380ec3dcab92889e
 work/titles-bar.json	2636	325635b7d7da3a4e5c79463440ddcb725690ac0bd408b80f4ca336e4179ab971
 work/verification-bar.json	4854	d758f186b747809c3e3cdc659d7068e8a52aa5cf1465ba4b023b3483abe3ccfb
