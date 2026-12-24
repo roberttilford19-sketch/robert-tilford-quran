@@ -1,3 +1,15 @@
+BATCH 1 3:7 ERRATA RE-LAND — 2026-12-24
+Ruled by Robert Tilford on 2026-12-23 (the 3:7 errata overlay; Batch 1 apply) and released for re-landing by his go-word of 2026-12-24. At 3:7 the text now reads with "seeking discord" in place of "seeking descent" (seeking discord — the Arabic is ibtigha'a l-fitna; "descent" was a corruption carried through the pre-fix English master, corrected there by the same ruling), and the pause-mark bracket note stands after 3:7. Nothing else changed: the landing manuscript is the live shelf generation (848438 bytes, SHA-256 ea41bca631081bdf1e7e84a3e4a17c1f75b3c0c520ab6166846ece087c441381) with exactly the 3:7 change applied — gated by byte-exact reconstruction against that generation; 6,236 verses invariant.
+
+GOVERNING FILE (live shelf, updated by this header): ayah-companion-manuscript-NZ.md | 848641 bytes | SHA-256 2fb7d24b79c493e09ecd4636cb4b989ceab0957f77ee5ca502bd42b23a3adba9
+
+BOOK PDF (rebuilt from the governing manuscript, 2026-12-24): Ayah_Companion_Tilford_New_Zealand_English_Manuscript.pdf | 4789623 bytes | SHA-256 7d3fe2be9324ef70954dd52e857eed387ff13d69ef96bd94ebf004247b11392a | 377 pages, A4, Noto Serif / Noto Naskh Arabic; pdftotext verse-reference count exactly 6,236 of 6,236, 0 missing, 0 extra; the 3:7 change and the bracket note are present in the PDF text; tail read at 114:6.
+
+ARCHIVE.ORG: item ayah-companion-tilford-new-zealand-english-manuscript — the replacement manuscript + book PDF + VERSION-NOTE-v1.2-3-7-fix.txt + this MANIFEST stand prepared in the desk's deposit package (~/workspace/ayah-new-zealand-english/reland-2026-12-24/) in the state READY-FOR-KEYS: no key feed was available to the run that prepared them, so no deposit was made by it. The desk runs the staged deposit as a single pass on Robert's fresh paste (runner: ~/workspace/.tools/ia-deposit-reland-2026-12-24.py). The item's metadata is not touched by the deposit.
+
+This header SUPERSEDES the governing-file statements below it; the older text is retained unchanged as the prior record.
+
+---
 MANIFEST — Ayah Companion New Zealand English (Dialect Edition)
 
 Shelved 2026-11-22 as the third book of the English Dialects wave,
