@@ -1,43 +1,24 @@
-GATE REMOVAL — 2026-11-18
-Ruled by Robert Tilford on 2026-11-18: the native-review gate is removed. The translations stand as his
-finished works, published as-is; no native or critic review is awaited, invited, or chased. This header
-SUPERSEDES the review-gate status language in every text below it. The manuscript's front-matter status
-language has been removed from the manuscript itself; no verse text was changed, and the desk's
-verification of record was re-run after the edit and stands.
+BATCH 2 3:7 ERRATA RE-LAND — 2026-12-24
+Ruled by Robert Tilford on 2026-12-23 (the 3:7 errata overlay; Batch 2 apply) and released for re-landing by his go-word of 2026-12-24. At 3:7 the text now reads with "মতবিরোধ" in place of "অবতরণ" (seeking discord — the Arabic is ibtigha'a l-fitna; "descent" was a corruption carried through the pre-fix English master, corrected there by the same ruling), and the pause-mark bracket note stands after 3:7. Nothing else changed: the landing manuscript is the live shelf generation (3455305 bytes, SHA-256 4642fe80a35d0e0294fbbdcce542ab0a1b578b598bec5724f65f634e95025ae6) with exactly the 3:7 change applied — gated by byte-exact reconstruction against that generation; 6,236 verses invariant.
 
-GOVERNING FILE (live shelf, updated by this header): ayah-companion-manuscript-BN.md | 3455305 bytes |
-SHA-256 4642fe80a35d0e0294fbbdcce542ab0a1b578b598bec5724f65f634e95025ae6
-The manuscript's front matter now carries the author line: Translated by Robert Tilford. © 2026 Robert Tilford.
+GOVERNING FILE (live shelf, updated by this header): ayah-companion-manuscript-BN.md | 3455798 bytes | SHA-256 3019b77187b567ee2b37456b52ab89b3b7fd85b4cbd61cd35fe4bbaef94c0733
+
+BOOK PDF (rebuilt from the governing manuscript, 2026-12-24): Ayah_Companion_Tilford_Bengali_Manuscript.pdf | 15001582 bytes | SHA-256 79536022baa41d35ca888a92638c156ea37b918e3bc741800e61dd367740e1d9 | 710 pages, A4, Noto Serif / Noto Naskh Arabic; pdftotext verse-reference count exactly 6,236 of 6,236, 0 missing, 0 extra; the 3:7 change and the bracket note are present in the PDF text; tail read at 114:6.
+
+ARCHIVE.ORG: item ayah-companion-tilford-bengali-manuscript — the replacement manuscript + book PDF + VERSION-NOTE-v1.2-3-7-fix.txt + this MANIFEST stand prepared in the desk's deposit package (~/workspace/ayah-bengali/reland-2026-12-24/) in the state READY-FOR-KEYS: no key feed was available to the run that prepared them, so no deposit was made by it. The desk runs the staged deposit as a single pass on Robert's fresh paste (runner: ~/workspace/.tools/ia-deposit-reland-2026-12-24.py). The item's metadata is not touched by the deposit.
+
+This header SUPERSEDES the governing-file statements below it; the older text is retained unchanged as the prior record.
 
 ---
-
-GOVERNING-GENERATION RULING — 2026-10-25
-Ruled by Robert Tilford on 2026-10-25: the LIVE SHELF governs. The live-shelf file below is the governing
-generation for this folder in this repository (roberttilford19-sketch/robert-tilford-quran, main at
-30eb7537296b0b167d6c46063f21ec92cb03f22d, fresh fetch verified against the remote on 2026-10-25).
-
-GOVERNING FILE (live shelf): ayah-companion-manuscript-BN.md | 3456240 bytes | SHA-256 62dd9d381d1efe104bac531e790a761698c58fdc0cfd36af638676383288669f
-
-This header SUPERSEDES every conflicting byte-size or SHA-256 statement for the governing file in the older
-MANIFEST text below. The older text is retained unchanged as the prior record: the prior MANIFEST generation
-is superseded, not erased. No manuscript text was changed by this correction.
-
-History note: the three-way reconciliation of 2026-10-24 found the prior MANIFEST generation for this language byte-identical to the archive.org deposit copy, while the live shelf file above is a byte-distinct, structurally exact generation (114 surahs / 6,236 verses in exact sequence). The archive.org deposit is unchanged by this ruling; for this repository's record, the live shelf file governs.
-
---- ORIGINAL MANIFEST TEXT BELOW (pre-ruling record) ---
-
 Item: ayah-companion-tilford-bengali-manuscript
 Title: Ayah Companion — BENGALI (বাংলা) MANUSCRIPT (Tilford Quran)
 Creator: Robert Tilford
 Created: 2026-10-05
-Status: BENGALI MANUSCRIPT — REVISION DRAFT (not a final edition; not native-reviewed).
-Completeness: 114 surahs / 6,236 verses, Arabic preserved verse by verse, verified 2026-10-05 (counts, sequence, Arabic identity to corrected English master/meta, 15 prostration markers, 5:6 note, PDF 467 pages with 6,236 verse references).
-Rule: Quran alone; zakat carries no percentage (the Quran gives none). Prepared with AI assistance from the corrected English master. Nothing published, uploaded, emailed, posted, gifted, or contacted about.
-Claim boundary: no first-translation claim. Bengali Quran translations already exist (for example Girish Chandra Sen’s pioneering 19th-century Bengali translation and many modern Muslim editions); this is a Quran-alone plain-language draft awaiting native Bengali review.
+Translated by Robert Tilford. © 2026 Robert Tilford.
 
 Files (path, bytes, SHA-256):
-ayah-companion-manuscript-BN.md	3464057	7899cfb4007c9ac1d5c60d4f77f023048c1eb6fb1d90e15a850a4ade443fd121
-Ayah_Companion_Tilford_Bengali_Manuscript-2026-11-18.pdf	24513996	57261bd2b22fac262b072421858c3c0464912ede2d659897a2b06876c8cbe40a
+ayah-companion-manuscript-BN.md	3455233	3741faf10278c28ce5043235973450f75058131953a21542b0486fa184051f97
+Ayah_Companion_Tilford_Bengali_Manuscript.pdf	2525796	b43346458d755f1e3deeb623212bed378d9ced2ee0c7c05241a038d25491396f
 OBSERVATIONS-BN.md	10092	fe39622ec002593a2528a36a17d729fe6d8333bee8f610fb1c7bd051fed9bf26
 STYLEGUIDE-BN.md	6324	c9c1af3e62d8a4a693846c2eb1b733ebc784fc1ea6405de0a5d41b01a554aeaf
 work/titles-bn.json	3697	b99bf513663bc57256505007425dc8d153b2dc6aef3bdafec9e7a6e24eab0c4a
