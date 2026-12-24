@@ -1356,6 +1356,8 @@
 
 **3:7**  Él es quien te reveló el Libro. Algunos de sus versículos son definitivos; son el fundamento del Libro, y otros son inespecíficos. En cuanto a aquellos en cuyos corazones hay desviación, siguen la parte inespecífica, buscando la discordia, y buscando derivar una interpretación. Pero nadie conoce su interpretación excepto Dios y aquellos firmemente arraigados en el conocimiento dicen: «Creemos en él; todo proviene de nuestro Señor». Pero nadie reflexiona excepto los que tienen entendimiento.
 
+*[Algunas lecturas se detienen después de «excepto Dios» — nadie conoce su interpretación excepto Dios, y los firmemente arraigados en el conocimiento dicen solo: «Creemos en él». La lectura impresa aquí deja que la frase continúe.]*
+
 هُوَ ٱلَّذِىٓ أَنزَلَ عَلَيْكَ ٱلْكِتَٰبَ مِنْهُ ءَايَٰتٌۭ مُّحْكَمَٰتٌ هُنَّ أُمُّ ٱلْكِتَٰبِ وَأُخَرُ مُتَشَٰبِهَٰتٌۭ ۖ فَأَمَّا ٱلَّذِينَ فِى قُلُوبِهِمْ زَيْغٌۭ فَيَتَّبِعُونَ مَا تَشَٰبَهَ مِنْهُ ٱبْتِغَآءَ ٱلْفِتْنَةِ وَٱبْتِغَآءَ تَأْوِيلِهِۦ ۗ وَمَا يَعْلَمُ تَأْوِيلَهُۥٓ إِلَّا ٱللَّهُ ۗ وَٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ يَقُولُونَ ءَامَنَّا بِهِۦ كُلٌّۭ مِّنْ عِندِ رَبِّنَا ۗ وَمَا يَذَّكَّرُ إِلَّآ أُو۟لُوا۟ ٱلْأَلْبَٰبِ
 
 **3:8**  «Señor nuestro, no hagas que nuestros corazones se desvíen después de habernos guiado, y otórganos misericordia de Tu presencia; Tú eres el Dador».
