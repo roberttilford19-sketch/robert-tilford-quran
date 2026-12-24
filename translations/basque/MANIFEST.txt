@@ -1,3 +1,15 @@
+BATCH 2 3:7 ERRATA RE-LAND — 2026-12-24
+Ruled by Robert Tilford on 2026-12-23 (the 3:7 errata overlay; Batch 2 apply) and released for re-landing by his go-word of 2026-12-24. At 3:7 the text now reads with "desadostasuna" in place of "beherapena" (seeking discord — the Arabic is ibtigha'a l-fitna; "descent" was a corruption carried through the pre-fix English master, corrected there by the same ruling), and the pause-mark bracket note stands after 3:7. Nothing else changed: the landing manuscript is the live shelf generation (871181 bytes, SHA-256 230b403c56e6bcaf0df1e25728394bcf9f0b029797015dd6db67ec464921b2b6) with exactly the 3:7 change applied — gated by byte-exact reconstruction against that generation; 6,236 verses invariant.
+
+GOVERNING FILE (live shelf, updated by this header): basque-quran-manuscript.md | 871476 bytes | SHA-256 fcc087a6403f7fdeda4ffa3d73cfb9e995f11ce4c58dc1cb90ed87383940de53
+
+BOOK PDF (rebuilt from the governing manuscript, 2026-12-24): Ayah_Companion_Tilford_Basque_Manuscript.pdf | 4667444 bytes | SHA-256 33235373eafcafcd3e5f8ab3a697759577d11657e2a59728d616a7b43728ec68 | 383 pages, A4, Noto Serif / Noto Naskh Arabic; pdftotext verse-reference count exactly 6,236 of 6,236, 0 missing, 0 extra; the 3:7 change and the bracket note are present in the PDF text; tail read at 114:6.
+
+ARCHIVE.ORG: item ayah-companion-tilford-basque-manuscript — the replacement manuscript + book PDF + VERSION-NOTE-v1.2-3-7-fix.txt + this MANIFEST stand prepared in the desk's deposit package (~/workspace/ayah-basque/reland-2026-12-24/) in the state READY-FOR-KEYS: no key feed was available to the run that prepared them, so no deposit was made by it. The desk runs the staged deposit as a single pass on Robert's fresh paste (runner: ~/workspace/.tools/ia-deposit-reland-2026-12-24.py). The item's metadata is not touched by the deposit.
+
+This header SUPERSEDES the governing-file statements below it; the older text is retained unchanged as the prior record.
+
+---
 MANIFEST — basque/ shelf folder, landed 2026-11-29
 
 BASQUE-BUILD-LOG-2026-11-29.md  51261 bytes  60367fde520fc7fbcebf46b1ea5d820c407a07ad0e9d264543d494f159815ee3
