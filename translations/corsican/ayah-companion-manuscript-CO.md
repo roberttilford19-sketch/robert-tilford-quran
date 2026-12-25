@@ -2762,7 +2762,7 @@ Translated by Robert Tilford. © 2026 Robert Tilford.
 
 ٱلْيَوْمَ أُحِلَّ لَكُمُ ٱلطَّيِّبَٰتُ ۖ وَطَعَامُ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ حِلٌّۭ لَّكُمْ وَطَعَامُكُمْ حِلٌّۭ لَّهُمْ ۖ وَٱلْمُحْصَنَٰتُ مِنَ ٱلْمُؤْمِنَٰتِ وَٱلْمُحْصَنَٰتُ مِنَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ مِن قَبْلِكُمْ إِذَآ ءَاتَيْتُمُوهُنَّ أُجُورَهُنَّ مُحْصِنِينَ غَيْرَ مُسَٰفِحِينَ وَلَا مُتَّخِذِىٓ أَخْدَانٍۢ ۗ وَمَن يَكْفُرْ بِٱلْإِيمَٰنِ فَقَدْ حَبِطَ عَمَلُهُۥ وَهُوَ فِى ٱلْءَاخِرَةِ مِنَ ٱلْخَٰسِرِينَ
 
-**5:6**  O voi chì credete! Quandu vi levate per pregà, lavate e vostre facce è e vostre mane è bracci finu à i gomiti, è strufinate e vostre teste, è strufinate i vostri pedi finu à e caviglie.
+**5:6**  O voi chì credete! Quandu vi levate per pregà, lavate e vostre facce è e vostre mane è bracci finu à i gomiti, è strufinate e vostre teste, è lavate i vostri pedi finu à e caviglie.
 
 
 
@@ -21837,7 +21837,7 @@ S'è vo site in un statu d'impurità, purificatevi. S'è vo site malati, o in vi
 
 أَوَلَمْ يَرَوْا۟ إِلَى ٱلطَّيْرِ فَوْقَهُمْ صَٰٓفَّٰتٍۢ وَيَقْبِضْنَ ۚ مَا يُمْسِكُهُنَّ إِلَّا ٱلرَّحْمَٰنُ ۚ إِنَّهُۥ بِكُلِّ شَىْءٍۭ بَصِيرٌ
 
-**67:20**  O quale hè questu chì hè una forza per voi per pruteggervi contru à u Cumpassionevule? I miscredenti sò in nunda fora di l'illusione.
+**67:20**  O quale hè questu chì hè una forza per voi per pruteggervi fora di u Cumpassionevule? I miscredenti sò in nunda fora di l'illusione.
 
 أَمَّنْ هَٰذَا ٱلَّذِى هُوَ جُندٌۭ لَّكُمْ يَنصُرُكُم مِّن دُونِ ٱلرَّحْمَٰنِ ۚ إِنِ ٱلْكَٰفِرُونَ إِلَّا فِى غُرُورٍ
 
@@ -21845,7 +21845,7 @@ S'è vo site in un statu d'impurità, purificatevi. S'è vo site malati, o in vi
 
 أَمَّنْ هَٰذَا ٱلَّذِى يَرْزُقُكُمْ إِنْ أَمْسَكَ رِزْقَهُۥ ۚ بَل لَّجُّوا۟ فِى عُتُوٍّۢ وَنُفُورٍ
 
-**67:22**  Hè quellu chì cammina chjinu nantu à u so disegnu megliu guidatu, o quellu chì cammina drittu nantu à una strada diritta?
+**67:22**  Hè quellu chì cammina cascatu nantu à a so faccia megliu guidatu, o quellu chì cammina drittu nantu à una strada diritta?
 
 أَفَمَن يَمْشِى مُكِبًّا عَلَىٰ وَجْهِهِۦٓ أَهْدَىٰٓ أَمَّن يَمْشِى سَوِيًّا عَلَىٰ صِرَٰطٍۢ مُّسْتَقِيمٍۢ
 
@@ -26304,6 +26304,6 @@ S'è vo site in un statu d'impurità, purificatevi. S'è vo site malati, o in vi
 
 ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ
 
-**114:6**  Trà i geni è trà a ghjente.»
+**114:6**  Da trà i geni è trà a ghjente.»
 
 مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ

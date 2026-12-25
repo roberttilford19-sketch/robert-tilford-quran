@@ -15,3 +15,6 @@ Translated by Robert Tilford. © 2026 Robert Tilford.
 
 Files:
   2279249  0364b3a07bfae161942359b8cc78b03ce3bc1f3495de99c271bef0b3ae4b785e  ayah-companion-manuscript-CO.md
+
+
+ADDENDUM (2026-12-24, Option A re-seat run + 5:6 ruling): under Robert Tilford's Option A rulings of 2026-12-24, verses 67:20 and 67:22 were re-seated to the current English master (67:20 "fora di u Cumpassionevule"; 67:22 "cascatu nantu à a so faccia"), the 5:6 feet verb was aligned to the master's "wash" ("è lavate i vostri pedi"; the heads verb "strufinate" untouched), and the missing opening "From" at 114:6 was restored ("Da trà i geni..."). Diff gate: exactly those four verse lines differ from the pre-run backup (ayah-companion-manuscript-CO.md.PRE-RESEAT-2026-12-24); verse count still 6,236. Post-run manuscript figures: 2,279,246 bytes; SHA-256 4d42017468ab374fadb7049f4dd90ffe0ba90e8be72c4dd10156f79fb74c670e. The figures above (2,279,249 bytes; 0364b3a0...) stand as the pre-run record. Local manuscript correction only; no re-landing. Full run record: ~/workspace/your_files/GEMINI-PACKS-REBUILT-2026-12-01/RESEAT-RUN-67-20-22-2026-12-24.md.

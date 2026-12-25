@@ -1,0 +1,24 @@
+VERSION NOTE — Ayah Companion, Corsican (CO) rendering — corrections of 2026-12-24
+
+Under Robert Tilford's Option A rulings of 2026-12-24, four verse lines
+were corrected to the current English master, built from this lane's
+own attested lexicon (no word coined):
+
+- 67:20 — "fora di u Cumpassionevule" (apart from the Compassionate;
+  the lane's own construction at 2:107), replacing "against".
+- 67:22 — "cascatu nantu à a so faccia" (fallen on his face),
+  replacing the drifted "according to his own design" reading.
+- 5:6 — the feet verb aligned to the master's "wash": "lavate i vostri
+  pedi" (the heads verb "strufinate", wipe, untouched). The master's
+  apparatus discloses the variant reading; nothing was removed.
+- 114:6 — the missing opening "From" restored: "Da trà i geni...",
+  on the lane's own 114:4 pattern.
+
+Diff gate: exactly those four verse lines differ from the pre-correction
+manuscript; the book still counts 6,236 of 6,236 verses. Corrected
+manuscript: ayah-companion-manuscript-CO.md, 2,279,246 bytes,
+SHA-256 4d42017468ab374fadb7049f4dd90ffe0ba90e8be72c4dd10156f79fb74c670e.
+The 2026-12-24 book PDF (Ayah_Companion_Tilford_Corsican_Manuscript-2026-12-24.pdf)
+is built from the corrected manuscript and supersedes the 2026-12-04 PDF,
+which remains on this item as the prior generation. Full run record:
+RESEAT-RUN-67-20-22-2026-12-24.md (desk record, 2026-12-24).
