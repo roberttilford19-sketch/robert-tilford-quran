@@ -1,0 +1,19 @@
+VERSION NOTE — Ayah Companion, Biak (BHW) rendering — corrections of 2026-12-24
+
+Under Robert Tilford's Option A ruling of 2026-12-24, two verses were
+re-seated to the current English master, built from this lane's own
+attested lexicon (no word coined):
+
+- 67:20 — "apart ro" the Compassionate (the lane's own rendering of the
+  same Arabic construction at 2:107), replacing the drifted "against".
+- 67:22 — "fallen on byedi kar" (fallen on his face), replacing the
+  drifted "according to his own design" reading.
+
+Diff gate: exactly those two verse lines differ from the pre-correction
+manuscript; the book still counts 6,236 of 6,236 verses. Corrected
+manuscript: ayah-companion-manuscript-BHW.md, 2,170,616 bytes,
+SHA-256 28d1319340777b2e4db601b47a489607a5891fe72ebef15cdd7cf5c8d24ee5f7.
+The 2026-12-24 book PDF (Ayah_Companion_Tilford_Biak_Manuscript-2026-12-24.pdf)
+is built from the corrected manuscript and supersedes the 2026-12-04 PDF,
+which remains on this item as the prior generation. Full run record:
+RESEAT-RUN-67-20-22-2026-12-24.md (desk record, 2026-12-24).

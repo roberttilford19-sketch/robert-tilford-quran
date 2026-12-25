@@ -120,3 +120,6 @@ the Lord-word Manseren is the control text's own running title
 rendering, so no such form was declined; the basmalah
 composition and the possessive byedi placement ride in the
 flags.
+
+
+ADDENDUM (2026-12-24, Option A re-seat run): under Robert Tilford's Option A ruling of 2026-12-24, verses 67:20 and 67:22 were re-seated to the current English master, built from the lane's own attested lexicon (67:20 "apart ro"; 67:22 "fallen on byedi kar"). Diff gate: exactly those two verse lines differ from the pre-run backup (ayah-companion-manuscript-BHW.md.PRE-RESEAT-2026-12-24); verse count still 6,236. Post-run manuscript figures: 2,170,616 bytes; SHA-256 28d1319340777b2e4db601b47a489607a5891fe72ebef15cdd7cf5c8d24ee5f7. The figures above (2,170,615 bytes; 296e0966...) stand as the pre-run record. Full run record: ~/workspace/your_files/GEMINI-PACKS-REBUILT-2026-12-01/RESEAT-RUN-67-20-22-2026-12-24.md.

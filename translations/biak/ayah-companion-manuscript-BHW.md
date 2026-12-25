@@ -22015,7 +22015,7 @@ kaku au be do negeri of impurity, purify yourselfes. Kaku au be ill, robaido mbr
 
 أَوَلَمْ يَرَوْا۟ إِلَى ٱلطَّيْرِ فَوْقَهُمْ صَٰٓفَّٰتٍۢ وَيَقْبِضْنَ ۚ مَا يُمْسِكُهُنَّ إِلَّا ٱلرَّحْمَٰنُ ۚ إِنَّهُۥ بِكُلِّ شَىْءٍۭ بَصِيرٌ
 
-**67:20** Robaido mansei ya ine mansei ya fors faro au faro dwarek au fa kompassionat? Disbeliefers be do ba mboi delusion.
+**67:20** Robaido mansei ya ine mansei ya fors faro au faro dwarek au apart ro kompassionat? Disbeliefers be do ba mboi delusion.
 
 أَمَّنْ هَٰذَا ٱلَّذِى هُوَ جُندٌۭ لَّكُمْ يَنصُرُكُم مِّن دُونِ ٱلرَّحْمَٰنِ ۚ إِنِ ٱلْكَٰفِرُونَ إِلَّا فِى غُرُورٍ
 
@@ -22023,7 +22023,7 @@ kaku au be do negeri of impurity, purify yourselfes. Kaku au be ill, robaido mbr
 
 أَمَّنْ هَٰذَا ٱلَّذِى يَرْزُقُكُمْ إِنْ أَمْسَكَ رِزْقَهُۥ ۚ بَل لَّجُّوا۟ فِى عُتُوٍّۢ وَنُفُورٍ
 
-**67:22** Ya i mansei mbran bent on byedi own design better farkin, robaido i mansei mbran upright on langsun pat?
+**67:22** Ya i mansei mbran fallen on byedi kar better farkin, robaido i mansei mbran upright on langsun pat?
 
 أَفَمَن يَمْشِى مُكِبًّا عَلَىٰ وَجْهِهِۦٓ أَهْدَىٰٓ أَمَّن يَمْشِى سَوِيًّا عَلَىٰ صِرَٰطٍۢ مُّسْتَقِيمٍۢ
 
