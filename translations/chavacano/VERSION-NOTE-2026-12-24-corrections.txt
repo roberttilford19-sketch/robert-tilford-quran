@@ -1,0 +1,20 @@
+VERSION NOTE — Ayah Companion, Chavacano (CBK) rendering — corrections of 2026-12-24
+
+Under Robert Tilford's Option A ruling of 2026-12-24, two verses were
+re-seated to the current English master, built from this lane's own
+attested lexicon (no word coined):
+
+- 67:20 — "aparte del Compasivo" (apart from the Compassionate; the
+  lane's own construction at 2:107), replacing the drifted "against".
+- 67:22 — "inclinao na su cara" (bowed onto his face; the lane's
+  attested posture word inclinao kept), replacing the drifted
+  "su propio diseño" (his own design).
+
+Diff gate: exactly those two verse lines differ from the pre-correction
+manuscript; the book still counts 6,236 of 6,236 verses. Corrected
+manuscript: ayah-companion-manuscript-CBK.md, 2,336,913 bytes,
+SHA-256 8f625b2c0156fe28479184c73aa41212192b5144ef49cccf27032cb4200afa20.
+The 2026-12-24 book PDF (Ayah_Companion_Tilford_Chavacano_Manuscript-2026-12-24.pdf)
+is built from the corrected manuscript and supersedes the 2026-12-04 PDF,
+which remains on this item as the prior generation. Full run record:
+RESEAT-RUN-67-20-22-2026-12-24.md (desk record, 2026-12-24).

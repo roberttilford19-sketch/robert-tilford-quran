@@ -21807,7 +21807,7 @@ Si vosotros ta na estado de impureza, purifica vosotros con di inyo maga cuerpo.
 
 أَوَلَمْ يَرَوْا۟ إِلَى ٱلطَّيْرِ فَوْقَهُمْ صَٰٓفَّٰتٍۢ وَيَقْبِضْنَ ۚ مَا يُمْسِكُهُنَّ إِلَّا ٱلرَّحْمَٰنُ ۚ إِنَّهُۥ بِكُلِّ شَىْءٍۭ بَصِيرٌ
 
-**67:20**  O quien este quien amo un fuerza para con vosotros para proteje con vosotros contra el Compasivo? El maga incredulo no tiene nada sino engaño.
+**67:20**  O quien este quien amo un fuerza para con vosotros para proteje con vosotros aparte del Compasivo? El maga incredulo no tiene nada sino engaño.
 
 أَمَّنْ هَٰذَا ٱلَّذِى هُوَ جُندٌۭ لَّكُمْ يَنصُرُكُم مِّن دُونِ ٱلرَّحْمَٰنِ ۚ إِنِ ٱلْكَٰفِرُونَ إِلَّا فِى غُرُورٍ
 
@@ -21815,7 +21815,7 @@ Si vosotros ta na estado de impureza, purifica vosotros con di inyo maga cuerpo.
 
 أَمَّنْ هَٰذَا ٱلَّذِى يَرْزُقُكُمْ إِنْ أَمْسَكَ رِزْقَهُۥ ۚ بَل لَّجُّوا۟ فِى عُتُوٍّۢ وَنُفُورٍ
 
-**67:22**  Mejor guiao ba ele quien ta camina inclinao na su propio diseño, o ele quien ta camina derecho na un camino recto?
+**67:22**  Mejor guiao ba ele quien ta camina inclinao na su cara, o ele quien ta camina derecho na un camino recto?
 
 أَفَمَن يَمْشِى مُكِبًّا عَلَىٰ وَجْهِهِۦٓ أَهْدَىٰٓ أَمَّن يَمْشِى سَوِيًّا عَلَىٰ صِرَٰطٍۢ مُّسْتَقِيمٍۢ
 

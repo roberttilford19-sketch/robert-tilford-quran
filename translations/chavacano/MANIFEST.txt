@@ -10,3 +10,6 @@ Gates: count 6,236/6,236, sequence and per-surah counts exact against the master
 
 Landed manuscript: ayah-companion-manuscript-CBK.md — 2,336,922 bytes, SHA-256 833e5321a2581146db32d3ac964f8d32228146dcda1411a0d38557e4626970eb.
 Translated by Robert Tilford. © 2026 Robert Tilford.
+
+
+ADDENDUM (2026-12-24, Option A re-seat run): under Robert Tilford's Option A ruling of 2026-12-24, verses 67:20 and 67:22 were re-seated to the current English master, built from the lane's own attested lexicon (67:20 "aparte del Compasivo"; 67:22 "inclinao na su cara"). Diff gate: exactly those two verse lines differ from the pre-run backup (ayah-companion-manuscript-CBK.md.PRE-RESEAT-2026-12-24); verse count still 6,236. Post-run manuscript figures: 2,336,913 bytes; SHA-256 8f625b2c0156fe28479184c73aa41212192b5144ef49cccf27032cb4200afa20. The landed figures above (2,336,922 bytes; 833e5321...) stand as the pre-run record. Local manuscript correction only; no re-landing. Full run record: ~/workspace/your_files/GEMINI-PACKS-REBUILT-2026-12-01/RESEAT-RUN-67-20-22-2026-12-24.md.
