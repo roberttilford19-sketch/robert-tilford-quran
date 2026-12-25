@@ -1,0 +1,18 @@
+VERSION NOTE v1.3 — Ayah Companion, Welsh (CY) — the 5:6 correction, 2026-12-24
+
+Under Robert Tilford's Option A ruling of 2026-12-24, verse 5:6 in the
+Welsh book was aligned to the English master. The master's printed
+Arabic reads the feet accusative (arjulakum), its English reads "wash
+your feet to the ankles", and its apparatus already discloses the
+variant reading in one bracketed line. The Welsh line's own faces/hands
+clause supplies the wash verb (golchwch). Corrected line:
+
+"...a golchwch eich traed hyd y fferau" — and wash your feet to the
+ankles. The heads clause (sychwch, wipe) is untouched.
+
+Diff gate: exactly the one 5:6 verse line differs from the v1.2 book;
+the book still counts 6,236 of 6,236 verses. Corrected manuscript:
+ayah-companion-manuscript-CY.md, 2,250,194 bytes, SHA-256
+87e8606a1974196ace37eacf4f945ee315876e36c7998eb5092967a1db876e7c.
+The rebuilt book PDF on this item is built from the corrected
+manuscript and supersedes the v1.2 PDF of 2026-12-23.

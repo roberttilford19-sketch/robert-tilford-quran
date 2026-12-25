@@ -76,3 +76,18 @@ Welsh characters 770,735 (632,992 excl. spaces); telemetry file ~/workspace/ayah
 
 POSTING-DAY PROCEDURE
 Robert supplies fresh S3 keys (never stored) → upload MD + PDF + DESCRIPTION text as the item description + MANIFEST → byte-verify after the archive task queue settles → set date 2026-10-05 and description from DESCRIPTION.txt → mediatype may land as "data" (cosmetic, leave it). Robert says yes on the exact drop before anything uploads.
+
+
+ADDENDUM (2026-12-24, the 5:6 correction re-land): under Robert Tilford's
+Option A ruling of 2026-12-24, verse 5:6 was aligned to the English
+master — the feet now read "golchwch" (wash), as the verse's own
+faces/hands clause already read; the heads clause "sychwch" (wipe) is
+untouched, and the master's apparatus disclosure of the variant reading
+stands as it was. Diff gate: exactly the one 5:6 verse line differs
+from the v1.2 generation; verse count still 6,236. Post-correction
+figures: manuscript ayah-companion-manuscript-CY.md — 2,250,194 bytes,
+SHA-256 87e8606a1974196ace37eacf4f945ee315876e36c7998eb5092967a1db876e7c;
+book PDF Ayah_Companion_Tilford_Welsh_Manuscript.pdf — 12091454 bytes,
+SHA-256 c2d0f2b463f9a99681fabfbbb23a988bc0bba9dc63ef8f7e6be9424a8fd864d2, 752 pages. The v1.2 figures
+in the governing header above stand as the prior record. Version note:
+VERSION-NOTE-v1.3-5-6-fix.txt.
